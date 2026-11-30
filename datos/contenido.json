@@ -1116,7 +1116,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-30T15:27:03.667Z",
+   "updatedAt": "2026-11-30T16:55:29.349Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-11-30T14:11:08.345Z",
    "publishedAt": null
@@ -8819,6 +8819,14 @@
  ],
  "comments": [
   {
+   "id": "28eb71e0-61c6-4d87-b20d-8c9e0e674de4",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Durante la tarde te envío feedback del video",
+   "fileIds": [],
+   "createdAt": "2026-11-30T16:55:29.353Z"
+  },
+  {
    "id": "3a21076f-43de-49dd-8bcd-f6dd541c68da",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "author": "maca",
@@ -12222,6 +12230,16 @@
  ],
  "activity": [
   {
+   "id": "0cdacd6c-0759-4680-a824-7c4a82966d55",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T16:55:29.355Z"
+  },
+  {
    "id": "7566b7cc-8668-48bd-b8dd-12cc2ed14f2c",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -13838,6 +13856,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "217fb352-6edf-4e5e-9cb7-846c87f27c93",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Durante la tarde te envío feedback del video",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Durante la tarde te envío feedback del video",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-11-30T16:55:29.356Z"
+  },
+  {
+   "id": "ba72ba7c-14d7-4f93-aa8d-fc6becaf924a",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Durante la tarde te envío feedback del video",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Durante la tarde te envío feedback del video",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-11-30T16:55:29.356Z"
+  },
   {
    "id": "fa827d17-e675-4d94-9563-a5102e7490c2",
    "to": "javi",
@@ -18948,9 +18996,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-11-30T16:54:15.495Z",
-   "hasta": "2026-11-30T15:27:03.667Z",
-   "que": "pieza"
+   "at": "2026-11-30T16:55:29.352Z",
+   "hasta": "2026-11-30T16:55:29.349Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

@@ -7420,7 +7420,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-30T18:54:38.198Z",
+   "updatedAt": "2026-11-30T19:00:01.276Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -8818,6 +8818,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "e5c7a692-51a1-4bb5-8faa-3133b86daba8",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "maca",
+   "text": "Es un tema muy parecido al carrusel anterior. En reunión de mañana lo analizamos .",
+   "fileIds": [],
+   "createdAt": "2026-11-30T19:00:01.283Z"
+  },
   {
    "id": "b4ae9387-28f6-4756-84ff-10d4f2ce1d67",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
@@ -12256,6 +12264,16 @@
  ],
  "activity": [
   {
+   "id": "7fb290de-6d8a-4fe4-ac81-552e38039988",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T19:00:01.286Z"
+  },
+  {
    "id": "5971379b-dfe4-4a94-8d4f-94e2c84f53c3",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13912,6 +13930,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "141ce90b-833d-4906-bc77-66e549ebcf8e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "supervision",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Es un tema muy parecido al carrusel anterior. En reunión de mañana lo analizamos…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Es un tema muy parecido al carrusel anterior. En reunión de mañana lo analizamos…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-11-30T19:00:01.287Z"
+  },
+  {
+   "id": "c685dc8b-7384-4e5a-9068-02690ed49576",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Es un tema muy parecido al carrusel anterior. En reunión de mañana lo analizamos…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Es un tema muy parecido al carrusel anterior. En reunión de mañana lo analizamos…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-11-30T19:00:01.287Z"
+  },
   {
    "id": "852c7540-a829-40cf-9a27-edd4eb02aa5e",
    "to": "javi",
@@ -19078,8 +19126,8 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|maca",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "maca",
-   "at": "2026-11-30T18:54:38.200Z",
-   "hasta": "2026-11-30T18:54:38.198Z",
+   "at": "2026-11-30T19:00:01.280Z",
+   "hasta": "2026-11-30T19:00:01.276Z",
    "que": "comentario"
   },
   {

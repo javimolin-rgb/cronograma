@@ -7420,7 +7420,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-30T19:00:01.276Z",
+   "updatedAt": "2026-11-30T19:02:00.563Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -8818,6 +8818,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "169ea423-f6c2-42da-8664-08ecadb4fc2e",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "maca",
+   "text": "El carrusel de tu refugio en la parcela puede ser una alternativa para publicar en vez de éste",
+   "fileIds": [],
+   "createdAt": "2026-11-30T19:02:00.568Z"
+  },
   {
    "id": "e5c7a692-51a1-4bb5-8faa-3133b86daba8",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
@@ -12264,6 +12272,16 @@
  ],
  "activity": [
   {
+   "id": "bd08bea1-a12e-4143-a3e7-9b366ae6ea00",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T19:02:00.568Z"
+  },
+  {
    "id": "7fb290de-6d8a-4fe4-ac81-552e38039988",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13930,6 +13948,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d002ed46-7875-4ef8-8466-b13d3bcc8841",
+   "to": "javi",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "supervision",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: El carrusel de tu refugio en la parcela puede ser una alternativa para publicar …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: El carrusel de tu refugio en la parcela puede ser una alternativa para publicar …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-11-30T19:02:00.569Z"
+  },
+  {
+   "id": "e6878989-763f-4cc0-bcd3-7bae3808a3fd",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: El carrusel de tu refugio en la parcela puede ser una alternativa para publicar …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: El carrusel de tu refugio en la parcela puede ser una alternativa para publicar …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-11-30T19:02:00.569Z"
+  },
   {
    "id": "141ce90b-833d-4906-bc77-66e549ebcf8e",
    "to": "javi",
@@ -19134,8 +19182,8 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|maca",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "maca",
-   "at": "2026-11-30T19:00:01.280Z",
-   "hasta": "2026-11-30T19:00:01.276Z",
+   "at": "2026-11-30T19:02:00.567Z",
+   "hasta": "2026-11-30T19:02:00.563Z",
    "que": "comentario"
   },
   {

@@ -1131,7 +1131,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-30T20:09:50.854Z",
+   "updatedAt": "2026-11-30T20:10:25.081Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-30T14:11:08.345Z",
    "publishedAt": null
@@ -8849,6 +8849,14 @@
  ],
  "comments": [
   {
+   "id": "56cc4da9-e331-4100-8086-9a0ff3372bdd",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "@Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz siguiendo tu comentario: sin frases de inmobiliaria, con el acompañamiento directo en vez de \"los dueños\", y con las mismas 6 etapas en 30 s. Los textos de pantalla son los de las preguntas frecuentes de la web. Quedo atenta a tu feedback del video.",
+   "fileIds": [],
+   "createdAt": "2026-11-30T20:10:25.084Z"
+  },
+  {
    "id": "169ea423-f6c2-42da-8664-08ecadb4fc2e",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "author": "maca",
@@ -12302,6 +12310,16 @@
  ],
  "activity": [
   {
+   "id": "9802ed3b-ec4b-41d5-871a-9c915e173b97",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T20:10:25.087Z"
+  },
+  {
    "id": "8fba2a30-59f3-46ec-9100-4b865aa5e6ef",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -13998,6 +14016,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8cd8d68c-7e31-465a-8599-6d3e7ba49213",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: @Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-11-30T20:10:25.087Z"
+  },
+  {
+   "id": "c108a6ce-a6bc-43c7-8aff-223546067823",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te mencionó: @Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-11-30T20:10:25.087Z"
+  },
   {
    "id": "7f014092-61e9-4449-b1c7-50f9529a6160",
    "to": "flavio",
@@ -19373,9 +19421,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-11-30T20:10:04.273Z",
-   "hasta": "2026-11-30T20:09:50.854Z",
-   "que": "pieza"
+   "at": "2026-11-30T20:10:25.084Z",
+   "hasta": "2026-11-30T20:10:25.081Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

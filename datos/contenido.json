@@ -977,10 +977,10 @@
   },
   {
    "title": "Del primer mensaje a la obra, en 6 pasos",
-   "caption": "Así es el camino desde tu primer mensaje hasta la entrega de tu casa: seis etapas, con el valor fijo en UF desde la firma y atendido directamente por los dueños de Neorigen. El primer paso es el más fácil: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaLlaveEnMano #ProcesoDeObra #CasaSustentable #ConstruirEnChile #TuCasaPropia",
+   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda fijo en UF desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
    "notes": "Reel · cortes rápidos · 30 s · busca alcance\n\nIdea. Quitarle miedo al primer contacto: mostrar el recorrido completo desde \"escribo por WhatsApp\" hasta la entrega, en seis cortes de unos 4 segundos. El feed ya mostró la obra y la entrega por separado, pero nunca el camino comercial completo ni el dato de que atienden los propios dueños.\n\nImagen. Un objeto por paso, en planos cenitales sobre mesa de madera, con un número grande en Fraunces: celular con chat abierto, libreta con dormitorios anotados, plano impreso, lápiz sobre contrato, toma real de obra, llave sobre la palma.\n\nFuente. Preguntas frecuentes: \"¿Cómo es el proceso desde que los contacto?\" y \"¿El precio puede cambiar después de firmar el contrato?\"; atención por los dueños en Quiénes somos (valor \"Servicio al cliente\").",
    "hashtags": "",
-   "guion": "—\n\nTodo empieza con una pregunta.\n\nNos cuentas cómo viven, qué sueñan, cuánto quieren invertir.\n\nY esa conversación empieza a tener forma.\n\nCon todo claro antes de poner la primera piedra.\n\nMientras se levanta, sabes en qué va.\n\nHasta el día en que la casa por fin es tuya.",
+   "guion": "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.\n\n—",
    "guionTabla": {
     "cols": [
      "Tiempo",
@@ -993,43 +993,43 @@
       "0–3 s",
       "Dedo que toca \"enviar\" en el celular",
       "¿Y qué pasa después de escribirnos?",
-      "—"
+      "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas."
      ],
      [
       "3–7 s",
       "Celular con chat",
       "1 · Primera conversación y evaluación inicial",
-      "Todo empieza con una pregunta."
+      "Cómo viven, qué necesitan, lo que quieren invertir. Todo cuenta."
      ],
      [
       "7–11 s",
       "Libreta con notas",
       "2 · Necesidades y presupuesto",
-      "Nos cuentas cómo viven, qué sueñan, cuánto quieren invertir."
+      "Y lo que nos contaste aparece en un diseño hecho para ustedes."
      ],
      [
       "11–15 s",
       "Plano impreso",
       "3 · Propuesta y diseño",
-      "Y esa conversación empieza a tener forma."
+      "Lo acordado queda claro y firme. Sin sorpresas en el camino."
      ],
      [
       "15–19 s",
       "Firma del contrato",
       "4 · Contrato y planificación · valor fijo en UF",
-      "Con todo claro antes de poner la primera piedra."
+      "Mientras se construye, seguimos conversando. Nos tienes cerca en cada etapa."
      ],
      [
       "19–24 s",
       "Obra en curso",
       "5 · Construcción y seguimiento",
-      "Mientras se levanta, sabes en qué va."
+      "Y cuando llega el día, recorremos tu casa juntos."
      ],
      [
       "24–30 s",
       "Llave en la palma + logo",
       "6 · Entrega · atendido por los dueños de Neorigen",
-      "Hasta el día en que la casa por fin es tuya."
+      ""
      ]
     ],
     "ids": [
@@ -1112,12 +1112,27 @@
    ],
    "checklist": [],
    "artefactos": [],
-   "versionesTexto": [],
+   "versionesTexto": [
+    {
+     "id": "f43dd9ba-8369-42cf-a9ac-737bfcdb2a8c",
+     "campo": "caption",
+     "text": "Así es el camino desde tu primer mensaje hasta la entrega de tu casa: seis etapas, con el valor fijo en UF desde la firma y atendido directamente por los dueños de Neorigen. El primer paso es el más fácil: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaLlaveEnMano #ProcesoDeObra #CasaSustentable #ConstruirEnChile #TuCasaPropia",
+     "hasta": "2026-11-30T20:09:50.854Z",
+     "by": "javi"
+    },
+    {
+     "id": "b40bb695-2d4b-40f5-b164-e66054884af5",
+     "campo": "guion",
+     "text": "—\n\nTodo empieza con una pregunta.\n\nNos cuentas cómo viven, qué sueñan, cuánto quieren invertir.\n\nY esa conversación empieza a tener forma.\n\nCon todo claro antes de poner la primera piedra.\n\nMientras se levanta, sabes en qué va.\n\nHasta el día en que la casa por fin es tuya.",
+     "hasta": "2026-11-30T20:09:50.854Z",
+     "by": "javi"
+    }
+   ],
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-30T18:20:28.600Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-11-30T20:09:50.854Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-11-30T14:11:08.345Z",
    "publishedAt": null
   },
@@ -12287,6 +12302,16 @@
  ],
  "activity": [
   {
+   "id": "8fba2a30-59f3-46ec-9100-4b865aa5e6ef",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy, guión / voz en off, la estructura",
+   "meta": null,
+   "createdAt": "2026-11-30T20:09:50.854Z"
+  },
+  {
    "id": "48c51297-6166-48ff-b8be-d4f1ac1da760",
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "postTitle": "Casa Roble",
@@ -13973,6 +13998,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7f014092-61e9-4449-b1c7-50f9529a6160",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (copy, guión / voz en off, la estructura)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó copy, guión / voz en off, la estructura",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-11-30T20:09:50.855Z"
+  },
+  {
+   "id": "73c23e6e-792b-4b8f-acd5-0b15baf9dcf6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (copy, guión / voz en off, la estructura)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó copy, guión / voz en off, la estructura",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-11-30T20:09:50.854Z"
+  },
   {
    "id": "b15b46e0-f1ae-4f2f-aa7a-47bfac989e28",
    "to": "flavio",

@@ -3251,7 +3251,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-11-30T14:54:43.496Z",
+   "updatedAt": "2026-11-30T15:22:59.393Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:32.432Z",
    "createdBy": "javi",
@@ -8819,6 +8819,14 @@
  ],
  "comments": [
   {
+   "id": "0f784a5d-4ffd-4d0d-8d3a-6d7f34678487",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "author": "maca",
+   "text": "#\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SEMANA · Casa Maitén · Frente al mar, en grande.\tFrente al mar, hay que estar a la altura.\n2\tSuperficie\tSUPERFICIE ÚTIL · 145 m² · 4 dormitorios y 4 baños\tUna casa que aprovecha su entorno y se proyecta hacia el paisaje.\n3\tFrente\tDOBLE ALTURA · Frente vidriado · Hacia el mar\tSu frente alto deja entrar todo el horizonte.\n4\tVolúmenes\tVOLÚMENES Y ARQUITECTURA\tUna composición de volúmenes que le da carácter y personalidad a la casa.\n5\tCocina\tCOCINA INTEGRADA · Al comedor y las terrazas · Todo conectado\tLa cocina se abre a la mesa, y la mesa al mar.\n6\tDormitorios\tDORMITORIOS · 4 dormitorios · Y 4 baños\tIdeal para recibir: a los hijos que vuelven, a los abuelos, a los amigos.\n7\tPlanta\tPLANTAS DE ARQUITECTURA · Plantas y ficha técnica en neorigen.cl\tJuntos cuando quieren, independientes cuando lo necesitan.\n8\tCierre\tLlave en mano · Plazo estimado: 10 meses\tCasa Maitén. Espacios para disfrutar la vida en grande.\n9\tLlamado\tDESCUBRE MÁS EN NEORIGEN.CL\tDescúbrela en neorigen.cl.",
+   "fileIds": [],
+   "createdAt": "2026-11-30T15:22:59.404Z"
+  },
+  {
    "id": "bdd268ac-9e93-45c7-ae13-49b7cde7cc4a",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "author": "maca",
@@ -12206,6 +12214,16 @@
  ],
  "activity": [
   {
+   "id": "5bbe68e0-ef60-49c0-b80c-90b2e7359d4e",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T15:22:59.407Z"
+  },
+  {
    "id": "df78561d-34a1-4b9c-91e1-9e393b94a43b",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -13802,6 +13820,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "37f8c6bd-5d7b-473e-8357-b434665ca921",
+   "to": "javi",
+   "from": "maca",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "supervision",
+   "text": "comentó en “Casa Maitén”: #\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SE…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Maca comentó: #\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SE…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-11-30T15:22:59.409Z"
+  },
+  {
+   "id": "845b778a-3f38-4747-98eb-700cf34087ef",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "comment",
+   "text": "comentó en “Casa Maitén”: #\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SE…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Maca comentó: #\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SE…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-11-30T15:22:59.408Z"
+  },
   {
    "id": "0d90b5cd-474f-45ac-b7a9-25afc22c6f04",
    "to": "javi",
@@ -18780,8 +18828,8 @@
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "person": "maca",
-   "at": "2026-11-30T14:54:43.501Z",
-   "hasta": "2026-11-30T14:54:43.496Z",
+   "at": "2026-11-30T15:22:59.401Z",
+   "hasta": "2026-11-30T15:22:59.393Z",
    "que": "comentario"
   },
   {

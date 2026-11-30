@@ -13791,13 +13791,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "review",
    "text": "subió 2 archivos en “Del primer mensaje a la obra, en 6 pasos” para revisar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi subió 2 archivos para que lo revises",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-11-30T14:11:08.348Z"
+   "createdAt": "2026-11-30T14:11:08.348Z",
+   "readAt": "2026-11-30T14:49:17.545Z"
   },
   {
    "id": "0e908f27-4246-41cf-b2ae-921b91c093ec",
@@ -13821,13 +13822,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "update",
    "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-11-30T14:11:08.348Z"
+   "createdAt": "2026-11-30T14:11:08.348Z",
+   "readAt": "2026-11-30T14:49:17.545Z"
   },
   {
    "id": "3eb112db-f5f6-4819-ac8e-23bd3597c178",
@@ -13836,13 +13838,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "status",
    "text": "movió “Del primer mensaje a la obra, en 6 pasos” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-11-30T14:11:08.347Z"
+   "createdAt": "2026-11-30T14:11:08.347Z",
+   "readAt": "2026-11-30T14:49:17.545Z"
   },
   {
    "id": "95ca3d32-697e-462f-986f-9ad687bdb6f5",
@@ -13881,13 +13884,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "mention",
    "text": "te mencionó en “Casa Maitén”: @Maca El texto en pantalla y voz en off está bien?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi te mencionó: @Maca El texto en pantalla y voz en off está bien?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-30T13:32:05.276Z"
+   "createdAt": "2026-11-30T13:32:05.276Z",
+   "readAt": "2026-11-30T14:49:17.545Z"
   },
   {
    "id": "8d41c70f-ce9d-4905-a52b-f5aefbc084e4",
@@ -13896,13 +13900,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a En diseño",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a En diseño",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T15:26:06.789Z"
+   "createdAt": "2026-11-28T15:26:06.789Z",
+   "readAt": "2026-11-30T14:49:17.545Z"
   },
   {
    "id": "dc609996-6b3e-4ae0-9521-a150c7d45785",
@@ -18482,7 +18487,7 @@
    "version": "2026.11.20-8",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-11-03T18:21:22.854Z",
-   "lastSeen": "2026-11-28T12:12:41.227Z"
+   "lastSeen": "2026-11-30T14:49:17.148Z"
   },
   {
    "id": "d_b27bedff18f84af3",

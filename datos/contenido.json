@@ -7420,7 +7420,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-30T18:53:09.370Z",
+   "updatedAt": "2026-11-30T18:54:38.198Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -8818,6 +8818,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "b4ae9387-28f6-4756-84ff-10d4f2ce1d67",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "maca",
+   "text": "Cambiar el enfoque.",
+   "fileIds": [
+    "f230aefe-baf7-489b-8107-935c3f7b196f"
+   ],
+   "createdAt": "2026-11-30T18:54:38.200Z"
+  },
   {
    "id": "d7d65332-9200-41f7-9a7c-3afd0fb090c4",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
@@ -12246,6 +12256,16 @@
  ],
  "activity": [
   {
+   "id": "5971379b-dfe4-4a94-8d4f-94e2c84f53c3",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T18:54:38.200Z"
+  },
+  {
    "id": "3b77f516-a7e5-44b5-8824-d6540ca41d03",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13892,6 +13912,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "852c7540-a829-40cf-9a27-edd4eb02aa5e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "supervision",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Cambiar el enfoque.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Cambiar el enfoque.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-11-30T18:54:38.201Z"
+  },
+  {
+   "id": "86b5564f-12b7-4945-8ac3-4889e45460dd",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Cambiar el enfoque.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Cambiar el enfoque.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-11-30T18:54:38.200Z"
+  },
   {
    "id": "1030a6c8-a8b6-4b8e-8c4b-72258fe4d07b",
    "to": "flavio",
@@ -19028,8 +19078,8 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|maca",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "maca",
-   "at": "2026-11-30T18:53:09.377Z",
-   "hasta": "2026-11-30T18:53:09.370Z",
+   "at": "2026-11-30T18:54:38.200Z",
+   "hasta": "2026-11-30T18:54:38.198Z",
    "que": "comentario"
   },
   {

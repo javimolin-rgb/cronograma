@@ -3251,7 +3251,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-11-30T15:22:59.393Z",
+   "updatedAt": "2026-11-30T15:23:27.783Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:32.432Z",
    "createdBy": "javi",
@@ -8819,6 +8819,14 @@
  ],
  "comments": [
   {
+   "id": "3a21076f-43de-49dd-8bcd-f6dd541c68da",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "author": "maca",
+   "text": "Texto y voz enviado",
+   "fileIds": [],
+   "createdAt": "2026-11-30T15:23:27.785Z"
+  },
+  {
    "id": "0f784a5d-4ffd-4d0d-8d3a-6d7f34678487",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "author": "maca",
@@ -12214,6 +12222,16 @@
  ],
  "activity": [
   {
+   "id": "7566b7cc-8668-48bd-b8dd-12cc2ed14f2c",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T15:23:27.785Z"
+  },
+  {
    "id": "5bbe68e0-ef60-49c0-b80c-90b2e7359d4e",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -13820,6 +13838,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fa827d17-e675-4d94-9563-a5102e7490c2",
+   "to": "javi",
+   "from": "maca",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "supervision",
+   "text": "comentó en “Casa Maitén”: Texto y voz enviado",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Maca comentó: Texto y voz enviado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-11-30T15:23:27.786Z"
+  },
+  {
+   "id": "779090c8-b54c-434a-8afe-6909d805525d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "comment",
+   "text": "comentó en “Casa Maitén”: Texto y voz enviado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Maca comentó: Texto y voz enviado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-11-30T15:23:27.786Z"
+  },
   {
    "id": "37f8c6bd-5d7b-473e-8357-b434665ca921",
    "to": "javi",
@@ -18828,8 +18876,8 @@
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "person": "maca",
-   "at": "2026-11-30T15:22:59.401Z",
-   "hasta": "2026-11-30T15:22:59.393Z",
+   "at": "2026-11-30T15:23:27.785Z",
+   "hasta": "2026-11-30T15:23:27.783Z",
    "que": "comentario"
   },
   {

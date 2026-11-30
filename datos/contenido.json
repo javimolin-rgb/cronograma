@@ -3216,7 +3216,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-11-28T15:26:06.788Z",
+   "updatedAt": "2026-11-30T13:32:05.268Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:32.432Z",
    "createdBy": "javi",
@@ -8784,6 +8784,14 @@
  ],
  "comments": [
   {
+   "id": "70245878-55f8-44a4-add4-50bd1cdb58cb",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "author": "javi",
+   "text": "@Maca El texto en pantalla y voz en off está bien?",
+   "fileIds": [],
+   "createdAt": "2026-11-30T13:32:05.273Z"
+  },
+  {
    "id": "bd917baf-9838-4544-bde5-7ddfcf0cde48",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "author": "maca",
@@ -12155,6 +12163,16 @@
  ],
  "activity": [
   {
+   "id": "b7d3ae21-905e-4024-9487-10ca5e4a6650",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-30T13:32:05.276Z"
+  },
+  {
    "id": "4dc5a322-3d3e-449d-a276-6b1c7f7f0b80",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -13688,6 +13706,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "427826c8-96e2-4eac-87eb-4528928fc867",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "comment",
+   "text": "comentó en “Casa Maitén”: @Maca El texto en pantalla y voz en off está bien?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Javi comentó: @Maca El texto en pantalla y voz en off está bien?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-11-30T13:32:05.276Z"
+  },
+  {
+   "id": "ccb21194-264d-42cb-8cca-4f1e6e2e15ec",
+   "to": "maca",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "mention",
+   "text": "te mencionó en “Casa Maitén”: @Maca El texto en pantalla y voz en off está bien?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Javi te mencionó: @Maca El texto en pantalla y voz en off está bien?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-11-30T13:32:05.276Z"
+  },
   {
    "id": "8d41c70f-ce9d-4905-a52b-f5aefbc084e4",
    "to": "maca",
@@ -18686,9 +18734,9 @@
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|javi",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "person": "javi",
-   "at": "2026-11-30T13:31:37.323Z",
-   "hasta": "2026-11-28T15:26:06.788Z",
-   "que": "pieza"
+   "at": "2026-11-30T13:32:05.273Z",
+   "hasta": "2026-11-30T13:32:05.268Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|javi",

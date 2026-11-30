@@ -3574,7 +3574,7 @@
      "sha": "e3a446c6c35d2403135adc116e07be2ffd7cda15",
      "type": "image/webp",
      "size": 160088,
-     "orden": 1,
+     "orden": 0,
      "extra": true
     },
     {
@@ -3590,7 +3590,7 @@
      "sha": "25c5d7a363552390709a0894f16098e6237ecca4",
      "type": "image/webp",
      "size": 68512,
-     "orden": 2,
+     "orden": 1,
      "extra": true
     },
     {
@@ -3606,7 +3606,7 @@
      "sha": "dacb74c8bf838aeb043686f286b6d336191f1648",
      "type": "image/webp",
      "size": 85400,
-     "orden": 3,
+     "orden": 2,
      "extra": true
     },
     {
@@ -3622,7 +3622,7 @@
      "sha": "ef9a19b09a1580cfea75c137b86e8da28b1236f8",
      "type": "image/webp",
      "size": 54568,
-     "orden": 4,
+     "orden": 3,
      "extra": true
     },
     {
@@ -3638,7 +3638,7 @@
      "sha": "6b9b01b796477b9565138ef08005b6c63220a732",
      "type": "image/webp",
      "size": 116628,
-     "orden": 5,
+     "orden": 4,
      "extra": true
     },
     {
@@ -3654,7 +3654,7 @@
      "sha": "d46d7d1718e39c81da2bb95a3b0101049bc6579a",
      "type": "image/webp",
      "size": 130518,
-     "orden": 6,
+     "orden": 5,
      "extra": true
     },
     {
@@ -3673,7 +3673,7 @@
      "sha": "4874ee9ffa27bc75372b0236bc66a7f5701420db",
      "type": "video/mp4",
      "size": 8345226,
-     "orden": 0
+     "orden": 1021
     },
     {
      "id": "3a2453df-772c-40fd-8637-4c27b91b5a10",
@@ -3691,11 +3691,26 @@
      "sha": "6abea66956d7952c93bdc19219a94a79d4e473d8",
      "type": "video/mp4",
      "size": 8357969,
+     "orden": 6
+    },
+    {
+     "id": "1bb651e5-d8fe-4b7d-9e47-ed01e2b988bf",
+     "by": "javi",
+     "at": "2026-11-30T20:08:14.966Z",
+     "base": "portada_casa_roble",
+     "version": 1,
+     "shaOrigen": "0357f1d81039799f116131e01cab5e1bb7e6678b",
+     "name": "portada_casa_roble-v1.webp",
+     "path": "archivos/1.-modelos-3d/portada_casa_roble-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/portada_casa_roble-v1.webp",
+     "sha": "b5afc1058c252669c91f44bf3825bcb231cc0230",
+     "type": "image/webp",
+     "size": 98292,
      "orden": 7
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-11-27T17:56:48.747Z",
+   "updatedAt": "2026-11-30T20:08:16.199Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:01.849Z",
    "createdBy": "javi",
@@ -12272,6 +12287,16 @@
  ],
  "activity": [
   {
+   "id": "48c51297-6166-48ff-b8be-d4f1ac1da760",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "postTitle": "Casa Roble",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-11-30T20:08:16.202Z"
+  },
+  {
    "id": "bd08bea1-a12e-4143-a3e7-9b366ae6ea00",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13948,6 +13973,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b15b46e0-f1ae-4f2f-aa7a-47bfac989e28",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "update",
+   "text": "editó “Casa Roble” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Roble",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-11-30T20:08:16.202Z"
+  },
+  {
+   "id": "62181f9d-405b-4c46-b9d3-2d015cba3cae",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "update",
+   "text": "editó “Casa Roble” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-11-30T20:08:16.202Z"
+  },
   {
    "id": "d002ed46-7875-4ef8-8466-b13d3bcc8841",
    "to": "javi",

@@ -19115,6 +19115,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "person": "maca",
+   "at": "2026-11-30T19:00:13.107Z",
+   "hasta": "2026-11-25T21:21:45.633Z",
+   "que": "pieza"
+  },
+  {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "person": "maca",

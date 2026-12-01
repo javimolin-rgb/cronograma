@@ -7746,7 +7746,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:00:27.357Z",
+   "updatedAt": "2026-12-01T16:07:03.174Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:26.052Z",
    "publishedAt": null
@@ -8887,6 +8887,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "556938a0-be00-4d12-b0e0-aa2c0c815222",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "javi",
+   "text": "@Maca Como vamos con este me avisas si hay comentarios",
+   "fileIds": [],
+   "createdAt": "2026-12-01T16:07:03.175Z"
+  },
   {
    "id": "37d5c3f9-5b5a-4cb4-80c6-bb1dca6c84c3",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
@@ -12359,6 +12367,16 @@
  ],
  "activity": [
   {
+   "id": "93406588-6489-4c0f-b1cf-df8629c0591c",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-01T16:07:03.176Z"
+  },
+  {
    "id": "4ccd57f3-20c2-47b2-b96a-07c08842740e",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -13639,6 +13657,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f76eeed9-1f7e-4017-a365-2a8a61c82827",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: @Maca Como vamos con este me avisas si hay comentarios",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi comentó: @Maca Como vamos con este me avisas si hay comentarios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-01T16:07:03.176Z"
+  },
+  {
+   "id": "6684989e-e7b3-4c0f-baf5-db30f822c883",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "mention",
+   "text": "te mencionó en “Tu refugio en la parcela”: @Maca Como vamos con este me avisas si hay comentarios",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi te mencionó: @Maca Como vamos con este me avisas si hay comentarios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-01T16:07:03.176Z"
+  },
   {
    "id": "24af1b7b-4068-485e-9376-63cc3c8d9cf2",
    "to": "maca",
@@ -18207,9 +18255,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|javi",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "javi",
-   "at": "2026-12-01T16:06:10.600Z",
-   "hasta": "2026-12-01T16:00:27.357Z",
-   "que": "pieza"
+   "at": "2026-12-01T16:07:03.175Z",
+   "hasta": "2026-12-01T16:07:03.174Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|javi",

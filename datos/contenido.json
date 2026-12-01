@@ -8663,7 +8663,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
-   "date": "2027-01-13",
+   "date": "2027-01-14",
    "inicio": "2026-12-21",
    "format": "reel",
    "status": "idea",
@@ -8697,7 +8697,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T17:16:52.276Z",
+   "updatedAt": "2026-12-01T17:17:46.038Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:20:22.500Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "36731701-2b4b-4bba-867b-7786e7903f39",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 13 ene a 14 ene",
+   "meta": {
+    "from": "2027-01-13",
+    "to": "2027-01-14"
+   },
+   "createdAt": "2026-12-01T17:17:46.043Z"
+  },
+  {
    "id": "cd40b9ab-88d3-4833-b5b8-6fb35afb20f8",
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "postTitle": "¿Qué casa calza con tu familia?",
@@ -13901,6 +13914,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8189601f-6af5-4c46-abd2-cea6511fa1ab",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "reschedule",
+   "text": "cambió la fecha de “La siesta de enero” a 14 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Javi cambió la fecha a 14 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-01T17:17:46.043Z"
+  },
   {
    "id": "025ca2b7-7967-43d2-b969-dacec8c1a477",
    "to": "maca",

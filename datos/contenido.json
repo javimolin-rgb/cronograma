@@ -3020,7 +3020,7 @@
    "date": "2026-12-08",
    "inicio": "2026-11-25",
    "format": "story",
-   "status": "revision",
+   "status": "aprobado",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -3344,11 +3344,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-01T16:04:29.718Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-01T17:55:06.713Z",
+   "updatedBy": "flavio",
    "createdAt": "2026-11-02T23:06:32.432Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-01T15:59:32.765Z",
+   "statusChangedAt": "2026-12-01T17:55:06.713Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -12407,6 +12407,19 @@
  ],
  "activity": [
   {
+   "id": "1d4e2bfe-4c86-4c4c-85d1-db7ae93a7c27",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "flavio",
+   "type": "status",
+   "text": "movió de En revisión a Aprobado",
+   "meta": {
+    "from": "revision",
+    "to": "aprobado"
+   },
+   "createdAt": "2026-12-01T17:55:06.713Z"
+  },
+  {
    "id": "b6e5a130-4db8-441c-a6ed-72d3efe087b0",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -14022,6 +14035,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ba103411-ddb0-441f-9c63-63e009ea98ff",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "supervision",
+   "text": "en “Casa Maitén”: la movió a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Flavio la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T17:55:06.713Z"
+  },
+  {
+   "id": "dc88b06e-67b4-411d-bd42-cf0b60466503",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "status",
+   "text": "movió “Casa Maitén” a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Flavio la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T17:55:06.713Z"
+  },
   {
    "id": "8360e30a-00ac-4cb5-883b-be3bd91bf039",
    "to": "maca",

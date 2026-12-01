@@ -7293,7 +7293,7 @@
    "campaign": "2. Carruseles informativos",
    "time": "",
    "date": "2026-12-23",
-   "inicio": "2026-11-07",
+   "inicio": "2026-12-11",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -7483,7 +7483,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:00:44.502Z",
+   "updatedAt": "2026-12-01T16:01:06.730Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -12350,6 +12350,16 @@
  ],
  "activity": [
   {
+   "id": "e729a805-491b-4284-a104-d8de45720b02",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T16:01:06.732Z"
+  },
+  {
    "id": "2b26ce5c-addf-4d5b-9124-99f33d473bd1",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13577,6 +13587,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "46b6af9d-21dc-4fba-925b-0108253ce67d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "update",
+   "text": "editó “¿Cuánto demora construir tu casa?” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-01T16:01:06.732Z"
+  },
+  {
+   "id": "35094fdb-73ff-46aa-9ae9-e377f3166592",
+   "to": "maca",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "update",
+   "text": "editó “¿Cuánto demora construir tu casa?” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-01T16:01:06.732Z"
+  },
   {
    "id": "0b00d3c8-6643-4b69-846e-d23d0472b7d9",
    "to": "flavio",

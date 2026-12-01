@@ -4,7 +4,7 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "title": "Detalles Neorigen",
    "caption": "",
-   "notes": "",
+   "notes": "Imágenes con animaciónes de paneo. un poco como lo de https://www.instagram.com/p/De2lBYYRLTg/ pero en formato carrusel por foto y sin textos",
    "hashtags": "",
    "guion": "",
    "guionTabla": null,
@@ -22,13 +22,22 @@
    "links": [],
    "files": [],
    "checklist": [],
-   "updatedAt": "2026-12-01T17:41:51.164Z",
+   "updatedAt": "2026-12-01T17:52:48.691Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-01T17:41:45.473Z",
    "revisions": 0,
-   "publishedAt": null
+   "publishedAt": null,
+   "versionesTexto": [
+    {
+     "id": "3fdaceeb-f50f-49c7-899f-cd890a8332d3",
+     "campo": "notes",
+     "text": "",
+     "hasta": "2026-12-01T17:52:48.691Z",
+     "by": "javi"
+    }
+   ]
   },
   {
    "title": "10 puntos que revisar antes de comprar tu terreno",
@@ -12397,6 +12406,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "b6e5a130-4db8-441c-a6ed-72d3efe087b0",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó notas",
+   "meta": null,
+   "createdAt": "2026-12-01T17:52:48.691Z"
+  },
   {
    "id": "87a61977-eac7-4114-8b41-3b1db8e1fcc2",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",

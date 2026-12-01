@@ -187,7 +187,7 @@ El **Calendario** también tiene su conmutador arriba, con tres maneras de mirar
 |---|---|
 | **Mes** | La cuadrícula de siempre, con los puntitos de cada día y las piezas del día elegido abajo. |
 | **Gantt** | Doce semanas seguidas, de corrido hacia el lado. Se arrastra con el dedo; la columna de la izquierda queda fija y una línea marca el día de hoy (se abre ahí puesta). Los fines de semana van sombreados. Arriba se elige **qué va en esa columna**. |
-| **Línea** | Arreglada para el teléfono: el nombre de la pieza ya no se partía letra por letra cuando el estado era largo (“Estructura por aprobar”). Ahora manda el título y, si no caben los dos, el estado baja a su propia línea; en pantallas angostas la columna de la fecha ocupa menos para que la tarjeta respire. El cronograma que baja: mes a mes y día a día, con las tarjetas completas al lado de cada fecha y cuánto falta (“hoy”, “en 8 días”, “ya pasó”). |
+| **Línea** | El cronograma que baja: mes a mes, **semana a semana** y día a día, con las tarjetas completas al lado de cada fecha y cuánto falta (“hoy”, “en 8 días”, “ya pasó”). Entre una semana y la siguiente hay una **división**, que corta la línea del tiempo y dice de qué día a qué día va esa semana y cuántas piezas caen en ella; la semana en curso va marcada. Arreglada para el teléfono: el nombre de la pieza ya no se parte letra por letra cuando el estado es largo (“Estructura por aprobar”); manda el título y, si no caben los dos, el estado baja a su propia línea, y en pantallas angostas la columna de la fecha ocupa menos para que la tarjeta respire. |
 | **Detalle** | La misma información de la carta Gantt pero **escrita, como una planilla**: una fila por pieza y una columna por dato. Es la que se imprime y la que se baja para Excel. |
 
 En las tres, tocar una pieza la abre. Las piezas **sin fecha** aparecen al final de Gantt y de Línea, como chips, para que no se pierdan.
@@ -248,7 +248,7 @@ Cuando dos piezas de la misma línea se pisan en el tiempo, se ponen **una debaj
 Cuando las piezas tienen **campaña**, la carta Gantt las agrupa y cada grupo se maneja entero:
 
 - Tocar el **nombre del grupo** abre su menú: cuántas piezas tiene, desde cuándo hasta cuándo, la lista para saltar a cualquiera, y el **nombre**. Cambiarlo ahí se lo cambia **a todas sus piezas de una vez**, sin ir una por una. También está **“quitársela a todas”**, que las deja sin campaña sin borrar nada.
-- En el computador, cada pieza se **arrastra** hasta el grupo donde va (el grupo se ilumina al pasar por encima): con el eje en *Pieza*, desde su nombre; con el eje en *Campaña*, arrastrando la barra misma a otra línea.
+- Cada pieza se **arrastra** hasta el grupo donde va y el grupo se ilumina al pasar por encima: bajando o subiendo **la barra** hasta otra línea (tiene que ser un movimiento claramente vertical, para no confundirlo con mover las fechas), y en el computador también desde **el nombre** de la pieza cuando el eje está en *Pieza*.
 - En el teléfono, cada fila tiene un botón de **carpeta**: abre la lista de campañas, con *Sin campaña* y un casillero para crear una nueva ahí mismo.
 
 Flavio y Maca ven los grupos, pero no pueden renombrarlos ni mover piezas.
@@ -259,6 +259,18 @@ Cada barra va desde que se empieza a trabajar la pieza hasta el día en que se p
 
 - Dentro de la pieza hay un campo nuevo, **“se trabaja desde”**, para fijar ese comienzo.
 - Si está vacío, la barra se calcula sola: una semana antes de publicar, o desde el día en que creaste la pieza si es más cerca. Esas barras salen **rayadas**, para que se note que son un cálculo y no algo que dijiste tú.
+
+### Arrastrar la barra para cambiar las fechas
+
+Javi puede mover las fechas en la carta misma, sin abrir la pieza, con el mouse o con el dedo:
+
+- **Tomarla del medio y correrla** mueve las dos fechas juntas, así que el trabajo sigue durando lo mismo.
+- **Tomarla del borde izquierdo** cambia solo desde cuándo se trabaja; **del borde derecho**, solo el día en que se publica. Los bordes se marcan con dos rayitas al pasar por encima, y ninguno puede pasarse del otro: lo más corto que queda una barra es un día.
+- Mientras se arrastra, un cartelito va diciendo en qué fechas quedaría y cuántos días duraría. Si la sueltas donde estaba, no se guarda nada.
+- Al soltarla, las dos fechas quedan **escritas**: una barra que era un cálculo deja de estar rayada, porque ahora el comienzo lo dijiste tú. El cambio de fecha se anota en el historial de la pieza y le avisa a sus responsables, igual que si lo hubieras escrito dentro.
+- Soltar la barra no abre la pieza; para abrirla, tócala sin arrastrar.
+
+Flavio y Maca ven las barras, pero no pueden arrastrarlas.
 
 
 ## Entregas ahora está dentro del Panel

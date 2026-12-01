@@ -166,12 +166,36 @@ main{padding:0 var(--gut);max-width:100%}
 .gmulti .gbar{top:calc(var(--piso) * 30px + 5px)}
 .gbar.corta-ini{border-top-left-radius:2px;border-bottom-left-radius:2px}
 .gbar.corta-fin{border-top-right-radius:2px;border-bottom-right-radius:2px}
+/* Barras que se arrastran: del medio se mueve la pieza, de los bordes se estira.
+   touch-action deja el desplazamiento vertical a la página y el horizontal al arrastre. */
+.gbar.gdrag{cursor:grab;touch-action:pan-y}
+.gmango{position:absolute;top:0;bottom:0;width:11px;cursor:ew-resize;z-index:2}
+.gmango.ini{left:0}
+.gmango.fin{right:0}
+.gmango::before{content:"";position:absolute;top:50%;margin-top:-6px;width:3px;height:12px;border-radius:2px;background:color-mix(in srgb,var(--ink) 34%,transparent);opacity:0;transition:opacity .12s ease}
+.gmango.ini::before{left:3px}
+.gmango.fin::before{right:3px}
+.gbar.gdrag:hover .gmango::before,.gbar.gdrag:focus-visible .gmango::before,.gbar.agarrada .gmango::before{opacity:1}
+.gbar.agarrada{z-index:6;cursor:grabbing;box-shadow:inset 3px 0 0 var(--c),0 0 0 2px var(--accent),0 8px 20px rgba(0,0,0,.22)}
+body.garrastre{user-select:none;-webkit-user-select:none}
+body.garrastre .gbar.gdrag{cursor:grabbing}
+#gtip{position:fixed;z-index:70;transform:translateX(-50%);background:var(--ink);color:var(--bg);font-size:0.6875rem;font-weight:800;
+  padding:5px 10px;border-radius:999px;pointer-events:none;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media (hover:none){ .gmango{width:14px} .gmango::before{opacity:.55} }
 
 /* Línea: el cronograma que baja */
 .lmes{margin:14px 0 4px}
 .lmes h3{font-size:0.9375rem;font-weight:800;text-transform:capitalize;margin-bottom:8px;position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 2px}
 .lmes h3 small{color:var(--muted);font-weight:600}
 .ldias{display:flex;flex-direction:column;gap:14px;border-left:2px solid var(--line);margin-left:9px}
+/* La división entre una semana y la siguiente: tapa la línea del tiempo y la vuelve a abrir */
+.lsem{display:flex;align-items:center;gap:7px;margin:4px 0 -4px -11px;color:var(--muted);min-width:0}
+.lsem:first-child{margin-top:0}
+.lsem b{flex:none;font-size:0.6875rem;font-weight:800;background:var(--surface);color:var(--ink);padding:3px 9px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);white-space:nowrap}
+.lsem span{flex:none;font-size:0.625rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.lsem i{flex:1;min-width:8px;height:1px;background:var(--line)}
+.lsem.ahora b{background:var(--accent);color:var(--accent-ink);box-shadow:none}
+.lsem.ahora span{color:var(--accent)}
 .ldia{position:relative;display:flex;gap:8px;align-items:flex-start;padding-left:13px}
 .ldia::before{content:"";position:absolute;left:-6px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line)}
 .ldia.hoy::before{background:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
@@ -179,6 +203,9 @@ main{padding:0 var(--gut);max-width:100%}
 .lfecha{flex:none;width:48px;text-align:center;padding-top:4px}
 @media (max-width:420px){
   .ldias{margin-left:7px}
+  .lsem{margin-left:-9px;gap:5px}
+  .lsem b{font-size:0.625rem;padding:3px 7px}
+  .lsem span{font-size:0.5625rem}
   .ldia{gap:6px;padding-left:11px}
   .lfecha{width:38px}
   .lfecha b{font-size:0.9375rem}

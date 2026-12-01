@@ -8105,7 +8105,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2027-01-14",
+   "date": "2027-01-05",
    "inicio": "2026-12-25",
    "format": "carrusel",
    "status": "idea",
@@ -8140,7 +8140,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T17:16:21.393Z",
+   "updatedAt": "2026-12-01T17:16:50.104Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:28.052Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "b7f976c4-8a13-46ad-99e8-57b3cc5df1c8",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 14 ene a 5 ene",
+   "meta": {
+    "from": "2027-01-14",
+    "to": "2027-01-05"
+   },
+   "createdAt": "2026-12-01T17:16:50.113Z"
+  },
+  {
    "id": "bfff314a-6386-4720-bc51-4315bf2104ae",
    "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
    "postTitle": "Prepara tu casa para el invierno",
@@ -13810,6 +13823,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fb3dcc80-bc18-474f-af22-2034646b4e88",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Caso real: de la cotización a la entrega” a 5 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi cambió la fecha a 5 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-01T17:16:50.113Z"
+  },
+  {
+   "id": "446b70ec-a5df-48e8-b68b-c40d342bc432",
+   "to": "maca",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Caso real: de la cotización a la entrega” a 5 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi cambió la fecha a 5 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-01T17:16:50.113Z"
+  },
   {
    "id": "9525a8b6-d25a-44bb-aa14-2015144ff418",
    "to": "flavio",

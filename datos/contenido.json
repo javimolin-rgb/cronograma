@@ -14541,13 +14541,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "comment",
    "text": "comentó en “Tu refugio en la parcela”: @Maca Como vamos con este me avisas si hay comentarios",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi comentó: @Maca Como vamos con este me avisas si hay comentarios",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:07:03.176Z"
+   "createdAt": "2026-12-01T16:07:03.176Z",
+   "readAt": "2026-12-01T17:55:16.512Z"
   },
   {
    "id": "6684989e-e7b3-4c0f-baf5-db30f822c883",
@@ -14775,13 +14776,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:00:27.359Z"
+   "createdAt": "2026-12-01T16:00:27.359Z",
+   "readAt": "2026-12-01T17:55:16.512Z"
   },
   {
    "id": "19b241fd-674f-47ac-aa20-9b2ad810c884",
@@ -14837,13 +14839,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:00:09.112Z"
+   "createdAt": "2026-12-01T16:00:09.112Z",
+   "readAt": "2026-12-01T17:55:16.512Z"
   },
   {
    "id": "a29ac16b-5044-4b4e-9178-737ff60dbfd2",
@@ -14868,13 +14871,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "reschedule",
    "text": "cambió la fecha de “Tu refugio en la parcela” a 10 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi cambió la fecha a 10 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:00:09.111Z"
+   "createdAt": "2026-12-01T16:00:09.111Z",
+   "readAt": "2026-12-01T17:55:16.512Z"
   },
   {
    "id": "1fe6249e-6a44-4385-960b-2e6f06f70e0e",
@@ -16586,13 +16590,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-11-25T21:21:45.635Z"
+   "createdAt": "2026-11-25T21:21:45.635Z",
+   "readAt": "2026-12-01T17:55:16.512Z"
   },
   {
    "id": "513e5e97-0158-487c-84d4-81d6bf889858",
@@ -19084,6 +19089,14 @@
  ],
  "carpetas": [],
  "vistas": [
+  {
+   "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|flavio",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "person": "flavio",
+   "at": "2026-12-01T17:55:16.513Z",
+   "hasta": "2026-12-01T16:07:03.174Z",
+   "que": "pieza"
+  },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",

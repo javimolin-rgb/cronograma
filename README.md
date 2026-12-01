@@ -208,7 +208,12 @@ En el computador, al dejar el cursor sobre un **día** —tanto en la cuadrícul
 - **Se publica**: las que salen ese mismo día, con su estado.
 - **Se trabaja**: las que ya están en marcha ese día porque su barra lo cruza, con el día en que les toca salir.
 
-Son las piezas que estén pasando los filtros del buscador, así que filtrando se mira solo lo que importa. Un día sin nada no muestra nada, y de siete piezas en adelante se resume con un *“y N más”*. En el Mes es información que los puntitos no dan: ellos solo marcan lo que se publica, el cuadrito además cuenta lo que se está trabajando. En el teléfono no hay cursor que pasar: ahí el Mes sigue mostrando las piezas del día al tocarlo.
+Son las piezas que estén pasando los filtros del buscador, así que filtrando se mira solo lo que importa. Un día sin nada no muestra nada, y de siete piezas en adelante se resume con un *“y N más”*. En el Mes es información que los puntitos no dan: ellos solo marcan lo que se publica, el cuadrito además cuenta lo que se está trabajando, así que el total puede ser mayor que la cantidad de puntos.
+
+**En el teléfono**, donde no hay cursor que pasar, lo mismo se consigue de dos maneras:
+
+- En la carta Gantt, **tocando un día** se abre el mismo cuadrito; se cierra tocándolo de nuevo o tocando en cualquier otra parte.
+- En el Mes, al elegir un día aparece debajo, además de las piezas que se publican, una lista **“Se trabaja”** con las que están en marcha ese día y el día en que salen. Tocando cualquiera se abre. Si ese día no se publica nada pero sí hay trabajo en curso, lo dice en vez del *“día libre”*.
 
 ## El orden del carrusel se pone a mano
 

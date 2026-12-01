@@ -213,7 +213,16 @@ body.garrastre .gbar.gdrag{cursor:grabbing}
   .gdia.hoy[data-dia]:hover{background:var(--accent);color:var(--accent-ink)}
   .cell[data-dia]:hover{box-shadow:inset 0 0 0 2px var(--accent)}
 }
-@media (hover:none){ #globo{display:none} }
+/* En pantallas sin cursor el cuadrito se abre tocando el día, y ocupa lo que haga falta */
+@media (hover:none){
+  #globo{max-width:calc(100vw - 20px);font-size:0.78125rem}
+  .gdia[data-dia]{cursor:pointer}
+}
+/* Lo que se está trabajando el día elegido del Mes, debajo de lo que se publica */
+.enmarcha{margin-top:14px}
+.enmarcha .chip{gap:7px;font-weight:700}
+.enmarcha .chip i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--c)}
+.enmarcha .chip small{color:var(--muted);font-weight:600;font-size:0.6875rem}
 @media (hover:none){ .gmango{width:14px} .gmango::before{opacity:.55} }
 
 /* Línea: el cronograma que baja */

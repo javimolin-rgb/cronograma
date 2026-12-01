@@ -785,11 +785,19 @@ function viewMes() {
     cells += `<button class="cell${key === t ? ' today' : ''}${key === S.sel ? ' sel' : ''}" data-act="pick-day" data-d="${key}" data-dia="${key}"><span class="n">${d}</span><div class="dots">${dots}</div></button>`;
   }
   const dayPosts = (map[S.sel] || []).sort(sortPosts);
+  /* Lo que se está trabajando ese día aunque salga más adelante: en el teléfono no hay
+     cursor que pasar por encima, así que va escrito aquí abajo. */
+  const enMarcha = piezasDelDia(S.sel).trabaja;
+  const vacio = dayPosts.length ? '' : (enMarcha.length
+    ? emptyBox('No se publica nada', 'Pero hay piezas en marcha para los días que vienen.', S.sel)
+    : emptyBox('Día libre', 'No hay piezas para este día.', S.sel));
   return calNav(`${cap(MONTHS[m])} ${y}`) +
     `<div class="dow">${['L', 'M', 'X', 'J', 'V', 'S', 'D'].map((x) => `<span>${x}</span>`).join('')}</div>
     <div class="calgrid" id="calgrid">${cells}</div>
     <div class="dayhead"><h3>${cap(fmtLong(S.sel))}</h3><small>${dayPosts.length} pieza${dayPosts.length === 1 ? '' : 's'}</small></div>
-    <div class="list">${dayPosts.length ? dayPosts.map((p) => card(p, { noDate: true })).join('') : emptyBox('Día libre', 'No hay piezas para este día.', S.sel)}</div>`;
+    <div class="list">${dayPosts.length ? dayPosts.map((p) => card(p, { noDate: true })).join('') : vacio}</div>
+    ${enMarcha.length ? `<section class="group enmarcha"><h3>Se trabaja <b>${enMarcha.length}</b></h3>
+      <div class="chips">${enMarcha.map((p) => `<button class="chip" data-act="open-post" data-id="${esc(p.id)}"><i style="--c:${statusOf(p.status).color}"></i>${esc(p.title)}<small>sale el ${esc(fmtShort(p.date))}</small></button>`).join('')}</div></section>` : ''}`;
 }
 
 /* ---------- carta Gantt ---------- */
@@ -872,7 +880,7 @@ function viewGantt() {
       bloque = { m: f.getMonth(), n: 0 };
     }
     bloque.n++;
-    dcel += `<span class="gdia${dow === 0 || dow === 6 ? ' fin' : ''}${key === t ? ' hoy' : ''}" data-dia="${key}">${f.getDate()}</span>`;
+    dcel += `<span class="gdia${dow === 0 || dow === 6 ? ' fin' : ''}${key === t ? ' hoy' : ''}" data-dia="${key}" data-act="dia-info">${f.getDate()}</span>`;
   }
   if (bloque.n) meses += `<span style="--n:${bloque.n}">${cap(MONTHS[bloque.m])}</span>`;
   const offHoy = t >= ini && t <= fin ? diffDays(t, ini) : -1;
@@ -6371,6 +6379,14 @@ const ACTS = {
   me: () => openMe(),
   filters: () => openFilters(),
   'clear-filters': () => { Object.assign(S.f, { person: '', platform: '', status: '', format: '', archivadas: false }); closeSheet(); renderToolbar(); renderMain(); },
+  /* Tocar un día de la carta Gantt: en el teléfono no hay cursor que pasar por encima,
+     así que el cuadrito se abre al tocarlo y se cierra al tocar en otra parte. */
+  'dia-info': (el) => {
+    if (window.matchMedia('(hover: hover)').matches) return;   // ahí ya se ve al pasar el cursor
+    const g = document.getElementById('globo');
+    if (globoEl === el && g && !g.hidden) esconderGlobo();
+    else mostrarGlobo(el, el.dataset.dia);
+  },
   'toggle-mine': () => { S.f.mine = !S.f.mine; renderToolbar(); renderMain(); },
   'toggle-archivadas': () => { S.f.archivadas = !S.f.archivadas; renderToolbar(); renderMain(); },
   // Sacar del archivo: la pieza sigue publicada, pero vuelve a las listas
@@ -7331,12 +7347,16 @@ document.addEventListener('pointerover', (e) => {
   if (el) mostrarGlobo(el, el.dataset.dia);
 });
 document.addEventListener('pointerout', (e) => {
+  if (e.pointerType === 'touch') return;      // al levantar el dedo no se cierra: eso lo decide el toque
   const el = e.target.closest && e.target.closest('[data-dia]');
   if (!el) return;
   const hacia = e.relatedTarget;
   if (hacia && hacia.closest && hacia.closest('[data-dia]') === el) return;   // sigue dentro del mismo día
   esconderGlobo();
 });
+document.addEventListener('click', (e) => {
+  if (!e.target.closest || !e.target.closest('[data-dia]')) esconderGlobo();
+}, true);
 document.addEventListener('scroll', recolocarGlobo, true);
 window.addEventListener('resize', recolocarGlobo);
 window.addEventListener('blur', esconderGlobo);

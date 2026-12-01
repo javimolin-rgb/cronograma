@@ -2981,7 +2981,7 @@
    "date": "2026-12-08",
    "inicio": "2026-11-25",
    "format": "story",
-   "status": "diseno",
+   "status": "revision",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -3007,7 +3007,7 @@
      "sha": "e1ef75fa532cf385f62e12957d67349c59b14c11",
      "type": "image/webp",
      "size": 79812,
-     "orden": 1013
+     "orden": 1009
     },
     {
      "id": "ad734b57-5dfd-4f03-9449-34e985b75762",
@@ -3022,7 +3022,7 @@
      "sha": "67a26edd1d363dd8a9fce67bbc3feb995ad88d96",
      "type": "image/webp",
      "size": 75448,
-     "orden": 1014
+     "orden": 1010
     },
     {
      "id": "a3cffec5-8d38-418b-8d7b-853fb9d3707a",
@@ -3037,7 +3037,7 @@
      "sha": "d2e28b21133f1a384664ce6183b98d248b31955f",
      "type": "image/webp",
      "size": 43072,
-     "orden": 1015
+     "orden": 1011
     },
     {
      "id": "07ed2475-8e27-48a6-b25f-fc16b4c38847",
@@ -3052,7 +3052,7 @@
      "sha": "ee5a7cd2b270f56701fe0d38baa9af0f5d36a256",
      "type": "image/webp",
      "size": 43752,
-     "orden": 1016
+     "orden": 1012
     },
     {
      "id": "69767b63-61f1-44b7-b3c4-452490915278",
@@ -3067,7 +3067,7 @@
      "sha": "06233c6e2d837daae76506fb5dd42d8d7771ea0b",
      "type": "image/webp",
      "size": 49662,
-     "orden": 1017
+     "orden": 1013
     },
     {
      "id": "b7745b29-a32c-4d2c-a0cf-ca68cd11297a",
@@ -3082,7 +3082,7 @@
      "sha": "65d54abd07b32975391600aa2b4e2666c36fddfd",
      "type": "image/webp",
      "size": 52832,
-     "orden": 1018
+     "orden": 1014
     },
     {
      "id": "2ba54bb8-1ee4-49ac-a630-d86de43589e8",
@@ -3097,7 +3097,7 @@
      "sha": "cc5a6344f1997d2c108940eeb8c6939938044b1e",
      "type": "image/webp",
      "size": 80254,
-     "orden": 0
+     "orden": 1015
     },
     {
      "id": "0638240d-6438-405a-80e9-48cf08f01fd3",
@@ -3112,7 +3112,7 @@
      "sha": "b8428db4ee95ddc9d4c527f7047beeac4cde1095",
      "type": "image/webp",
      "size": 64860,
-     "orden": 1
+     "orden": 1016
     },
     {
      "id": "e73a876c-0fcd-4c30-88b6-5ac308555e07",
@@ -3127,7 +3127,7 @@
      "sha": "ef407b7c4b5a6102b4eb3778d5b7d41c3770e29d",
      "type": "image/webp",
      "size": 75774,
-     "orden": 2
+     "orden": 1017
     },
     {
      "id": "8e0d54ca-dd0c-4529-acd5-b811d492c987",
@@ -3142,7 +3142,7 @@
      "sha": "0db0322d619e47742da32b7907230ab3785c95f2",
      "type": "image/webp",
      "size": 76588,
-     "orden": 3
+     "orden": 1018
     },
     {
      "id": "b285c9ff-4762-4520-8ff5-038ceabaa280",
@@ -3157,7 +3157,7 @@
      "sha": "84f6c8b7b00d40b0077fc9b12be2faba73b8ff77",
      "type": "image/webp",
      "size": 56264,
-     "orden": 4
+     "orden": 1019
     },
     {
      "id": "5d33d0b9-d7f5-4507-806b-aac4cc2bda15",
@@ -3172,7 +3172,7 @@
      "sha": "2647acf2a26d11e9681a2557c744a05203cb8abf",
      "type": "image/webp",
      "size": 63592,
-     "orden": 5
+     "orden": 1020
     },
     {
      "id": "7a5ec9ff-bd12-4965-8214-f0746d1deb5b",
@@ -3187,7 +3187,7 @@
      "sha": "2dce64c74beb07a866c9d73c48128131de462d59",
      "type": "image/webp",
      "size": 80280,
-     "orden": 6
+     "orden": 0
     },
     {
      "id": "9b447c1d-d478-4611-a097-0f15efd920c4",
@@ -3202,7 +3202,7 @@
      "sha": "c5124e544000f5b88bc546ea1e789a500613c615",
      "type": "image/webp",
      "size": 64848,
-     "orden": 7
+     "orden": 1
     },
     {
      "id": "adfa349b-14f2-4c48-bfc3-174dde268d2c",
@@ -3217,7 +3217,7 @@
      "sha": "c055a879a2c84af3dc1673659ea827c89125b304",
      "type": "image/webp",
      "size": 56912,
-     "orden": 8
+     "orden": 2
     },
     {
      "id": "7939e2be-3a90-4cf2-8eda-226da72d9ac2",
@@ -3232,7 +3232,7 @@
      "sha": "0ca4504fbf499d0c82ff52b846ecbf8b2442fc6d",
      "type": "image/webp",
      "size": 64512,
-     "orden": 9
+     "orden": 3
     },
     {
      "id": "06465629-4b31-475e-b16b-d35701f9f027",
@@ -3247,7 +3247,7 @@
      "sha": "9d1554be02371e62ab8732ba1fac3a8bc8d30254",
      "type": "image/webp",
      "size": 77644,
-     "orden": 10
+     "orden": 4
     },
     {
      "id": "065620b9-c263-4b55-801c-bc866656e9d1",
@@ -3262,15 +3262,48 @@
      "sha": "99d78b29374479d623764702d33c277464399f96",
      "type": "image/webp",
      "size": 76944,
-     "orden": 11
+     "orden": 5
+    },
+    {
+     "id": "7a1a8a02-1a3b-452a-9b18-2eacfaab4aed",
+     "by": "javi",
+     "at": "2026-12-01T15:57:25.961Z",
+     "base": "portada-casa-maiten",
+     "version": 1,
+     "shaOrigen": "1dbff96bb03a899865c9263f5dc4659ffbd78da0",
+     "name": "portada-casa-maiten-v1.webp",
+     "path": "archivos/1.-modelos-3d/portada-casa-maiten-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/portada-casa-maiten-v1.webp",
+     "sha": "449d423e6ff09c58016700ec4e8d9dc7f0982979",
+     "type": "image/webp",
+     "size": 89916,
+     "orden": 6
+    },
+    {
+     "id": "3f39cc18-f8d5-4959-a3d6-85ca10dd2fa4",
+     "by": "javi",
+     "at": "2026-12-01T15:59:18.835Z",
+     "base": "reel_casa_maiten",
+     "version": 1,
+     "shaOrigen": "a6c2835970d32cb657f8d83660c8f414a72fa638",
+     "dur": 45.583333,
+     "w": 1080,
+     "h": 1920,
+     "name": "reel_casa_maiten-v1.mp4",
+     "path": "archivos/1.-modelos-3d/reel_casa_maiten-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_maiten-v1.mp4",
+     "sha": "a6c2835970d32cb657f8d83660c8f414a72fa638",
+     "type": "video/mp4",
+     "size": 7568688,
+     "orden": 7
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-11-30T15:23:27.783Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-01T15:59:32.765Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:32.432Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-11-28T15:26:06.788Z",
+   "statusChangedAt": "2026-12-01T15:59:32.765Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -8849,6 +8882,13 @@
  ],
  "comments": [
   {
+   "id": "37d5c3f9-5b5a-4cb4-80c6-bb1dca6c84c3",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "author": "javi",
+   "text": "Video y portada subidos",
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
    "id": "56cc4da9-e331-4100-8086-9a0ff3372bdd",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "javi",
@@ -12310,6 +12350,39 @@
  ],
  "activity": [
   {
+   "id": "dc86c04e-ebb5-4142-b459-8c7623321776",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
+   "id": "5fcab073-d2bf-40e4-8ac5-2fa8ca0a2812",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
+   "id": "a75ba613-8c39-4d6e-9744-6af3c461ef37",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En diseño a En revisión",
+   "meta": {
+    "from": "diseno",
+    "to": "revision"
+   },
+   "createdAt": "2026-12-01T15:59:32.766Z"
+  },
+  {
    "id": "9802ed3b-ec4b-41d5-871a-9c915e173b97",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -13448,6 +13521,96 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3e01f052-048a-49e0-a382-0d957168ebe1",
+   "to": "maca",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "review",
+   "text": "subió 2 archivos en “Casa Maitén” para revisar: Video y portada subidos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Javi te pide revisar: Video y portada subidos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
+   "id": "c225e9bc-2bfb-45a6-857d-8f3c20c616cf",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "review",
+   "text": "subió 2 archivos en “Casa Maitén” para revisar: Video y portada subidos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Javi te pide revisar: Video y portada subidos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
+   "id": "f27f91ef-9aab-4888-9349-d35bc6ffafab",
+   "to": "maca",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "update",
+   "text": "editó “Casa Maitén” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
+   "id": "9e55a820-f636-4835-98d2-56207fa83c74",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "update",
+   "text": "editó “Casa Maitén” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Maitén",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T15:59:32.768Z"
+  },
+  {
+   "id": "b9d60fed-8189-43b1-b368-97084627db24",
+   "to": "maca",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "status",
+   "text": "movió “Casa Maitén” a En revisión",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Javi la movió a En revisión",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T15:59:32.767Z"
+  },
+  {
+   "id": "62e83ea7-c106-4304-ab9d-016db65938fd",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "status",
+   "text": "movió “Casa Maitén” a En revisión",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Javi la movió a En revisión",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-01T15:59:32.767Z"
+  },
   {
    "id": "8cd8d68c-7e31-465a-8599-6d3e7ba49213",
    "to": "flavio",

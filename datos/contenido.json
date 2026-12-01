@@ -9,7 +9,7 @@
    "guion": "",
    "guionTabla": null,
    "campaign": "4. Imágenes",
-   "date": "2026-12-01",
+   "date": "2026-12-06",
    "time": "",
    "platforms": [],
    "format": "carrusel",
@@ -17,12 +17,12 @@
    "assignees": [
     "javi"
    ],
-   "inicio": "",
+   "inicio": "2026-12-01",
    "priority": "normal",
    "links": [],
    "files": [],
    "checklist": [],
-   "updatedAt": "2026-12-01T17:41:45.473Z",
+   "updatedAt": "2026-12-01T17:41:51.164Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -12397,6 +12397,29 @@
   }
  ],
  "activity": [
+  {
+   "id": "87a61977-eac7-4114-8b41-3b1db8e1fcc2",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T17:41:51.170Z"
+  },
+  {
+   "id": "a40b260d-3c53-4b7b-964c-51f549ef899f",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 1 dic a 6 dic",
+   "meta": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "createdAt": "2026-12-01T17:41:51.170Z"
+  },
   {
    "id": "3552d3d2-f6a4-4628-93db-40d7dfa26293",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",

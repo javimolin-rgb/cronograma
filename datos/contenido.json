@@ -7828,7 +7828,7 @@
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
    "date": "2026-12-30",
-   "inicio": "2026-11-18",
+   "inicio": "2026-12-18",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -8018,7 +8018,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:01:24.796Z",
+   "updatedAt": "2026-12-01T16:01:36.494Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
@@ -12350,6 +12350,16 @@
  ],
  "activity": [
   {
+   "id": "d165dd9d-309e-4d58-bdc0-6bd7100b3633",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T16:01:36.495Z"
+  },
+  {
    "id": "c73e59e9-7c7c-40b7-a9b7-72d6a0a03993",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -13597,6 +13607,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f51d7af6-2bef-43a7-9e6d-ee6945a66b12",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-01T16:01:36.495Z"
+  },
+  {
+   "id": "1fa4bf38-81d3-487d-97bc-c387ca66249e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-01T16:01:36.495Z"
+  },
   {
    "id": "1ad7d3e6-0ff1-4966-ae17-3ba41c2e9f59",
    "to": "flavio",

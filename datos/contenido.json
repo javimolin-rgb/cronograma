@@ -13732,13 +13732,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Cuánto demora construir tu casa?” a 24 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi cambió la fecha a 24 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-01T16:30:23.335Z"
+   "createdAt": "2026-12-01T16:30:23.335Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "cf80c22d-cd08-4506-ae73-e0616ab7c06f",
@@ -13747,13 +13748,14 @@
    "postId": "5e8167b4-6659-4af9-af95-5739523291f0",
    "type": "reschedule",
    "text": "cambió la fecha de “Volver” a 28 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Volver",
    "body": "Javi cambió la fecha a 28 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=5e8167b4-6659-4af9-af95-5739523291f0",
-   "createdAt": "2026-12-01T16:30:13.744Z"
+   "createdAt": "2026-12-01T16:30:13.744Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "761cd757-29c4-4484-9674-69bed02aad94",
@@ -13762,13 +13764,14 @@
    "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
    "type": "reschedule",
    "text": "cambió la fecha de “La primera noche” a 12 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La primera noche",
    "body": "Javi cambió la fecha a 12 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1da2d0ca-ec53-4847-81f7-32b741a367a8",
-   "createdAt": "2026-12-01T16:29:50.514Z"
+   "createdAt": "2026-12-01T16:29:50.514Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "5a11ec70-fd51-438b-9e80-4115ae595429",
@@ -13777,13 +13780,14 @@
    "postId": "c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
    "type": "reschedule",
    "text": "cambió la fecha de “Mi oficina tiene ventana al bosque” a 10 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Mi oficina tiene ventana al bosque",
    "body": "Javi cambió la fecha a 10 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
-   "createdAt": "2026-12-01T16:29:38.485Z"
+   "createdAt": "2026-12-01T16:29:38.485Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "f76eeed9-1f7e-4017-a365-2a8a61c82827",
@@ -13807,13 +13811,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @Maca Como vamos con este me avisas si hay comentarios",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi te mencionó: @Maca Como vamos con este me avisas si hay comentarios",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:07:03.176Z"
+   "createdAt": "2026-12-01T16:07:03.176Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "24af1b7b-4068-485e-9376-63cc3c8d9cf2",
@@ -13822,13 +13827,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “¿Cuánto demora construir tu casa?”: El carrusel de tu refugio en la parcela puede ser una altern",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi le puso 👍 a tu comentario: El carrusel de tu refugio en la parcela puede ser una altern",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-01T16:06:46.896Z"
+   "createdAt": "2026-12-01T16:06:46.896Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "ec7e440a-3b38-4042-b3e9-9cfbe70f0c87",
@@ -13837,13 +13843,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "update",
    "text": "editó “Casa Maitén” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T16:04:29.719Z"
+   "createdAt": "2026-12-01T16:04:29.719Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "206930c9-2f30-47d3-bd03-8deb677b7d17",
@@ -13882,13 +13889,14 @@
    "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
    "type": "reschedule",
    "text": "cambió la fecha de “Prepara tu casa para el invierno” a 24 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Prepara tu casa para el invierno",
    "body": "Javi cambió la fecha a 24 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
-   "createdAt": "2026-12-01T16:01:51.936Z"
+   "createdAt": "2026-12-01T16:01:51.936Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "f51d7af6-2bef-43a7-9e6d-ee6945a66b12",
@@ -13912,13 +13920,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "update",
    "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-01T16:01:36.495Z"
+   "createdAt": "2026-12-01T16:01:36.495Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "1ad7d3e6-0ff1-4966-ae17-3ba41c2e9f59",
@@ -13942,13 +13951,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "update",
    "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-01T16:01:24.798Z"
+   "createdAt": "2026-12-01T16:01:24.798Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "46b6af9d-21dc-4fba-925b-0108253ce67d",
@@ -13972,13 +13982,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "update",
    "text": "editó “¿Cuánto demora construir tu casa?” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-01T16:01:06.732Z"
+   "createdAt": "2026-12-01T16:01:06.732Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "0b00d3c8-6643-4b69-846e-d23d0472b7d9",
@@ -14002,13 +14013,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "update",
    "text": "editó “¿Cuánto demora construir tu casa?” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-01T16:00:44.502Z"
+   "createdAt": "2026-12-01T16:00:44.502Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "db8fd90e-7e72-42bc-8d9b-78d5f7e4adce",
@@ -14032,13 +14044,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:00:27.359Z"
+   "createdAt": "2026-12-01T16:00:27.359Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "9d6afbcb-512f-4b0b-aad3-30c9b009f1ad",
@@ -14062,13 +14075,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Cuánto demora construir tu casa?” a 23 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi cambió la fecha a 23 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-01T16:00:16.460Z"
+   "createdAt": "2026-12-01T16:00:16.460Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "7cff8ec5-0402-45d4-97b0-4e883f8e0ba1",
@@ -14092,13 +14106,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:00:09.112Z"
+   "createdAt": "2026-12-01T16:00:09.112Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "11e1e525-f354-4fb1-b22c-dc844a7f7707",
@@ -14122,13 +14137,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "reschedule",
    "text": "cambió la fecha de “Tu refugio en la parcela” a 10 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi cambió la fecha a 10 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-01T16:00:09.111Z"
+   "createdAt": "2026-12-01T16:00:09.111Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "3e01f052-048a-49e0-a382-0d957168ebe1",
@@ -14137,13 +14153,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "review",
    "text": "subió 2 archivos en “Casa Maitén” para revisar: Video y portada subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi te pide revisar: Video y portada subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T15:59:32.768Z"
+   "createdAt": "2026-12-01T15:59:32.768Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "c225e9bc-2bfb-45a6-857d-8f3c20c616cf",
@@ -14167,13 +14184,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "update",
    "text": "editó “Casa Maitén” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T15:59:32.768Z"
+   "createdAt": "2026-12-01T15:59:32.768Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "9e55a820-f636-4835-98d2-56207fa83c74",
@@ -14197,13 +14215,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T15:59:32.767Z"
+   "createdAt": "2026-12-01T15:59:32.767Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "62e83ea7-c106-4304-ab9d-016db65938fd",
@@ -14242,13 +14261,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca , ya subí los textos nuevos a la Estructura y al caption. Reescribí la voz…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-11-30T20:10:25.087Z"
+   "createdAt": "2026-11-30T20:10:25.087Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "7f014092-61e9-4449-b1c7-50f9529a6160",
@@ -14272,13 +14292,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "update",
    "text": "editó “Del primer mensaje a la obra, en 6 pasos” (copy, guión / voz en off, la estructura)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi editó copy, guión / voz en off, la estructura",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-11-30T20:09:50.854Z"
+   "createdAt": "2026-11-30T20:09:50.854Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "b15b46e0-f1ae-4f2f-aa7a-47bfac989e28",
@@ -14302,13 +14323,14 @@
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "type": "update",
    "text": "editó “Casa Roble” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Roble",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "createdAt": "2026-11-30T20:08:16.202Z"
+   "createdAt": "2026-11-30T20:08:16.202Z",
+   "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
    "id": "d002ed46-7875-4ef8-8466-b13d3bcc8841",

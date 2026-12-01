@@ -8221,7 +8221,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2027-01-07",
+   "date": "2027-01-24",
    "inicio": "",
    "format": "carrusel",
    "status": "revision",
@@ -8412,7 +8412,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:29.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-18T23:14:54.613Z",
+   "updatedAt": "2026-12-01T16:01:51.935Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:29.052Z",
    "publishedAt": null
@@ -12350,6 +12350,19 @@
  ],
  "activity": [
   {
+   "id": "74db1986-ba0f-4927-9b46-4b61809d7779",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "postTitle": "Prepara tu casa para el invierno",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 7 ene a 24 ene",
+   "meta": {
+    "from": "2027-01-07",
+    "to": "2027-01-24"
+   },
+   "createdAt": "2026-12-01T16:01:51.936Z"
+  },
+  {
    "id": "d165dd9d-309e-4d58-bdc0-6bd7100b3633",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -13607,6 +13620,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "13425372-ce38-49a2-906d-1e08856e86cb",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Prepara tu casa para el invierno” a 24 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Prepara tu casa para el invierno",
+   "body": "Javi cambió la fecha a 24 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "createdAt": "2026-12-01T16:01:51.937Z"
+  },
+  {
+   "id": "110f22ce-bd65-4b18-8cbd-de7d848f914c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Prepara tu casa para el invierno” a 24 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Prepara tu casa para el invierno",
+   "body": "Javi cambió la fecha a 24 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "createdAt": "2026-12-01T16:01:51.936Z"
+  },
   {
    "id": "f51d7af6-2bef-43a7-9e6d-ee6945a66b12",
    "to": "flavio",

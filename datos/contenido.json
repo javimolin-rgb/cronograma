@@ -8853,7 +8853,7 @@
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
    "date": "2027-01-12",
-   "inicio": "",
+   "inicio": "2026-12-31",
    "format": "reel",
    "status": "idea",
    "priority": "normal",
@@ -8881,7 +8881,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:24.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:29:50.513Z",
+   "updatedAt": "2026-12-01T17:15:02.345Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:20:24.500Z",
    "publishedAt": null
@@ -12368,6 +12368,16 @@
  ],
  "activity": [
   {
+   "id": "c6e26af0-bb75-4095-9ded-e041675ce209",
+   "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "postTitle": "La primera noche",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T17:15:02.346Z"
+  },
+  {
    "id": "14540fce-7f02-4a4f-a8fe-3803f668cc91",
    "postId": "c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
    "postTitle": "Mi oficina tiene ventana al bosque",
@@ -13720,6 +13730,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f534602c-7ea7-4899-8f50-89be6cf642b9",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "type": "update",
+   "text": "editó “La primera noche” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "La primera noche",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "createdAt": "2026-12-01T17:15:02.346Z"
+  },
   {
    "id": "2739bd0f-9dba-402c-8a07-7a868020ef9b",
    "to": "maca",

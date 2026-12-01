@@ -923,7 +923,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2027-01-21",
+   "date": "2027-01-14",
    "inicio": "2026-12-31",
    "format": "carrusel",
    "status": "idea",
@@ -970,7 +970,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T17:16:23.497Z",
+   "updatedAt": "2026-12-01T17:17:28.908Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-03T15:07:28.689Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "b345bef7-ee13-4840-a08e-91c528bd082a",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "postTitle": "¿Qué casa calza con tu familia?",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 21 ene a 14 ene",
+   "meta": {
+    "from": "2027-01-21",
+    "to": "2027-01-14"
+   },
+   "createdAt": "2026-12-01T17:17:28.914Z"
+  },
+  {
    "id": "51f2fa5c-e167-4004-a371-5f769221b211",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -13836,6 +13849,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f72ba9de-44a8-44d5-90e9-984e0869901d",
+   "to": "maca",
+   "from": "javi",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "type": "reschedule",
+   "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 14 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Qué casa calza con tu familia?",
+   "body": "Javi cambió la fecha a 14 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "createdAt": "2026-12-01T17:17:28.914Z"
+  },
   {
    "id": "100e1fba-fca8-4424-a968-c41d660a29a6",
    "to": "maca",

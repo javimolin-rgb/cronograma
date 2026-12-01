@@ -18017,6 +18017,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc|javi",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "person": "javi",
+   "at": "2026-12-01T16:01:47.574Z",
+   "hasta": "2026-11-18T23:14:54.613Z",
+   "que": "pieza"
+  },
+  {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|javi",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "javi",

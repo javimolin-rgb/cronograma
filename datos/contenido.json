@@ -7298,7 +7298,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "inicio": "2026-12-11",
    "format": "carrusel",
    "status": "revision",
@@ -7489,7 +7489,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:06:48.449Z",
+   "updatedAt": "2026-12-01T16:30:23.334Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "29fab3cb-986c-4fb0-86e8-61c6c8c51b19",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 23 dic a 24 dic",
+   "meta": {
+    "from": "2026-12-23",
+    "to": "2026-12-24"
+   },
+   "createdAt": "2026-12-01T16:30:23.335Z"
+  },
+  {
    "id": "d14e15c1-931c-4c6c-9733-ff156d2d443e",
    "postId": "5e8167b4-6659-4af9-af95-5739523291f0",
    "postTitle": "Volver",
@@ -13697,6 +13710,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "bc6ae60b-fd03-4d19-b04e-b7c3c0c032e4",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "reschedule",
+   "text": "cambió la fecha de “¿Cuánto demora construir tu casa?” a 24 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi cambió la fecha a 24 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-01T16:30:23.336Z"
+  },
+  {
+   "id": "2eba945b-70c0-44a8-b20e-bc58a059b8fe",
+   "to": "maca",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "reschedule",
+   "text": "cambió la fecha de “¿Cuánto demora construir tu casa?” a 24 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi cambió la fecha a 24 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-01T16:30:23.335Z"
+  },
   {
    "id": "cf80c22d-cd08-4506-ae73-e0616ab7c06f",
    "to": "maca",

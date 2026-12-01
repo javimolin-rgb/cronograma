@@ -8573,7 +8573,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "inicio": "2026-12-15",
    "format": "reel",
    "status": "idea",
@@ -8607,7 +8607,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:21.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-25T21:23:02.423Z",
+   "updatedAt": "2026-12-01T16:30:13.743Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:20:21.500Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "d14e15c1-931c-4c6c-9733-ff156d2d443e",
+   "postId": "5e8167b4-6659-4af9-af95-5739523291f0",
+   "postTitle": "Volver",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 29 dic a 28 dic",
+   "meta": {
+    "from": "2026-12-29",
+    "to": "2026-12-28"
+   },
+   "createdAt": "2026-12-01T16:30:13.744Z"
+  },
+  {
    "id": "b305e1c0-53ba-4a68-8d5f-f62086f81b36",
    "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
    "postTitle": "La primera noche",
@@ -13684,6 +13697,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cf80c22d-cd08-4506-ae73-e0616ab7c06f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "5e8167b4-6659-4af9-af95-5739523291f0",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Volver” a 28 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Volver",
+   "body": "Javi cambió la fecha a 28 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=5e8167b4-6659-4af9-af95-5739523291f0",
+   "createdAt": "2026-12-01T16:30:13.744Z"
+  },
   {
    "id": "761cd757-29c4-4484-9674-69bed02aad94",
    "to": "maca",

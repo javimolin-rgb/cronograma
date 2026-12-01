@@ -8852,7 +8852,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
-   "date": "2027-01-19",
+   "date": "2027-01-12",
    "inicio": "",
    "format": "reel",
    "status": "idea",
@@ -8881,9 +8881,10 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:24.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-18T23:14:54.625Z",
+   "updatedAt": "2026-12-01T16:29:50.513Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-11-18T20:20:24.500Z"
+   "statusChangedAt": "2026-11-18T20:20:24.500Z",
+   "publishedAt": null
   }
  ],
  "comments": [
@@ -12367,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "b305e1c0-53ba-4a68-8d5f-f62086f81b36",
+   "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "postTitle": "La primera noche",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 19 ene a 12 ene",
+   "meta": {
+    "from": "2027-01-19",
+    "to": "2027-01-12"
+   },
+   "createdAt": "2026-12-01T16:29:50.513Z"
+  },
+  {
    "id": "2b647987-ee56-4615-abba-cb6d721ae594",
    "postId": "c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
    "postTitle": "Mi oficina tiene ventana al bosque",
@@ -13670,6 +13684,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "761cd757-29c4-4484-9674-69bed02aad94",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "type": "reschedule",
+   "text": "cambió la fecha de “La primera noche” a 12 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La primera noche",
+   "body": "Javi cambió la fecha a 12 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "createdAt": "2026-12-01T16:29:50.514Z"
+  },
   {
    "id": "5a11ec70-fd51-438b-9e80-4115ae595429",
    "to": "maca",

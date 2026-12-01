@@ -825,6 +825,11 @@ function viewGantt() {
     (grupos.get(k) || grupos.set(k, []).get(k)).push(x);
   });
   const puede = esAdmin() && store.canWrite, arrastra = puede && eje === 'pieza';
+  /* Los datos que necesita el arrastre: las fechas de verdad (no las recortadas por
+     la ventana de doce semanas) y dónde quedó dibujada la barra. */
+  const datosBarra = (p, r, d0, w) => `data-id="${esc(p.id)}" data-ini="${esc(r.ini)}" data-fin="${esc(r.fin)}" data-d="${d0}" data-w="${w}"`;
+  const mangos = puede ? '<i class="gmango ini" aria-hidden="true"></i><i class="gmango fin" aria-hidden="true"></i>' : '';
+  const pista = puede ? ' · arrástrala para moverla, o toma un borde para estirarla' : '';
   const fila = ({ p, r }) => {
     const d0 = Math.max(0, diffDays(r.ini, ini));
     const d1 = Math.min(dias - 1, diffDays(r.fin, ini));
@@ -837,9 +842,9 @@ function viewGantt() {
         ${puede ? `<button class="iconbtn gcampb" data-act="camp-pieza" data-id="${esc(p.id)}" aria-label="Cambiar de campaña" title="Cambiar de campaña">${ic('folder', 15)}</button>` : ''}
       </div>
       <div class="gpista">${marcaHoy}
-        <button class="gbar${r.estimado ? ' est' : ''}${corta ? ' corta-ini' : ''}${larga ? ' corta-fin' : ''}" style="--d:${d0};--w:${Math.max(1, d1 - d0 + 1)};--c:${st.color}"
-          data-act="open-post" data-id="${esc(p.id)}" title="${esc(p.title)} · ${esc(fmtShort(r.ini))} a ${esc(fmtShort(r.fin))}${r.estimado ? ' (calculado)' : ''}">
-          <span>${esc(p.title)}</span></button>
+        <button class="gbar${puede ? ' gdrag' : ''}${r.estimado ? ' est' : ''}${corta ? ' corta-ini' : ''}${larga ? ' corta-fin' : ''}" style="--d:${d0};--w:${Math.max(1, d1 - d0 + 1)};--c:${st.color}"
+          data-act="open-post" ${datosBarra(p, r, d0, Math.max(1, d1 - d0 + 1))} title="${esc(p.title)} · ${esc(fmtShort(r.ini))} a ${esc(fmtShort(r.fin))}${r.estimado ? ' (calculado)' : ''}${pista}">
+          <span>${esc(p.title)}</span>${mangos}</button>
       </div></div>`;
   };
   // una sola línea por grupo, con las piezas repartidas en pisos
@@ -857,9 +862,9 @@ function viewGantt() {
         ${puede && eje === 'campana' ? `<button class="iconbtn gcampb" data-act="camp-menu" data-camp="${esc(g.k === SIN_CAMP ? '' : g.k)}" aria-label="Opciones de la campaña" title="Cambiarle el nombre">${ic('folder', 15)}</button>` : ''}
       </div>
       <div class="gpista">${marcaHoy}
-        ${items.map((it) => { const st = statusOf(it.p.status); return `<button class="gbar${it.r.estimado ? ' est' : ''}${it.corta ? ' corta-ini' : ''}${it.larga ? ' corta-fin' : ''}"${suelta ? ' draggable="true"' : ''} data-id="${esc(it.p.id)}" style="--d:${it.d0};--w:${Math.max(1, it.d1 - it.d0 + 1)};--c:${st.color};--piso:${it.piso}"
-          data-act="open-post" title="${esc(it.p.title)} · ${esc(st.name)} · ${esc(fmtShort(it.r.ini))} a ${esc(fmtShort(it.r.fin))}${it.r.estimado ? ' (calculado)' : ''}">
-          <span>${esc(it.p.title)}</span></button>`; }).join('')}
+        ${items.map((it) => { const st = statusOf(it.p.status); const w = Math.max(1, it.d1 - it.d0 + 1); return `<button class="gbar${puede ? ' gdrag' : ''}${it.r.estimado ? ' est' : ''}${it.corta ? ' corta-ini' : ''}${it.larga ? ' corta-fin' : ''}" ${datosBarra(it.p, it.r, it.d0, w)} style="--d:${it.d0};--w:${w};--c:${st.color};--piso:${it.piso}"
+          data-act="open-post" title="${esc(it.p.title)} · ${esc(st.name)} · ${esc(fmtShort(it.r.ini))} a ${esc(fmtShort(it.r.fin))}${it.r.estimado ? ' (calculado)' : ''}${pista}">
+          <span>${esc(it.p.title)}</span>${mangos}</button>`; }).join('')}
       </div></div>`;
   };
   const cuerpo = eje !== 'pieza'
@@ -878,7 +883,7 @@ function viewGantt() {
         <div class="gfila gdias"><div class="getq gesq"></div><div class="gpista">${dcel}</div></div>
         ${cuerpo}
       </div></div>
-    <p class="hint">Cada barra va desde que se empieza a trabajar la pieza hasta el día en que se publica. Las <b>rayadas</b> son un cálculo (una semana antes, o desde que la creaste): para fijarla, pon <b>“se trabaja desde”</b> dentro de la pieza.${eje !== 'pieza' ? ' Cuando dos piezas de la misma línea se pisan, se ponen una debajo de la otra.' : ''}</p>`
+    <p class="hint">Cada barra va desde que se empieza a trabajar la pieza hasta el día en que se publica. Las <b>rayadas</b> son un cálculo (una semana antes, o desde que la creaste): se fijan solas en cuanto muevas la barra, o poniendo <b>“se trabaja desde”</b> dentro de la pieza.${puede ? ' <b>Arrastra una barra</b> para correr las dos fechas juntas, o <b>tómala de un borde</b> para cambiar solo cuándo empieza o cuándo se publica.' : ''}${eje !== 'pieza' ? ' Cuando dos piezas de la misma línea se pisan, se ponen una debajo de la otra.' : ''}${puede && eje === 'campana' ? ' Y si la sueltas sobre otra línea, cambia de campaña.' : ''}</p>`
     + sinFechaHtml(sinFecha);
 }
 /* ===== Detalle: la misma información de la carta Gantt pero escrita, como una planilla.
@@ -1137,6 +1142,17 @@ function elegirCampana(id) {
 }
 
 /* ---------- línea: el cronograma que baja ---------- */
+/* El lunes de la semana de un día, y cómo se lee esa semana. Sirven para poner
+   una división entre semana y semana en la línea del cronograma. */
+const lunesDe = (d) => addDays(d, -((parseYmd(d).getDay() + 6) % 7));
+/* La semana se parte cuando cambia de mes, porque así se dibuja la línea */
+const claveSemana = (d) => { const f = parseYmd(d); return `${f.getFullYear()}-${f.getMonth()}|${lunesDe(d)}`; };
+const rangoSemana = (lun) => {
+  const a = parseYmd(lun), b = parseYmd(addDays(lun, 6));
+  return a.getMonth() === b.getMonth()
+    ? `Semana del ${a.getDate()} al ${b.getDate()} de ${MS[b.getMonth()]}`
+    : `Semana del ${a.getDate()} ${MS[a.getMonth()]} al ${b.getDate()} ${MS[b.getMonth()]}`;
+};
 function viewLinea() {
   const c = S.cursor, desde = `${c.getFullYear()}-${pad(c.getMonth() + 1)}-01`, t = today();
   const todas = filtered();
@@ -1149,10 +1165,20 @@ function viewLinea() {
     const ult = dias[dias.length - 1];
     if (ult && ult.d === p.date) ult.ps.push(p); else dias.push({ d: p.date, ps: [p] });
   });
-  let mes = '', html = '';
+  // cuántas piezas caen en cada semana, para anunciarlo en su división
+  const porSem = {};
+  dias.forEach(({ d, ps: arr }) => { const k = claveSemana(d); porSem[k] = (porSem[k] || 0) + arr.length; });
+  const semHoy = claveSemana(t);
+  let mes = '', sem = '', html = '';
   dias.forEach(({ d, ps: arr }) => {
     const f = parseYmd(d), mk = `${f.getFullYear()}-${f.getMonth()}`;
-    if (mk !== mes) { html += `${mes ? '</div></section>' : ''}<section class="lmes"><h3>${cap(MONTHS[f.getMonth()])} <small>${f.getFullYear()}</small></h3><div class="ldias">`; mes = mk; }
+    if (mk !== mes) { html += `${mes ? '</div></section>' : ''}<section class="lmes"><h3>${cap(MONTHS[f.getMonth()])} <small>${f.getFullYear()}</small></h3><div class="ldias">`; mes = mk; sem = ''; }
+    const ks = claveSemana(d);
+    if (ks !== sem) {
+      sem = ks;
+      const n = porSem[ks] || 0;
+      html += `<div class="lsem${ks === semHoy ? ' ahora' : ''}"><b>${esc(rangoSemana(lunesDe(d)))}</b><span>${ks === semHoy ? 'esta semana · ' : ''}${n} pieza${n === 1 ? '' : 's'}</span><i></i></div>`;
+    }
     const cuando = d === t ? 'hoy' : d === addDays(t, 1) ? 'mañana' : d < t ? 'ya pasó' : `en ${diffDays(d, t)} día${diffDays(d, t) === 1 ? '' : 's'}`;
     html += `<div class="ldia${d === t ? ' hoy' : ''}${d < t ? ' pasado' : ''}">
       <div class="lfecha"><b>${f.getDate()}</b><small>${DAYS[f.getDay()].slice(0, 3)}</small><em>${esc(cuando)}</em></div>
@@ -7065,6 +7091,7 @@ document.addEventListener('change', (e) => {
 /* Arrastrar y soltar en el tablero (escritorio) */
 const alSoltar = (e, sel) => (e.target.closest && e.target.closest(sel)) || null;
 document.addEventListener('dragstart', (e) => {
+  if (ARR.on) { e.preventDefault(); return; }      // ya estamos moviendo una barra de la carta Gantt
   const c = alSoltar(e, '.card[draggable]') || alSoltar(e, '.gfila[draggable]') || alSoltar(e, '.gbar[draggable]');
   if (c) { e.dataTransfer.setData('text/plain', c.dataset.id); c.classList.add('llevando'); }
 });
@@ -7082,6 +7109,135 @@ document.addEventListener('drop', (e) => {
   if (col) changeStatus(id, col.dataset.status);
   else moverDeCampana(id, grupo.dataset.camp);
 });
+/* ---------- Carta Gantt: arrastrar las barras para cambiar las fechas ----------
+   Tres gestos sobre una barra. Tomarla del medio corre las dos fechas juntas, así que
+   el trabajo sigue durando lo mismo. Tomarla del borde izquierdo cambia desde cuándo se
+   trabaja; del borde derecho, el día en que se publica. Y en la vista por campaña, bajarla
+   o subirla hasta otra línea la cambia de campaña.
+   Se usan eventos de puntero para que funcione igual con el mouse y con el dedo. */
+const ARR = { on: false, bloqueo: 0 };
+const ganttDia = (g) => parseFloat(getComputedStyle(g).getPropertyValue('--dia')) || 26;
+// El cartelito que va diciendo en qué fechas quedaría la pieza
+function gtip(x, y, txt) {
+  let t = document.getElementById('gtip');
+  if (!t) { t = document.createElement('div'); t.id = 'gtip'; document.body.appendChild(t); }
+  t.textContent = txt;
+  t.style.left = Math.round(Math.max(70, Math.min(window.innerWidth - 70, x))) + 'px';
+  t.style.top = Math.round(Math.max(6, y - 46)) + 'px';
+  t.hidden = false;
+}
+// Deja la barra como estaba dibujada y suelta todo
+function arrFin() {
+  const a = ARR;
+  if (a.bar) {
+    a.bar.classList.remove('agarrada');
+    a.bar.style.setProperty('--d', a.d0);
+    a.bar.style.setProperty('--w', a.w);
+  }
+  if (a.fila) a.fila.draggable = !!a.drag0;
+  if (a.zona) a.zona.classList.remove('over');
+  document.body.classList.remove('garrastre');
+  const t = document.getElementById('gtip'); if (t) t.hidden = true;
+  a.on = false; a.bar = null; a.fila = null; a.zona = null; a.grupo = null;
+}
+document.addEventListener('pointerdown', (e) => {
+  if (ARR.on || sheetOpen) return;
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  const bar = e.target.closest && e.target.closest('.gbar.gdrag');
+  if (!bar || !bar.dataset.ini || !bar.dataset.fin) return;
+  const g = bar.closest('.gantt'); if (!g) return;
+  const r = bar.getBoundingClientRect();
+  const borde = Math.max(7, Math.min(15, r.width / 3));     // en barras cortas, un tercio por lado
+  Object.assign(ARR, {
+    on: true, bar, modo: (e.clientX - r.left) <= borde ? 'ini' : (r.right - e.clientX) <= borde ? 'fin' : 'mover',
+    pid: e.pointerId, x0: e.clientX, y0: e.clientY, dia: ganttDia(g),
+    d0: +bar.dataset.d || 0, w: +bar.dataset.w || 1,
+    ini: bar.dataset.ini, fin: bar.dataset.fin, id: bar.dataset.id,
+    delta: 0, movido: false, zona: null,
+    fila: bar.closest('.gfila'), grupo: bar.closest('.ggrupo')
+  });
+  ARR.drag0 = !!(ARR.fila && ARR.fila.draggable);
+  if (ARR.fila) ARR.fila.draggable = false;            // para que no arranque el arrastre del navegador
+  bar.classList.add('agarrada');
+  try { bar.setPointerCapture(e.pointerId); } catch (err) { /* el navegador no quiso: igual sirve */ }
+});
+document.addEventListener('pointermove', (e) => {
+  const a = ARR;
+  if (!a.on || e.pointerId !== a.pid) return;
+  const dx = e.clientX - a.x0, dy = e.clientY - a.y0;
+  if (!a.movido && Math.abs(dx) < 4 && Math.abs(dy) < 4) return;
+  if (!a.movido) { a.movido = true; document.body.classList.add('garrastre'); }
+  if (e.cancelable) e.preventDefault();
+  // ¿la está llevando hacia otra campaña? Eso pide un movimiento claramente vertical
+  let zona = null;
+  if (a.modo === 'mover' && Math.abs(dy) > 26 && Math.abs(dy) > Math.abs(dx)) {
+    const bajo = document.elementFromPoint(e.clientX, e.clientY);
+    const z = bajo && bajo.closest ? bajo.closest('.gantt .ggrupo') : null;
+    if (z && z !== a.grupo && z.dataset.camp != null) zona = z;
+  }
+  if (zona !== a.zona) {
+    if (a.zona) a.zona.classList.remove('over');
+    if (zona) zona.classList.add('over');
+    a.zona = zona;
+  }
+  const dur = diffDays(a.fin, a.ini);
+  let d = zona ? 0 : Math.round(dx / a.dia);
+  if (a.modo === 'ini') d = Math.min(d, dur);          // la izquierda no pasa de la derecha
+  if (a.modo === 'fin') d = Math.max(d, -dur);         // ni la derecha de la izquierda
+  a.delta = d;
+  if (a.modo === 'ini') { a.bar.style.setProperty('--d', a.d0 + d); a.bar.style.setProperty('--w', Math.max(1, a.w - d)); }
+  else if (a.modo === 'fin') a.bar.style.setProperty('--w', Math.max(1, a.w + d));
+  else a.bar.style.setProperty('--d', a.d0 + d);
+  const nIni = addDays(a.ini, a.modo === 'fin' ? 0 : d), nFin = addDays(a.fin, a.modo === 'ini' ? 0 : d);
+  const largo = diffDays(nFin, nIni) + 1;
+  gtip(e.clientX, e.clientY, zona ? `→ ${zona.dataset.camp || SIN_CAMP}`
+    : a.modo === 'ini' ? `Empieza el ${fmtShort(nIni)} · ${largo} día${largo === 1 ? '' : 's'}`
+    : a.modo === 'fin' ? `Se publica el ${fmtShort(nFin)} · ${largo} día${largo === 1 ? '' : 's'}`
+    : `${fmtShort(nIni)} → ${fmtShort(nFin)}`);
+});
+document.addEventListener('pointerup', (e) => {
+  const a = ARR;
+  if (!a.on || e.pointerId !== a.pid) return;
+  const id = a.id, modo = a.modo, delta = a.delta, ini = a.ini, fin = a.fin, movido = a.movido;
+  const camp = a.zona ? (a.zona.dataset.camp || '') : null;
+  arrFin();
+  if (!movido) return;                       // fue un toque y no un arrastre: lo atiende el click
+  ARR.bloqueo = Date.now();                  // y si se arrastró, el click no debe abrir la pieza
+  if (camp != null) { moverDeCampana(id, camp); return; }
+  if (!delta) return;                        // volvió a su sitio: no hay nada que guardar
+  ajustarTramo(id, modo === 'fin' ? ini : addDays(ini, delta), modo === 'ini' ? fin : addDays(fin, delta));
+});
+document.addEventListener('pointercancel', (e) => { if (ARR.on && e.pointerId === ARR.pid) arrFin(); });
+// Soltar la barra no debe abrir la pieza
+document.addEventListener('click', (e) => {
+  if (Date.now() - ARR.bloqueo > 500) return;
+  if (e.target.closest && e.target.closest('.gbar')) { e.stopPropagation(); e.preventDefault(); }
+}, true);
+/* Guarda las fechas nuevas. Quedan las dos escritas, así la barra muestra exactamente
+   lo que se arrastró y deja de ser un cálculo. */
+async function ajustarTramo(id, ini, fin) {
+  const old = S.db.posts.find((x) => x.id === id);
+  if (!old || !old.date) return;
+  if (!requireWrite()) return;
+  if (ini > fin) ini = fin;
+  if ((old.inicio || '') === ini && old.date === fin) return;
+  const p = clone(old);
+  p.inicio = ini; p.date = fin;
+  await commitPost(old, p);
+  redibujarGantt();
+  const largo = diffDays(fin, ini) + 1;
+  toast(old.date !== fin
+    ? `“${p.title}” se publica el ${fmtShort(fin)} · ${largo} día${largo === 1 ? '' : 's'} de trabajo`
+    : `“${p.title}” se trabaja desde el ${fmtShort(ini)} · ${largo} día${largo === 1 ? '' : 's'}`, 3600);
+}
+// Volver a dibujar sin perder hasta dónde había corrido la carta
+function redibujarGantt() {
+  const g = document.getElementById('gantt'), sx = g ? g.scrollLeft : null;
+  renderMain();
+  const g2 = document.getElementById('gantt');
+  if (g2 && sx != null) g2.scrollLeft = sx;
+}
+
 /* Puntitos y contador del carrusel */
 document.addEventListener('scroll', (e) => {
   const t = e.target;

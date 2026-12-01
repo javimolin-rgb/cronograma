@@ -14479,13 +14479,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "update",
    "text": "editó “Casa Maitén” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T16:04:29.718Z"
+   "createdAt": "2026-12-01T16:04:29.718Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "13425372-ce38-49a2-906d-1e08856e86cb",
@@ -14789,13 +14790,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "review",
    "text": "subió 2 archivos en “Casa Maitén” para revisar: Video y portada subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi te pide revisar: Video y portada subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T15:59:32.768Z"
+   "createdAt": "2026-12-01T15:59:32.768Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "f27f91ef-9aab-4888-9349-d35bc6ffafab",
@@ -14820,13 +14822,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "update",
    "text": "editó “Casa Maitén” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T15:59:32.768Z"
+   "createdAt": "2026-12-01T15:59:32.768Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "b9d60fed-8189-43b1-b368-97084627db24",
@@ -14851,13 +14854,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T15:59:32.767Z"
+   "createdAt": "2026-12-01T15:59:32.767Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "8cd8d68c-7e31-465a-8599-6d3e7ba49213",
@@ -15161,13 +15165,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: Texto y voz enviado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Maca comentó: Texto y voz enviado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-30T15:23:27.786Z"
+   "createdAt": "2026-11-30T15:23:27.786Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "37f8c6bd-5d7b-473e-8357-b434665ca921",
@@ -15192,13 +15197,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: #\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SE…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Maca comentó: #\tMomento\tEn pantalla (rótulo · titular · bajada)\tVoz\n1\tApertura\tMODELO DE LA SE…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-30T15:22:59.408Z"
+   "createdAt": "2026-11-30T15:22:59.408Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "0d90b5cd-474f-45ac-b7a9-25afc22c6f04",
@@ -15223,13 +15229,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: Hola! Lo reviso y te comento a la brevedad",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Maca comentó: Hola! Lo reviso y te comento a la brevedad",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-30T14:54:43.507Z"
+   "createdAt": "2026-11-30T14:54:43.507Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "a853cb3c-178a-46b0-b140-a0ddb335e90e",
@@ -15316,13 +15323,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: @Maca El texto en pantalla y voz en off está bien?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi comentó: @Maca El texto en pantalla y voz en off está bien?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-30T13:32:05.276Z"
+   "createdAt": "2026-11-30T13:32:05.276Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "ccb21194-264d-42cb-8cca-4f1e6e2e15ec",
@@ -15363,13 +15371,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a En diseño",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a En diseño",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T15:26:06.789Z"
+   "createdAt": "2026-11-28T15:26:06.789Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "0cfc5709-67ff-4799-aa00-6cc9c69456e9",
@@ -15394,13 +15403,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: Gracias, estamos ok para renderizar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Maca comentó: Gracias, estamos ok para renderizar",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T13:56:56.260Z"
+   "createdAt": "2026-11-28T13:56:56.260Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "4b15b0cd-a3cd-4c5f-80a1-50c17fb9c325",
@@ -15425,13 +15435,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "review",
    "text": "subió 6 archivos en “Casa Maitén” para revisar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi subió 6 archivos para que lo revises",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T13:02:35.498Z"
+   "createdAt": "2026-11-28T13:02:35.498Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "272df470-f233-4a81-bc88-c53f9f42bbd5",
@@ -15456,13 +15467,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "update",
    "text": "editó “Casa Maitén” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T13:02:35.498Z"
+   "createdAt": "2026-11-28T13:02:35.498Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "e2c75569-0a1a-4d17-af57-d2ad2d50984d",
@@ -15487,13 +15499,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T13:02:35.497Z"
+   "createdAt": "2026-11-28T13:02:35.497Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "970d88ae-a775-44fd-8d76-7723199531c8",
@@ -15518,13 +15531,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: Hola Javi, faltaría sólo los marcos de las ventanas negros",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Maca comentó: Hola Javi, faltaría sólo los marcos de las ventanas negros",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-28T12:20:39.088Z"
+   "createdAt": "2026-11-28T12:20:39.088Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "701fad3b-69b8-463b-a478-0fffb9d1d5ae",
@@ -15566,13 +15580,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "review",
    "text": "subió 6 archivos en “Casa Maitén” para revisar: Subidas las vistas del render con los cambios solicitados",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi te pide revisar: Subidas las vistas del render con los cambios solicitados",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-27T19:59:43.704Z"
+   "createdAt": "2026-11-27T19:59:43.704Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "fd1dc878-ad97-4f1c-9ef1-9d1c62addfc2",
@@ -15597,13 +15612,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "update",
    "text": "editó “Casa Maitén” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Maitén",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-27T19:59:43.704Z"
+   "createdAt": "2026-11-27T19:59:43.704Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "7eea55c7-baeb-47c9-8459-3a6b2bfa1b6a",
@@ -15628,13 +15644,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-27T19:59:43.703Z"
+   "createdAt": "2026-11-27T19:59:43.703Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "0f689d68-f768-43dd-b84a-5a3f4c7a99c1",
@@ -15643,13 +15660,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "comment",
    "text": "comentó en “Casa Maitén”: @Javi, hablé recién con Flavio ( está en Chiloé) y tb concuerda que la casa tien…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Maca comentó: @Javi, hablé recién con Flavio ( está en Chiloé) y tb concuerda que la casa tien…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-11-27T19:36:04.414Z"
+   "createdAt": "2026-11-27T19:36:04.414Z",
+   "readAt": "2026-12-01T17:34:24.852Z"
   },
   {
    "id": "eb4047e1-cee3-4827-87e2-9768afb2837e",
@@ -19081,8 +19099,8 @@
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|flavio",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "person": "flavio",
-   "at": "2026-11-27T18:39:31.678Z",
-   "hasta": "2026-11-27T17:59:04.208Z",
+   "at": "2026-12-01T17:34:24.852Z",
+   "hasta": "2026-12-01T16:04:29.718Z",
    "que": "pieza"
   },
   {

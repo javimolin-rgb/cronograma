@@ -173,6 +173,15 @@ Cada comentario tiene **👍** y **👎**: sirven para decir “lo leí / de acu
 
 A quien escribió el comentario le llega el aviso **dentro de la app** (en la campana), sin sonar el teléfono. Se puede apagar en Ajustes, en *“Pulgar en mis comentarios”*.
 
+## La franja de arriba: una sola línea, y pegada
+
+El título *“Cronograma de contenido”* y el *“Hola, Javi”* ocupaban una franja entera sin decir nada que no se supiera. Salieron, y en su lugar quedó el **buscador**, con los filtros (**Mías**, **Archivo**, el botón de filtros) y los botones de siempre (WhatsApp, avisos, tu foto) **en la misma línea**. Una franja menos en todas las pantallas.
+
+- En el computador entra todo en una sola línea. En el teléfono se parte en dos: el buscador arriba y, debajo, los filtros a la izquierda y los botones a la derecha. En pantallas muy angostas el logo se esconde y el chip del archivo deja solo su número.
+- En **Marca** y **Panel**, donde no hay nada que buscar, el buscador deja su lugar al **nombre de la sección**.
+- La franja **queda pegada arriba al bajar** por cualquier pantalla, con una línea fina que la despega del contenido. Antes se iba con el resto de la página: lo impedía un `overflow-x:hidden` heredado en la página entera, que ahora es `overflow-x:clip` y corta igual sin romper el pegado.
+- En la vista **Línea**, el mes también queda pegado, justo debajo de la franja. De paso se arregló un error viejo: esa regla del mes le caía por descuido **a los títulos de las tarjetas**, que salían con un recuadro gris detrás y con Cada Palabra En Mayúscula. Ahora los títulos se ven como los escribiste.
+
 ## Piezas: agenda y tablero en la misma pestaña
 
 **Agenda** y **Tablero** dejaron de ser dos pestañas: ahora son una sola, **Piezas**, con un conmutador arriba para pasar de una a otra. *Agenda* ordena por fecha (atrasadas, hoy, mañana, esta semana, más adelante, sin fecha); *Tablero* ordena por estado, con las columnas que se arrastran. El buscador y los filtros sirven igual en las dos, y la app recuerda con cuál estabas.

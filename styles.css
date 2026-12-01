@@ -18,10 +18,13 @@
 :root[data-theme="dark"]{color-scheme:dark}
 :root[data-theme="light"]{color-scheme:light}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;min-width:0}
+/* overflow-x:clip y no hidden: corta igual lo que se sale de lado, pero no convierte
+   la página en un contenedor con scroll propio, que es lo que dejaba sin efecto el
+   position:sticky de la franja de arriba. */
 html{font-size:calc(16px * var(--escala,1));margin:0;background:var(--bg);
-  width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior:contain;-webkit-text-size-adjust:100%}
+  width:100%;max-width:100%;overflow-x:clip;overscroll-behavior:contain;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:0.9375rem;line-height:1.4;
-  width:100%;max-width:100%;overflow-x:hidden}
+  width:100%;max-width:100%;overflow-x:clip}
 img,video,iframe,canvas{max-width:100%}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none;padding:0}
@@ -32,16 +35,24 @@ a{color:var(--accent)}
 
 #app{width:100%;max-width:760px;margin:0 auto;min-height:100dvh;overflow-x:clip;padding-bottom:calc(var(--nav-h) + var(--safe-b) + 92px)}
 
-/* ===== Header ===== */
-.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;
-  padding:calc(10px + var(--safe-t)) var(--gut) 10px;background:color-mix(in srgb,var(--bg) 88%,transparent);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.brand{display:flex;align-items:center;gap:10px;min-width:0}
+/* ===== Header: una sola franja con el buscador, los filtros y los botones ===== */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding:calc(8px + var(--safe-t)) var(--gut) 8px;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent}
+.top.pegada{border-bottom-color:var(--line);background:color-mix(in srgb,var(--bg) 94%,transparent)}
+.topizq{flex:1 1 160px;display:flex;align-items:center;gap:9px;min-width:0}
+.topder{display:flex;align-items:center;gap:8px;margin-left:auto}
+.topchips,.topicons{display:flex;align-items:center;gap:6px}
+.toptit{font-size:1rem;font-weight:800;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .logo{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--brand);color:#fff;flex:none;overflow:hidden}
 .logo svg{width:66%;height:66%}
-.brand h1{font-size:1rem;font-weight:800;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand small{color:var(--muted);font-size:0.75rem}
-.tools{display:flex;align-items:center;gap:6px}
+/* Angosto: el buscador arriba y, debajo, los filtros a la izquierda y los botones a la derecha */
+@media (max-width:620px){
+  .top.confiltros{gap:7px 8px}
+  .top.confiltros .topizq{flex:1 1 100%}
+  .top.confiltros .topder{flex:1 1 100%;margin-left:0;justify-content:space-between}
+}
+@media (max-width:400px){ .logo{display:none} }
 .iconbtn{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:14px;color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
 .iconbtn:active{transform:scale(.95)}
 .iconbtn.danger{color:var(--danger)}
@@ -54,14 +65,17 @@ a{color:var(--accent)}
 
 #banner .demo{margin:2px var(--gut) 8px;padding:10px 12px;border-radius:12px;background:var(--accent-soft);font-size:0.78125rem;color:var(--ink)}
 
-/* ===== Toolbar ===== */
-.toolbar{display:flex;gap:8px;padding:2px var(--gut) 10px;align-items:center}
-.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--surface);border-radius:14px;padding:0 12px;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);min-width:0}
-.search input{flex:1;min-width:0;border:0;outline:0;background:none;padding:11px 0;color:var(--ink)}
+/* ===== Buscador y filtros (dentro de la franja de arriba) ===== */
+.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--surface);border-radius:14px;padding:0 12px;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);min-width:90px}
+.search input{flex:1;min-width:0;border:0;outline:0;background:none;padding:10px 0;color:var(--ink)}
+.topchips .chip{padding:8px 13px}
+.topchips .chip.arch{gap:5px}
+.topchips .chip.arch b{margin-left:1px}
+@media (max-width:520px){ .topchips .chip.arch span{display:none} }
 .chip{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;font-size:0.84375rem;white-space:nowrap;flex:none}
 .chip.on{background:var(--c,var(--accent));color:#fff;box-shadow:none}
 .chip.on.dark-ink{color:var(--accent-ink)}
-.toolbar .chip.on{background:var(--accent);color:var(--accent-ink)}
+.topchips .chip.on{background:var(--accent);color:var(--accent-ink)}
 .fcount{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-size:0.6875rem;font-weight:700;display:grid;place-items:center;padding:0 4px}
 
 /* ===== Navegación inferior ===== */
@@ -185,8 +199,9 @@ body.garrastre .gbar.gdrag{cursor:grabbing}
 
 /* Línea: el cronograma que baja */
 .lmes{margin:14px 0 4px}
-.lmes h3{font-size:0.9375rem;font-weight:800;text-transform:capitalize;margin-bottom:8px;position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 2px}
-.lmes h3 small{color:var(--muted);font-weight:600}
+/* el > importa: sin él esto también le caía a los títulos de las tarjetas de adentro */
+.lmes>h3{font-size:0.9375rem;font-weight:800;text-transform:capitalize;margin-bottom:8px;position:sticky;top:var(--top-h,0px);z-index:3;background:var(--bg);padding:6px 2px}
+.lmes>h3 small{color:var(--muted);font-weight:600}
 .ldias{display:flex;flex-direction:column;gap:14px;border-left:2px solid var(--line);margin-left:9px}
 /* La división entre una semana y la siguiente: tapa la línea del tiempo y la vuelve a abrir */
 .lsem{display:flex;align-items:center;gap:7px;margin:4px 0 -4px -11px;color:var(--muted);min-width:0}
@@ -1191,7 +1206,7 @@ details.orig p{font-size:0.75rem;color:var(--muted)}
 
 @media print{
   /* fuera todo lo que es de la app */
-  #top,#tabs,#toolbar,#banner,.fab,#toast,#sheet,#lightbox,
+  #top,#tabs,#banner,.fab,#toast,#sheet,#lightbox,
   .vistasel,.calhead,.detacts,.hint,.detbox,.feedtop{display:none!important}
   html,body{background:#fff!important;margin:0;padding:0}
   #main{padding:0!important;margin:0!important;max-width:none!important}

@@ -2958,23 +2958,47 @@ function deadlineAlerts() {
   const t = today(), lim = addDays(t, 1);
   return S.db.posts.filter((p) => recibeAvisos(S.me.id, p) && p.status !== 'publicado' && p.date && p.date <= lim).sort(sortPosts);
 }
+/* La franja de arriba lleva todo en una sola línea: el buscador donde antes iba el
+   título, y al lado los filtros y los botones de siempre. En pantallas angostas se
+   parte en dos. Queda pegada arriba al bajar por la página. */
+const nombreVista = () => (SECCIONES.find(([id]) => id === S.view) || [])[1]
+  || (S.view === 'files' ? 'Entregas' : CFG.APP_NAME);
+// Cuánto mide la franja, para que lo que se pega abajo (los meses de la Línea) no se esconda
+function medirTop() {
+  const t = $('#top'); if (!t) return;
+  document.documentElement.style.setProperty('--top-h', Math.round(t.getBoundingClientRect().height) + 'px');
+}
 function renderHeader() {
   const n = badgeCount();
   try { if (navigator.setAppBadge) { if (n) navigator.setAppBadge(n); else navigator.clearAppBadge(); } } catch (e) { /* sin soporte */ }
-  $('#top').innerHTML = `<div class="brand"><span class="logo">${marca()}</span><div><h1>${esc(CFG.APP_NAME)}</h1><small>Hola, ${esc(S.me.name)}</small></div></div>
-    <div class="tools">${puedeImportar() ? `<button class="iconbtn" data-act="imp-abrir" aria-label="Sumar mensajes" title="Sumar mensajes de WhatsApp">${ic('msg')}</button>` : ''}<button class="iconbtn" data-act="bell" aria-label="Notificaciones">${ic('bell')}${n ? `<i class="dot">${n > 9 ? '9+' : n}</i>` : ''}</button>
-    <button class="avbtn" data-act="me" aria-label="Ajustes">${av(S.me.id)}</button></div>`;
-}
-function renderToolbar() {
-  const tb = $('#toolbar');
-  if (S.view === 'dash' || S.view === 'marca') { tb.hidden = true; return; }
-  tb.hidden = false;
+  const busca = !['dash', 'marca'].includes(S.view);       // en Panel y Marca no hay nada que buscar
   const fc = filterCount(), nArch = archivadas();
-  tb.innerHTML = `<label class="search">${ic('search', 18)}<input id="q" type="search" placeholder="Buscar piezas…" value="${esc(S.f.q)}" autocomplete="off"></label>
-    <button class="chip${S.f.mine ? ' on' : ''}" data-act="toggle-mine">Mías</button>
-    ${nArch && ['list', 'calendar'].includes(S.view) ? `<button class="chip${S.f.archivadas ? ' on' : ''}" data-act="toggle-archivadas" title="Piezas publicadas, guardadas en el archivo">${ic('archive', 15)} Archivo <b>${nArch}</b></button>` : ''}
-    <button class="iconbtn" data-act="filters" aria-label="Filtros">${ic('sliders')}${fc ? `<i class="fcount">${fc}</i>` : ''}</button>`;
+  const chips = busca
+    ? `<button class="chip${S.f.mine ? ' on' : ''}" data-act="toggle-mine">Mías</button>
+      ${nArch && ['list', 'calendar'].includes(S.view) ? `<button class="chip arch${S.f.archivadas ? ' on' : ''}" data-act="toggle-archivadas" title="Piezas publicadas, guardadas en el archivo">${ic('archive', 15)}<span>Archivo</span><b>${nArch}</b></button>` : ''}
+      <button class="iconbtn" data-act="filters" aria-label="Filtros">${ic('sliders')}${fc ? `<i class="fcount">${fc}</i>` : ''}</button>`
+    : '';
+  // si estaban escribiendo en el buscador, se les devuelve el cursor donde iba
+  const act = document.activeElement;
+  const foco = act && act.id === 'q' ? [act.selectionStart, act.selectionEnd] : null;
+  $('#top').className = 'top' + (chips ? ' confiltros' : '') + (window.scrollY > 4 ? ' pegada' : '');
+  $('#top').innerHTML = `<div class="topizq"><span class="logo" aria-hidden="true">${marca()}</span>
+      ${busca
+        ? `<label class="search">${ic('search', 18)}<input id="q" type="search" placeholder="Buscar piezas…" value="${esc(S.f.q)}" autocomplete="off"></label>`
+        : `<h1 class="toptit">${esc(nombreVista())}</h1>`}</div>
+    <div class="topder"><div class="topchips">${chips}</div>
+      <div class="topicons">${puedeImportar() ? `<button class="iconbtn" data-act="imp-abrir" aria-label="Sumar mensajes" title="Sumar mensajes de WhatsApp">${ic('msg')}</button>` : ''}<button class="iconbtn" data-act="bell" aria-label="Notificaciones">${ic('bell')}${n ? `<i class="dot">${n > 9 ? '9+' : n}</i>` : ''}</button>
+      <button class="avbtn" data-act="me" aria-label="Ajustes">${av(S.me.id)}</button></div></div>`;
+  if (foco) { const q = $('#q'); if (q) { q.focus(); try { q.setSelectionRange(foco[0], foco[1]); } catch (e) { /* el navegador no deja */ } } }
+  medirTop();
 }
+// Los filtros viven en la misma franja que el resto del encabezado
+const renderToolbar = renderHeader;
+window.addEventListener('resize', medirTop);
+// Al bajar por la página la franja se queda arriba; se le marca el borde para que se despegue
+window.addEventListener('scroll', () => {
+  const t = $('#top'); if (t) t.classList.toggle('pegada', window.scrollY > 4);
+}, { passive: true });
 function renderTabs() {
   const IC_TAB = { feed: 'feed', calendar: (CAL_VISTAS.find((x) => x[0] === S.calVista) || CAL_VISTAS[0])[2], list: S.piezasVista === 'tablero' ? 'board' : 'list', files: esAdmin() ? 'folder' : 'image', marca: 'marca', dash: 'chart' };
   const T = visibles().map(([id, l]) => [id, l, IC_TAB[id]]);
@@ -3016,7 +3040,7 @@ function renderBanner() {
   }
   $('#banner').innerHTML = out.join('');
 }
-function renderAll() { if (!S.me) return; asegurarVista(); renderHeader(); renderToolbar(); renderTabs(); renderMain(); }
+function renderAll() { if (!S.me) return; asegurarVista(); renderHeader(); renderTabs(); renderMain(); }
 
 /* ---------- hojas ---------- */
 function openSheet(html, full) {

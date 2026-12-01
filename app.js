@@ -678,6 +678,29 @@ const archivadas = () => S.db.posts.filter(archivada).length;
 // Desde cuándo está archivada (lo que se muestra dentro de la pieza)
 const archivadaDesde = (p) => p.publishedAt || p.statusChangedAt || p.updatedAt || p.createdAt;
 
+/* Cada campaña tiene su color. No se guarda en ninguna parte: se reparten los tonos
+   entre las campañas que existen, por orden alfabético, así nunca se repiten mientras
+   no pasen de doce. Solo se decide el tono; la claridad la pone el tema, para que el
+   mismo color se lea bien en claro y en oscuro.
+   Si se crea o se renombra una campaña, los colores se pueden correr: por eso el
+   distintivo lleva además el nombre escrito. */
+const CAMP_TONOS = [214, 28, 146, 338, 258, 44, 186, 8, 104, 300, 168, 76];
+let CAMP_TONO = null;                                   // nombre -> tono (se rehace en cada dibujo)
+function tonoCampana(c) {
+  const n = String(c || '').trim();
+  if (!n) return 0;
+  if (!CAMP_TONO) {
+    CAMP_TONO = new Map();
+    campanas().forEach((x, i) => CAMP_TONO.set(x, CAMP_TONOS[i % CAMP_TONOS.length]));
+  }
+  if (!CAMP_TONO.has(n)) CAMP_TONO.set(n, CAMP_TONOS[CAMP_TONO.size % CAMP_TONOS.length]);
+  return CAMP_TONO.get(n);
+}
+const chipCampana = (c) => {
+  const n = String(c || '').trim();
+  return n ? `<b class="ccamp" style="--h:${tonoCampana(n)}" title="Campaña: ${esc(n)}"><i></i><span>${esc(n)}</span></b>` : '';
+};
+
 function card(p, o = {}) {
   const st = statusOf(p.status), t = today();
   const overdue = p.date && p.date < t && p.status !== 'publicado';
@@ -690,7 +713,7 @@ function card(p, o = {}) {
     <div class="cb">
       <div class="ctop"><h3>${p.priority === 'alta' ? '<i class="prio" title="Prioridad alta"></i>' : ''}${esc(p.title)}${hayArtefacto(p) ? ` <i class="intchip">${ic('play', 11)} Interactivo</i>` : ''}</h3>
         <button class="badge" data-act="status-menu" data-id="${esc(p.id)}">${esc(st.name)}</button></div>
-      <div class="cmeta">${overdue ? `<b class="late">${ic('alert', 13)} Atrasada</b>` : ''}${when ? `<span>${esc(when)}</span>` : ''}<span>${esc(formatName(p.format))}</span>${isStalled(p) ? '<b class="stuck">Estancada</b>' : ''}</div>
+      <div class="cmeta">${o.campana ? chipCampana(p.campaign) : ''}${overdue ? `<b class="late">${ic('alert', 13)} Atrasada</b>` : ''}${when ? `<span>${esc(when)}</span>` : ''}<span>${esc(formatName(p.format))}</span>${isStalled(p) ? '<b class="stuck">Estancada</b>' : ''}</div>
       <div class="cfoot"><div class="plats">${p.platforms.map(platBadge).join('')}</div>
         <div class="cinfo">${nc ? `<span>${ic('msg', 14)}${nc}</span>` : ''}${p.files.length ? `<span>${ic('paperclip', 14)}${p.files.length}</span>` : ''}${p.checklist.length ? `<span>${ic('check', 14)}${done}/${p.checklist.length}</span>` : ''}<span class="avs">${p.assignees.map((a) => av(a, 'sm')).join('')}</span></div></div>
     </div></article>`;
@@ -1250,7 +1273,7 @@ function viewLinea() {
     const cuando = d === t ? 'hoy' : d === addDays(t, 1) ? 'mañana' : d < t ? 'ya pasó' : `en ${diffDays(d, t)} día${diffDays(d, t) === 1 ? '' : 's'}`;
     html += `<div class="ldia${d === t ? ' hoy' : ''}${d < t ? ' pasado' : ''}">
       <div class="lfecha"><b>${f.getDate()}</b><small>${DAYS[f.getDay()].slice(0, 3)}</small><em>${esc(cuando)}</em></div>
-      <div class="lcards">${arr.map((p) => card(p, { noDate: true })).join('')}</div>
+      <div class="lcards">${arr.map((p) => card(p, { noDate: true, campana: true })).join('')}</div>
     </div>`;
   });
   if (mes) html += '</div></section>';
@@ -3075,6 +3098,7 @@ function renderTabs() {
 }
 function renderMain() {
   const v = { feed: viewFeed, calendar: viewCalendar, list: viewPiezas, files: esAdmin() ? viewFiles : viewResultados, marca: viewMarca, dash: viewDash }[S.view] || viewCalendar;
+  CAMP_TONO = null;                     // por si cambiaron las campañas desde el último dibujo
   esconderGlobo();
   const sy = window.scrollY;
   $('#main').innerHTML = v();

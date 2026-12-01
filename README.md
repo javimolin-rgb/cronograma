@@ -196,10 +196,16 @@ El **Calendario** también tiene su conmutador arriba, con tres maneras de mirar
 |---|---|
 | **Mes** | La cuadrícula de siempre, con los puntitos de cada día y las piezas del día elegido abajo. |
 | **Gantt** | Doce semanas seguidas, de corrido hacia el lado. Se arrastra con el dedo; la columna de la izquierda queda fija y una línea marca el día de hoy (se abre ahí puesta). Los fines de semana van sombreados. Arriba se elige **qué va en esa columna**. |
-| **Línea** | El cronograma que baja: mes a mes, **semana a semana** y día a día, con las tarjetas completas al lado de cada fecha y cuánto falta (“hoy”, “en 8 días”, “ya pasó”). Entre una semana y la siguiente hay una **división**, que corta la línea del tiempo y dice de qué día a qué día va esa semana y cuántas piezas caen en ella; la semana en curso va marcada. Arreglada para el teléfono: el nombre de la pieza ya no se parte letra por letra cuando el estado es largo (“Estructura por aprobar”); manda el título y, si no caben los dos, el estado baja a su propia línea, y en pantallas angostas la columna de la fecha ocupa menos para que la tarjeta respire. |
+| **Línea** | El cronograma que baja: mes a mes, **semana a semana** y día a día, con las tarjetas completas al lado de cada fecha y cuánto falta (“hoy”, “en 8 días”, “ya pasó”). Entre una semana y la siguiente hay una **división**, que corta la línea del tiempo y dice de qué día a qué día va esa semana y cuántas piezas caen en ella; la semana en curso va marcada. Cada tarjeta lleva además el **distintivo de su campaña**, con color y nombre. Arreglada para el teléfono: el nombre de la pieza ya no se parte letra por letra cuando el estado es largo (“Estructura por aprobar”); manda el título y, si no caben los dos, el estado baja a su propia línea, y en pantallas angostas la columna de la fecha ocupa menos para que la tarjeta respire. |
 | **Detalle** | La misma información de la carta Gantt pero **escrita, como una planilla**: una fila por pieza y una columna por dato. Es la que se imprime y la que se baja para Excel. |
 
 En todas, tocar una pieza la abre. Las piezas **sin fecha** aparecen al final de Gantt y de Línea, como chips, para que no se pierdan.
+
+### De qué campaña es cada pieza, con un color
+
+En la vista **Línea**, debajo del título de cada pieza va un distintivo con el **color y el nombre de su campaña**, así se ve de una pasada qué bloques del cronograma son de lo mismo. Las piezas sin campaña no llevan ninguno.
+
+El color no se guarda en ninguna parte: se reparten doce tonos bien separados entre las campañas que existen, por orden alfabético, así que **no se repiten mientras no pasen de doce** y se ven iguales en todos los teléfonos. Solo se decide el tono; la claridad la pone el tema, para que el mismo color se lea bien en claro y en oscuro. Si se crea o se renombra una campaña los colores se pueden correr, y por eso el distintivo lleva **también el nombre escrito**: el color es para reconocer de un vistazo, el nombre es el que manda.
 
 ### Pasar el cursor por un día y ver qué hay
 

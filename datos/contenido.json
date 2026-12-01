@@ -8228,7 +8228,7 @@
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
    "date": "2027-01-24",
-   "inicio": "",
+   "inicio": "2027-01-13",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -8418,7 +8418,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:29.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:01:51.935Z",
+   "updatedAt": "2026-12-01T17:15:15.567Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:29.052Z",
    "publishedAt": null
@@ -12368,6 +12368,16 @@
  ],
  "activity": [
   {
+   "id": "c16110c2-d984-4c64-98c7-2e8cadb757f5",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "postTitle": "Prepara tu casa para el invierno",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T17:15:15.575Z"
+  },
+  {
    "id": "e6da210b-32f5-4f9d-a321-f5b0c375d435",
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "postTitle": "¿Qué casa calza con tu familia?",
@@ -13750,6 +13760,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e6410364-335f-4ffb-93cc-6ab87758a969",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "type": "update",
+   "text": "editó “Prepara tu casa para el invierno” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Prepara tu casa para el invierno",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "createdAt": "2026-12-01T17:15:15.575Z"
+  },
+  {
+   "id": "d1e585a6-c768-4d40-8e26-ad0857b8e744",
+   "to": "maca",
+   "from": "javi",
+   "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "type": "update",
+   "text": "editó “Prepara tu casa para el invierno” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Prepara tu casa para el invierno",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
+   "createdAt": "2026-12-01T17:15:15.575Z"
+  },
   {
    "id": "cd79ac5a-9168-459f-b929-5574f2b7dc0c",
    "to": "maca",

@@ -8761,7 +8761,7 @@
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
    "date": "2027-01-10",
-   "inicio": "2026-12-30",
+   "inicio": "2026-12-29",
    "format": "reel",
    "status": "idea",
    "priority": "normal",
@@ -8789,7 +8789,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:23.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T16:29:38.484Z",
+   "updatedAt": "2026-12-01T17:14:40.257Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:20:23.500Z",
    "publishedAt": null
@@ -12368,6 +12368,16 @@
  ],
  "activity": [
   {
+   "id": "14540fce-7f02-4a4f-a8fe-3803f668cc91",
+   "postId": "c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
+   "postTitle": "Mi oficina tiene ventana al bosque",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T17:14:40.258Z"
+  },
+  {
    "id": "29fab3cb-986c-4fb0-86e8-61c6c8c51b19",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13710,6 +13720,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2739bd0f-9dba-402c-8a07-7a868020ef9b",
+   "to": "maca",
+   "from": "javi",
+   "postId": "c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
+   "type": "update",
+   "text": "editó “Mi oficina tiene ventana al bosque” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Mi oficina tiene ventana al bosque",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
+   "createdAt": "2026-12-01T17:14:40.258Z"
+  },
   {
    "id": "bc6ae60b-fd03-4d19-b04e-b7c3c0c032e4",
    "to": "flavio",

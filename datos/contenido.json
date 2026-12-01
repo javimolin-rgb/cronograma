@@ -923,7 +923,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2027-01-14",
+   "date": "2027-01-17",
    "inicio": "2026-12-31",
    "format": "carrusel",
    "status": "idea",
@@ -970,7 +970,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T17:17:28.908Z",
+   "updatedAt": "2026-12-01T17:17:30.880Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-03T15:07:28.689Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "8dec9c67-675c-4806-8236-9a7ebff9289f",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "postTitle": "¿Qué casa calza con tu familia?",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 14 ene a 17 ene",
+   "meta": {
+    "from": "2027-01-14",
+    "to": "2027-01-17"
+   },
+   "createdAt": "2026-12-01T17:17:30.881Z"
+  },
+  {
    "id": "b345bef7-ee13-4840-a08e-91c528bd082a",
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "postTitle": "¿Qué casa calza con tu familia?",
@@ -13849,6 +13862,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "1840edac-1e8e-417b-8552-86b0a7ef81e6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "type": "reschedule",
+   "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 17 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Qué casa calza con tu familia?",
+   "body": "Javi cambió la fecha a 17 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "createdAt": "2026-12-01T17:17:30.881Z"
+  },
   {
    "id": "f72ba9de-44a8-44d5-90e9-984e0869901d",
    "to": "maca",

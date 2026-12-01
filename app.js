@@ -709,6 +709,66 @@ const calNav = (titulo, sub) => `<div class="calhead"><h2>${esc(titulo)}${sub ? 
     <button class="iconbtn" data-act="prev-m" aria-label="Antes">${ic('left')}</button>
     <button class="iconbtn" data-act="next-m" aria-label="Después">${ic('right')}</button></div></div>`;
 
+/* ---------- qué pasa en un día (se ve al pasar el cursor por encima) ----------
+   Sirve igual para los días del mes y para los de la carta Gantt: lo que se publica
+   ese día y lo que se está trabajando para publicar más adelante. */
+function piezasDelDia(d) {
+  const publica = [], trabaja = [];
+  filtered().forEach((p) => {
+    if (!p.date) return;
+    if (p.date === d) { publica.push(p); return; }
+    const r = tramo(p);
+    if (r && r.ini <= d && d <= r.fin) trabaja.push(p);
+  });
+  // lo que sale ese día, por hora; lo que se está trabajando, por cuándo le toca salir
+  return {
+    publica: publica.sort(sortPosts),
+    trabaja: trabaja.sort((a, b) => (a.date + a.title).localeCompare(b.date + b.title, 'es', { numeric: true }))
+  };
+}
+const GLOBO_MAX = 7;     // más que esto se resume en “y N más”
+function globoDia(d) {
+  const { publica, trabaja } = piezasDelDia(d);
+  const n = publica.length + trabaja.length;
+  if (!n) return '';
+  const fila = (p, conFecha) => `<span><i style="--c:${statusOf(p.status).color}"></i><b>${esc(p.title)}</b><small>${esc(conFecha ? 'sale el ' + fmtShort(p.date) : statusOf(p.status).name)}</small></span>`;
+  const lista = (arr, titulo, conFecha) => (arr.length
+    ? `<em>${titulo} <b>${arr.length}</b></em>` + arr.slice(0, GLOBO_MAX).map((p) => fila(p, conFecha)).join('')
+      + (arr.length > GLOBO_MAX ? `<span class="mas">y ${arr.length - GLOBO_MAX} más</span>` : '')
+    : '');
+  return `<h4>${esc(cap(fmtLong(d)))}<b>${n} pieza${n === 1 ? '' : 's'}</b></h4>
+    ${lista(publica, 'Se publica', false)}${lista(trabaja, 'Se trabaja', true)}`;
+}
+let globoEl = null;                     // sobre qué día está puesto el globo
+function esconderGlobo() {
+  const g = document.getElementById('globo');
+  if (g) g.hidden = true;
+  globoEl = null;
+}
+// Lo pone centrado sobre el día; si el día está arriba de la pantalla, el globo va debajo
+function colocarGlobo(g, r) {
+  const gr = g.getBoundingClientRect();
+  g.style.left = Math.round(Math.max(8, Math.min(window.innerWidth - gr.width - 8, r.left + r.width / 2 - gr.width / 2))) + 'px';
+  g.style.top = Math.round(r.top < window.innerHeight / 2 ? r.bottom + 8 : Math.max(8, r.top - gr.height - 8)) + 'px';
+}
+function mostrarGlobo(el, d) {
+  let g = document.getElementById('globo');
+  if (globoEl === el && g && !g.hidden) return;
+  const html = globoDia(d);
+  if (!html) { esconderGlobo(); return; }
+  if (!g) { g = document.createElement('div'); g.id = 'globo'; g.setAttribute('role', 'tooltip'); document.body.appendChild(g); }
+  g.innerHTML = html; g.hidden = false; globoEl = el;
+  colocarGlobo(g, el.getBoundingClientRect());
+}
+/* Si algo se desplaza debajo, el globo acompaña al día; y si el día se fue, se cierra */
+function recolocarGlobo() {
+  const g = document.getElementById('globo');
+  if (!g || g.hidden || !globoEl) return;
+  if (!globoEl.isConnected) { esconderGlobo(); return; }
+  const r = globoEl.getBoundingClientRect();
+  if (!r.width || r.bottom < 0 || r.top > window.innerHeight) { esconderGlobo(); return; }
+  colocarGlobo(g, r);
+}
 function viewMes() {
   const c = S.cursor, y = c.getFullYear(), m = c.getMonth();
   const startDow = (new Date(y, m, 1).getDay() + 6) % 7;
@@ -722,7 +782,7 @@ function viewMes() {
   for (let d = 1; d <= nDays; d++) {
     const key = `${y}-${pad(m + 1)}-${pad(d)}`, ps = map[key] || [];
     const dots = ps.slice(0, 4).map((p) => `<i style="--c:${statusOf(p.status).color}"></i>`).join('') + (ps.length > 4 ? `<em>+${ps.length - 4}</em>` : '');
-    cells += `<button class="cell${key === t ? ' today' : ''}${key === S.sel ? ' sel' : ''}" data-act="pick-day" data-d="${key}"><span class="n">${d}</span><div class="dots">${dots}</div></button>`;
+    cells += `<button class="cell${key === t ? ' today' : ''}${key === S.sel ? ' sel' : ''}" data-act="pick-day" data-d="${key}" data-dia="${key}"><span class="n">${d}</span><div class="dots">${dots}</div></button>`;
   }
   const dayPosts = (map[S.sel] || []).sort(sortPosts);
   return calNav(`${cap(MONTHS[m])} ${y}`) +
@@ -812,7 +872,7 @@ function viewGantt() {
       bloque = { m: f.getMonth(), n: 0 };
     }
     bloque.n++;
-    dcel += `<span class="gdia${dow === 0 || dow === 6 ? ' fin' : ''}${key === t ? ' hoy' : ''}">${f.getDate()}</span>`;
+    dcel += `<span class="gdia${dow === 0 || dow === 6 ? ' fin' : ''}${key === t ? ' hoy' : ''}" data-dia="${key}">${f.getDate()}</span>`;
   }
   if (bloque.n) meses += `<span style="--n:${bloque.n}">${cap(MONTHS[bloque.m])}</span>`;
   const offHoy = t >= ini && t <= fin ? diffDays(t, ini) : -1;
@@ -3007,6 +3067,7 @@ function renderTabs() {
 }
 function renderMain() {
   const v = { feed: viewFeed, calendar: viewCalendar, list: viewPiezas, files: esAdmin() ? viewFiles : viewResultados, marca: viewMarca, dash: viewDash }[S.view] || viewCalendar;
+  esconderGlobo();
   const sy = window.scrollY;
   $('#main').innerHTML = v();
   $('.fab').hidden = ['files', 'dash', 'feed', 'marca'].includes(S.view); // en estas vistas estorba
@@ -7183,6 +7244,7 @@ document.addEventListener('pointerdown', (e) => {
   ARR.drag0 = !!(ARR.fila && ARR.fila.draggable);
   if (ARR.fila) ARR.fila.draggable = false;            // para que no arranque el arrastre del navegador
   bar.classList.add('agarrada');
+  esconderGlobo();
   try { bar.setPointerCapture(e.pointerId); } catch (err) { /* el navegador no quiso: igual sirve */ }
 });
 document.addEventListener('pointermove', (e) => {
@@ -7261,6 +7323,23 @@ function redibujarGantt() {
   const g2 = document.getElementById('gantt');
   if (g2 && sx != null) g2.scrollLeft = sx;
 }
+
+/* Al pasar el cursor por un día (del mes o de la carta Gantt) se asoma qué hay ese día */
+document.addEventListener('pointerover', (e) => {
+  if (e.pointerType === 'touch' || ARR.on || sheetOpen) return;
+  const el = e.target.closest && e.target.closest('[data-dia]');
+  if (el) mostrarGlobo(el, el.dataset.dia);
+});
+document.addEventListener('pointerout', (e) => {
+  const el = e.target.closest && e.target.closest('[data-dia]');
+  if (!el) return;
+  const hacia = e.relatedTarget;
+  if (hacia && hacia.closest && hacia.closest('[data-dia]') === el) return;   // sigue dentro del mismo día
+  esconderGlobo();
+});
+document.addEventListener('scroll', recolocarGlobo, true);
+window.addEventListener('resize', recolocarGlobo);
+window.addEventListener('blur', esconderGlobo);
 
 /* Puntitos y contador del carrusel */
 document.addEventListener('scroll', (e) => {

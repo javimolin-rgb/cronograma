@@ -199,7 +199,16 @@ El **Calendario** también tiene su conmutador arriba, con tres maneras de mirar
 | **Línea** | El cronograma que baja: mes a mes, **semana a semana** y día a día, con las tarjetas completas al lado de cada fecha y cuánto falta (“hoy”, “en 8 días”, “ya pasó”). Entre una semana y la siguiente hay una **división**, que corta la línea del tiempo y dice de qué día a qué día va esa semana y cuántas piezas caen en ella; la semana en curso va marcada. Arreglada para el teléfono: el nombre de la pieza ya no se parte letra por letra cuando el estado es largo (“Estructura por aprobar”); manda el título y, si no caben los dos, el estado baja a su propia línea, y en pantallas angostas la columna de la fecha ocupa menos para que la tarjeta respire. |
 | **Detalle** | La misma información de la carta Gantt pero **escrita, como una planilla**: una fila por pieza y una columna por dato. Es la que se imprime y la que se baja para Excel. |
 
-En las tres, tocar una pieza la abre. Las piezas **sin fecha** aparecen al final de Gantt y de Línea, como chips, para que no se pierdan.
+En todas, tocar una pieza la abre. Las piezas **sin fecha** aparecen al final de Gantt y de Línea, como chips, para que no se pierdan.
+
+### Pasar el cursor por un día y ver qué hay
+
+En el computador, al dejar el cursor sobre un **día** —tanto en la cuadrícula del **Mes** como en la fila de días de la **carta Gantt**— se asoma un cuadrito con **cuántas piezas hay ese día y cuáles son**, en dos grupos:
+
+- **Se publica**: las que salen ese mismo día, con su estado.
+- **Se trabaja**: las que ya están en marcha ese día porque su barra lo cruza, con el día en que les toca salir.
+
+Son las piezas que estén pasando los filtros del buscador, así que filtrando se mira solo lo que importa. Un día sin nada no muestra nada, y de siete piezas en adelante se resume con un *“y N más”*. En el Mes es información que los puntitos no dan: ellos solo marcan lo que se publica, el cuadrito además cuenta lo que se está trabajando. En el teléfono no hay cursor que pasar: ahí el Mes sigue mostrando las piezas del día al tocarlo.
 
 ## El orden del carrusel se pone a mano
 

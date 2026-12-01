@@ -7828,7 +7828,7 @@
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
    "date": "2026-12-30",
-   "inicio": "",
+   "inicio": "2026-11-18",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -8018,7 +8018,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-18T23:14:54.609Z",
+   "updatedAt": "2026-12-01T16:01:24.796Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
@@ -12350,6 +12350,16 @@
  ],
  "activity": [
   {
+   "id": "c73e59e9-7c7c-40b7-a9b7-72d6a0a03993",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T16:01:24.797Z"
+  },
+  {
    "id": "e729a805-491b-4284-a104-d8de45720b02",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -13587,6 +13597,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "1ad7d3e6-0ff1-4966-ae17-3ba41c2e9f59",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-01T16:01:24.798Z"
+  },
+  {
+   "id": "82c833de-0037-4f36-9f17-108d1182ca9b",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-01T16:01:24.798Z"
+  },
   {
    "id": "46b6af9d-21dc-4fba-925b-0108253ce67d",
    "to": "flavio",

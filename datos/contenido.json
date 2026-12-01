@@ -8852,7 +8852,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
-   "date": "2027-01-12",
+   "date": "2027-01-20",
    "inicio": "2026-12-31",
    "format": "reel",
    "status": "idea",
@@ -8881,7 +8881,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:24.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T17:15:02.345Z",
+   "updatedAt": "2026-12-01T17:17:40.404Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:20:24.500Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "b5b27ae7-1d8b-461b-9ca5-ed095e5c9151",
+   "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "postTitle": "La primera noche",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 12 ene a 20 ene",
+   "meta": {
+    "from": "2027-01-12",
+    "to": "2027-01-20"
+   },
+   "createdAt": "2026-12-01T17:17:40.408Z"
+  },
+  {
    "id": "bf33798b-9560-4d39-8ebf-46a98c9f08de",
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "postTitle": "¿Qué casa calza con tu familia?",
@@ -13875,6 +13888,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b9f68a28-895e-40dc-9257-58e86f40186a",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "type": "reschedule",
+   "text": "cambió la fecha de “La primera noche” a 20 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La primera noche",
+   "body": "Javi cambió la fecha a 20 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1da2d0ca-ec53-4847-81f7-32b741a367a8",
+   "createdAt": "2026-12-01T17:17:40.408Z"
+  },
   {
    "id": "1c119f28-238a-4898-bf72-92d68237c3b5",
    "to": "maca",

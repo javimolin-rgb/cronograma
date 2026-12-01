@@ -923,7 +923,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2027-01-20",
+   "date": "2027-01-12",
    "inicio": "2026-12-31",
    "format": "carrusel",
    "status": "idea",
@@ -970,7 +970,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T17:17:33.019Z",
+   "updatedAt": "2026-12-01T17:17:42.712Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-03T15:07:28.689Z",
    "publishedAt": null
@@ -12368,6 +12368,19 @@
  ],
  "activity": [
   {
+   "id": "cd40b9ab-88d3-4833-b5b8-6fb35afb20f8",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "postTitle": "¿Qué casa calza con tu familia?",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 20 ene a 12 ene",
+   "meta": {
+    "from": "2027-01-20",
+    "to": "2027-01-12"
+   },
+   "createdAt": "2026-12-01T17:17:42.712Z"
+  },
+  {
    "id": "b5b27ae7-1d8b-461b-9ca5-ed095e5c9151",
    "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
    "postTitle": "La primera noche",
@@ -13888,6 +13901,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "025ca2b7-7967-43d2-b969-dacec8c1a477",
+   "to": "maca",
+   "from": "javi",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "type": "reschedule",
+   "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 12 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Qué casa calza con tu familia?",
+   "body": "Javi cambió la fecha a 12 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "createdAt": "2026-12-01T17:17:42.713Z"
+  },
   {
    "id": "b9f68a28-895e-40dc-9257-58e86f40186a",
    "to": "maca",

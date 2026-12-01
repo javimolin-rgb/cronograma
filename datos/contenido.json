@@ -924,7 +924,7 @@
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
    "date": "2027-01-21",
-   "inicio": "",
+   "inicio": "2027-01-11",
    "format": "carrusel",
    "status": "idea",
    "priority": "normal",
@@ -970,7 +970,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-11-19T16:13:10.000Z",
+   "updatedAt": "2026-12-01T17:15:10.534Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-03T15:07:28.689Z",
    "publishedAt": null
@@ -12368,6 +12368,16 @@
  ],
  "activity": [
   {
+   "id": "e6da210b-32f5-4f9d-a321-f5b0c375d435",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "postTitle": "¿Qué casa calza con tu familia?",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-01T17:15:10.534Z"
+  },
+  {
    "id": "2696a549-b688-445e-a791-5882221360bd",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "postTitle": "Caso real: de la cotización a la entrega",
@@ -13740,6 +13750,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cd79ac5a-9168-459f-b929-5574f2b7dc0c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "type": "update",
+   "text": "editó “¿Qué casa calza con tu familia?” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Qué casa calza con tu familia?",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
+   "createdAt": "2026-12-01T17:15:10.534Z"
+  },
   {
    "id": "15027850-a801-4ec0-aacd-76fb1403935c",
    "to": "flavio",

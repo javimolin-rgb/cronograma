@@ -3395,8 +3395,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T20:28:38.505Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-02T22:31:43.023Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T20:28:38.505Z",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "caa95671-244c-46f9-aee9-dee5e97db35d",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "@javi gracias!",
+   "fileIds": [],
+   "createdAt": "2026-12-02T22:31:43.030Z"
+  },
+  {
    "id": "cbf94a59-431b-4516-a1f7-e4bc4a953750",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "javi",
@@ -13093,6 +13101,16 @@
  ],
  "activity": [
   {
+   "id": "9f601ee0-092b-4e65-bc1f-ec660d46b0c8",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-02T22:31:43.033Z"
+  },
+  {
    "id": "5fa7474e-53fa-4bd0-9b84-466d88a8889c",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -14951,6 +14969,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "007e75e5-6eed-4e1f-8873-7d4a8a871bca",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: @javi gracias!",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: @javi gracias!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:31:43.034Z"
+  },
+  {
+   "id": "b2679048-d4bc-49b1-a74f-cb8e93ff5dd7",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "mention",
+   "text": "te mencionó en “Casa Coihue”: @javi gracias!",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca te mencionó: @javi gracias!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:31:43.034Z"
+  },
   {
    "id": "d17955cf-506c-4922-97fc-85ab7a1de6cd",
    "to": "maca",
@@ -19798,9 +19846,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-02T22:25:42.481Z",
-   "hasta": "2026-12-02T20:28:38.505Z",
-   "que": "pieza"
+   "at": "2026-12-02T22:31:43.029Z",
+   "hasta": "2026-12-02T22:31:43.023Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

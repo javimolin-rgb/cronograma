@@ -14958,13 +14958,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "review",
    "text": "subió 7 archivos en “Casa Coihue” para revisar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi subió 7 archivos para que lo revises",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-02T20:28:38.513Z"
+   "createdAt": "2026-12-02T20:28:38.513Z",
+   "readAt": "2026-12-02T22:20:52.165Z"
   },
   {
    "id": "d95f590c-d29f-416b-9397-31b842fa4151",
@@ -14988,13 +14989,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "update",
    "text": "editó “Casa Coihue” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-02T20:28:38.512Z"
+   "createdAt": "2026-12-02T20:28:38.512Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "11fd03a7-49a6-43b1-9a0f-f102a22f6276",
@@ -15003,13 +15005,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "status",
    "text": "movió “Casa Coihue” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-02T20:28:38.512Z"
+   "createdAt": "2026-12-02T20:28:38.512Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "c74c6f1e-f72d-4689-8d30-c55386a2c77c",
@@ -15033,13 +15036,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "subió 7 archivos en “Detalles Neorigen” para revisar: Subí varias opciones para que puedan escoger las que mas les gusten",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: Subí varias opciones para que puedan escoger las que mas les gusten",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:18:20.933Z"
+   "createdAt": "2026-12-02T19:18:20.933Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "d34e5696-74ac-40f0-b46c-9a1c652f0c0f",
@@ -15063,13 +15067,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:18:20.932Z"
+   "createdAt": "2026-12-02T19:18:20.932Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "b5f21818-d56a-46e8-9152-1128be4cdbde",
@@ -15093,13 +15098,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "subió 13 archivos y cambió el copy en “Detalles Neorigen” para revisar: Videos y caption subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: Videos y caption subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:03:21.899Z"
+   "createdAt": "2026-12-02T19:03:21.899Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "40f945e3-6c9c-423c-8a04-8f6257f1d00e",
@@ -15123,13 +15129,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "tagged",
    "text": "te etiquetó en “Detalles Neorigen”",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te etiquetó como responsable",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:03:21.898Z"
+   "createdAt": "2026-12-02T19:03:21.898Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "10a65d36-0e7e-429a-9509-0d41231fafff",
@@ -15153,13 +15160,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a Programado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Javi la movió a Programado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-02T16:10:09.823Z"
+   "createdAt": "2026-12-02T16:10:09.823Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "3c208597-f902-44f1-9eb2-70dd6c9a9897",
@@ -15198,13 +15206,14 @@
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "type": "update",
    "text": "editó “Casa Roble” (hora)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Roble",
    "body": "Javi editó hora",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "createdAt": "2026-12-02T16:07:21.525Z"
+   "createdAt": "2026-12-02T16:07:21.525Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "e113f138-32f9-4490-95db-4b22074de8b4",
@@ -15228,13 +15237,14 @@
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "type": "status",
    "text": "movió “Casa Roble” a Programado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Roble",
    "body": "Javi la movió a Programado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "createdAt": "2026-12-02T16:07:21.524Z"
+   "createdAt": "2026-12-02T16:07:21.524Z",
+   "readAt": "2026-12-02T22:20:52.166Z"
   },
   {
    "id": "ba103411-ddb0-441f-9c63-63e009ea98ff",

@@ -3460,11 +3460,11 @@
    ],
    "spotify": "",
    "campaign": "1. Modelos 3D",
-   "time": "",
+   "time": "20:03",
    "date": "2026-12-02",
    "inicio": "2026-11-19",
    "format": "story",
-   "status": "aprobado",
+   "status": "programado",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -3808,11 +3808,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-11-30T20:08:16.199Z",
+   "updatedAt": "2026-12-02T16:07:21.520Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:01.849Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-11-27T17:56:48.747Z",
+   "statusChangedAt": "2026-12-02T16:07:21.520Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -12602,6 +12602,29 @@
  ],
  "activity": [
   {
+   "id": "d3de2645-efb7-465f-a3e1-6dd96d9ff109",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "postTitle": "Casa Roble",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-02T16:07:21.524Z"
+  },
+  {
+   "id": "2cf94d88-9049-4c41-957d-931de696d0ac",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "postTitle": "Casa Roble",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Programado",
+   "meta": {
+    "from": "aprobado",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-02T16:07:21.521Z"
+  },
+  {
    "id": "1d4e2bfe-4c86-4c4c-85d1-db7ae93a7c27",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -14318,6 +14341,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cbeef33d-92f3-44be-a15e-5f7fc85cfaec",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "update",
+   "text": "editó “Casa Roble” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Roble",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-02T16:07:21.525Z"
+  },
+  {
+   "id": "0c30c284-b953-45a9-b548-11308795b1e7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "update",
+   "text": "editó “Casa Roble” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-02T16:07:21.525Z"
+  },
+  {
+   "id": "e113f138-32f9-4490-95db-4b22074de8b4",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "status",
+   "text": "movió “Casa Roble” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-02T16:07:21.524Z"
+  },
+  {
+   "id": "dd1990cc-e270-4cdc-9e82-4d0265b45a06",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "status",
+   "text": "movió “Casa Roble” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-02T16:07:21.524Z"
+  },
   {
    "id": "ba103411-ddb0-441f-9c63-63e009ea98ff",
    "to": "javi",

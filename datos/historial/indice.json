@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:29:19.497Z",
+ "actualizado": "2026-12-02T05:52:23.956Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,8 +8,8 @@
  ],
  "total": {
   "comments": 19,
-  "activity": 689,
-  "notifications": 872
+  "activity": 708,
+  "notifications": 906
  },
  "piezas": {
   "e-c1": {
@@ -184,13 +184,13 @@
   },
   "804906ab-7f99-4598-afc6-ef726afa4e20": {
    "comments": 0,
-   "activity": 30,
-   "notifications": 43
+   "activity": 34,
+   "notifications": 47
   },
   "e2e69c7f-c96f-41d1-9f29-6f57e2be4125": {
    "comments": 0,
-   "activity": 14,
-   "notifications": 14
+   "activity": 29,
+   "notifications": 44
   },
   "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b": {
    "comments": 0,

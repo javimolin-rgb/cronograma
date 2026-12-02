@@ -389,8 +389,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T19:18:20.928Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-02T22:47:27.865Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "53269ad8-4597-418f-8eea-c9d9fc107bba",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra bien las imágenes, tal vez es mi conexión.",
+   "fileIds": [],
+   "createdAt": "2026-12-02T22:47:27.871Z"
+  },
+  {
    "id": "86021497-76b0-444a-91a3-0afef42194f7",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13141,6 +13149,16 @@
  ],
  "activity": [
   {
+   "id": "706160b7-aade-4c31-b8a5-ee6c90a0baad",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-02T22:47:27.874Z"
+  },
+  {
    "id": "9f163e51-51d0-42fb-8f33-f77461dea38f",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15049,6 +15067,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e6539da2-efe1-43c7-878e-bdfc00cc7e52",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-02T22:47:27.875Z"
+  },
+  {
+   "id": "13039dc6-54a7-46ab-8262-445fef7ad6e5",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-02T22:47:27.874Z"
+  },
   {
    "id": "ecd1258d-666f-4a92-bc1e-bbf9f0c776d5",
    "to": "javi",
@@ -20054,9 +20102,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-02T22:21:48.695Z",
-   "hasta": "2026-12-02T19:18:20.928Z",
-   "que": "pieza"
+   "at": "2026-12-02T22:47:27.870Z",
+   "hasta": "2026-12-02T22:47:27.865Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

@@ -3395,7 +3395,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T22:31:43.023Z",
+   "updatedAt": "2026-12-02T22:35:59.264Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9600,6 +9600,16 @@
  ],
  "comments": [
   {
+   "id": "1d661814-d570-49b4-b976-9fa08c0f4835",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Cambiar los tonos de la madera , más claros , como las otras Neorigen. Y Marcos ventanas \nBajar un poco el pasto y con algo de jardín .",
+   "fileIds": [
+    "de83f849-f457-411a-8b45-851e52070334"
+   ],
+   "createdAt": "2026-12-02T22:35:59.265Z"
+  },
+  {
    "id": "caa95671-244c-46f9-aee9-dee5e97db35d",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13101,6 +13111,16 @@
  ],
  "activity": [
   {
+   "id": "6078b017-1210-48da-90d5-3babc17fe029",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-02T22:35:59.266Z"
+  },
+  {
    "id": "9f601ee0-092b-4e65-bc1f-ec660d46b0c8",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -14969,6 +14989,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "16c5fb4f-105c-408e-a248-933a9ed9a079",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Cambiar los tonos de la madera , más claros , como las otras Neorigen. Y Marcos …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Cambiar los tonos de la madera , más claros , como las otras Neorigen. Y Marcos …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:35:59.267Z"
+  },
+  {
+   "id": "0decc860-66bd-497a-aa92-ba11f7b06e9d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Cambiar los tonos de la madera , más claros , como las otras Neorigen. Y Marcos …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Cambiar los tonos de la madera , más claros , como las otras Neorigen. Y Marcos …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:35:59.266Z"
+  },
   {
    "id": "007e75e5-6eed-4e1f-8873-7d4a8a871bca",
    "to": "flavio",
@@ -19846,8 +19896,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-02T22:31:43.029Z",
-   "hasta": "2026-12-02T22:31:43.023Z",
+   "at": "2026-12-02T22:35:59.265Z",
+   "hasta": "2026-12-02T22:35:59.264Z",
    "que": "comentario"
   },
   {

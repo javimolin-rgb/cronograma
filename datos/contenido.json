@@ -3395,7 +3395,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T22:40:55.741Z",
+   "updatedAt": "2026-12-02T22:42:58.935Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9600,6 +9600,16 @@
  ],
  "comments": [
   {
+   "id": "86021497-76b0-444a-91a3-0afef42194f7",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Está y la siguiente tb bajar pasto, , terminaciones y mismos ajustes que todas las imágenes",
+   "fileIds": [
+    "729499c9-81e1-4c9a-b567-5491821a6815"
+   ],
+   "createdAt": "2026-12-02T22:42:58.940Z"
+  },
+  {
    "id": "6cd7cbc4-636d-403f-b0a5-28ac6317d967",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13131,6 +13141,16 @@
  ],
  "activity": [
   {
+   "id": "9f163e51-51d0-42fb-8f33-f77461dea38f",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-02T22:42:58.941Z"
+  },
+  {
    "id": "b235f9c0-ce46-466c-b86f-e111ffdb6124",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15029,6 +15049,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ecd1258d-666f-4a92-bc1e-bbf9f0c776d5",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Está y la siguiente tb bajar pasto, , terminaciones y mismos ajustes que todas l…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Está y la siguiente tb bajar pasto, , terminaciones y mismos ajustes que todas l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:42:58.942Z"
+  },
+  {
+   "id": "cea93794-ed3b-4edf-95c8-26a239efab02",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Está y la siguiente tb bajar pasto, , terminaciones y mismos ajustes que todas l…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Está y la siguiente tb bajar pasto, , terminaciones y mismos ajustes que todas l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:42:58.942Z"
+  },
   {
    "id": "91a59aec-f62c-43c1-9c3c-58b55c77730f",
    "to": "javi",
@@ -19996,8 +20046,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-02T22:40:55.742Z",
-   "hasta": "2026-12-02T22:40:55.741Z",
+   "at": "2026-12-02T22:42:58.939Z",
+   "hasta": "2026-12-02T22:42:58.935Z",
    "que": "comentario"
   },
   {

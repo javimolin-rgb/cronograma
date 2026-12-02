@@ -3395,7 +3395,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T22:35:59.264Z",
+   "updatedAt": "2026-12-02T22:38:38.606Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9600,6 +9600,16 @@
  ],
  "comments": [
   {
+   "id": "865c0c25-da7e-4374-83c6-7a8740c756fb",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Está  y la siguiente le falta terminar aún?  Cambiar tonos, techo se ve azul, terminaciones de ventanas, puertas, etc. sacar poste de luz , poner jardín",
+   "fileIds": [
+    "71413969-96d1-4e62-860c-2d03310650d2"
+   ],
+   "createdAt": "2026-12-02T22:38:38.608Z"
+  },
+  {
    "id": "1d661814-d570-49b4-b976-9fa08c0f4835",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13111,6 +13121,16 @@
  ],
  "activity": [
   {
+   "id": "b3a77384-b4ac-4dde-90ab-ac43ae9b3d74",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-02T22:38:38.608Z"
+  },
+  {
    "id": "6078b017-1210-48da-90d5-3babc17fe029",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -14989,6 +15009,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fef9b47e-23f8-4f14-9e79-20b3d599e506",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Está  y la siguiente le falta terminar aún?  Cambiar tonos, techo se ve azul, te…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Está  y la siguiente le falta terminar aún?  Cambiar tonos, techo se ve azul, te…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:38:38.609Z"
+  },
+  {
+   "id": "65928e8b-2013-4388-88c8-9ac13df09fd2",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Está  y la siguiente le falta terminar aún?  Cambiar tonos, techo se ve azul, te…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Está  y la siguiente le falta terminar aún?  Cambiar tonos, techo se ve azul, te…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-02T22:38:38.609Z"
+  },
   {
    "id": "16c5fb4f-105c-408e-a248-933a9ed9a079",
    "to": "javi",
@@ -19896,8 +19946,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-02T22:35:59.265Z",
-   "hasta": "2026-12-02T22:35:59.264Z",
+   "at": "2026-12-02T22:38:38.608Z",
+   "hasta": "2026-12-02T22:38:38.606Z",
    "que": "comentario"
   },
   {

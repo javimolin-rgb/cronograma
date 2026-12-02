@@ -14341,13 +14341,14 @@
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "type": "status",
    "text": "movió “Casa Maitén” a Aprobado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Maitén",
    "body": "Flavio la movió a Aprobado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
-   "createdAt": "2026-12-01T17:55:06.713Z"
+   "createdAt": "2026-12-01T17:55:06.713Z",
+   "readAt": "2026-12-02T13:03:47.801Z"
   },
   {
    "id": "8360e30a-00ac-4cb5-883b-be3bd91bf039",
@@ -14356,13 +14357,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 13 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi cambió la fecha a 13 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:17:49.887Z"
+   "createdAt": "2026-12-01T17:17:49.887Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "1ec76068-ea4e-462f-821f-c0875dea6ffb",
@@ -14371,13 +14373,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "reschedule",
    "text": "cambió la fecha de “La siesta de enero” a 17 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi cambió la fecha a 17 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-01T17:17:48.562Z"
+   "createdAt": "2026-12-01T17:17:48.562Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "8189601f-6af5-4c46-abd2-cea6511fa1ab",
@@ -14386,13 +14389,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "reschedule",
    "text": "cambió la fecha de “La siesta de enero” a 14 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi cambió la fecha a 14 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-01T17:17:46.043Z"
+   "createdAt": "2026-12-01T17:17:46.043Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "025ca2b7-7967-43d2-b969-dacec8c1a477",
@@ -14401,13 +14405,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 12 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi cambió la fecha a 12 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:17:42.713Z"
+   "createdAt": "2026-12-01T17:17:42.713Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "b9f68a28-895e-40dc-9257-58e86f40186a",
@@ -14416,13 +14421,14 @@
    "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
    "type": "reschedule",
    "text": "cambió la fecha de “La primera noche” a 20 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La primera noche",
    "body": "Javi cambió la fecha a 20 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1da2d0ca-ec53-4847-81f7-32b741a367a8",
-   "createdAt": "2026-12-01T17:17:40.408Z"
+   "createdAt": "2026-12-01T17:17:40.408Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "1c119f28-238a-4898-bf72-92d68237c3b5",
@@ -14431,13 +14437,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 20 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi cambió la fecha a 20 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:17:33.025Z"
+   "createdAt": "2026-12-01T17:17:33.025Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "1840edac-1e8e-417b-8552-86b0a7ef81e6",
@@ -14446,13 +14453,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 17 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi cambió la fecha a 17 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:17:30.881Z"
+   "createdAt": "2026-12-01T17:17:30.881Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "f72ba9de-44a8-44d5-90e9-984e0869901d",
@@ -14461,13 +14469,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "reschedule",
    "text": "cambió la fecha de “¿Qué casa calza con tu familia?” a 14 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi cambió la fecha a 14 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:17:28.914Z"
+   "createdAt": "2026-12-01T17:17:28.914Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "100e1fba-fca8-4424-a968-c41d660a29a6",
@@ -14476,13 +14485,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "reschedule",
    "text": "cambió la fecha de “La siesta de enero” a 13 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi cambió la fecha a 13 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-01T17:16:52.277Z"
+   "createdAt": "2026-12-01T17:16:52.277Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "fb3dcc80-bc18-474f-af22-2034646b4e88",
@@ -14506,13 +14516,14 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "reschedule",
    "text": "cambió la fecha de “Caso real: de la cotización a la entrega” a 5 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Javi cambió la fecha a 5 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
-   "createdAt": "2026-12-01T17:16:50.113Z"
+   "createdAt": "2026-12-01T17:16:50.113Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "9525a8b6-d25a-44bb-aa14-2015144ff418",
@@ -14536,13 +14547,14 @@
    "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
    "type": "update",
    "text": "editó “Prepara tu casa para el invierno” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Prepara tu casa para el invierno",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
-   "createdAt": "2026-12-01T17:16:31.309Z"
+   "createdAt": "2026-12-01T17:16:31.309Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "9a24625c-99ca-41cf-8c4f-ac51a46e814a",
@@ -14551,13 +14563,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "update",
    "text": "editó “¿Qué casa calza con tu familia?” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:16:23.497Z"
+   "createdAt": "2026-12-01T17:16:23.497Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "2d0f3670-ed93-4d73-9c17-32ac0aa21fc3",
@@ -14581,13 +14594,14 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "update",
    "text": "editó “Caso real: de la cotización a la entrega” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
-   "createdAt": "2026-12-01T17:16:21.398Z"
+   "createdAt": "2026-12-01T17:16:21.398Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "80b46d62-6fe3-4890-9d02-0df7e693fb08",
@@ -14596,13 +14610,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "update",
    "text": "editó “¿Qué casa calza con tu familia?” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:16:12.223Z"
+   "createdAt": "2026-12-01T17:16:12.223Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "8e6b3b02-57d5-4a5b-876d-f9b8b16330eb",
@@ -14626,13 +14641,14 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "update",
    "text": "editó “Caso real: de la cotización a la entrega” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
-   "createdAt": "2026-12-01T17:16:05.223Z"
+   "createdAt": "2026-12-01T17:16:05.223Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "e6410364-335f-4ffb-93cc-6ab87758a969",
@@ -14656,13 +14672,14 @@
    "postId": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
    "type": "update",
    "text": "editó “Prepara tu casa para el invierno” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Prepara tu casa para el invierno",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=86d5909b-6bb8-4cba-b38d-8bb6eddfacfc",
-   "createdAt": "2026-12-01T17:15:15.575Z"
+   "createdAt": "2026-12-01T17:15:15.575Z",
+   "readAt": "2026-12-02T13:03:47.803Z"
   },
   {
    "id": "cd79ac5a-9168-459f-b929-5574f2b7dc0c",
@@ -14671,13 +14688,14 @@
    "postId": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
    "type": "update",
    "text": "editó “¿Qué casa calza con tu familia?” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "¿Qué casa calza con tu familia?",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=f2ba27d2-a4c8-475a-8fc1-32b6e15d7661",
-   "createdAt": "2026-12-01T17:15:10.534Z"
+   "createdAt": "2026-12-01T17:15:10.534Z",
+   "readAt": "2026-12-02T13:03:47.804Z"
   },
   {
    "id": "15027850-a801-4ec0-aacd-76fb1403935c",
@@ -14701,13 +14719,14 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "update",
    "text": "editó “Caso real: de la cotización a la entrega” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
-   "createdAt": "2026-12-01T17:15:07.165Z"
+   "createdAt": "2026-12-01T17:15:07.165Z",
+   "readAt": "2026-12-02T13:03:47.804Z"
   },
   {
    "id": "f534602c-7ea7-4899-8f50-89be6cf642b9",
@@ -14716,13 +14735,14 @@
    "postId": "1da2d0ca-ec53-4847-81f7-32b741a367a8",
    "type": "update",
    "text": "editó “La primera noche” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "La primera noche",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1da2d0ca-ec53-4847-81f7-32b741a367a8",
-   "createdAt": "2026-12-01T17:15:02.346Z"
+   "createdAt": "2026-12-01T17:15:02.346Z",
+   "readAt": "2026-12-02T13:03:47.804Z"
   },
   {
    "id": "2739bd0f-9dba-402c-8a07-7a868020ef9b",
@@ -14731,13 +14751,14 @@
    "postId": "c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
    "type": "update",
    "text": "editó “Mi oficina tiene ventana al bosque” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Mi oficina tiene ventana al bosque",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c2bc9d6a-c5b4-4489-99c0-0385419bcae9",
-   "createdAt": "2026-12-01T17:14:40.258Z"
+   "createdAt": "2026-12-01T17:14:40.258Z",
+   "readAt": "2026-12-02T13:03:47.804Z"
   },
   {
    "id": "bc6ae60b-fd03-4d19-b04e-b7c3c0c032e4",

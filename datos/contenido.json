@@ -18831,6 +18831,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "person": "maca",
+   "at": "2026-12-02T13:03:30.965Z",
+   "hasta": "2026-12-01T18:13:29.772Z",
+   "que": "pieza"
+  },
+  {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "flavio",

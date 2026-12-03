@@ -43,7 +43,8 @@
      "sha": "66784614d1661e06bca6b9d698eb00803975196c",
      "type": "video/mp4",
      "size": 754567,
-     "orden": 0
+     "orden": 1001,
+     "extra": true
     },
     {
      "id": "c26cbf9b-87a2-4679-b783-ab711e48a378",
@@ -61,7 +62,8 @@
      "sha": "92f8f11d517d82ef91549ffa2e5dcfdda19001eb",
      "type": "video/mp4",
      "size": 3696587,
-     "orden": 1
+     "orden": 1002,
+     "extra": true
     },
     {
      "id": "db3bcf1c-9f8a-4afc-9e6a-aa107ac67141",
@@ -79,7 +81,8 @@
      "sha": "60e549d42d95fa6794a591e99f85814716ad4167",
      "type": "video/mp4",
      "size": 1265970,
-     "orden": 2
+     "orden": 1003,
+     "extra": true
     },
     {
      "id": "91651c5a-099d-411e-b0ef-64d86c876829",
@@ -97,7 +100,8 @@
      "sha": "0932ea592c28ef9b5a4a7ba481bba5b91c0246d2",
      "type": "video/mp4",
      "size": 1919718,
-     "orden": 3
+     "orden": 1004,
+     "extra": true
     },
     {
      "id": "5b91b1fc-1388-4c40-931d-9add412b3da3",
@@ -115,7 +119,8 @@
      "sha": "b8035c7845750ae4e1c90615a8f6af1571863550",
      "type": "video/mp4",
      "size": 1441778,
-     "orden": 4
+     "orden": 1005,
+     "extra": true
     },
     {
      "id": "ed6f0f18-b3c2-4eae-8634-fe1ad52c2b96",
@@ -133,7 +138,8 @@
      "sha": "ba91d08caf91e59b2f23255078a67ed1c70445d4",
      "type": "video/mp4",
      "size": 1381710,
-     "orden": 5
+     "orden": 1006,
+     "extra": true
     },
     {
      "id": "9edc45eb-8deb-4a81-b8d4-726b987c1e2e",
@@ -151,7 +157,8 @@
      "sha": "94d0ced06843b099849368b5a2f05c90a96aab9b",
      "type": "video/mp4",
      "size": 2813872,
-     "orden": 6
+     "orden": 1007,
+     "extra": true
     },
     {
      "id": "afcd5a16-fb89-4063-830a-85dd8feae490",
@@ -169,7 +176,8 @@
      "sha": "66fa8db0b1dd9cfe0328151aae2dccc3b80b41be",
      "type": "video/mp4",
      "size": 1186055,
-     "orden": 7
+     "orden": 1008,
+     "extra": true
     },
     {
      "id": "fda9bf0d-9643-4592-96db-da411a6ab47a",
@@ -187,7 +195,8 @@
      "sha": "de4c434df097f7be6aa534b13e218f7c8157dd1d",
      "type": "video/mp4",
      "size": 1699814,
-     "orden": 8
+     "orden": 1009,
+     "extra": true
     },
     {
      "id": "68d7a82c-c699-49cb-92e0-d95b315f6576",
@@ -205,7 +214,8 @@
      "sha": "940d453ca22dd737eaf0c5d3209d922e3f09c32a",
      "type": "video/mp4",
      "size": 3082779,
-     "orden": 9
+     "orden": 1010,
+     "extra": true
     },
     {
      "id": "df909ec9-20c1-4cf2-9b49-0b1d818c2213",
@@ -223,7 +233,8 @@
      "sha": "c5fe902bbb2bf0379e9cc9772f6629d2e5a96503",
      "type": "video/mp4",
      "size": 1450668,
-     "orden": 10
+     "orden": 1011,
+     "extra": true
     },
     {
      "id": "7a2b0683-50dc-483a-be76-c0811e7270a2",
@@ -241,7 +252,8 @@
      "sha": "395e2c8b299ea3e2a3696fa17c246032c54e7ddb",
      "type": "video/mp4",
      "size": 1994658,
-     "orden": 11
+     "orden": 1012,
+     "extra": true
     },
     {
      "id": "cb25bb9c-03a9-41e0-bf09-214e6ee347e6",
@@ -259,7 +271,8 @@
      "sha": "8f8acecad9578bcda2e3f84632617e8778477cdd",
      "type": "video/mp4",
      "size": 4065585,
-     "orden": 12
+     "orden": 1013,
+     "extra": true
     },
     {
      "id": "6117105c-89bc-4acc-9b37-48fb8c0f39ea",
@@ -277,7 +290,8 @@
      "sha": "766ca5b1608468640660838c23d61cc7fe51d2b1",
      "type": "video/mp4",
      "size": 1431853,
-     "orden": 19
+     "orden": 1014,
+     "extra": true
     },
     {
      "id": "5f83bc28-719b-4d29-8ffd-3512f39e740d",
@@ -295,7 +309,8 @@
      "sha": "febfee7107a7961bc23c50470668d507c058d088",
      "type": "video/mp4",
      "size": 3051876,
-     "orden": 17
+     "orden": 1015,
+     "extra": true
     },
     {
      "id": "a26dfe00-6b0f-4904-94ae-df3302988e94",
@@ -313,7 +328,8 @@
      "sha": "f912d355a5af0ca2562760a295044916414bedd9",
      "type": "video/mp4",
      "size": 2452424,
-     "orden": 18
+     "orden": 1016,
+     "extra": true
     },
     {
      "id": "f89527d9-94a4-4180-8260-c9301e467031",
@@ -331,7 +347,8 @@
      "sha": "0b98029448fd923a685dfdeb4113db3274663fa8",
      "type": "video/mp4",
      "size": 3556277,
-     "orden": 15
+     "orden": 1017,
+     "extra": true
     },
     {
      "id": "fcb07657-8e11-42a3-9b24-ab5ac378dc50",
@@ -349,7 +366,8 @@
      "sha": "8b941e0984e40a8f31e0e2750e8182190cce2df3",
      "type": "video/mp4",
      "size": 3259516,
-     "orden": 16
+     "orden": 1018,
+     "extra": true
     },
     {
      "id": "2ddaa03c-d26d-4e24-a4ee-14579b7aafd5",
@@ -367,7 +385,8 @@
      "sha": "1a81c75a4bdda052a94ad9349d084247005b7d95",
      "type": "video/mp4",
      "size": 2482147,
-     "orden": 14
+     "orden": 1019,
+     "extra": true
     },
     {
      "id": "1b890d9d-1681-451d-9a22-eba5f7a565fd",
@@ -385,12 +404,13 @@
      "sha": "0723c3310662075066e09628833ec92b2f3af19d",
      "type": "video/mp4",
      "size": 843011,
-     "orden": 13
+     "orden": 1020,
+     "extra": true
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:11:53.887Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-03T15:31:35.417Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -13181,6 +13201,16 @@
  ],
  "activity": [
   {
+   "id": "672daabc-6005-4e4c-839c-6085a6372841",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-03T15:31:35.424Z"
+  },
+  {
    "id": "044e5c84-a7f0-4857-8747-6f018c632ce6",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15139,6 +15169,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "01abb44d-782d-4f1e-8411-e67db3d4e458",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:31:35.425Z"
+  },
+  {
+   "id": "fa96577e-74d2-4608-820d-9b28c014b631",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:31:35.424Z"
+  },
   {
    "id": "d0c03aa5-e0c2-4045-b3f9-93c50b449b58",
    "to": "javi",
@@ -20328,8 +20388,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "javi",
-   "at": "2026-12-03T15:14:00.590Z",
-   "hasta": "2026-12-03T15:11:53.887Z",
+   "at": "2026-12-03T15:31:37.930Z",
+   "hasta": "2026-12-03T15:31:35.417Z",
    "que": "pieza"
   },
   {

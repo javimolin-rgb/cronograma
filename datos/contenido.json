@@ -15811,13 +15811,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:02:10.584Z"
+   "createdAt": "2026-12-03T21:02:10.584Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "6e88a0e2-66bd-4b97-b902-74e5620e4450",
@@ -15826,14 +15827,15 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Tu refugio en la parcela”: está esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi está esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:02:09.195Z"
+   "createdAt": "2026-12-03T21:02:09.195Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "01a8e2bb-5287-4a27-9e29-dc789651c124",
@@ -15842,13 +15844,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "status",
    "text": "movió “Detalles Neorigen” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T21:01:54.944Z"
+   "createdAt": "2026-12-03T21:01:54.944Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "a9af4340-3bb5-4a97-81b1-fc2817da38ab",
@@ -15887,13 +15890,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a Cambios",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a Cambios",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:01:48.836Z"
+   "createdAt": "2026-12-03T21:01:48.836Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "ceac9f44-27e0-475f-a449-e9406a376f19",
@@ -15917,13 +15921,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:01:42.473Z"
+   "createdAt": "2026-12-03T21:01:42.473Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "02226033-8547-4827-9b24-d783c916d643",
@@ -15947,13 +15952,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Maca Ahí me avisas si la nueva portada y las que dejé marcadas (y el orden) t p…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te mencionó: @Maca Ahí me avisas si la nueva portada y las que dejé marcadas (y el orden) t p…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T21:01:33.687Z"
+   "createdAt": "2026-12-03T21:01:33.687Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "2cd44d17-02e2-4ce6-89ed-670d2d2d40a4",
@@ -15962,13 +15968,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T17:00:04.884Z"
+   "createdAt": "2026-12-03T17:00:04.884Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "93a8a7e3-7be3-428f-b081-3ddf66865d16",
@@ -21449,10 +21456,10 @@
    "tipo": "cel",
    "instalada": true,
    "push": true,
-   "version": "2026.12.03-1",
+   "version": "2026.12.03-3",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-11-03T18:21:22.854Z",
-   "lastSeen": "2026-12-03T15:31:26.672Z"
+   "lastSeen": "2026-12-03T22:20:00.170Z"
   },
   {
    "id": "d_b27bedff18f84af3",

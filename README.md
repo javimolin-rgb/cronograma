@@ -690,7 +690,7 @@ El sitio publicado de GitHub Pages tiene un tope **duro de 1 GB**. En noviembre 
 
 **Nada se borra.** El orden es siempre el mismo y no se salta: se copia al repositorio de archivo → **se comprueba** que la copia es idéntica → recién entonces se cambia la dirección en los datos y se saca de aquí. La comprobación compara el *sha de git*, que no es un parecido: el sha **es** el contenido, así que si cuadra la copia es idéntica byte a byte. Si algo falla a mitad de camino, lo peor que pasa es que el archivo quede en los dos lados; nunca en ninguno.
 
-En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, porque cada archivo guarda su dirección completa y esa dirección se actualiza en la misma operación.
+En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, porque cada archivo guarda su dirección completa y esa dirección se actualiza en la misma operación. Los **enlaces que se comparten** de un archivo mudado también salen por el Pages del archivo, no por la vía directa, para que un `.mp4` compartido se reproduzca en vez de descargarse.
 
 **Qué se muda, cada madrugada a las 05:43 de Chile:**
 
@@ -699,16 +699,35 @@ En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, por
 **Qué se muda solo si alguien lo pide** (Actions → *Mudar lo viejo al archivo* → modo `todo`):
 
 - Los **archivos sueltos**: están en el repositorio y ninguna pieza, ni Marca, ni ninguna página interactiva los usa. Van aparte porque conviene mirar la lista antes, y para eso el modo trae una casilla de **simulacro** que enseña qué haría sin tocar nada.
+- Los **formatos pesados de Marca**: cuando el mismo material está guardado en varios formatos (`neorigen_pino.mp3` y `neorigen_pino.wav`), el que la app reproduce se queda aquí y el pesado se muda. Marca sigue sonando igual, porque lo que suena es el `.mp3`; el `.wav` se descarga desde el archivo, como cualquier otro archivo mudado. Los seis masters de música eran 72 MB de los que el teléfono no usaba ni uno.
 
-**Qué no se muda nunca:** la última versión de cada archivo, las páginas interactivas, los archivos de Marca, y cualquier archivo cuyo nombre aparezca escrito dentro de un html, js o css del repositorio (puede que una página lo cargue sola).
+**Qué no se muda nunca:** la última versión de cada archivo, las páginas interactivas, el formato de Marca que la app reproduce o muestra (de cada material se queda el mejor, y si está en uno solo, ese), y cualquier archivo cuyo nombre aparezca escrito dentro de un html, js o css del repositorio (puede que una página lo cargue sola).
 
 El registro de todo lo mudado queda en `datos/mudanzas.json`: qué archivo, su sha, su peso y de qué pieza venía. De ahí sale el recuadro de Espacio.
+
+#### El aviso cuando se está llenando
+
+La limpieza de cada madrugada se lleva las versiones anteriores, que es lo que más se acumula, así que el sitio se mantiene solo sin que nadie haga nada. Pero puede llenarse igual por otro lado: alguien sube masters pesados, la tarea se cae varios días seguidos, o aparece un tipo de archivo que ninguna regla muda. Y el repositorio de archivo tiene **su propio tope de 1 GB**: cuando se acerque hay que crear el del año siguiente, o las mudanzas empiezan a fallar.
+
+Para que eso no pase en silencio, la misma tarea **mide las dos cosas todos los días**, haya mudado algo o no:
+
+| Nivel | Cuándo | Qué hace |
+|---|---|---|
+| **Holgado** | menos del 70% | nada |
+| **Ojo** | 70% o más | avisa al celular, con qué hacer |
+| **Urgente** | 85% o más | avisa, y **insiste cada 7 días** hasta que baje |
+
+El aviso llega al teléfono por el mismo camino que los demás (la tarea de *Avisos al celular*, que ya corre con cada cambio de datos) y queda también en la campanita. Dice en qué porcentaje va, cuántos MB quedan y qué hay que hacer: mudar en modo `todo` si es el sitio, crear el archivo del año siguiente si es el archivo.
+
+Avisa **solo al cruzar** un nivel, no todas las madrugadas, y si no hay nada que decir **no escribe nada**: un registro reescrito a diario sería un commit de adorno, y cada commit dispara una publicación de Pages que cancela la anterior. Cuando el nivel baja, se anota y se deja de avisar, listo para volver a avisar si sube otra vez.
+
+Los topes se pueden cambiar con `TOPE_SITIO_MB` y `TOPE_ARCHIVO_MB`, que es además la forma de probarlo sin esperar a que se llene de verdad.
 
 #### Dejarlo andando (una vez)
 
 La tarea no hace nada hasta que existan estas dos cosas; mientras tanto sale en el registro diciendo qué falta.
 
-1. **Crear el repositorio** `cronograma-archivo-2026`, **público** y vacío. Público porque, si no, el navegador no podría mostrar las fotos. No necesita sitio publicado (Pages apagado): las direcciones `raw` funcionan igual, y así su peso no cuenta contra ningún tope de sitio.
+1. **Crear el repositorio** `cronograma-archivo-2026`, **público** y vacío. Público porque, si no, el navegador no podría mostrar las fotos. Y conviene **activarle GitHub Pages** (*Settings* → *Pages* → rama `main`): por la vía `raw`, GitHub entrega los `.mp4` como `application/octet-stream` y Safari no reproduce un video con ese tipo, así que los videos mudados se verían en negro en el iPhone (ver *Por qué los videos se cargan desde esta misma página*). Con Pages activado salen bien; sin Pages, la app se da cuenta sola y usa `raw`, que sirve para las fotos y para descargar cualquier cosa. El sitio del archivo tiene su propio tope de 1 GB: no consume el de la app.
 2. **Dar permiso para escribir ahí.** En GitHub → *Settings* → *Developer settings* → *Personal access tokens* → *Fine-grained tokens*, crear uno que alcance solo a ese repositorio, con permiso **Contents: Read and write**. Copiarlo y guardarlo en este repositorio como secreto llamado **`ARCHIVO_TOKEN`** (*Settings* → *Secrets and variables* → *Actions* → *New repository secret*).
 
 Si alguna vez el repositorio de archivo se llena, se crea el del año siguiente y se cambia `ARCHIVO_REPO` en `.github/workflows/mudanza.yml`. Lo ya mudado se queda donde está y se sigue viendo: cada archivo recuerda su propia dirección.
@@ -726,6 +745,31 @@ Tocar cualquier foto o video (en el feed, en una pieza, en un comentario) abre l
 **Con sonido:** los videos nunca van silenciados. Al abrir uno en grande empieza a reproducirse solo, con audio; en el feed y en los carruseles tienen sus controles y suenan al darles play. Si un archivo no trae pista de audio (pasa con los renders), sale el aviso **“sin sonido”** encima, para que quede claro que es el archivo y no la app.
 
 En iPhone, ojo con el **interruptor de silencio** del costado: con el teléfono en silencio, Safari no deja que suene el video dentro de la app aunque esté todo bien.
+
+### Por qué los videos se cargan desde esta misma página
+
+Cada archivo tiene dos direcciones y **para verlo no sirve cualquiera**:
+
+- La del repositorio (`raw.githubusercontent.com`), que es la que queda guardada en la pieza. Aparece apenas se sube, pero GitHub entrega ahí los `.mp4` como `application/octet-stream`. **Safari no reproduce un video con ese tipo**: deja el recuadro en negro con el ▶ tachado, igual que si no hubiera internet. Chrome sí lo reproduce porque adivina el formato, y por eso el problema solo se ve en iPhone y iPad.
+- La de esta misma página (GitHub Pages), que entrega `video/mp4` y admite pedir el video por tramos, que es lo que el iPhone necesita.
+
+Así que para **mostrar** se usa la de esta página, y si todavía no está publicada —Pages tarda unos minutos después de subir un archivo— la app reintenta sola con la del repositorio. Para **descargar** da lo mismo cuál sea: las dos sirven.
+
+**Y si las dos fallan, el video se arregla solo.** Esta es la red de seguridad: cuando ninguna de las dos direcciones se puede reproducir, la app **se baja el archivo y se lo entrega al reproductor con el tipo puesto a mano**, deducido de su extensión. Desde ese momento el tipo que mande el servidor deja de importar, así que el recuadro en negro no puede volver: ni porque Pages tarde, ni porque la vía directa mande el tipo equivocado, ni con una dirección nueva que todavía no existe.
+
+Hacía falta porque la demora de Pages no siempre son unos minutos: **cada cambio que guarda la app dispara una publicación, y GitHub cancela la que estuviera a medias**. Con muchos cambios seguidos —y aquí son más de cien al día— la publicación se posterga, y en ese rato un video recién subido solo existe en la vía directa, la que Safari no reproduce.
+
+Mientras se baja, el recuadro dice *“Preparando…”*, porque un archivo pesado tarda y un recuadro quieto parece roto otra vez. Si tampoco así se puede, entonces sí dice *“No se pudo cargar”*, que a esas alturas significa que el archivo de verdad no está.
+
+Se baja completo, así que **solo se hace como último recurso**: en el caso normal no se baja nada de más. Medido sobre una pieza con 27 videos: cuando todos cargan bien, cero descargas extra; cuando ninguno se puede reproducir, 27 descargas para 31 reproductores, o sea una por archivo y no una por recuadro.
+
+Se hace en la app y no en el service worker —que sería más barato, porque podría corregir la cabecera al pasar— porque en el iPhone un service worker metido en medio de un video rompe el pedir por tramos; está explicado en `sw.js`.
+
+**Lo que se guarda en memoria.** Un archivo arreglado se reaprovecha, porque el mismo video puede estar a la vez en la tira, en la galería y en la ficha. Soltar esa memoria hay que hacerlo con cuidado: soltar un blob que un reproductor tiene puesto deja el recuadro en negro otra vez, y mirando la página no se distingue el que ya nadie usa del que acaba de bajarse y todavía no tomó nadie. Con 27 videos fallando a la vez, soltar por cuenta dejaba 16 de 31 andando; sin soltar nada, 31 de 31. Así que se suelta solo lo que es basura segura, con tres condiciones a la vez: que ya lo haya tomado un reproductor, que no quede ninguno usándolo, y que tenga más de medio minuto. Si nada cumple las tres, el cupo se pasa a propósito, porque esa memoria la está ocupando algo que se está viendo. Y si aun así un reproductor se queda sin su blob, se arregla una segunda vez en vez de quedarse roto.
+
+Lo mudado al repositorio de archivo funciona igual: la app arma la dirección del sitio publicado de ese repositorio a partir de su nombre, y si ese repositorio no tiene Pages, se queda con la del repositorio.
+
+Un detalle del teléfono: solo puede tener unos pocos videos abiertos a la vez. En una tira larga se preparan los tres primeros y el resto espera dormido, despertando al deslizar; si no, el teléfono deja de abrirlos y varios se quedan en negro.
 
 ## Botones parejos
 

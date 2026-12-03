@@ -63,6 +63,39 @@ function archivoSubido(obj) {
   return obj;
 }
 const fileSrc = (f) => LOCAL.get(f.id) || f.url || '';
+/* Un mismo archivo tiene dos direcciones, y para VERLO no sirve cualquiera:
+   · la del repositorio (raw.githubusercontent.com), que es la que guarda la pieza:
+     aparece apenas se sube, pero GitHub la entrega como «application/octet-stream».
+     Safari (iPhone y iPad) no reproduce un video con ese tipo: deja el recuadro en
+     negro con el ▶ tachado, igual que si no hubiera internet.
+   · la de esta misma página (GitHub Pages), que entrega «video/mp4» y admite pedir el
+     video por tramos, que es lo que el iPhone necesita. Tarda unos minutos en
+     publicarse después de subir el archivo.
+   Por eso: para mostrar se usa la de esta página y, si todavía no está publicada, se
+   reintenta sola con la del repositorio (el `addEventListener('error')` de más abajo). */
+const enLaWeb = () => location.protocol === 'http:' || location.protocol === 'https:';
+/* Lo que se mudó al repositorio de archivo (ver mudanza.yml) lleva en `externo` el
+   nombre de ese repositorio. Si ese repositorio publica su sitio, de ahí sale con el
+   tipo correcto y el iPhone lo reproduce; si no lo publica, esta dirección no responde
+   y se usa sola la del repositorio, que es la que ya venía guardada. */
+const REPO_RE = /^([\w.-]+)\/([\w.-]+)$/;
+function basePagina(f) {
+  if (!f.externo) return document.baseURI;
+  const m = REPO_RE.exec(String(f.externo));
+  return m ? `https://${m[1].toLowerCase()}.github.io/${m[2]}/` : '';   // vacío: es un enlace de fuera
+}
+function srcPagina(f) {
+  if (!f || !f.path || !enLaWeb()) return '';
+  const base = basePagina(f);
+  if (!base) return '';
+  try { return new URL(f.path.split('/').map(encodeURIComponent).join('/'), base).href; } catch (e) { return ''; }
+}
+const mediaSrc = (f) => LOCAL.get(f.id) || srcPagina(f) || f.url || '';
+/* El src= de una etiqueta <img>/<video>/<audio>, con la otra dirección de repuesto. */
+function srcAttrs(f, hash) {
+  const a = mediaSrc(f), b = fileSrc(f);
+  return `src="${esc(a + (hash || ''))}"` + (b && b !== a ? ` data-otra="${esc(b + (hash || ''))}"` : '');
+}
 const extOf = (f) => (splitName(f.name).ext || (f.path || '').split('.').pop() || '').toLowerCase();
 const isImg = (f) => (f.type || '').startsWith('image/') || ['jpg', 'jpeg', 'png', 'gif', 'webp', 'avif', 'svg'].includes(extOf(f));
 const isVideo = (f) => (f.type || '').startsWith('video/') || ['mp4', 'mov', 'webm', 'm4v'].includes(extOf(f));
@@ -189,8 +222,7 @@ function projects(lastOnly) {
 }
 async function fetchFile(f) {
   if (f.blob) return f.blob; // contenido armado aquí mismo, no hay que ir a buscarlo
-  const tries = [fileSrc(f)];
-  if (f.path && !f.externo) tries.push(f.path.split('/').map(encodeURIComponent).join('/')); // copia publicada en esta misma página
+  const tries = [fileSrc(f), srcPagina(f)];   // la guardada y la del sitio publicado (de aquí o del archivo)
   for (const u of tries) {
     if (!u) continue;
     try {
@@ -746,7 +778,7 @@ function card(p, o = {}) {
   const nc = S.db.comments.filter((c) => c.postId === p.id).length + nArchivadas(p.id, 'comments');
   const when = p.date ? (o.noDate ? (p.time || '') : `${fmtShort(p.date)}${p.time ? ' · ' + p.time : ''}`) : 'Sin fecha';
   return `<article class="card${overdue ? ' overdue' : ''}" data-act="open-post" data-id="${esc(p.id)}"${o.drag ? ' draggable="true"' : ''} style="--c:${st.color}">
-    <div class="thumb">${img ? (isVideo(img) ? miniMedia(img) : `<img loading="lazy" alt="" src="${esc(img.thumb || fileSrc(img))}">`) : ic('image', 22)}</div>
+    <div class="thumb">${img ? (isVideo(img) ? miniMedia(img) : `<img loading="lazy" alt="" ${img.thumb ? `src="${esc(img.thumb)}"` : srcAttrs(img)}>`) : ic('image', 22)}</div>
     <div class="cb">
       <div class="ctop"><h3>${p.priority === 'alta' ? '<i class="prio" title="Prioridad alta"></i>' : ''}${esc(p.title)}${hayArtefacto(p) ? ` <i class="intchip">${ic('play', 11)} Interactivo</i>` : ''}</h3>
         <button class="badge" data-act="status-menu" data-id="${esc(p.id)}">${esc(st.name)}</button></div>
@@ -1580,13 +1612,13 @@ function openFilePreview(fid) {
   const { post, file } = hit;
   const info = splitName(file.name);
   const all = (filesOf(post)[file.base || info.base] || []);
-  const src = fileSrc(file);
+  const src = mediaSrc(file);
   let media;
-  if (isImg(file)) media = `<img src="${esc(src)}" alt="${esc(file.name)}" data-act="file-zoom" data-f="${esc(file.id)}">`;
-  else if (isVideo(file)) media = `<video src="${esc(src)}" controls playsinline></video>`;
+  if (isImg(file)) media = `<img ${srcAttrs(file)} alt="${esc(file.name)}" data-act="file-zoom" data-f="${esc(file.id)}">`;
+  else if (isVideo(file)) media = `<video ${srcAttrs(file)} controls playsinline></video>`;
   else if (isPdf(file)) media = `<iframe src="${esc(src)}" title="${esc(file.name)}"></iframe>`;
   else if (isAudio(file)) media = `<div class="sonido"><span class="disco">${ic('music', 34)}</span><b>${esc(file.name)}</b>
-    <audio src="${esc(src)}" controls preload="metadata"></audio></div>`;
+    <audio ${srcAttrs(file)} controls preload="metadata"></audio></div>`;
   else if (verDocAqui(file)) media = `<div class="docvisor" id="docvisor"><p class="hint">Abriendo ${esc(Doc.comoSeLlama(file.name))}…</p></div>`;
   else media = `<div class="noprev"><span class="ext">${esc((extOf(file) || '?').toUpperCase())}</span><p class="hint">Este tipo de archivo no se puede ver aquí. Descárgalo para abrirlo.</p></div>`;
   openSheet(`<div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button>
@@ -1612,10 +1644,9 @@ function openFilePreview(fid) {
 /* ---------- multimedia: vistas previas y galería a pantalla completa ---------- */
 // Foto, primer cuadro del video (con ▶) o null si no se puede mostrar
 function miniMedia(f) {
-  const src = fileSrc(f);
-  if (!src) return null;
-  if (isImg(f)) return `<img loading="lazy" alt="" src="${esc(src)}">`;
-  if (isVideo(f)) return `<video class="vprev" src="${esc(src)}#t=0.1" muted playsinline preload="metadata"></video><i class="playic">${ic('play', 18)}</i>`;
+  if (!mediaSrc(f)) return null;
+  if (isImg(f)) return `<img loading="lazy" alt="" ${srcAttrs(f)}>`;
+  if (isVideo(f)) return `<video class="vprev" ${srcAttrs(f, '#t=0.1')} muted playsinline preload="metadata"></video><i class="playic">${ic('play', 18)}</i>`;
   if (isAudio(f)) return `<span class="miniaudio">${ic('music', 20)}</span><i class="playic">${ic('play', 18)}</i>`;
   return null;
 }
@@ -1667,11 +1698,10 @@ function abrirGaleria(files, inicio) {
   const lb = $('#lightbox');
   lb.innerHTML = `<div class="gal">
     <div class="galtrack">${files.map((f) => {
-      const src = fileSrc(f);
-      const m = isVideo(f) ? `<video src="${esc(src)}" controls playsinline preload="metadata"></video>`
-        : isImg(f) ? `<img src="${esc(src)}" alt="">`
+      const m = isVideo(f) ? `<video ${srcAttrs(f)} controls playsinline preload="none" data-dormido="1"></video>`
+        : isImg(f) ? `<img ${srcAttrs(f)} alt="">`
         : esAudio(f) ? `<div class="galaudio"><span class="disco">${ic('music', 34)}</span><b>${esc(f.name || '')}</b>
-            <audio src="${esc(src)}" controls preload="metadata" controlslist="nodownload"></audio></div>`
+            <audio ${srcAttrs(f)} controls preload="metadata" controlslist="nodownload"></audio></div>`
         : `<div class="galdoc"><span class="ext">${esc((extOf(f) || 'archivo').toUpperCase())}</span><small>${esc(f.name || '')}</small></div>`;
       return `<div class="galslide">${m}</div>`;
     }).join('')}</div>
@@ -1699,9 +1729,11 @@ function galActualizar(i) {
   }
   // el que sale de pantalla se pausa; el que queda a la vista se reproduce con sonido
   // (se recorren las láminas, no los videos: entre medio puede haber fotos)
+  despertarVideos(lb.querySelector('.galtrack'), i);
   lb.querySelectorAll('.galslide').forEach((lam, k) => {
     const v = lam.querySelector('video, audio'); if (!v) return;
     if (k !== i) { if (!v.paused) v.pause(); return; }
+    delete v.dataset.dormido;
     v.muted = false; v.volume = 1;
     const p = v.play();
     if (p && p.catch) p.catch(() => { /* el navegador prefiere que lo toque: quedan los controles */ });
@@ -1721,6 +1753,146 @@ function marcarSinSonido(v) {
 }
 document.addEventListener('loadedmetadata', (e) => marcarSinSonido(e.target), true);
 document.addEventListener('timeupdate', (e) => marcarSinSonido(e.target), true);
+
+/* Cuando una foto o un video no carga hay dos direcciones que probar (ver `mediaSrc`):
+   la de esta página, que tarda unos minutos en publicarse después de subir el archivo,
+   y la del repositorio, que Safari no sabe reproducir. Se prueba la otra una sola vez;
+   si tampoco, el recuadro lo dice en vez de quedarse en negro sin explicación. */
+const ES_MEDIA = { IMG: 1, VIDEO: 1, AUDIO: 1 };
+const CAJA_MEDIA = '.galslide, .slide, .preview, .thumb, .fthumb, .recthumb, .vprevwrap';
+
+/* ---------- Último recurso: traer el archivo y ponerle el tipo a mano ----------
+
+   Un video se queda en negro con el ▶ tachado cuando el servidor entrega los
+   bytes correctos con el tipo equivocado. Pasa en las dos direcciones de
+   repuesto: GitHub entrega por la vía directa (raw) cualquier .mp4 como
+   «application/octet-stream», y Safari no reproduce con ese tipo.
+
+   Las direcciones de GitHub Pages sí traen «video/mp4», pero tardan en
+   publicarse: cada cambio que guarda la app dispara una publicación y GitHub
+   cancela la que estuviera a medias, así que con muchos cambios seguidos la
+   publicación se demora. En ese rato un video recién subido solo existe en la
+   vía directa, y volvía a verse negro.
+
+   Esto lo cierra de raíz: si las dos direcciones ya fallaron, se baja el
+   archivo y se le entrega al reproductor como Blob con el tipo puesto por su
+   extensión. Desde ahí el tipo que mande el servidor deja de importar, hoy y
+   con cualquier dirección que se use mañana.
+
+   Se baja completo, así que solo se hace como último recurso: en el caso
+   normal (la dirección de esta página, ya publicada) no se baja nada de más.
+   No se hace desde el service worker, que sería más barato porque podría
+   arreglar la cabecera al pasar, porque en el iPhone un service worker metido
+   en medio de un video rompe el pedir por tramos (está explicado en sw.js). */
+const TIPO_POR_EXT = {
+  mp4: 'video/mp4', m4v: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm', ogv: 'video/ogg',
+  mp3: 'audio/mpeg', m4a: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav',
+  ogg: 'audio/ogg', oga: 'audio/ogg', flac: 'audio/flac', opus: 'audio/ogg'
+};
+const limpiaUrl = (u) => String(u || '').split('#')[0].split('?')[0];
+const tipoPorUrl = (u) => TIPO_POR_EXT[(limpiaUrl(u).split('.').pop() || '').toLowerCase()] || '';
+
+/* Los arreglados se reaprovechan, porque el mismo archivo puede estar a la vez
+   en la tira, en la galería y en la ficha: así se baja una sola vez.
+
+   Soltarlos (revokeObjectURL) rompe al que lo tenga puesto: el recuadro vuelve
+   a quedar en negro. Y saber quién lo tiene puesto no es fiable en el momento,
+   porque mirando la página no se ve ni el que acaba de bajarse y todavía no lo
+   tomó nadie, ni el que quedó fuera mientras se redibujaba la vista. Medido,
+   soltar por cuenta era lo único que rompía videos: con 27 videos fallando a
+   la vez, reciclando quedaban 16 de 31 andando; sin reciclar, 31 de 31.
+
+   Así que se suelta solo lo que es basura segura, con tres condiciones a la
+   vez: ya lo tomó un reproductor, ya no hay ninguno en la página usándolo, y
+   pasó más de medio minuto desde que se bajó. La edad es la que quita la
+   carrera: una etiqueta toma su blob en milisegundos, así que algo de hace
+   medio minuto que nadie usa no lo va a usar nadie.
+
+   Si nada cumple las tres, el cupo se pasa a propósito: esa memoria la está
+   ocupando algo que se está viendo. El freno de verdad es que la app mantiene
+   despiertos solo unos pocos videos a la vez (ver VIDEOS_DESPIERTOS), así que
+   en uso normal nunca hay muchos arreglados al mismo tiempo. */
+const REPARADO = new Map();      // dirección -> { blob, tomado, desde }
+const REPARANDO = new Map();     // dirección -> descarga en curso, para no bajarla dos veces
+const REPARADO_TOPE = 24;
+const REPARADO_EDAD = 30000;
+const enUsoEnPantalla = (blobUrl) =>
+  [...document.querySelectorAll('img, video, audio')]
+    .some((e) => (e.currentSrc || e.getAttribute('src') || '').startsWith(blobUrl));
+function recortarReparados() {
+  const ahora = Date.now();
+  while (REPARADO.size > REPARADO_TOPE) {
+    const sobra = [...REPARADO.entries()].find(([, v]) =>
+      v.tomado && ahora - v.desde > REPARADO_EDAD && !enUsoEnPantalla(v.blob));
+    if (!sobra) return;
+    REPARADO.delete(sobra[0]);
+    try { URL.revokeObjectURL(sobra[1].blob); } catch (e) { /* ya no estaba */ }
+  }
+}
+function prepararBlob(url) {
+  const hecho = REPARADO.get(url);
+  if (hecho) return Promise.resolve(hecho.blob);
+  if (REPARANDO.has(url)) return REPARANDO.get(url);
+  const tipo = tipoPorUrl(url);
+  const tarea = fetch(url)
+    .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.blob(); })
+    .then((b) => {
+      if (!b || !b.size) throw new Error('vino vacío');
+      const puesto = URL.createObjectURL(tipo ? new Blob([b], { type: tipo }) : b);
+      REPARADO.set(url, { blob: puesto, tomado: false, desde: Date.now() });
+      return puesto;
+    });
+  REPARANDO.set(url, tarea);
+  tarea.catch(() => { /* lo cuenta quien lo pidió */ }).then(() => REPARANDO.delete(url));
+  return tarea;
+}
+/* Devuelve true si quedó andando. Mientras baja, el recuadro lo dice: un .wav
+   de 13 MB tarda, y un recuadro quieto y en negro parece roto otra vez. */
+async function repararMedia(el) {
+  const url = limpiaUrl(el.currentSrc || el.src);
+  if (!url || url.startsWith('blob:') || !tipoPorUrl(url)) return false;
+  el.dataset.reparado = String((+el.dataset.reparado || 0) + 1);
+  const caja = el.closest(CAJA_MEDIA);
+  const puesto = el.getAttribute('src') || '';
+  const trozo = puesto.includes('#') ? '#' + puesto.split('#').slice(1).join('#') : '';
+  if (!el.dataset.origen) el.dataset.origen = puesto;   // de dónde salía, por si hay que rehacerlo
+  if (caja) { caja.classList.add('preparando'); caja.classList.remove('nocarga'); }
+  try {
+    const blobUrl = await prepararBlob(url);
+    el.src = blobUrl + trozo;
+    if (el.load) el.load();
+    const guardado = REPARADO.get(url);
+    if (guardado) guardado.tomado = true;      // recién ahora se puede soltar si sobrara
+    if (caja) caja.classList.remove('preparando');
+    recortarReparados();
+    return true;
+  } catch (e) {
+    if (caja) { caja.classList.remove('preparando'); caja.classList.add('nocarga'); }
+    return false;
+  }
+}
+document.addEventListener('error', (e) => {
+  const el = e.target;
+  if (!el || !el.tagName || !ES_MEDIA[el.tagName] || !el.dataset) return;
+  const otra = el.dataset.otra;
+  if (otra && !el.dataset.reintento) {
+    el.dataset.reintento = '1';
+    el.src = otra;
+    if (el.load) el.load();
+    return;
+  }
+  /* Las dos direcciones fallaron: para video y audio queda bajarlo y ponerle el
+     tipo. Si ya estaba reparado y vuelve a fallar es porque se soltó su blob
+     para hacer sitio, así que se rehace desde la dirección de origen; se
+     permite una sola vez más, para no entrar en una rueda. */
+  if (el.tagName !== 'IMG' && (+el.dataset.reparado || 0) < 2) {
+    if (el.dataset.reparado && el.dataset.origen) { el.src = el.dataset.origen; if (el.load) el.load(); }
+    repararMedia(el);
+    return;
+  }
+  const caja = el.closest(CAJA_MEDIA);
+  if (caja) caja.classList.add('nocarga');
+}, true);
 function galMover(d) {
   if (!GAL) return;
   const t = $('#lightbox .galtrack'); if (!t) return;
@@ -1735,13 +1907,32 @@ function cerrarGaleria() {
 /* ---------- vista de resultado (lo que ven Flavio y Maca) ---------- */
 // Un archivo dentro del carrusel: foto, video o documento
 const CARRU = {}; // archivos de cada carrusel en pantalla, para abrirlos en la galería
+/* Cuántos videos de la tira se preparan de entrada. El teléfono solo puede tener unos
+   pocos videos abiertos a la vez: si se le piden veinte juntos, deja de abrirlos y los
+   que faltan se quedan en negro. Los demás esperan dormidos y despiertan al deslizar. */
+const VIDEOS_DESPIERTOS = 3;
 function slideHtml(f, i, id) {
-  const src = fileSrc(f);
-  if (isImg(f)) return `<div class="slide"><img loading="lazy" alt="" src="${esc(src)}" data-act="gal-carru" data-c="${esc(id)}" data-i="${i}"></div>`;
-  if (isVideo(f)) return `<div class="slide"><video src="${esc(src)}#t=0.1" controls playsinline preload="metadata"></video><button class="slidezoom" data-act="gal-carru" data-c="${esc(id)}" data-i="${i}" aria-label="Ver en grande">${ic('eye', 16)}</button></div>`;
+  if (isImg(f)) return `<div class="slide"><img loading="lazy" alt="" ${srcAttrs(f)} data-act="gal-carru" data-c="${esc(id)}" data-i="${i}"></div>`;
+  if (isVideo(f)) {
+    const dormido = i >= VIDEOS_DESPIERTOS;
+    return `<div class="slide"><video ${srcAttrs(f, '#t=0.1')} controls playsinline preload="${dormido ? 'none' : 'metadata'}"${dormido ? ' data-dormido="1"' : ''}></video><button class="slidezoom" data-act="gal-carru" data-c="${esc(id)}" data-i="${i}" aria-label="Ver en grande">${ic('eye', 16)}</button></div>`;
+  }
   if (isAudio(f)) return `<div class="slide audio"><div class="sonido"><span class="disco">${ic('music', 30)}</span><b>${esc(splitName(f.name).label || f.name)}</b>
-    <audio src="${esc(src)}" controls preload="metadata"></audio></div></div>`;
+    <audio ${srcAttrs(f)} controls preload="metadata"></audio></div></div>`;
   return `<div class="slide doc" data-act="file-open" data-f="${esc(f.id)}"><span class="ext">${esc((extOf(f) || 'archivo').toUpperCase())}</span><small>${esc(f.name || '')}</small><small>Tocar para abrir</small></div>`;
+}
+/* El video que se está mirando —y el de al lado, para que no haya que esperarlo—
+   se preparan; el resto sigue dormido. */
+function despertarVideos(track, i) {
+  if (!track) return;
+  const laminas = track.children;
+  for (let k = Math.max(0, i - 1); k <= Math.min(laminas.length - 1, i + 1); k++) {
+    const v = laminas[k] && laminas[k].querySelector('video[data-dormido]');
+    if (!v) continue;
+    delete v.dataset.dormido;
+    v.preload = 'metadata';
+    v.load();
+  }
 }
 function carruselHtml(files, id) {
   if (!files.length) return '';
@@ -3646,7 +3837,7 @@ const urlPublica = (ruta) => (siteBase().replace(/\/?$/, '/')) + String(ruta || 
 /* El enlace directo a un archivo sale del sitio publicado, salvo que el
    archivo se haya mudado al repositorio de archivo: ahí ya no está en el
    sitio, así que vale la dirección guardada (ver “Mudar lo viejo”). */
-const urlArchivo = (f) => f && (f.path && !f.externo ? urlPublica(f.path) : (f.url || ''));
+const urlArchivo = (f) => f && (f.path && !f.externo ? urlPublica(f.path) : (srcPagina(f) || f.url || ''));
 /* Todo lo que se puede compartir de una pieza: ella misma, su texto, sus archivos, su interactivo */
 function cosasDeLaPieza(p) {
   const out = [{ que: 'La pieza', titulo: p.title, det: 'Se abre en el cronograma, en esta misma pieza', url: siteLink(p.id), icono: 'link' }];
@@ -4594,9 +4785,11 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
     }
     // el primer fotograma dibujado: a partir de aquí sí hay algo que grabar
     await new Promise((ok) => {
-      const uno = () => { ctx.drawImage(v, 0, 0, c.width, c.height); ok(); };
+      let hecho = false;
+      const uno = () => { if (hecho) return; hecho = true; try { ctx.drawImage(v, 0, 0, c.width, c.height); } catch (e) { /* aún no hay nada que dibujar */ } ok(); };
       if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(uno);
       else setTimeout(uno, 120);
+      setTimeout(uno, 8000);   // si el primer cuadro no llega, se sigue igual y lo caza el vigía
     });
     rec.start(600);
     /* Si el aparato no alcanza a ir al ritmo del video, la grabación —que corre con el
@@ -4605,6 +4798,12 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
        se corta apenas se nota, en vez de hacer esperar todo el video para nada. */
     const t0 = v.currentTime, w0 = performance.now();
     let grabadoMs = 0, ultimaMirada = w0, atrasado = '';
+    /* El bucle de dibujo solo se entera de que hay que parar cuando llega un fotograma.
+       Si dejan de llegar —el aparato se quedó sin aire, o la app se fue a segundo plano,
+       que en el teléfono congela el video— no llega ninguno más y la compresión se queda
+       pegada para siempre. Por eso el vigía puede terminarlo él mismo (`cortar`). */
+    let cortar = null, ultimoCuadro = w0;
+    const SIN_CUADROS = 20000;
     const vigia = setInterval(() => {
       const ahora = performance.now();
       if (rec.state === 'recording') grabadoMs += ahora - ultimaMirada;
@@ -4613,6 +4812,13 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
       if (pared > 6 && avanzo < pared * 0.85) {
         atrasado = `este aparato va ${Math.round((1 - avanzo / pared) * 100)}% más lento que el video, así que la copia saldría pegada`;
         try { v.pause(); } catch (e) { /* el bucle termina igual */ }
+      }
+      if (ahora - ultimoCuadro > SIN_CUADROS) {
+        atrasado = document.hidden
+          ? 'la app pasó a segundo plano mientras achicaba el video: tiene que quedarse abierta y a la vista hasta que termine'
+          : 'el video dejó de avanzar mientras se achicaba (el aparato no dio más)';
+        try { v.pause(); } catch (e) { /* da igual: se corta abajo */ }
+        if (cortar) cortar();
       }
     }, 400);
     let atascos = 0, atascoDesde = 0, perdido = 0;
@@ -4640,6 +4846,7 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
     // cada cuánto toca dibujar, en tiempo del video
     const cadaCuanto = 1 / paso.fps;
     await new Promise((ok) => {
+      cortar = ok;
       let ultimo = 0, previo = -1, proximo = -1;
       const dibujar = (ahora, meta) => {
         if (v.ended || (v.paused && !v.seeking)) return ok();
@@ -4655,7 +4862,7 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
         }
         proximo = Math.max(proximo + cadaCuanto, t + cadaCuanto * 0.5);
         ctx.drawImage(v, 0, 0, c.width, c.height);
-        dibujados++;
+        dibujados++; ultimoCuadro = performance.now();
         if (previo >= 0 && t > previo) saltos.push(t - previo);
         previo = t;
         if (rec.state === 'paused') seguir();          // volvió a haber fotogramas
@@ -4666,9 +4873,11 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
       dibujar();
     });
     clearInterval(vigia);
-    if (rec.state === 'paused') rec.resume();
-    rec.stop();
-    await listo;
+    cortar = null;
+    try { if (rec.state === 'paused') rec.resume(); } catch (e) { /* ya estaba detenida */ }
+    try { if (rec.state !== 'inactive') rec.stop(); } catch (e) { /* ya estaba detenida */ }
+    // si la grabadora no avisa que terminó, no se espera para siempre: con lo grabado basta
+    await Promise.race([listo, new Promise((ok) => setTimeout(ok, 15000))]);
     if (atrasado) throw new Error(atrasado);
     if (atascos) console.warn(`el video se atascó ${atascos} ${atascos === 1 ? 'vez' : 'veces'} al comprimir (${Math.round(perdido / 100) / 10}s)`);
     try { actx.close(); } catch (e) { /* nada */ }
@@ -5194,7 +5403,7 @@ function renderPrompt() {
       <textarea class="area" id="pr-texto" style="min-height:260px;font-size:0.82rem">${esc(PR.texto)}</textarea>
       ${imgs.length ? `<label class="lbl">Fotos de la entrega <small>versión final</small></label>
       <div class="prfotos">${imgs.map((f, i) => `<button class="prfoto" data-act="pr-copiar-foto" data-f="${esc(f.id)}">
-        <img loading="lazy" alt="" src="${esc(fileSrc(f))}"><span>${ic('copy', 15)} Foto ${i + 1} + prompt</span></button>`).join('')}</div>
+        <img loading="lazy" alt="" ${srcAttrs(f)}><span>${ic('copy', 15)} Foto ${i + 1} + prompt</span></button>`).join('')}</div>
       <p class="hint">Copia la foto y el prompt juntos: en Gemini pegas una sola vez con Ctrl+V (o mantén apretado → Pegar).</p>` : ''}
     </div>
     <div class="pf">
@@ -7464,6 +7673,7 @@ document.addEventListener('scroll', (e) => {
   if (!t.classList || !t.classList.contains('carru-track')) return;
   const i = Math.round(t.scrollLeft / Math.max(1, t.clientWidth));
   const c = t.parentElement;
+  despertarVideos(t, i);
   const dots = c.querySelectorAll('.carru-dots i');
   dots.forEach((d, n) => d.classList.toggle('on', n === i));
   const n = c.querySelector('.carru-n');

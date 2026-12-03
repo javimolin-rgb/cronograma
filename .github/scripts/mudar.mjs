@@ -19,6 +19,8 @@
                  llegó bien (compara el sha de git, que ES el
                  contenido: si cuadra, la copia es idéntica)
      --aplicar   recién ahora cambia los datos y borra de aquí
+     --vigilar   mide el sitio publicado y, si se está llenando, deja un
+                 aviso para el celular. No muda ni borra nada.
 
    La comprobación va antes de borrar, siempre. Si algo falla a
    mitad de camino, lo peor que pasa es que el archivo queda en los
@@ -35,13 +37,19 @@
        ni Marca, ni ninguna página interactiva usa. Van aparte
        porque para saber que de verdad no se usan hay que mirar,
        y eso lo decide una persona.
+     · de un material de Marca guardado en varios formatos (el mismo
+       nombre con otra extensión: neorigen_pino.mp3 y .wav), los
+       formatos pesados que no se pueden escuchar ni ver en la app.
+       El que sí se puede se queda aquí siempre, así que Marca sigue
+       sonando igual; el pesado se baja desde el archivo.
 
    Qué NO se muda nunca:
      · la última versión de cada archivo (es la que se está usando)
      · las páginas interactivas y todo lo que haya en su carpeta
        que ellas nombren (el sitio las sirve como páginas; si se
        van, dejan de abrirse)
-     · los archivos de Marca
+     · los archivos de Marca que la app reproduce o muestra (de cada
+       material, el mejor formato se queda; y si está en uno solo, ese)
      · cualquier archivo cuyo nombre aparezca escrito dentro de un
        html, js o css del repositorio (puede que lo cargue solo)
    ============================================================ */
@@ -76,6 +84,12 @@ const mb = (n) => (n / MB).toFixed(1) + ' MB';
 function shaGit(buf) {
   return crypto.createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${buf.length}\0`), buf])).digest('hex');
 }
+
+/* El mismo orden que usa la app (RANGO en app.js): primero el formato que se
+   puede escuchar o ver. De cada material de Marca, el primero se queda aquí. */
+const RANGO = ['mp3', 'm4a', 'ogg', 'webp', 'png', 'jpg', 'jpeg', 'svg', 'mp4', 'pdf', 'wav', 'aiff', 'aif', 'flac'];
+const extDe = (n) => (String(n || '').match(/\.([^.]+)$/) || [, ''])[1].toLowerCase();
+const rangoDe = (n) => { const i = RANGO.indexOf(extDe(n)); return i < 0 ? 99 : i; };
 
 const splitName = (n) => {
   const m = String(n || '').match(/^(.*?)(?:-v(\d+))?(\.[^.]+)?$/);
@@ -185,6 +199,32 @@ function planear() {
       candidatos.push({ path: x.path, sha: x.sha, size: x.size, de: 'sueltos', dentroDeArte });
     }
     if (enArte) console.log(`  (${enArte} están dentro de la carpeta de una página interactiva, pero esa página no los nombra)`);
+
+    /* De un material de Marca en varios formatos, el que la app reproduce se
+       queda aquí y los demás se pueden mudar. Se agrupa por carpeta y nombre
+       sin extensión, igual que gruposMarca() en app.js. */
+    const grupos = new Map();
+    (db.recursos || []).forEach((r) => {
+      if (!r.path) return;
+      const k = String(r.carpeta || '') + '|' + splitName(r.name).base.toLowerCase();
+      (grupos.get(k) || grupos.set(k, []).get(k)).push(r);
+    });
+    let marca = 0;
+    for (const g of grupos.values()) {
+      if (g.length < 2) continue;                            // formato único: se queda
+      g.sort((a, b) => rangoDe(a.name) - rangoDe(b.name));
+      g.slice(1).forEach((r) => {                            // el primero (el que suena) se queda
+        if (r.externo) return;                               // ya está mudado
+        if (!arbol.has(r.path)) return;
+        if (estaNombrado(path.basename(r.path))) return;
+        candidatos.push({
+          path: r.path, sha: arbol.get(r.path).sha, size: arbol.get(r.path).size,
+          de: 'marca', fila: r.id, nombre: r.name
+        });
+        marca++;
+      });
+    }
+    if (marca) console.log(`  (${marca} formatos pesados de Marca; de cada material se queda el que la app reproduce)`);
   }
 
   // lo más pesado primero: así cada pasada libera lo más posible
@@ -319,6 +359,16 @@ function aplicar() {
     });
   });
 
+  // 1b) y las filas de Marca, igual: la app las baja desde el archivo
+  let recs = 0;
+  (db.recursos || []).forEach((r) => {
+    const c = r.path && porPath.get(r.path);
+    if (!c || c.de !== 'marca' || r.externo) return;
+    r.url = base + r.path.split('/').map(encodeURIComponent).join('/');
+    r.externo = plan.repo;
+    recs++;
+  });
+
   // 2) el registro de todo lo que se ha mudado: para que se pueda encontrar siempre
   const libro = leer(LIBRO, null) || { repo: plan.repo, mudanzas: [] };
   libro.repo = plan.repo;
@@ -343,8 +393,136 @@ function aplicar() {
 
   escribir(DATOS, db);
   escribir(LIBRO, libro);
-  console.log(`Aplicado: ${filas} filas apuntando al archivo, ${borrados} archivos fuera de aquí (${mb(bytes)}).`);
+  console.log(`Aplicado: ${filas + recs} filas apuntando al archivo (${recs} de Marca), ${borrados} archivos fuera de aquí (${mb(bytes)}).`);
   console.log(`En el archivo hay ya ${libro.total.archivos} archivos (${mb(libro.total.bytes)}).`);
+}
+
+/* ---------- el vigilante del espacio ----------
+
+   La limpieza de cada madrugada se lleva las versiones anteriores, que es lo
+   que más se acumula, así que el sitio se mantiene solo. Pero puede llenarse
+   igual por otro lado: alguien sube masters pesados, la tarea se cae varios
+   días seguidos, o aparece un tipo de archivo que ninguna regla muda. Y el
+   repositorio de archivo tiene su propio tope de 1 GB: cuando se acerque hay
+   que crear el del año siguiente, o las mudanzas empiezan a fallar.
+
+   Si eso pasa, nadie se entera hasta que algo se rompe. Así que esto mide las
+   dos cosas todos los días y, cuando una cruza un nivel, deja un aviso con
+   `push` en los datos. De mandarlo al celular se encarga la tarea de avisos,
+   que ya corre con cada cambio de datos/contenido.json.
+
+   Avisa solo al CRUZAR de nivel, no cada madrugada; y en urgente lo repite
+   cada 7 días hasta que alguien lo baje. Si no hay nada que decir no escribe
+   nada, porque un registro reescrito a diario sería un commit de adorno y cada
+   commit dispara una publicación de Pages que cancela la anterior. */
+const TOPE_SITIO = Number(process.env.TOPE_SITIO_MB || 1024) * MB;
+const TOPE_ARCHIVO = Number(process.env.TOPE_ARCHIVO_MB || 1024) * MB;
+const NIVELES = ['bien', 'ojo', 'urgente'];
+const nivelDe = (parte) => (parte >= 0.85 ? 'urgente' : parte >= 0.70 ? 'ojo' : 'bien');
+const REPETIR_URGENTE = 7 * 86400000;
+
+/* Lo que GitHub Pages publica: todo el repositorio menos lo que empieza por
+   punto o por guión bajo, que Pages no sirve (.git, .github, _borradores…). */
+function pesoDelSitio(dir = RAIZ) {
+  let bytes = 0, n = 0;
+  let hijos = [];
+  try { hijos = fs.readdirSync(dir, { withFileTypes: true }); } catch (e) { return { bytes, n }; }
+  for (const h of hijos) {
+    if (h.name.startsWith('.') || h.name.startsWith('_')) continue;
+    const abs = path.join(dir, h.name);
+    if (h.isSymbolicLink()) continue;
+    if (h.isDirectory()) { const d = pesoDelSitio(abs); bytes += d.bytes; n += d.n; continue; }
+    try { bytes += fs.statSync(abs).size; n++; } catch (e) { /* desapareció mientras se miraba */ }
+  }
+  return { bytes, n };
+}
+
+function vigilar() {
+  const db = leer(DATOS, null);
+  if (!db) { console.log('No se pudieron leer los datos: no se vigila nada.'); return false; }
+  const libro = leer(LIBRO, null) || { repo: REPO, mudanzas: [] };
+  const sitio = pesoDelSitio();
+
+  /* El peso del archivo sale del registro, que es la única cosa que le escribe:
+     así se sabe sin preguntarle a GitHub ni gastar una llamada. */
+  const enArchivo = (libro.total && libro.total.bytes) || 0;
+  const nArchivo = (libro.total && libro.total.archivos) || 0;
+
+  const medidas = [
+    {
+      id: 'sitio', nombre: 'el sitio publicado', bytes: sitio.bytes, n: sitio.n, tope: TOPE_SITIO,
+      remedio: 'En Actions → “Mudar lo viejo al archivo”, modo “todo”, se muda lo que sobra.'
+    },
+    {
+      id: 'archivo', nombre: 'el repositorio de archivo', bytes: enArchivo, n: nArchivo, tope: TOPE_ARCHIVO,
+      remedio: 'Toca crear el archivo del año siguiente y cambiar ARCHIVO_REPO en mudanza.yml: lo ya mudado se queda donde está y se sigue viendo.'
+    }
+  ];
+
+  const previo = libro.vigilancia || {};
+  const ahora = Date.now();
+  const nuevo = {};
+  const avisan = [];
+
+  for (const m of medidas) {
+    m.parte = m.tope ? m.bytes / m.tope : 0;
+    m.pct = Math.round(m.parte * 100);
+    m.nivel = nivelDe(m.parte);
+    console.log(`${m.nombre}: ${mb(m.bytes)} en ${m.n} archivos, ${m.pct}% del tope. Nivel: ${m.nivel}.`);
+
+    const antes = previo[m.id] || { nivel: 'bien', aviso: null };
+    const subio = NIVELES.indexOf(m.nivel) > NIVELES.indexOf(antes.nivel);
+    const insiste = m.nivel === 'urgente' && antes.nivel === 'urgente' &&
+      ahora - Date.parse(antes.aviso || 0) > REPETIR_URGENTE;
+    if (subio || insiste) avisan.push(m);
+
+    nuevo[m.id] = {
+      nivel: m.nivel, mb: +(m.bytes / MB).toFixed(1), pct: m.pct,
+      aviso: (subio || insiste) ? new Date(ahora).toISOString() : (m.nivel === 'bien' ? null : antes.aviso || null)
+    };
+    m.cambio = m.nivel !== antes.nivel;
+  }
+
+  if (!avisan.length && !medidas.some((m) => m.cambio)) {
+    console.log('Sin novedades: no se escribe nada.');
+    return false;
+  }
+
+  libro.vigilancia = Object.assign({}, nuevo, { revisado: new Date(ahora).toISOString() });
+
+  if (!avisan.length) {
+    console.log('Cambió de nivel hacia abajo: se anota sin avisar.');
+    escribir(LIBRO, libro);
+    return true;
+  }
+
+  const peor = avisan.some((m) => m.nivel === 'urgente') ? 'urgente' : 'ojo';
+  const partes = avisan.map((m) => {
+    const queda = Math.max(0, (m.tope - m.bytes) / MB).toFixed(0);
+    return `${m.nombre} va en ${m.pct}% de su tope (${mb(m.bytes)} de ${mb(m.tope)}, quedan ${queda} MB). ${m.remedio}`;
+  });
+  const cierre = peor === 'urgente'
+    ? ' Cuando se llene, el sitio deja de publicarse.'
+    : ' Todavía hay margen, pero conviene hacerlo ahora.';
+
+  db.notifications = db.notifications || [];
+  db.notifications.push({
+    id: crypto.randomUUID(),
+    to: 'javi',
+    from: 'sistema',
+    type: 'espacio',
+    text: partes.join(' ') + cierre,
+    read: false,
+    inApp: true,
+    push: true,
+    title: peor === 'urgente' ? 'Cronograma: el espacio está por llenarse' : 'Cronograma: se está llenando el espacio',
+    body: avisan.map((m) => `${m.nombre}: ${m.pct}% (${mb(m.bytes)})`).join(' · '),
+    createdAt: new Date(ahora).toISOString()
+  });
+  escribir(DATOS, db);
+  escribir(LIBRO, libro);
+  console.log(`Aviso dejado para el celular (nivel ${peor}): ${avisan.map((m) => m.id).join(', ')}.`);
+  return true;
 }
 
 /* ---------- ---------- */
@@ -353,7 +531,8 @@ try {
   if (que === '--plan') { if (!planear()) process.exit(0); }
   else if (que === '--subir') await subir();
   else if (que === '--aplicar') aplicar();
-  else { console.error('uso: mudar.mjs --plan | --subir | --aplicar'); process.exit(2); }
+  else if (que === '--vigilar') { if (!vigilar()) process.exit(0); }
+  else { console.error('uso: mudar.mjs --plan | --subir | --aplicar | --vigilar'); process.exit(2); }
 } catch (e) {
   console.error('Falló: ' + (e && e.message || e));
   process.exit(1);

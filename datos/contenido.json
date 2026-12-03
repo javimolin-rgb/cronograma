@@ -15318,13 +15318,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Eso!!!! Solo modificar el así que aparece dos veces",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Eso!!!! Solo modificar el así que aparece dos veces",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:54:03.514Z"
+   "createdAt": "2026-12-03T15:54:03.514Z",
+   "readAt": "2026-12-03T15:58:19.816Z"
   },
   {
    "id": "ffa860d4-fdb8-4cbc-ab8e-4aff038ef40e",
@@ -15397,13 +15398,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Te mando las que considero pueden servir ….",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Te mando las que considero pueden servir ….",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:32.468Z"
+   "createdAt": "2026-12-03T15:50:32.468Z",
+   "readAt": "2026-12-03T15:58:19.816Z"
   },
   {
    "id": "0cfefd38-0a0c-4329-ae37-4d4535d10bbf",
@@ -20819,8 +20821,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "javi",
-   "at": "2026-12-03T15:51:06.850Z",
-   "hasta": "2026-12-03T15:50:50.243Z",
+   "at": "2026-12-03T15:58:21.086Z",
+   "hasta": "2026-12-03T15:58:18.809Z",
    "que": "pieza"
   },
   {

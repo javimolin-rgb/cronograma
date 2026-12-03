@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:38:06.520Z",
+   "updatedAt": "2026-12-03T15:39:47.429Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9600,6 +9600,16 @@
  ],
  "comments": [
   {
+   "id": "fa1b3a6d-7e84-46af-abd9-33612ab7eae9",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Está imagen sacarla",
+   "fileIds": [
+    "e89f4773-cd15-414c-95c7-e33c10496172"
+   ],
+   "createdAt": "2026-12-03T15:39:47.433Z"
+  },
+  {
    "id": "66701b81-93de-47d1-8ad5-a9275914ef6c",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13205,6 +13215,16 @@
  ],
  "activity": [
   {
+   "id": "6efd305a-b18e-4330-9324-f4d682c02ae8",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:39:47.435Z"
+  },
+  {
    "id": "4ecf6cb0-392f-4834-81c4-a62e897c432c",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15203,6 +15223,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "abae8833-43c7-4eb0-8694-de3d5e6ae52b",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Está imagen sacarla",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Está imagen sacarla",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:39:47.436Z"
+  },
+  {
+   "id": "e0ea72f7-ec33-4330-8cde-58844750ba1c",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Está imagen sacarla",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Está imagen sacarla",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:39:47.436Z"
+  },
   {
    "id": "b7cf0fc0-6648-4f37-bc05-1392c65c3afc",
    "to": "javi",
@@ -20491,8 +20541,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:38:06.526Z",
-   "hasta": "2026-12-03T15:38:06.520Z",
+   "at": "2026-12-03T15:39:47.432Z",
+   "hasta": "2026-12-03T15:39:47.429Z",
    "que": "comentario"
   },
   {

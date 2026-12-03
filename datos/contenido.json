@@ -2,7 +2,7 @@
  "posts": [
   {
    "title": "Detalles Neorigen",
-   "caption": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, que aislación y terminaciones: paso a paso avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "caption": "Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y terminaciones. Etapa a etapa, la obra avanza y cada detalle va tomando forma.\n\nDesliza y recorre con nosotros el proceso ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
    "notes": "Imágenes con animaciónes de paneo. un poco como lo de https://www.instagram.com/p/De2lBYYRLTg/ pero en formato carrusel por foto y sin textos",
    "hashtags": "",
    "guion": "",
@@ -389,8 +389,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T16:17:10.595Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-03T17:00:04.882Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -430,6 +430,13 @@
      "text": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: paso a paso avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
      "hasta": "2026-12-03T16:02:37.165Z",
      "by": "maca"
+    },
+    {
+     "id": "ad24d82a-5580-452e-946e-736eebcaac33",
+     "campo": "caption",
+     "text": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, que aislación y terminaciones: paso a paso avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+     "hasta": "2026-12-03T17:00:04.882Z",
+     "by": "javi"
     }
    ],
    "artefactos": [],
@@ -13314,6 +13321,16 @@
  ],
  "activity": [
   {
+   "id": "696e108f-61c0-4086-af9d-68e39632834d",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-03T17:00:04.883Z"
+  },
+  {
    "id": "ceae59ba-4267-42b7-bbdb-9b5c4280bb40",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15452,6 +15469,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2cd44d17-02e2-4ce6-89ed-670d2d2d40a4",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T17:00:04.884Z"
+  },
+  {
+   "id": "93a8a7e3-7be3-428f-b081-3ddf66865d16",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T17:00:04.884Z"
+  },
   {
    "id": "978e2a4c-0cd0-4787-9930-371ec7308705",
    "to": "flavio",

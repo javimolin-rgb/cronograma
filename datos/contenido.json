@@ -553,8 +553,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T21:01:54.943Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-03T22:28:10.512Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-03T21:01:54.943Z",
@@ -9868,6 +9868,14 @@
  ],
  "comments": [
   {
+   "id": "414a28fa-6c53-4d92-89a4-a15abdce41e8",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone algún efecto, alejamiento???? \nY otra pregunta, en las fotos q subió Flavio, hay alguna buena con maestros trabajando?",
+   "fileIds": [],
+   "createdAt": "2026-12-03T22:28:10.518Z"
+  },
+  {
    "id": "24a05437-17ec-4a85-a737-395cc9384009",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "javi",
@@ -13569,6 +13577,16 @@
  ],
  "activity": [
   {
+   "id": "2379fb82-4218-448b-beca-d0f256b016b0",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T22:28:10.522Z"
+  },
+  {
    "id": "077ec0f2-c347-4642-93fb-c94a4621c31b",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15789,6 +15807,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "93ec98a0-16ed-4403-8ed5-baae88b51635",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T22:28:10.524Z"
+  },
+  {
+   "id": "5e098e16-40fb-4004-b5a3-0d3778802ddf",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T22:28:10.523Z"
+  },
   {
    "id": "f545ae53-a50d-493e-93c6-88251a436a60",
    "to": "flavio",
@@ -21726,9 +21774,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T22:20:41.136Z",
-   "hasta": "2026-12-03T21:01:54.943Z",
-   "que": "pieza"
+   "at": "2026-12-03T22:28:10.517Z",
+   "hasta": "2026-12-03T22:28:10.512Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

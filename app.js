@@ -74,9 +74,21 @@ const fileSrc = (f) => LOCAL.get(f.id) || f.url || '';
    Por eso: para mostrar se usa la de esta página y, si todavía no está publicada, se
    reintenta sola con la del repositorio (el `addEventListener('error')` de más abajo). */
 const enLaWeb = () => location.protocol === 'http:' || location.protocol === 'https:';
+/* Lo que se mudó al repositorio de archivo (ver mudanza.yml) lleva en `externo` el
+   nombre de ese repositorio. Si ese repositorio publica su sitio, de ahí sale con el
+   tipo correcto y el iPhone lo reproduce; si no lo publica, esta dirección no responde
+   y se usa sola la del repositorio, que es la que ya venía guardada. */
+const REPO_RE = /^([\w.-]+)\/([\w.-]+)$/;
+function basePagina(f) {
+  if (!f.externo) return document.baseURI;
+  const m = REPO_RE.exec(String(f.externo));
+  return m ? `https://${m[1].toLowerCase()}.github.io/${m[2]}/` : '';   // vacío: es un enlace de fuera
+}
 function srcPagina(f) {
-  if (!f || !f.path || f.externo || !enLaWeb()) return '';
-  try { return new URL(f.path.split('/').map(encodeURIComponent).join('/'), document.baseURI).href; } catch (e) { return ''; }
+  if (!f || !f.path || !enLaWeb()) return '';
+  const base = basePagina(f);
+  if (!base) return '';
+  try { return new URL(f.path.split('/').map(encodeURIComponent).join('/'), base).href; } catch (e) { return ''; }
 }
 const mediaSrc = (f) => LOCAL.get(f.id) || srcPagina(f) || f.url || '';
 /* El src= de una etiqueta <img>/<video>/<audio>, con la otra dirección de repuesto. */
@@ -210,8 +222,7 @@ function projects(lastOnly) {
 }
 async function fetchFile(f) {
   if (f.blob) return f.blob; // contenido armado aquí mismo, no hay que ir a buscarlo
-  const tries = [fileSrc(f)];
-  if (f.path && !f.externo) tries.push(f.path.split('/').map(encodeURIComponent).join('/')); // copia publicada en esta misma página
+  const tries = [fileSrc(f), srcPagina(f)];   // la guardada y la del sitio publicado (de aquí o del archivo)
   for (const u of tries) {
     if (!u) continue;
     try {

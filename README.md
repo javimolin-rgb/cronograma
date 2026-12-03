@@ -693,7 +693,7 @@ El registro de todo lo mudado queda en `datos/mudanzas.json`: qué archivo, su s
 
 La tarea no hace nada hasta que existan estas dos cosas; mientras tanto sale en el registro diciendo qué falta.
 
-1. **Crear el repositorio** `cronograma-archivo-2026`, **público** y vacío. Público porque, si no, el navegador no podría mostrar las fotos. No necesita sitio publicado (Pages apagado): las direcciones `raw` funcionan igual, y así su peso no cuenta contra ningún tope de sitio.
+1. **Crear el repositorio** `cronograma-archivo-2026`, **público** y vacío. Público porque, si no, el navegador no podría mostrar las fotos. Y conviene **activarle GitHub Pages** (*Settings* → *Pages* → rama `main`): por la vía `raw`, GitHub entrega los `.mp4` como `application/octet-stream` y Safari no reproduce un video con ese tipo, así que los videos mudados se verían en negro en el iPhone (ver *Por qué los videos se cargan desde esta misma página*). Con Pages activado salen bien; sin Pages, la app se da cuenta sola y usa `raw`, que sirve para las fotos y para descargar cualquier cosa. El sitio del archivo tiene su propio tope de 1 GB: no consume el de la app.
 2. **Dar permiso para escribir ahí.** En GitHub → *Settings* → *Developer settings* → *Personal access tokens* → *Fine-grained tokens*, crear uno que alcance solo a ese repositorio, con permiso **Contents: Read and write**. Copiarlo y guardarlo en este repositorio como secreto llamado **`ARCHIVO_TOKEN`** (*Settings* → *Secrets and variables* → *Actions* → *New repository secret*).
 
 Si alguna vez el repositorio de archivo se llena, se crea el del año siguiente y se cambia `ARCHIVO_REPO` en `.github/workflows/mudanza.yml`. Lo ya mudado se queda donde está y se sigue viendo: cada archivo recuerda su propia dirección.
@@ -711,6 +711,19 @@ Tocar cualquier foto o video (en el feed, en una pieza, en un comentario) abre l
 **Con sonido:** los videos nunca van silenciados. Al abrir uno en grande empieza a reproducirse solo, con audio; en el feed y en los carruseles tienen sus controles y suenan al darles play. Si un archivo no trae pista de audio (pasa con los renders), sale el aviso **“sin sonido”** encima, para que quede claro que es el archivo y no la app.
 
 En iPhone, ojo con el **interruptor de silencio** del costado: con el teléfono en silencio, Safari no deja que suene el video dentro de la app aunque esté todo bien.
+
+### Por qué los videos se cargan desde esta misma página
+
+Cada archivo tiene dos direcciones y **para verlo no sirve cualquiera**:
+
+- La del repositorio (`raw.githubusercontent.com`), que es la que queda guardada en la pieza. Aparece apenas se sube, pero GitHub entrega ahí los `.mp4` como `application/octet-stream`. **Safari no reproduce un video con ese tipo**: deja el recuadro en negro con el ▶ tachado, igual que si no hubiera internet. Chrome sí lo reproduce porque adivina el formato, y por eso el problema solo se ve en iPhone y iPad.
+- La de esta misma página (GitHub Pages), que entrega `video/mp4` y admite pedir el video por tramos, que es lo que el iPhone necesita.
+
+Así que para **mostrar** se usa la de esta página, y si todavía no está publicada —Pages tarda unos minutos después de subir un archivo— la app reintenta sola con la del repositorio. Si ninguna de las dos carga, el recuadro dice *“No se pudo cargar”* en vez de quedarse en negro sin explicación. Para **descargar** da lo mismo cuál sea: las dos sirven.
+
+Lo mudado al repositorio de archivo funciona igual: la app arma la dirección del sitio publicado de ese repositorio a partir de su nombre, y si ese repositorio no tiene Pages, se queda con la del repositorio.
+
+Un detalle del teléfono: solo puede tener unos pocos videos abiertos a la vez. En una tira larga se preparan los tres primeros y el resto espera dormido, despertando al deslizar; si no, el teléfono deja de abrirlos y varios se quedan en negro.
 
 ## Botones parejos
 

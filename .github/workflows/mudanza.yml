@@ -40,9 +40,15 @@ concurrency:
 
 env:
   # El repositorio donde se van guardando los archivos viejos.
-  # Tiene que ser público (si no, la app no podría mostrar las fotos) y no
-  # necesita tener sitio publicado. Cuando se llene, se crea el del año
-  # siguiente y se cambia este nombre: lo ya mudado sigue donde está.
+  # Tiene que ser público: si no, la app no podría mostrar las fotos.
+  # Conviene además activarle GitHub Pages (Settings -> Pages -> rama main):
+  # por la vía directa GitHub entrega los .mp4 como «application/octet-stream»
+  # y Safari no reproduce un video con ese tipo, así que los videos mudados se
+  # verían en negro en el iPhone. Con Pages activado salen bien; sin Pages la
+  # app lo nota sola y usa la vía directa, que sirve para fotos y descargas.
+  # El sitio del archivo no consume el gigabyte del sitio de la app: son dos.
+  # Cuando se llene, se crea el del año siguiente y se cambia este nombre:
+  # lo ya mudado sigue donde está y se sigue viendo.
   ARCHIVO_REPO: javimolin-rgb/cronograma-archivo-2026
   ARCHIVO_RAMA: main
 

@@ -15089,13 +15089,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca te mencionó: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T22:47:27.874Z"
+   "createdAt": "2026-12-02T22:47:27.874Z",
+   "readAt": "2026-12-03T15:01:40.503Z"
   },
   {
    "id": "ecd1258d-666f-4a92-bc1e-bbf9f0c776d5",
@@ -20126,8 +20127,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "javi",
-   "at": "2026-12-02T19:15:53.446Z",
-   "hasta": "2026-12-02T19:03:21.897Z",
+   "at": "2026-12-03T15:01:40.505Z",
+   "hasta": "2026-12-02T22:47:27.865Z",
    "que": "pieza"
   },
   {

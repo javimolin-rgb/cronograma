@@ -1184,6 +1184,11 @@ details.orig p{font-size:0.75rem;color:var(--muted)}
 .espgrupo b{display:block;font-size:0.9375rem}
 .espgrupo small{color:var(--muted);font-size:0.75rem;font-weight:700}
 .espgrupo .hint{margin-top:4px}
+/* Un archivo que no cargó: lo dice, en vez de dejar el recuadro en negro */
+.nocarga{position:relative}
+.nocarga::after{content:"No se pudo cargar";position:absolute;inset:auto 10px 10px;z-index:3;pointer-events:none;
+  text-align:center;font-size:0.6875rem;font-weight:700;color:#fff;background:rgba(20,16,40,.66);
+  border-radius:999px;padding:3px 9px;backdrop-filter:blur(4px)}
 .sinson{position:relative}
 .sinson::after{content:"sin sonido";position:absolute;top:10px;left:10px;z-index:3;pointer-events:none;
   font-size:0.6875rem;font-weight:700;letter-spacing:.03em;color:#fff;background:rgba(20,16,40,.66);

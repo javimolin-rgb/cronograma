@@ -15146,13 +15146,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Así  veo las imágenes y después tú les pones efecto o planeo",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Así  veo las imágenes y después tú les pones efecto o planeo",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:11:53.937Z"
+   "createdAt": "2026-12-03T15:11:53.937Z",
+   "readAt": "2026-12-03T15:13:59.486Z"
   },
   {
    "id": "da903c44-ce19-4f32-bbe1-2bd97d7c5b2c",
@@ -15176,13 +15177,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:11:04.411Z"
+   "createdAt": "2026-12-03T15:11:04.411Z",
+   "readAt": "2026-12-03T15:13:59.487Z"
   },
   {
    "id": "aa9e7180-435f-4ed4-ba42-cd4af27b7e5f",

@@ -35,13 +35,19 @@
        ni Marca, ni ninguna página interactiva usa. Van aparte
        porque para saber que de verdad no se usan hay que mirar,
        y eso lo decide una persona.
+     · de un material de Marca guardado en varios formatos (el mismo
+       nombre con otra extensión: neorigen_pino.mp3 y .wav), los
+       formatos pesados que no se pueden escuchar ni ver en la app.
+       El que sí se puede se queda aquí siempre, así que Marca sigue
+       sonando igual; el pesado se baja desde el archivo.
 
    Qué NO se muda nunca:
      · la última versión de cada archivo (es la que se está usando)
      · las páginas interactivas y todo lo que haya en su carpeta
        que ellas nombren (el sitio las sirve como páginas; si se
        van, dejan de abrirse)
-     · los archivos de Marca
+     · los archivos de Marca que la app reproduce o muestra (de cada
+       material, el mejor formato se queda; y si está en uno solo, ese)
      · cualquier archivo cuyo nombre aparezca escrito dentro de un
        html, js o css del repositorio (puede que lo cargue solo)
    ============================================================ */
@@ -76,6 +82,12 @@ const mb = (n) => (n / MB).toFixed(1) + ' MB';
 function shaGit(buf) {
   return crypto.createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${buf.length}\0`), buf])).digest('hex');
 }
+
+/* El mismo orden que usa la app (RANGO en app.js): primero el formato que se
+   puede escuchar o ver. De cada material de Marca, el primero se queda aquí. */
+const RANGO = ['mp3', 'm4a', 'ogg', 'webp', 'png', 'jpg', 'jpeg', 'svg', 'mp4', 'pdf', 'wav', 'aiff', 'aif', 'flac'];
+const extDe = (n) => (String(n || '').match(/\.([^.]+)$/) || [, ''])[1].toLowerCase();
+const rangoDe = (n) => { const i = RANGO.indexOf(extDe(n)); return i < 0 ? 99 : i; };
 
 const splitName = (n) => {
   const m = String(n || '').match(/^(.*?)(?:-v(\d+))?(\.[^.]+)?$/);
@@ -185,6 +197,32 @@ function planear() {
       candidatos.push({ path: x.path, sha: x.sha, size: x.size, de: 'sueltos', dentroDeArte });
     }
     if (enArte) console.log(`  (${enArte} están dentro de la carpeta de una página interactiva, pero esa página no los nombra)`);
+
+    /* De un material de Marca en varios formatos, el que la app reproduce se
+       queda aquí y los demás se pueden mudar. Se agrupa por carpeta y nombre
+       sin extensión, igual que gruposMarca() en app.js. */
+    const grupos = new Map();
+    (db.recursos || []).forEach((r) => {
+      if (!r.path) return;
+      const k = String(r.carpeta || '') + '|' + splitName(r.name).base.toLowerCase();
+      (grupos.get(k) || grupos.set(k, []).get(k)).push(r);
+    });
+    let marca = 0;
+    for (const g of grupos.values()) {
+      if (g.length < 2) continue;                            // formato único: se queda
+      g.sort((a, b) => rangoDe(a.name) - rangoDe(b.name));
+      g.slice(1).forEach((r) => {                            // el primero (el que suena) se queda
+        if (r.externo) return;                               // ya está mudado
+        if (!arbol.has(r.path)) return;
+        if (estaNombrado(path.basename(r.path))) return;
+        candidatos.push({
+          path: r.path, sha: arbol.get(r.path).sha, size: arbol.get(r.path).size,
+          de: 'marca', fila: r.id, nombre: r.name
+        });
+        marca++;
+      });
+    }
+    if (marca) console.log(`  (${marca} formatos pesados de Marca; de cada material se queda el que la app reproduce)`);
   }
 
   // lo más pesado primero: así cada pasada libera lo más posible
@@ -319,6 +357,16 @@ function aplicar() {
     });
   });
 
+  // 1b) y las filas de Marca, igual: la app las baja desde el archivo
+  let recs = 0;
+  (db.recursos || []).forEach((r) => {
+    const c = r.path && porPath.get(r.path);
+    if (!c || c.de !== 'marca' || r.externo) return;
+    r.url = base + r.path.split('/').map(encodeURIComponent).join('/');
+    r.externo = plan.repo;
+    recs++;
+  });
+
   // 2) el registro de todo lo que se ha mudado: para que se pueda encontrar siempre
   const libro = leer(LIBRO, null) || { repo: plan.repo, mudanzas: [] };
   libro.repo = plan.repo;
@@ -343,7 +391,7 @@ function aplicar() {
 
   escribir(DATOS, db);
   escribir(LIBRO, libro);
-  console.log(`Aplicado: ${filas} filas apuntando al archivo, ${borrados} archivos fuera de aquí (${mb(bytes)}).`);
+  console.log(`Aplicado: ${filas + recs} filas apuntando al archivo (${recs} de Marca), ${borrados} archivos fuera de aquí (${mb(bytes)}).`);
   console.log(`En el archivo hay ya ${libro.total.archivos} archivos (${mb(libro.total.bytes)}).`);
 }
 

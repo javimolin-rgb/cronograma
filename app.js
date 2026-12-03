@@ -3658,7 +3658,7 @@ const urlPublica = (ruta) => (siteBase().replace(/\/?$/, '/')) + String(ruta || 
 /* El enlace directo a un archivo sale del sitio publicado, salvo que el
    archivo se haya mudado al repositorio de archivo: ahí ya no está en el
    sitio, así que vale la dirección guardada (ver “Mudar lo viejo”). */
-const urlArchivo = (f) => f && (f.path && !f.externo ? urlPublica(f.path) : (f.url || ''));
+const urlArchivo = (f) => f && (f.path && !f.externo ? urlPublica(f.path) : (srcPagina(f) || f.url || ''));
 /* Todo lo que se puede compartir de una pieza: ella misma, su texto, sus archivos, su interactivo */
 function cosasDeLaPieza(p) {
   const out = [{ que: 'La pieza', titulo: p.title, det: 'Se abre en el cronograma, en esta misma pieza', url: siteLink(p.id), icono: 'link' }];

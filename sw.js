@@ -1,6 +1,6 @@
 /* Service worker: notificaciones y funcionamiento tipo app.
    Al cambiar VERSION, todas las apps instaladas se actualizan solas la próxima vez que se abren. */
-const VERSION = '2026.12.01-5';
+const VERSION = '2026.12.03-1';
 const CACHE = 'crono-' + VERSION;
 const SHELL = ['./', 'index.html', 'styles.css', 'config.js', 'store.js', 'zip.js', 'documentos.js', 'whatsapp.js', 'app.js', 'icon.svg', 'icon-192.png'];
 
@@ -51,6 +51,10 @@ self.addEventListener('fetch', (e) => {
   const u = new URL(r.url);
   if (r.method === 'POST' && u.origin === location.origin && u.pathname.endsWith('/compartir')) { e.respondWith(recibirCompartido(r)); return; }
   if (r.method !== 'GET' || u.origin !== location.origin) return;
+  /* Los archivos de las piezas van directo a la red, sin pasar por aquí: son cientos de
+     megas (no caben en la caché de la app) y, sobre todo, el iPhone pide los videos por
+     tramos (cabecera Range) y un service worker en medio rompe esa reproducción. */
+  if (r.headers.has('range') || u.pathname.includes('/archivos/')) return;
   e.respondWith(
     fetch(r).then((res) => {
       const copy = res.clone();

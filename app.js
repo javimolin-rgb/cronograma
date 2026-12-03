@@ -63,6 +63,27 @@ function archivoSubido(obj) {
   return obj;
 }
 const fileSrc = (f) => LOCAL.get(f.id) || f.url || '';
+/* Un mismo archivo tiene dos direcciones, y para VERLO no sirve cualquiera:
+   · la del repositorio (raw.githubusercontent.com), que es la que guarda la pieza:
+     aparece apenas se sube, pero GitHub la entrega como «application/octet-stream».
+     Safari (iPhone y iPad) no reproduce un video con ese tipo: deja el recuadro en
+     negro con el ▶ tachado, igual que si no hubiera internet.
+   · la de esta misma página (GitHub Pages), que entrega «video/mp4» y admite pedir el
+     video por tramos, que es lo que el iPhone necesita. Tarda unos minutos en
+     publicarse después de subir el archivo.
+   Por eso: para mostrar se usa la de esta página y, si todavía no está publicada, se
+   reintenta sola con la del repositorio (el `addEventListener('error')` de más abajo). */
+const enLaWeb = () => location.protocol === 'http:' || location.protocol === 'https:';
+function srcPagina(f) {
+  if (!f || !f.path || f.externo || !enLaWeb()) return '';
+  try { return new URL(f.path.split('/').map(encodeURIComponent).join('/'), document.baseURI).href; } catch (e) { return ''; }
+}
+const mediaSrc = (f) => LOCAL.get(f.id) || srcPagina(f) || f.url || '';
+/* El src= de una etiqueta <img>/<video>/<audio>, con la otra dirección de repuesto. */
+function srcAttrs(f, hash) {
+  const a = mediaSrc(f), b = fileSrc(f);
+  return `src="${esc(a + (hash || ''))}"` + (b && b !== a ? ` data-otra="${esc(b + (hash || ''))}"` : '');
+}
 const extOf = (f) => (splitName(f.name).ext || (f.path || '').split('.').pop() || '').toLowerCase();
 const isImg = (f) => (f.type || '').startsWith('image/') || ['jpg', 'jpeg', 'png', 'gif', 'webp', 'avif', 'svg'].includes(extOf(f));
 const isVideo = (f) => (f.type || '').startsWith('video/') || ['mp4', 'mov', 'webm', 'm4v'].includes(extOf(f));
@@ -709,7 +730,7 @@ function card(p, o = {}) {
   const nc = S.db.comments.filter((c) => c.postId === p.id).length + nArchivadas(p.id, 'comments');
   const when = p.date ? (o.noDate ? (p.time || '') : `${fmtShort(p.date)}${p.time ? ' · ' + p.time : ''}`) : 'Sin fecha';
   return `<article class="card${overdue ? ' overdue' : ''}" data-act="open-post" data-id="${esc(p.id)}"${o.drag ? ' draggable="true"' : ''} style="--c:${st.color}">
-    <div class="thumb">${img ? (isVideo(img) ? miniMedia(img) : `<img loading="lazy" alt="" src="${esc(img.thumb || fileSrc(img))}">`) : ic('image', 22)}</div>
+    <div class="thumb">${img ? (isVideo(img) ? miniMedia(img) : `<img loading="lazy" alt="" ${img.thumb ? `src="${esc(img.thumb)}"` : srcAttrs(img)}>`) : ic('image', 22)}</div>
     <div class="cb">
       <div class="ctop"><h3>${p.priority === 'alta' ? '<i class="prio" title="Prioridad alta"></i>' : ''}${esc(p.title)}${hayArtefacto(p) ? ` <i class="intchip">${ic('play', 11)} Interactivo</i>` : ''}</h3>
         <button class="badge" data-act="status-menu" data-id="${esc(p.id)}">${esc(st.name)}</button></div>
@@ -1543,13 +1564,13 @@ function openFilePreview(fid) {
   const { post, file } = hit;
   const info = splitName(file.name);
   const all = (filesOf(post)[file.base || info.base] || []);
-  const src = fileSrc(file);
+  const src = mediaSrc(file);
   let media;
-  if (isImg(file)) media = `<img src="${esc(src)}" alt="${esc(file.name)}" data-act="file-zoom" data-f="${esc(file.id)}">`;
-  else if (isVideo(file)) media = `<video src="${esc(src)}" controls playsinline></video>`;
+  if (isImg(file)) media = `<img ${srcAttrs(file)} alt="${esc(file.name)}" data-act="file-zoom" data-f="${esc(file.id)}">`;
+  else if (isVideo(file)) media = `<video ${srcAttrs(file)} controls playsinline></video>`;
   else if (isPdf(file)) media = `<iframe src="${esc(src)}" title="${esc(file.name)}"></iframe>`;
   else if (isAudio(file)) media = `<div class="sonido"><span class="disco">${ic('music', 34)}</span><b>${esc(file.name)}</b>
-    <audio src="${esc(src)}" controls preload="metadata"></audio></div>`;
+    <audio ${srcAttrs(file)} controls preload="metadata"></audio></div>`;
   else if (verDocAqui(file)) media = `<div class="docvisor" id="docvisor"><p class="hint">Abriendo ${esc(Doc.comoSeLlama(file.name))}…</p></div>`;
   else media = `<div class="noprev"><span class="ext">${esc((extOf(file) || '?').toUpperCase())}</span><p class="hint">Este tipo de archivo no se puede ver aquí. Descárgalo para abrirlo.</p></div>`;
   openSheet(`<div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button>
@@ -1575,10 +1596,9 @@ function openFilePreview(fid) {
 /* ---------- multimedia: vistas previas y galería a pantalla completa ---------- */
 // Foto, primer cuadro del video (con ▶) o null si no se puede mostrar
 function miniMedia(f) {
-  const src = fileSrc(f);
-  if (!src) return null;
-  if (isImg(f)) return `<img loading="lazy" alt="" src="${esc(src)}">`;
-  if (isVideo(f)) return `<video class="vprev" src="${esc(src)}#t=0.1" muted playsinline preload="metadata"></video><i class="playic">${ic('play', 18)}</i>`;
+  if (!mediaSrc(f)) return null;
+  if (isImg(f)) return `<img loading="lazy" alt="" ${srcAttrs(f)}>`;
+  if (isVideo(f)) return `<video class="vprev" ${srcAttrs(f, '#t=0.1')} muted playsinline preload="metadata"></video><i class="playic">${ic('play', 18)}</i>`;
   if (isAudio(f)) return `<span class="miniaudio">${ic('music', 20)}</span><i class="playic">${ic('play', 18)}</i>`;
   return null;
 }
@@ -1630,11 +1650,10 @@ function abrirGaleria(files, inicio) {
   const lb = $('#lightbox');
   lb.innerHTML = `<div class="gal">
     <div class="galtrack">${files.map((f) => {
-      const src = fileSrc(f);
-      const m = isVideo(f) ? `<video src="${esc(src)}" controls playsinline preload="metadata"></video>`
-        : isImg(f) ? `<img src="${esc(src)}" alt="">`
+      const m = isVideo(f) ? `<video ${srcAttrs(f)} controls playsinline preload="none" data-dormido="1"></video>`
+        : isImg(f) ? `<img ${srcAttrs(f)} alt="">`
         : esAudio(f) ? `<div class="galaudio"><span class="disco">${ic('music', 34)}</span><b>${esc(f.name || '')}</b>
-            <audio src="${esc(src)}" controls preload="metadata" controlslist="nodownload"></audio></div>`
+            <audio ${srcAttrs(f)} controls preload="metadata" controlslist="nodownload"></audio></div>`
         : `<div class="galdoc"><span class="ext">${esc((extOf(f) || 'archivo').toUpperCase())}</span><small>${esc(f.name || '')}</small></div>`;
       return `<div class="galslide">${m}</div>`;
     }).join('')}</div>
@@ -1662,9 +1681,11 @@ function galActualizar(i) {
   }
   // el que sale de pantalla se pausa; el que queda a la vista se reproduce con sonido
   // (se recorren las láminas, no los videos: entre medio puede haber fotos)
+  despertarVideos(lb.querySelector('.galtrack'), i);
   lb.querySelectorAll('.galslide').forEach((lam, k) => {
     const v = lam.querySelector('video, audio'); if (!v) return;
     if (k !== i) { if (!v.paused) v.pause(); return; }
+    delete v.dataset.dormido;
     v.muted = false; v.volume = 1;
     const p = v.play();
     if (p && p.catch) p.catch(() => { /* el navegador prefiere que lo toque: quedan los controles */ });
@@ -1684,6 +1705,25 @@ function marcarSinSonido(v) {
 }
 document.addEventListener('loadedmetadata', (e) => marcarSinSonido(e.target), true);
 document.addEventListener('timeupdate', (e) => marcarSinSonido(e.target), true);
+
+/* Cuando una foto o un video no carga hay dos direcciones que probar (ver `mediaSrc`):
+   la de esta página, que tarda unos minutos en publicarse después de subir el archivo,
+   y la del repositorio, que Safari no sabe reproducir. Se prueba la otra una sola vez;
+   si tampoco, el recuadro lo dice en vez de quedarse en negro sin explicación. */
+const ES_MEDIA = { IMG: 1, VIDEO: 1, AUDIO: 1 };
+document.addEventListener('error', (e) => {
+  const el = e.target;
+  if (!el || !el.tagName || !ES_MEDIA[el.tagName] || !el.dataset) return;
+  const otra = el.dataset.otra;
+  if (otra && !el.dataset.reintento) {
+    el.dataset.reintento = '1';
+    el.src = otra;
+    if (el.load) el.load();
+    return;
+  }
+  const caja = el.closest('.galslide, .slide, .preview, .thumb, .fthumb');
+  if (caja) caja.classList.add('nocarga');
+}, true);
 function galMover(d) {
   if (!GAL) return;
   const t = $('#lightbox .galtrack'); if (!t) return;
@@ -1698,13 +1738,32 @@ function cerrarGaleria() {
 /* ---------- vista de resultado (lo que ven Flavio y Maca) ---------- */
 // Un archivo dentro del carrusel: foto, video o documento
 const CARRU = {}; // archivos de cada carrusel en pantalla, para abrirlos en la galería
+/* Cuántos videos de la tira se preparan de entrada. El teléfono solo puede tener unos
+   pocos videos abiertos a la vez: si se le piden veinte juntos, deja de abrirlos y los
+   que faltan se quedan en negro. Los demás esperan dormidos y despiertan al deslizar. */
+const VIDEOS_DESPIERTOS = 3;
 function slideHtml(f, i, id) {
-  const src = fileSrc(f);
-  if (isImg(f)) return `<div class="slide"><img loading="lazy" alt="" src="${esc(src)}" data-act="gal-carru" data-c="${esc(id)}" data-i="${i}"></div>`;
-  if (isVideo(f)) return `<div class="slide"><video src="${esc(src)}#t=0.1" controls playsinline preload="metadata"></video><button class="slidezoom" data-act="gal-carru" data-c="${esc(id)}" data-i="${i}" aria-label="Ver en grande">${ic('eye', 16)}</button></div>`;
+  if (isImg(f)) return `<div class="slide"><img loading="lazy" alt="" ${srcAttrs(f)} data-act="gal-carru" data-c="${esc(id)}" data-i="${i}"></div>`;
+  if (isVideo(f)) {
+    const dormido = i >= VIDEOS_DESPIERTOS;
+    return `<div class="slide"><video ${srcAttrs(f, '#t=0.1')} controls playsinline preload="${dormido ? 'none' : 'metadata'}"${dormido ? ' data-dormido="1"' : ''}></video><button class="slidezoom" data-act="gal-carru" data-c="${esc(id)}" data-i="${i}" aria-label="Ver en grande">${ic('eye', 16)}</button></div>`;
+  }
   if (isAudio(f)) return `<div class="slide audio"><div class="sonido"><span class="disco">${ic('music', 30)}</span><b>${esc(splitName(f.name).label || f.name)}</b>
-    <audio src="${esc(src)}" controls preload="metadata"></audio></div></div>`;
+    <audio ${srcAttrs(f)} controls preload="metadata"></audio></div></div>`;
   return `<div class="slide doc" data-act="file-open" data-f="${esc(f.id)}"><span class="ext">${esc((extOf(f) || 'archivo').toUpperCase())}</span><small>${esc(f.name || '')}</small><small>Tocar para abrir</small></div>`;
+}
+/* El video que se está mirando —y el de al lado, para que no haya que esperarlo—
+   se preparan; el resto sigue dormido. */
+function despertarVideos(track, i) {
+  if (!track) return;
+  const laminas = track.children;
+  for (let k = Math.max(0, i - 1); k <= Math.min(laminas.length - 1, i + 1); k++) {
+    const v = laminas[k] && laminas[k].querySelector('video[data-dormido]');
+    if (!v) continue;
+    delete v.dataset.dormido;
+    v.preload = 'metadata';
+    v.load();
+  }
 }
 function carruselHtml(files, id) {
   if (!files.length) return '';
@@ -5135,7 +5194,7 @@ function renderPrompt() {
       <textarea class="area" id="pr-texto" style="min-height:260px;font-size:0.82rem">${esc(PR.texto)}</textarea>
       ${imgs.length ? `<label class="lbl">Fotos de la entrega <small>versión final</small></label>
       <div class="prfotos">${imgs.map((f, i) => `<button class="prfoto" data-act="pr-copiar-foto" data-f="${esc(f.id)}">
-        <img loading="lazy" alt="" src="${esc(fileSrc(f))}"><span>${ic('copy', 15)} Foto ${i + 1} + prompt</span></button>`).join('')}</div>
+        <img loading="lazy" alt="" ${srcAttrs(f)}><span>${ic('copy', 15)} Foto ${i + 1} + prompt</span></button>`).join('')}</div>
       <p class="hint">Copia la foto y el prompt juntos: en Gemini pegas una sola vez con Ctrl+V (o mantén apretado → Pegar).</p>` : ''}
     </div>
     <div class="pf">
@@ -7392,6 +7451,7 @@ document.addEventListener('scroll', (e) => {
   if (!t.classList || !t.classList.contains('carru-track')) return;
   const i = Math.round(t.scrollLeft / Math.max(1, t.clientWidth));
   const c = t.parentElement;
+  despertarVideos(t, i);
   const dots = c.querySelectorAll('.carru-dots i');
   dots.forEach((d, n) => d.classList.toggle('on', n === i));
   const n = c.querySelector('.carru-n');

@@ -464,6 +464,21 @@ Donde antes estaban los *hashtags* ahora está el **guión / voz en off**, porqu
 - **Quitar la tabla** la saca sin tocar el texto de abajo, que sirve para notas sueltas (“música: algo tranquilo, piano”).
 - Flavio y Maca la ven, pero no la editan. En el teléfono se desliza hacia el lado para ver todas las columnas.
 
+## Ajustes del equipo: encender y apagar funciones desde la app
+
+Dentro de **Ajustes → Equipo** hay un panel, **Ajustes del equipo**, que solo ve Javi. Son interruptores para prender y apagar funciones **de toda la app, para todos**, sin tener que pedir un cambio de código:
+
+| Interruptor | Apagado… |
+|---|---|
+| **Compartir con enlace** | Desaparecen los botones de compartir de las piezas, los archivos y las carpetas de Marca. Para ver algo hay que entrar al cronograma. |
+| **Zumbido** | Se saca el botón del rayo de la pieza. Los avisos de siempre no cambian. |
+| **Importar mensajes de WhatsApp** | Se esconde la herramienta de importar. |
+| **Archivar sola una pieza publicada** | Las publicadas se quedan a la vista junto con todo lo demás, en vez de irse al archivo. |
+
+No es un ajuste del teléfono: **viaja en los datos compartidos**, así que lo que Javi apague se apaga también para Flavio y para Maca en cuanto abran la app. Cada interruptor dice, debajo, qué está pasando ahora mismo según esté encendido o apagado, y el panel muestra quién hizo el último cambio y cuándo. En solo lectura se ven pero no se pueden mover.
+
+Ahora mismo **Compartir con enlace está apagado**: la idea es que lo que se sube se revise dentro del cronograma y no de a enlaces sueltos por fuera. Se vuelve a encender desde el mismo panel.
+
 ## Compartir con enlace directo (solo Javi)
 
 En cada pieza —desde el botón de compartir del editor, del feed o de la vista de resultado— se abre la lista de lo que se puede mandar:

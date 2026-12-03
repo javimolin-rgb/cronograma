@@ -520,6 +520,15 @@ details.hist summary{cursor:pointer;font-weight:700;font-size:0.84375rem;padding
 .sgrid .h{font-size:0.71875rem;font-weight:800;color:var(--muted);text-align:center;text-transform:uppercase;letter-spacing:.04em}
 .sgrid .n{font-weight:600;font-size:0.875rem;padding:8px 0}
 .sgrid .n small{display:block;color:var(--muted);font-weight:500;font-size:0.75rem}
+/* Panel de ajustes del equipo */
+.ajlist{display:flex;flex-direction:column;gap:2px;background:var(--surface);border-radius:var(--r);padding:4px 12px;box-shadow:inset 0 0 0 1px var(--line)}
+.ajrow{display:flex;align-items:center;gap:12px;padding:12px 0}
+.ajrow+.ajrow{border-top:1px solid var(--line)}
+.ajtxt{flex:1;min-width:0}
+.ajtxt b{display:block;font-size:0.875rem;font-weight:700}
+.ajtxt small{display:block;color:var(--muted);font-size:0.75rem;margin-top:2px}
+.ajrow.off .ajtxt b{color:var(--muted)}
+.ajrow .sw{flex:none}
 .sw{position:relative;display:inline-block;width:46px;height:28px;justify-self:center}
 .sw input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
 .sw span{position:absolute;inset:0;border-radius:14px;background:var(--surface2);box-shadow:inset 0 0 0 1px var(--line);transition:.15s}

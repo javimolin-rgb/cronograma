@@ -19186,6 +19186,15 @@
     "db10db45-7eea-498b-bef7-0fc0093ab3b8"
    ],
    "seguidas": []
+  },
+  {
+   "id": "_equipo",
+   "ajustes": {
+    "compartir": false
+   },
+   "createdAt": "2026-12-03T21:12:59.000Z",
+   "updatedAt": "2026-12-03T21:12:59.000Z",
+   "updatedBy": "javi"
   }
  ],
  "push_subs": [

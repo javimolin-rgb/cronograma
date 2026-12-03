@@ -395,6 +395,43 @@ const DEFAULT_EV = {
   status: { app: 1, push: 0 }, reschedule: { app: 1, push: 1 }, update: { app: 1, push: 0 }, deadline: { app: 1, push: 0 },
   reaccion: { app: 1, push: 0 }, supervision: { app: 1, push: 1 }
 };
+/* ---------- Ajustes del equipo ----------
+   Los cambia Javi desde la app y le llegan a todos, porque viajan en los datos
+   compartidos y no en el teléfono de cada uno. Van en una fila de “prefs” con un
+   id reservado: las otras filas de esa tabla son las de cada persona.
+   Para sumar un interruptor nuevo basta agregarlo a esta lista y preguntar por
+   él con ajuste('…') donde corresponda. */
+const AJ_ID = '_equipo';
+const AJUSTES = [
+  { id: 'compartir', nombre: 'Compartir con enlace', def: true,
+    si: 'Se puede sacar el enlace de una pieza, un archivo o una carpeta y mandarlo por fuera.',
+    no: 'Sin botones de compartir: para ver algo hay que entrar al cronograma.' },
+  { id: 'zumbido', nombre: 'Zumbido', def: true,
+    si: 'Dentro de una pieza se puede mandar un aviso urgente al resto del equipo.',
+    no: 'Se saca el botón del rayo. Los avisos de siempre no cambian.' },
+  { id: 'importar', nombre: 'Importar mensajes de WhatsApp', def: true,
+    si: 'Se pueden volcar conversaciones de WhatsApp al cronograma.',
+    no: 'Se esconde la herramienta de importar.' },
+  { id: 'autoarchivo', nombre: 'Archivar sola una pieza publicada', def: true,
+    si: 'Al pasar a Publicado, la pieza sale de las listas y queda en el archivo.',
+    no: 'Las publicadas se quedan a la vista, junto con todo lo demás.' }
+];
+const filaAjustes = () => (S.db && S.db.prefs ? S.db.prefs.find((x) => x.id === AJ_ID) : null) || null;
+function ajuste(k) {
+  const f = filaAjustes(), v = f && f.ajustes ? f.ajustes[k] : undefined;
+  return v === undefined ? !!(AJUSTES.find((a) => a.id === k) || {}).def : !!v;
+}
+async function guardarAjuste(k, v) {
+  if (!esAdmin() || !requireWrite()) return false;
+  const old = filaAjustes() || { id: AJ_ID, createdAt: nowISO() };
+  await save('prefs', Object.assign({}, old, { id: AJ_ID,
+    ajustes: Object.assign({}, old.ajustes, { [k]: !!v }),
+    updatedAt: nowISO(), updatedBy: S.me.id }));
+  return true;
+}
+// Compartir con enlace: además de estar encendido, sigue siendo cosa de Javi
+const puedeCompartir = () => esAdmin() && ajuste('compartir');
+
 function prefsOf(pid) {
   const p = S.db.prefs.find((x) => x.id === pid) || {};
   const events = {};
@@ -673,7 +710,7 @@ function filtered(conArchivadas) {
 const filterCount = () => ['person', 'platform', 'status', 'format'].filter((k) => S.f[k]).length;
 /* Una pieza publicada está en el archivo: el trabajo se terminó y deja de estorbar
    en las listas de lo que falta. Sale del archivo solo si la sacan a mano. */
-const archivada = (p) => p.status === 'publicado' && !p.desarchivada;
+const archivada = (p) => ajuste('autoarchivo') && p.status === 'publicado' && !p.desarchivada;
 const archivadas = () => S.db.posts.filter(archivada).length;
 // Desde cuándo está archivada (lo que se muestra dentro de la pieza)
 const archivadaDesde = (p) => p.publishedAt || p.statusChangedAt || p.updatedAt || p.createdAt;
@@ -1566,7 +1603,7 @@ function openFilePreview(fid) {
       </div>
       ${esAdmin() && all.length > 1 ? `<label class="lbl">Otras versiones</label><div class="vlist">${all.map((v) => `<button class="vrow${v.id === file.id ? ' on' : ''}" data-act="file-open" data-f="${esc(v.id)}"><b>v${v.version}</b><span>${esc(v.name)}</span><small>${esc(prettySize(v.size))}</small></button>`).join('')}</div>` : ''}
     </div>
-    <div class="pf" id="pfarchivo">${esAdmin() ? `<button class="btn ghost" data-act="file-compartir" data-f="${esc(file.id)}" aria-label="Compartir enlace" title="Compartir enlace">${ic('share', 18)}</button>` : ''}
+    <div class="pf" id="pfarchivo">${puedeCompartir() ? `<button class="btn ghost" data-act="file-compartir" data-f="${esc(file.id)}" aria-label="Compartir enlace" title="Compartir enlace">${ic('share', 18)}</button>` : ''}
       <button class="btn ghost" data-act="open-post" data-id="${esc(post.id)}">Ver pieza</button>
       <button class="btn" data-act="file-dl" data-f="${esc(file.id)}">${ic('download', 18)} Descargar</button></div>`, true);
   if (verDocAqui(file)) abrirDocumento(file);
@@ -1748,7 +1785,7 @@ function viewResultados() {
         ${publicadoHtml(p)}
         <div class="resacts">
           ${textoPublicacion(p) ? `<button class="btn ghost sm" data-act="copiar-texto" data-id="${esc(p.id)}">${ic('copy', 15)} Copiar texto</button>` : ''}
-          ${esAdmin() ? `<button class="btn ghost sm" data-act="compartir-pieza" data-id="${esc(p.id)}">${ic('share', 15)} Compartir</button>` : ''}
+          ${puedeCompartir() ? `<button class="btn ghost sm" data-act="compartir-pieza" data-id="${esc(p.id)}">${ic('share', 15)} Compartir</button>` : ''}
           <button class="btn ghost sm" data-act="open-post" data-id="${esc(p.id)}">${ic('msg', 15)} Comentar</button>
           ${files.length ? `<button class="btn ghost sm" data-act="dl-final" data-id="${esc(p.id)}">${ic('download', 15)} Descargar</button>` : ''}
         </div>
@@ -1818,7 +1855,7 @@ function postHtml(p, t) {
         <button class="btn ghost sm" data-act="feed-cambios" data-id="${esc(p.id)}">Pedir cambios</button>` : `<span class="postok">${ic('check', 16)} ${esc(st.name)}</span>`}
         <button class="btn ghost sm postabrir" data-act="open-post" data-id="${esc(p.id)}">Abrir</button>
         ${esAdmin() ? `<button class="iconbtn" data-act="exp-open" data-id="${esc(p.id)}" aria-label="Para publicar" title="Para publicar: bajar los archivos y copiar el texto">${ic('download', 16)}</button>
-        <button class="iconbtn" data-act="compartir-pieza" data-id="${esc(p.id)}" aria-label="Compartir" title="Compartir">${ic('share', 16)}</button>` : ''}
+        ${puedeCompartir() ? `<button class="iconbtn" data-act="compartir-pieza" data-id="${esc(p.id)}" aria-label="Compartir" title="Compartir">${ic('share', 16)}</button>` : ''}` : ''}
       </div>
       ${artefactoHtml(p, false)}
       ${marcaEnPiezaHtml(p, false)}
@@ -2722,7 +2759,7 @@ function viewMarca() {
       <div class="migabox">${miga}<small>${cuentas}</small></div>
       <div class="chips">
         ${dentro.n > recursosEn(aqui).length || S.marcaTodo ? `<button class="chip${S.marcaTodo ? ' on' : ''}" data-act="marca-todo">Ver todo junto</button>` : ''}
-        ${soyJavi ? `<button class="chip" data-act="marca-enlace-carpeta" data-c="${esc(aqui)}">${ic('share', 13)} Enlace</button>` : ''}
+        ${puedeCompartir() ? `<button class="chip" data-act="marca-enlace-carpeta" data-c="${esc(aqui)}">${ic('share', 13)} Enlace</button>` : ''}
         ${soyJavi && aqui ? `<button class="chip" data-act="marca-carpeta-menu" data-c="${esc(aqui)}">${ic('sliders', 13)} Esta carpeta</button>` : ''}
       </div>
     </div>
@@ -2748,7 +2785,7 @@ function viewMarca() {
         <span class="carpt"><b>${esc(f.nombre)}</b><small>${esc(det)}</small></span>
         <i class="carpfl">${ic('right', 17)}</i></button>
       ${soyJavi ? `<div class="recacts">
-        <button class="iconbtn" data-act="marca-enlace-carpeta" data-c="${esc(f.id)}" aria-label="Compartir la carpeta" title="Compartir la carpeta">${ic('share', 16)}</button>
+        ${puedeCompartir() ? `<button class="iconbtn" data-act="marca-enlace-carpeta" data-c="${esc(f.id)}" aria-label="Compartir la carpeta" title="Compartir la carpeta">${ic('share', 16)}</button>` : ''}
         <button class="iconbtn" data-act="marca-carpeta-menu" data-c="${esc(f.id)}" aria-label="Más" title="Más">${ic('sliders', 17)}</button>
       </div>` : ''}
     </div>`;
@@ -2866,7 +2903,7 @@ function menuRecurso(gid) {
       <p class="hint">Sin esto lo pueden ver y escuchar, pero no bajar: les aparece un botón para pedírtelo. Ojo: el repositorio es público, así que es un acuerdo del equipo, no un candado.</p>
       <label class="lbl">Archivos</label>
       <div class="vlist">${g.items.map((x) => `<button class="vrow" data-act="marca-bajar-uno" data-id="${esc(x.id)}"><b>${esc((extOf(x) || '').toUpperCase())}</b><span>${esc(x.name)}</span><small>${esc(prettySize(x.size))}</small></button>`).join('')}</div>
-      <button class="btn ghost sm" data-act="marca-enlace" data-id="${esc(g.principal.id)}" style="margin-top:12px">${ic('link', 15)} Copiar enlace</button>
+      ${puedeCompartir() ? `<button class="btn ghost sm" data-act="marca-enlace" data-id="${esc(g.principal.id)}" style="margin-top:12px">${ic('link', 15)} Copiar enlace</button>` : ''}
     </div>
     <div class="pf"><button class="btn ghost danger" data-act="marca-quitar" data-g="${esc(g.id)}">${ic('trash', 17)} Quitar</button>
       <button class="btn" data-act="rec-guardar" data-g="${esc(g.id)}">Guardar</button></div>`, true);
@@ -2889,9 +2926,9 @@ function menuCarpeta(id) {
       <input class="field" id="carp-nombre" value="${esc(f.nombre)}">
       <label class="lbl">Dentro de</label>
       <select class="sel" id="carp-padre">${opcionesHtml(opcionesCarpeta(fuera, true), f.padre)}</select>`}
-      <label class="lbl">Compartir</label>
+      ${puedeCompartir() ? `<label class="lbl">Compartir</label>
       <button class="btn ghost sm" data-act="marca-enlace-carpeta" data-c="${esc(f.id)}">${ic('link', 15)} Copiar el enlace de la carpeta</button>
-      <p class="hint">El enlace abre el cronograma justo en esta carpeta, con todo lo que tenga adentro.</p>
+      <p class="hint">El enlace abre el cronograma justo en esta carpeta, con todo lo que tenga adentro.</p>` : ''}
       <button class="btn ghost sm" data-act="marca-nueva" data-c="${esc(f.id)}" style="margin-top:10px">${ic('folder', 15)} Crear una carpeta aquí dentro</button>
     </div>
     <div class="pf">${f.fija ? `<button class="btn" data-act="marca-ir-hoja" data-c="${esc(f.id)}">Abrir la carpeta</button>`
@@ -3493,8 +3530,10 @@ function openMe() {
           <label class="sw"><input type="checkbox" data-ev="${e.id}" data-ch="push"${pr.events[e.id].push && !e.appOnly ? ' checked' : ''}${e.appOnly ? ' disabled' : ''}><span></span></label>`).join('')}
       </div>
       <p class="hint">“App” = campana dentro de la aplicación. “Celular” = notificación del teléfono, incluso con la app cerrada.</p>
-      ${esAdmin() && store.mode === 'github' ? `<label class="lbl">Equipo</label>
-      <button class="btn ghost block" data-act="disp-ver">${ic('phone', 18)} Dispositivos <small style="margin-left:auto;color:var(--muted)">${S.db.dispositivos.length || S.db.push_subs.length}</small></button>
+      ${esAdmin() ? `<label class="lbl">Equipo</label>
+      <button class="btn ghost block" data-act="ajustes-equipo">${ic('sliders', 18)} Ajustes del equipo <small style="margin-left:auto;color:var(--muted)">${AJUSTES.filter((a) => !ajuste(a.id)).length || ''}${AJUSTES.filter((a) => !ajuste(a.id)).length ? ' apagado' + (AJUSTES.filter((a) => !ajuste(a.id)).length === 1 ? '' : 's') : 'todo encendido'}</small></button>
+      <p class="hint">Encender y apagar funciones para todo el equipo, sin tener que pedirlo.</p>` : ''}
+      ${esAdmin() && store.mode === 'github' ? `<button class="btn ghost block" data-act="disp-ver">${ic('phone', 18)} Dispositivos <small style="margin-left:auto;color:var(--muted)">${S.db.dispositivos.length || S.db.push_subs.length}</small></button>
       <p class="hint">Qué teléfonos y computadores tienen la app, con qué persona y si reciben notificaciones.</p>` : ''}
       ${puedeImportar() ? `<label class="lbl">Herramientas</label>
       <button class="btn ghost block" data-act="import-open">${ic('msg', 18)} Importar mensajes</button>
@@ -3508,6 +3547,24 @@ function openMe() {
   renderPushBox();
   if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ type: 'version' });
 }
+/* El panel de ajustes del equipo: solo lo ve Javi, y lo que apague aquí se apaga
+   para todos en cuanto abran la app. */
+function openAjustes() {
+  if (!esAdmin()) return;
+  const f = filaAjustes(), puede = store.canWrite;
+  openSheet(`<div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button><h2>Ajustes del equipo</h2><span style="width:40px"></span></div>
+    <div class="pb">
+      <p class="hint" style="margin-top:0">Esto no es de este teléfono: lo que apagues aquí se apaga para <b>Flavio, Maca y tú</b> en cuanto abran la app. Esta pantalla solo la ves tú.</p>
+      ${puede ? '' : '<p class="hint">Ahora mismo estás en <b>solo lectura</b>: para cambiarlos, entra con tu clave desde Ajustes.</p>'}
+      <div class="ajlist">${AJUSTES.map((a) => { const on = ajuste(a.id); return `<div class="ajrow${on ? '' : ' off'}">
+        <div class="ajtxt"><b>${esc(a.nombre)}</b><small>${esc(on ? a.si : a.no)}</small></div>
+        <label class="sw"><input type="checkbox" data-aj="${esc(a.id)}"${on ? ' checked' : ''}${puede ? '' : ' disabled'}><span></span></label>
+      </div>`; }).join('')}</div>
+      ${f && f.updatedAt ? `<p class="hint">Último cambio: ${esc(person(f.updatedBy || 'javi').name)}, ${esc(ago(f.updatedAt))}.</p>`
+        : '<p class="hint">Todavía no has cambiado ninguno: están todos como vienen de fábrica.</p>'}
+    </div>`);
+}
+
 function ghBoxHtml() {
   const admin = esAdmin();
   if (!store.canWrite) {
@@ -3570,6 +3627,7 @@ function openEditor(id, preset = {}) {
 let ENLACE = null;
 function compartir(url, titulo, texto) {
   if (!url) return false;
+  if (!ajuste('compartir')) { toast('Compartir con enlace está apagado en los ajustes del equipo', 3800); return false; }
   ENLACE = { url, titulo: titulo || CFG.APP_NAME, texto: texto || '' };
   openSheet(`<div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button><h2>Compartir</h2><span style="width:40px"></span></div>
     <div class="pb">
@@ -3601,6 +3659,7 @@ function cosasDeLaPieza(p) {
   return out;
 }
 function compartirPieza(id) {
+  if (!ajuste('compartir')) { toast('Compartir con enlace está apagado en los ajustes del equipo', 3800); return; }
   const p = (ED && ED.d && ED.d.id === id) ? ED.d : S.db.posts.find((x) => x.id === id);
   if (!p) return;
   const cosas = cosasDeLaPieza(p);
@@ -3879,7 +3938,7 @@ function renderEditor() {
   const st = statusOf(d.status);
   const html = `
   <div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button><h2>${old ? 'Editar pieza' : 'Nueva pieza'}</h2>
-    ${old ? `<div class="phacts">${old && store.canWrite && P.length > 1 ? `<button class="iconbtn zumb" data-act="zum-abrir" aria-label="Mandar un zumbido" title="Zumbido: aviso urgente">${ic('zap')}</button>` : ''}${(() => { const on = recibeAvisos(S.me.id, old); return `<button class="iconbtn avisos${on ? ' on' : ''}" data-act="ed-avisos" aria-label="${on ? 'Silenciar avisos de esta pieza' : 'Activar avisos de esta pieza'}" title="${on ? 'Recibes avisos de esta pieza' : 'Avisos de esta pieza apagados'}">${ic(on ? 'bell' : 'bellOff')}</button>`; })()}<button class="iconbtn danger" data-act="ed-delete" aria-label="Eliminar">${ic('trash')}</button></div>` : '<span style="width:40px"></span>'}</div>
+    ${old ? `<div class="phacts">${old && store.canWrite && P.length > 1 && ajuste('zumbido') ? `<button class="iconbtn zumb" data-act="zum-abrir" aria-label="Mandar un zumbido" title="Zumbido: aviso urgente">${ic('zap')}</button>` : ''}${(() => { const on = recibeAvisos(S.me.id, old); return `<button class="iconbtn avisos${on ? ' on' : ''}" data-act="ed-avisos" aria-label="${on ? 'Silenciar avisos de esta pieza' : 'Activar avisos de esta pieza'}" title="${on ? 'Recibes avisos de esta pieza' : 'Avisos de esta pieza apagados'}">${ic(on ? 'bell' : 'bellOff')}</button>`; })()}<button class="iconbtn danger" data-act="ed-delete" aria-label="Eliminar">${ic('trash')}</button></div>` : '<span style="width:40px"></span>'}</div>
   <div class="pb" id="pb">
     <input id="e-title" class="title-in" placeholder="Título de la pieza" value="${esc(d.title)}" autocomplete="off">
     ${historialTextoHtml(d, 'title')}
@@ -4076,7 +4135,7 @@ function renderEditor() {
       <div class="chips">${P.filter((x) => x.id !== S.me.id).map((x) => `<button class="chip" data-act="ed-mention" data-v="${esc(x.name)}">@${esc(x.name)}</button>`).join('')}<button class="btn sm" data-act="ed-comment" style="margin-left:auto">Comentar</button></div></div>
     ` : '<p class="hint" style="margin-top:20px">Guarda la pieza para poder comentar y ver el historial.</p>'}
   </div>
-  <div class="pf">${old && esAdmin() ? `<button class="btn ghost" data-act="compartir-pieza" data-id="${esc(d.id)}" aria-label="Compartir" title="Compartir con enlace">${ic('share', 18)}</button>
+  <div class="pf">${old && esAdmin() ? `${puedeCompartir() ? `<button class="btn ghost" data-act="compartir-pieza" data-id="${esc(d.id)}" aria-label="Compartir" title="Compartir con enlace">${ic('share', 18)}</button>` : ''}
     <button class="btn ghost" data-act="pr-open" data-id="${esc(d.id)}" aria-label="Prompt para la IA">${ic('copy', 18)}</button>` : ''}
     ${esAdmin() && store.canWrite ? `<button class="btn ghost" data-act="aviso-abrir" aria-label="Avisar para revisar" title="Avisar para revisar">${ic('send', 18)}</button>` : ''}
     <button class="btn block" data-act="ed-save">${old ? 'Guardar cambios' : 'Crear pieza'}${old && ((ED.comment || '').trim() || (ED.comFiles || []).length) ? ' y comentar' : ''}</button></div>`;
@@ -5213,7 +5272,7 @@ function pedirContrasena() {
 /* ---------- importar conversaciones (pegadas o reenviadas desde WhatsApp) ---------- */
 let IMP = null;
 const W = () => window.WhatsApp;
-const puedeImportar = () => (CFG.IMPORT_PEOPLE || []).includes(S.me.id) && store.canWrite;
+const puedeImportar = () => (CFG.IMPORT_PEOPLE || []).includes(S.me.id) && store.canWrite && ajuste('importar');
 const hashCorto = (t) => { let h = 0; for (let i = 0; i < t.length; i++) { h = (h * 31 + t.charCodeAt(i)) | 0; } return Math.abs(h).toString(36); };
 const impId = (m) => 'wa_' + m.at.slice(0, 16) + '_' + (m.persona || m.autor || 'x').toLowerCase().slice(0, 6) + '_' + hashCorto((m.original || m.texto || '').slice(0, 60));
 const idsImportados = (postId) => new Set(S.db.comments.filter((c) => c.postId === postId).flatMap((c) => [c.impId || c.waId].concat(c.impIds || [])).filter(Boolean));
@@ -6453,7 +6512,7 @@ const ACTS = {
     guardarUI(); renderAll(); openMe();
   },
   'buscar-update': (el) => buscarActualizacion(el),
-  'zum-abrir': () => abrirZumbido(),
+  'zum-abrir': () => { if (ajuste('zumbido')) abrirZumbido(); },
   'zum-cerrar': () => { ZUM = null; const c = $('#avisocapa'); if (c) c.remove(); },
   'zum-para': (el) => {
     sincroZumbido();
@@ -6882,6 +6941,7 @@ const ACTS = {
     toast(await copiarTexto(txt) ? `Copiado · ${txt.length} caracteres${(ED.d.hashtags || '').trim() ? ' (con los hashtags)' : ''}` : 'No se pudo copiar; selecciona el texto a mano', 3500);
   },
   'compartir-pieza': (el, e) => { if (e) e.stopPropagation(); if (esAdmin()) compartirPieza(el.dataset.id); },
+  'ajustes-equipo': () => openAjustes(),
   'comp-uno': async (el) => {
     const c = COMPARTIR && COMPARTIR.cosas[+el.dataset.i]; if (!c) return;
     if (c.texto && !c.url) { toast(await copiarTexto(c.texto) ? `Copiado · ${c.texto.length} caracteres` : 'No se pudo copiar', 3000); return; }
@@ -7129,6 +7189,18 @@ document.addEventListener('input', (e) => {
 });
 document.addEventListener('change', (e) => {
   const t = e.target;
+  // los interruptores del panel de ajustes del equipo
+  if (t.dataset && t.dataset.aj) {
+    const k = t.dataset.aj, v = t.checked;
+    const a = AJUSTES.find((x) => x.id === k);
+    guardarAjuste(k, v).then((ok) => {
+      if (!ok) { t.checked = !v; return; }                 // no se pudo guardar: vuelve como estaba
+      renderAll();                                         // aparecen o desaparecen los botones
+      openAjustes();                                       // y el panel se redibuja con el texto nuevo
+      toast(`${a ? a.nombre : k}: ${v ? 'encendido' : 'apagado'} para todo el equipo`, 3600);
+    });
+    return;
+  }
   if (t.dataset && t.dataset.impFoto != null && t.files && t.files[0]) { ponerFoto(+t.dataset.impFoto, t.files[0]); return; }
   if (t.dataset && t.dataset.act === 'imp-usar') {
     const m = IMP.msgs[+t.dataset.i]; m.usar = t.checked;

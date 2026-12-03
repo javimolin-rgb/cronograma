@@ -15204,13 +15204,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:31:35.425Z"
+   "createdAt": "2026-12-03T15:31:35.425Z",
+   "readAt": "2026-12-03T15:33:08.288Z"
   },
   {
    "id": "fa96577e-74d2-4608-820d-9b28c014b631",

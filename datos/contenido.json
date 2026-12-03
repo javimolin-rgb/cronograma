@@ -8362,9 +8362,9 @@
    "date": "2026-12-13",
    "inicio": "2026-11-30",
    "format": "carrusel",
-   "status": "espera",
+   "status": "cambios",
    "priority": "normal",
-   "revisions": 0,
+   "revisions": 1,
    "desarchivada": false,
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "platforms": [
@@ -8535,9 +8535,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-03T21:01:42.473Z",
+   "updatedAt": "2026-12-03T21:01:48.835Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-03T21:01:42.473Z",
+   "statusChangedAt": "2026-12-03T21:01:48.835Z",
    "publishedAt": null
   },
   {
@@ -13569,6 +13569,19 @@
  ],
  "activity": [
   {
+   "id": "29a29593-6b6f-442b-9eb6-42d562473fbf",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Esperando aprobación a Cambios",
+   "meta": {
+    "from": "espera",
+    "to": "cambios"
+   },
+   "createdAt": "2026-12-03T21:01:48.835Z"
+  },
+  {
    "id": "13b873ff-c12c-4cb9-b92f-caff8daa8d79",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15740,6 +15753,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ff12edda-d5da-4e9e-b4aa-1863600a99b4",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Cambios",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Cambios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-03T21:01:48.836Z"
+  },
+  {
+   "id": "f05d8ce5-4ea4-4393-8e25-36e64afc3fb9",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Cambios",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Cambios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-03T21:01:48.836Z"
+  },
   {
    "id": "ceac9f44-27e0-475f-a449-e9406a376f19",
    "to": "flavio",

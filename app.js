@@ -4594,9 +4594,11 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
     }
     // el primer fotograma dibujado: a partir de aquí sí hay algo que grabar
     await new Promise((ok) => {
-      const uno = () => { ctx.drawImage(v, 0, 0, c.width, c.height); ok(); };
+      let hecho = false;
+      const uno = () => { if (hecho) return; hecho = true; try { ctx.drawImage(v, 0, 0, c.width, c.height); } catch (e) { /* aún no hay nada que dibujar */ } ok(); };
       if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(uno);
       else setTimeout(uno, 120);
+      setTimeout(uno, 8000);   // si el primer cuadro no llega, se sigue igual y lo caza el vigía
     });
     rec.start(600);
     /* Si el aparato no alcanza a ir al ritmo del video, la grabación —que corre con el
@@ -4605,6 +4607,12 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
        se corta apenas se nota, en vez de hacer esperar todo el video para nada. */
     const t0 = v.currentTime, w0 = performance.now();
     let grabadoMs = 0, ultimaMirada = w0, atrasado = '';
+    /* El bucle de dibujo solo se entera de que hay que parar cuando llega un fotograma.
+       Si dejan de llegar —el aparato se quedó sin aire, o la app se fue a segundo plano,
+       que en el teléfono congela el video— no llega ninguno más y la compresión se queda
+       pegada para siempre. Por eso el vigía puede terminarlo él mismo (`cortar`). */
+    let cortar = null, ultimoCuadro = w0;
+    const SIN_CUADROS = 20000;
     const vigia = setInterval(() => {
       const ahora = performance.now();
       if (rec.state === 'recording') grabadoMs += ahora - ultimaMirada;
@@ -4613,6 +4621,13 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
       if (pared > 6 && avanzo < pared * 0.85) {
         atrasado = `este aparato va ${Math.round((1 - avanzo / pared) * 100)}% más lento que el video, así que la copia saldría pegada`;
         try { v.pause(); } catch (e) { /* el bucle termina igual */ }
+      }
+      if (ahora - ultimoCuadro > SIN_CUADROS) {
+        atrasado = document.hidden
+          ? 'la app pasó a segundo plano mientras achicaba el video: tiene que quedarse abierta y a la vista hasta que termine'
+          : 'el video dejó de avanzar mientras se achicaba (el aparato no dio más)';
+        try { v.pause(); } catch (e) { /* da igual: se corta abajo */ }
+        if (cortar) cortar();
       }
     }, 400);
     let atascos = 0, atascoDesde = 0, perdido = 0;
@@ -4640,6 +4655,7 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
     // cada cuánto toca dibujar, en tiempo del video
     const cadaCuanto = 1 / paso.fps;
     await new Promise((ok) => {
+      cortar = ok;
       let ultimo = 0, previo = -1, proximo = -1;
       const dibujar = (ahora, meta) => {
         if (v.ended || (v.paused && !v.seeking)) return ok();
@@ -4655,7 +4671,7 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
         }
         proximo = Math.max(proximo + cadaCuanto, t + cadaCuanto * 0.5);
         ctx.drawImage(v, 0, 0, c.width, c.height);
-        dibujados++;
+        dibujados++; ultimoCuadro = performance.now();
         if (previo >= 0 && t > previo) saltos.push(t - previo);
         previo = t;
         if (rec.state === 'paused') seguir();          // volvió a haber fotogramas
@@ -4666,9 +4682,11 @@ async function comprimirVideo(file, objetivo, alAvanzar, escalon) {
       dibujar();
     });
     clearInterval(vigia);
-    if (rec.state === 'paused') rec.resume();
-    rec.stop();
-    await listo;
+    cortar = null;
+    try { if (rec.state === 'paused') rec.resume(); } catch (e) { /* ya estaba detenida */ }
+    try { if (rec.state !== 'inactive') rec.stop(); } catch (e) { /* ya estaba detenida */ }
+    // si la grabadora no avisa que terminó, no se espera para siempre: con lo grabado basta
+    await Promise.race([listo, new Promise((ok) => setTimeout(ok, 15000))]);
     if (atrasado) throw new Error(atrasado);
     if (atascos) console.warn(`el video se atascó ${atascos} ${atascos === 1 ? 'vez' : 'veces'} al comprimir (${Math.round(perdido / 100) / 10}s)`);
     try { actx.close(); } catch (e) { /* nada */ }

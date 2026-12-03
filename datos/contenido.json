@@ -389,8 +389,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:50:50.243Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-03T15:54:03.504Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -9607,6 +9607,14 @@
  ],
  "comments": [
   {
+   "id": "40bea46b-c29a-4e4d-b571-eeef9e926f6a",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Eso!!!! Solo modificar el así que aparece dos veces",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:54:03.509Z"
+  },
+  {
    "id": "4c237124-831d-4c99-84fb-dc43493ae700",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "javi",
@@ -13245,6 +13253,16 @@
  ],
  "activity": [
   {
+   "id": "a78b2a8a-e692-4e0f-90b6-4264230a2238",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:54:03.512Z"
+  },
+  {
    "id": "a6b974bd-6448-4ba4-a608-a078624d1d9f",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15293,6 +15311,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "de5d7ca7-9495-44a4-95f0-914038b095fd",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Eso!!!! Solo modificar el así que aparece dos veces",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Eso!!!! Solo modificar el así que aparece dos veces",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:54:03.514Z"
+  },
+  {
+   "id": "ffa860d4-fdb8-4cbc-ab8e-4aff038ef40e",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Eso!!!! Solo modificar el así que aparece dos veces",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Eso!!!! Solo modificar el así que aparece dos veces",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:54:03.513Z"
+  },
   {
    "id": "58ae4993-e116-4626-ad43-6bb699f18ccb",
    "to": "maca",
@@ -20721,9 +20769,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:52:31.820Z",
-   "hasta": "2026-12-03T15:50:50.243Z",
-   "que": "pieza"
+   "at": "2026-12-03T15:54:03.507Z",
+   "hasta": "2026-12-03T15:54:03.504Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

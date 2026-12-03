@@ -626,11 +626,12 @@
      "shaOrigen": "155bf6dca18ba7b9de9187d515f4034c77199eb0",
      "name": "10-cierre-v1.webp",
      "path": "archivos/publicaciones-informativas/10-cierre-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/publicaciones-informativas/10-cierre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/publicaciones-informativas/10-cierre-v1.webp",
      "sha": "cc179ffdef04aea0fe68a35735731103f81928e2",
      "type": "image/webp",
      "size": 165420,
-     "orden": 1012
+     "orden": 1012,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "88c2184d-4ef9-459f-b25c-e40269f0baa9",
@@ -656,11 +657,12 @@
      "shaOrigen": "a55340c67634d7613523092bd00ff573a257f800",
      "name": "08-orientacion-y-sol-v1.webp",
      "path": "archivos/publicaciones-informativas/08-orientacion-y-sol-v1-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/publicaciones-informativas/08-orientacion-y-sol-v1-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/publicaciones-informativas/08-orientacion-y-sol-v1-2.webp",
      "sha": "3939f5f73c1877eb84d4b8722460cbd63e2010df",
      "type": "image/webp",
      "size": 103402,
-     "orden": 1013
+     "orden": 1013,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "7024d5f2-72b6-438a-bf1a-0cb6756df75d",
@@ -942,11 +944,12 @@
      "shaOrigen": "3e1fb423236b6901dea26e1156e6850e9596c712",
      "name": "04-boldo-v1.webp",
      "path": "archivos/modelos/04-boldo-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/04-boldo-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/04-boldo-v1.webp",
      "sha": "c6bc4b284e339ba3757998ef45db337341e4370c",
      "type": "image/webp",
      "size": 153926,
-     "orden": 1016
+     "orden": 1016,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "e05cec2e-d7cc-496b-b70c-2f75df9fcf05",
@@ -1083,11 +1086,12 @@
      "shaOrigen": "3cb64673ed218d148edc80d574936af8bdbe0829",
      "name": "04-boldo-v2.webp",
      "path": "archivos/modelos/04-boldo-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/04-boldo-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/04-boldo-v2-2.webp",
      "sha": "a499d8a4cc928c019534e6268dcbabef09aaa068",
      "type": "image/webp",
      "size": 156258,
-     "orden": 1023
+     "orden": 1023,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "33b568d5-ac0a-476d-a279-b2686c2d192e",
@@ -1861,10 +1865,11 @@
      "shaOrigen": "6fbab078dcd29c5e9a13658259147bb922332cd7",
      "name": "aire-nuevo-01-portada-v1.webp",
      "path": "archivos/publicaciones-informativas/aire-nuevo-01-portada-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/publicaciones-informativas/aire-nuevo-01-portada-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/publicaciones-informativas/aire-nuevo-01-portada-v1.webp",
      "sha": "02b86553f578ed42a0dc75138ebf979939e9dba6",
      "type": "image/webp",
-     "size": 118644
+     "size": 118644,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "ecb9b3f2-c6b6-42e6-8d60-521200a96484",
@@ -2543,11 +2548,12 @@
      "shaOrigen": "7517b76f228dd4d514a3a7e3d8369b7aebac35f2",
      "name": "portada-un-domingo-en-el-refugio-v1.webp",
      "path": "archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v1.webp",
      "sha": "87f93dab84cb85b85d3eebf61540fa59fb56ac83",
      "type": "image/webp",
      "size": 155646,
-     "orden": 1025
+     "orden": 1025,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "6e9aba63-aa46-4f26-8064-21bbc45a8913",
@@ -4157,11 +4163,12 @@
      "shaOrigen": "d5694c4ee33dd7e0c1099acc06fafd9ae12ca39f",
      "name": "izq_nevando-v1.webp",
      "path": "archivos/1.-modelos-3d/izq_nevando-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_nevando-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_nevando-v1.webp",
      "sha": "6f6c69e11cb2ad37f1dbbf0fc16ada33569b56d5",
      "type": "image/webp",
      "size": 154412,
-     "orden": 1009
+     "orden": 1009,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f701dcc7-ee63-497e-8d4c-60e3c3a90ddd",
@@ -4172,11 +4179,12 @@
      "shaOrigen": "07122e848e3fbcb073cae9c905a2f18d300e1e36",
      "name": "der_atras-v1.webp",
      "path": "archivos/1.-modelos-3d/der_atras-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der_atras-v1.webp",
      "sha": "02c747b26ba4cd876264acb4b6a5d9e073001ae7",
      "type": "image/webp",
      "size": 84634,
-     "orden": 1010
+     "orden": 1010,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "df4fe91d-bf14-4a4f-ae77-c84b61273344",
@@ -4187,11 +4195,12 @@
      "shaOrigen": "bc29ec9a3a3e84cfd324553ed33115fdea336298",
      "name": "izq_atras-v1.webp",
      "path": "archivos/1.-modelos-3d/izq_atras-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_atras-v1.webp",
      "sha": "a8c03a5ce12f417d383f1a2a9d73dd666792ab0b",
      "type": "image/webp",
      "size": 55758,
-     "orden": 1011
+     "orden": 1011,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "44243ace-147a-4b34-ba93-30bfa7cac4b6",
@@ -4202,11 +4211,12 @@
      "shaOrigen": "f4870adda3c949292a7f4c89387258d7656b0498",
      "name": "izq-v1.webp",
      "path": "archivos/1.-modelos-3d/izq-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq-v1.webp",
      "sha": "d62ad59138a12cee8a24d8fb9bf2e7e6df77f7cd",
      "type": "image/webp",
      "size": 127148,
-     "orden": 1012
+     "orden": 1012,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "c3659b2a-ef5a-495f-83c6-e1bde03a1a83",
@@ -4217,11 +4227,12 @@
      "shaOrigen": "da396f35069423d41de8c933b4a928e1c9fa3928",
      "name": "contexto-v1.webp",
      "path": "archivos/1.-modelos-3d/contexto-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/contexto-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/contexto-v1.webp",
      "sha": "8915c4ba62da16e814d3a6e5b4d56eb6e703b8ee",
      "type": "image/webp",
      "size": 69164,
-     "orden": 1013
+     "orden": 1013,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "97393239-ce6d-4a4b-ac9f-a66f024c6f2b",
@@ -4232,11 +4243,12 @@
      "shaOrigen": "f550f1f681bb790f1d49a6ff2bac78ae729ef19a",
      "name": "der-v1.webp",
      "path": "archivos/1.-modelos-3d/der-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der-v1.webp",
      "sha": "ffa3c6adae1485ae3a049efda2159881d1f56978",
      "type": "image/webp",
      "size": 116910,
-     "orden": 1014
+     "orden": 1014,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "77cc5244-f9da-4417-b026-395998c193bb",
@@ -4247,11 +4259,12 @@
      "shaOrigen": "f7ee621f2fe3e97e08f7d71676216bcbc4327cd1",
      "name": "izq_nevando-v2.webp",
      "path": "archivos/1.-modelos-3d/izq_nevando-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_nevando-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_nevando-v2.webp",
      "sha": "9c3c5f4ad1af23c798097cd8fc78d40bcf185b67",
      "type": "image/webp",
      "size": 158034,
-     "orden": 1015
+     "orden": 1015,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "4558a30f-a11f-4914-9565-a133fa66c9c6",
@@ -4262,11 +4275,12 @@
      "shaOrigen": "729e44e9142ff0d2e5eacd76dc29f3cecc1a6f56",
      "name": "contexto-v2.webp",
      "path": "archivos/1.-modelos-3d/contexto-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/contexto-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/contexto-v2.webp",
      "sha": "01900d951adae198f31facc4a19a6a537c50e426",
      "type": "image/webp",
      "size": 68476,
-     "orden": 1016
+     "orden": 1016,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "32f4dedf-e77e-4395-81e2-6e02667b3ac3",
@@ -4277,11 +4291,12 @@
      "shaOrigen": "55b3aeec3c0b14dd07a1daa5fe4d98001b6df11c",
      "name": "der_atras-v2.webp",
      "path": "archivos/1.-modelos-3d/der_atras-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der_atras-v2.webp",
      "sha": "09c6de9b0acff3bc47e89fc4f39f171f5df54294",
      "type": "image/webp",
      "size": 85912,
-     "orden": 1017
+     "orden": 1017,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "dcc83afd-a14e-433f-b3d5-a3581c69baca",
@@ -4292,11 +4307,12 @@
      "shaOrigen": "bb2236c272719d639894cd2e2879dca0957310db",
      "name": "izq_atras-v2.webp",
      "path": "archivos/1.-modelos-3d/izq_atras-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
      "sha": "83817aeef0837772373289e49e1899493d3fcef4",
      "type": "image/webp",
      "size": 54800,
-     "orden": 1018
+     "orden": 1018,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "5c65bba2-308d-440e-9bc2-a52481ad9db0",
@@ -4307,11 +4323,12 @@
      "shaOrigen": "be2fcc46faa2eee982c8dd2be30b29fb5deab089",
      "name": "izq-v2.webp",
      "path": "archivos/1.-modelos-3d/izq-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq-v2.webp",
      "sha": "89862c661a9008789a98b6f14d69f6566f5b0db5",
      "type": "image/webp",
      "size": 130840,
-     "orden": 1019
+     "orden": 1019,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "4d3acb42-ba3a-4e34-a9ab-293a0f060eff",
@@ -4322,11 +4339,12 @@
      "shaOrigen": "f551c9465f63533985af49b9d6db9b4e3594d926",
      "name": "der-v2.webp",
      "path": "archivos/1.-modelos-3d/der-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der-v2.webp",
      "sha": "ec16d59812292ae5a524861935435502d24ba16a",
      "type": "image/webp",
      "size": 116530,
-     "orden": 1020
+     "orden": 1020,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "9c1a85f4-241f-46cf-ab9e-aa9c64700238",
@@ -4627,11 +4645,12 @@
      "shaOrigen": "a6e669807676d50ccfae59730e2e525a1e965543",
      "name": "calle-v1.webp",
      "path": "archivos/modelos/calle-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/calle-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/calle-v1.webp",
      "sha": "3dafdcf8477126885aa84c1e9c5da061b2227403",
      "type": "image/webp",
      "size": 84492,
-     "orden": 1016
+     "orden": 1016,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "c8e0a54c-c1c6-4b3b-95b6-594a643c9ce7",
@@ -4642,11 +4661,12 @@
      "shaOrigen": "cf0806c3c1369ab9d158bfbf6931ff220a7cbd48",
      "name": "izq_atras-v1.webp",
      "path": "archivos/modelos/izq_atras-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/izq_atras-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/izq_atras-v1.webp",
      "sha": "6a2d29eef921e09a5adbfbd3b4d89c5ec72f6a3b",
      "type": "image/webp",
      "size": 69790,
-     "orden": 1017
+     "orden": 1017,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "0ee62adf-84d5-44f6-91e7-400c84574dcc",
@@ -4657,11 +4677,12 @@
      "shaOrigen": "77c9407b1ca811c5ae9bb89649e97531023a2f25",
      "name": "cerca-v1.webp",
      "path": "archivos/modelos/cerca-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/cerca-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/cerca-v1.webp",
      "sha": "df9761083ec23b32314b6827dcd60593fe0e617a",
      "type": "image/webp",
      "size": 102376,
-     "orden": 1018
+     "orden": 1018,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "acdae51f-1054-4f25-84de-ef9d9b3097d6",
@@ -4672,11 +4693,12 @@
      "shaOrigen": "cebb5315e304a5121e4f2383e0cc73ee39ca02bf",
      "name": "frente-v1.webp",
      "path": "archivos/modelos/frente-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/frente-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/frente-v1.webp",
      "sha": "6035b98fb9ab12f28e0b7af26047d60d1a77e1f0",
      "type": "image/webp",
      "size": 62296,
-     "orden": 1019
+     "orden": 1019,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "46842364-1b67-444e-8bf8-486a31ef3066",
@@ -4687,11 +4709,12 @@
      "shaOrigen": "a7d973524250b23b57d7c9875111c1c1a823da3e",
      "name": "der-v1.webp",
      "path": "archivos/modelos/der-v1-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/der-v1-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/der-v1-2.webp",
      "sha": "88efbd948ff030fc584447e7860e3d06bf0326c5",
      "type": "image/webp",
      "size": 79816,
-     "orden": 1020
+     "orden": 1020,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "b63c7c93-243d-42f2-a100-4ef98bdf1c2e",
@@ -4702,11 +4725,12 @@
      "shaOrigen": "ba8cff809ad678aa6ab5d715315cc0b4e6d0c3f6",
      "name": "izq-v1.webp",
      "path": "archivos/modelos/izq-v1-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/izq-v1-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/izq-v1-2.webp",
      "sha": "39fedb19a790f844f2c0ba6d903451cdadb634de",
      "type": "image/webp",
      "size": 57180,
-     "orden": 1021
+     "orden": 1021,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "d7dd7674-c5c1-4a19-a69b-5f23f85b42b5",
@@ -5137,11 +5161,12 @@
      "shaOrigen": "cf0de73232d406dc9f0de733806399dc37cd1610",
      "name": "atras-v1.webp",
      "path": "archivos/modelos/atras-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/atras-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/atras-v1.webp",
      "sha": "16532d8a0d6282330c553193b2dcb65df3b0a0c7",
      "type": "image/webp",
      "size": 85778,
-     "orden": 1003
+     "orden": 1003,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f9130570-46bc-4d00-927d-4dbc6df6f120",
@@ -5152,11 +5177,12 @@
      "shaOrigen": "3e9a905cc1e0cd868880409cf859f1a1fbe50d1b",
      "name": "izq-v1.webp",
      "path": "archivos/modelos/izq-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/izq-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/izq-v1.webp",
      "sha": "92a6299e7579fe11bfefa7ed7739aafe54013e4b",
      "type": "image/webp",
      "size": 111034,
-     "orden": 1004
+     "orden": 1004,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "13375c22-84ce-4c0d-95f1-b954c75f7abe",
@@ -5167,11 +5193,12 @@
      "shaOrigen": "768a891639efaefb4653684844b36a6ad1da39d5",
      "name": "der-v1.webp",
      "path": "archivos/modelos/der-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/der-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/der-v1.webp",
      "sha": "ebc107012e6835d6d1e903800e52da938b1e6b2f",
      "type": "image/webp",
      "size": 107798,
-     "orden": 1005
+     "orden": 1005,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f4538125-0fdd-4810-a030-ebde63af624e",
@@ -5230,11 +5257,12 @@
      "shaOrigen": "2ab3966e3ad4067603f1eec91d0720a57ef46966",
      "name": "atras-v2.webp",
      "path": "archivos/modelos/atras-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/atras-v2.webp",
      "sha": "c58fe1ab2181fcd23fa45ce9dd9a36b5792dff60",
      "type": "image/webp",
      "size": 97992,
-     "orden": 1009
+     "orden": 1009,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "340ab011-a227-449f-a804-7c60fb34478d",
@@ -5245,11 +5273,12 @@
      "shaOrigen": "77ee315c65dea3f483190ed97c5899cb2ecbe748",
      "name": "der-v2.webp",
      "path": "archivos/modelos/der-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/der-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/der-v2.webp",
      "sha": "0332ea440118607b735c22245f4030d6f4ff81f8",
      "type": "image/webp",
      "size": 110296,
-     "orden": 1010
+     "orden": 1010,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f5011bbd-ca29-4d72-91c3-cb59fe323dc6",
@@ -5260,11 +5289,12 @@
      "shaOrigen": "5b5d9bc9a637861d729bdebbd0812ec616f9c9ab",
      "name": "izq-v2.webp",
      "path": "archivos/modelos/izq-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/izq-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/izq-v2.webp",
      "sha": "ac7d926c99d67129f64d745fd4384ed046e4a26e",
      "type": "image/webp",
      "size": 117964,
-     "orden": 1011
+     "orden": 1011,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "2456e684-ef16-419a-a99b-3f973e9a695d",
@@ -5275,11 +5305,12 @@
      "shaOrigen": "badb0b340be4405094d4501c37395ca4421d0653",
      "name": "atras-v3.webp",
      "path": "archivos/modelos/atras-v3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/atras-v3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/atras-v3.webp",
      "sha": "6914bdfb438332cb4628e2c46125540095213453",
      "type": "image/webp",
      "size": 96964,
-     "orden": 1012
+     "orden": 1012,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "ddbd6f46-4a39-46a7-8d6d-2a9d4e919622",
@@ -5290,11 +5321,12 @@
      "shaOrigen": "9ece6d5fdd41d6a7a07be16a0a2f729c61b2fdb7",
      "name": "der-v3.webp",
      "path": "archivos/modelos/der-v3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/der-v3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/der-v3.webp",
      "sha": "0834df4159507cc09d4a8dee480aebdb4c7612e8",
      "type": "image/webp",
      "size": 109524,
-     "orden": 1013
+     "orden": 1013,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "b7003560-57d8-45ad-b344-8e3adb6c079d",
@@ -5305,11 +5337,12 @@
      "shaOrigen": "93850f76000f062b0d8462f62d90ec474472b8df",
      "name": "izq-v3.webp",
      "path": "archivos/modelos/izq-v3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/izq-v3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/izq-v3.webp",
      "sha": "3af1f1fb2a4b3a149b2b127995e60c478a3a3855",
      "type": "image/webp",
      "size": 117144,
-     "orden": 1014
+     "orden": 1014,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "ae0f1091-d55a-424d-88ff-73ed20c2b256",
@@ -5320,11 +5353,12 @@
      "shaOrigen": "d6df646fd10e02d28c894332192e8e359e76f6ef",
      "name": "atras-v4.webp",
      "path": "archivos/modelos/atras-v4.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/atras-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/atras-v4.webp",
      "sha": "4ec442f600265a7f79f9878bf551a6f2c762dee4",
      "type": "image/webp",
      "size": 96900,
-     "orden": 1015
+     "orden": 1015,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "d4dcc3d0-96bc-41c0-a4db-3f1c018645a2",
@@ -5335,11 +5369,12 @@
      "shaOrigen": "91582f0feb53422a56fa3d494f61f6fad0abfad2",
      "name": "der-v4.webp",
      "path": "archivos/modelos/der-v4.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/der-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/der-v4.webp",
      "sha": "a518afb84768fb43bee4d52fbdad0ae2bad9d886",
      "type": "image/webp",
      "size": 109792,
-     "orden": 1016
+     "orden": 1016,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f129e8fe-4409-446c-8f0d-ecf040d9f99d",
@@ -5350,11 +5385,12 @@
      "shaOrigen": "68a49f5db0fc8a55f8371332bc1b51dc75a7b050",
      "name": "izq-v4.webp",
      "path": "archivos/modelos/izq-v4.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/izq-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/izq-v4.webp",
      "sha": "f91d900c5ffc9bb99c3cd4be7fda09c3b5694868",
      "type": "image/webp",
      "size": 117570,
-     "orden": 1017
+     "orden": 1017,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "b816749c-bf30-421a-9264-a932e1c5cc83",
@@ -5365,11 +5401,12 @@
      "shaOrigen": "ab4ea39863b49428657aaf722f0f5b05a5b5c9aa",
      "name": "atras-v5.webp",
      "path": "archivos/modelos/atras-v5.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/atras-v5.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/atras-v5.webp",
      "sha": "cefdaf51b948d57926bdbf360c457e57eb12c09f",
      "type": "image/webp",
      "size": 97472,
-     "orden": 1018
+     "orden": 1018,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "03ee43a1-8630-4e31-95dd-e3d0b169063d",
@@ -6202,10 +6239,11 @@
      "version": 1,
      "name": "huingan_der-v1.png",
      "path": "archivos/sin-proyecto/huingan_der-v1.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/huingan_der-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/sin-proyecto/huingan_der-v1.png",
      "sha": "f44072dd9fb384f91b819b376f4fa76de5b2dc28",
      "type": "image/jpeg",
-     "size": 133041
+     "size": 133041,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "8a7b085a-c011-43be-9ff5-cb9edf1a3426",
@@ -6215,10 +6253,11 @@
      "version": 1,
      "name": "huingan_izq-v1.png",
      "path": "archivos/sin-proyecto/huingan_izq-v1.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/huingan_izq-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/sin-proyecto/huingan_izq-v1.png",
      "sha": "2e11005cddc467d20954550e77c77cf8a0b3873a",
      "type": "image/jpeg",
-     "size": 126526
+     "size": 126526,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "a597ffda-4464-49bd-8f2c-9b60d3b8bb6f",
@@ -21227,13 +21266,14 @@
    "cat": "musica",
    "name": "neorigen_terraza_completa.wav",
    "path": "archivos/marca-musica/neorigen_terraza_completa.wav",
-   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/marca-musica/neorigen_terraza_completa.wav",
+   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/marca-musica/neorigen_terraza_completa.wav",
    "sha": "ea68cf03e2dacde7236fff12e623c498c28c4663",
    "type": "audio/wav",
    "size": 13115178,
    "libre": false,
    "by": "javi",
-   "at": "2026-11-02T22:08:50.213Z"
+   "at": "2026-11-02T22:08:50.213Z",
+   "externo": "javimolin-rgb/cronograma-archivo-2026"
   },
   {
    "id": "678552db-e37e-48a9-94d1-087cd800f7d2",
@@ -21253,13 +21293,14 @@
    "cat": "musica",
    "name": "neorigen_pino_completa.wav",
    "path": "archivos/marca-musica/neorigen_pino_completa.wav",
-   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/marca-musica/neorigen_pino_completa.wav",
+   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/marca-musica/neorigen_pino_completa.wav",
    "sha": "3a34a5dac1373dd7cba7a9fc6affb5252f9bd2f5",
    "type": "audio/wav",
    "size": 14387844,
    "libre": false,
    "by": "javi",
-   "at": "2026-11-02T22:08:38.440Z"
+   "at": "2026-11-02T22:08:38.440Z",
+   "externo": "javimolin-rgb/cronograma-archivo-2026"
   },
   {
    "id": "03525ca4-2800-439c-b1e9-2c48bee7b28e",
@@ -21279,13 +21320,14 @@
    "cat": "musica",
    "name": "neorigen_origen_completa.wav",
    "path": "archivos/marca-musica/neorigen_origen_completa.wav",
-   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/marca-musica/neorigen_origen_completa.wav",
+   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/marca-musica/neorigen_origen_completa.wav",
    "sha": "3fff387caa7c946e8d5d3d09e663848c8d118b47",
    "type": "audio/wav",
    "size": 11520102,
    "libre": false,
    "by": "javi",
-   "at": "2026-11-02T22:08:26.458Z"
+   "at": "2026-11-02T22:08:26.458Z",
+   "externo": "javimolin-rgb/cronograma-archivo-2026"
   },
   {
    "id": "855268da-d130-423d-a8ea-cd83f00bd4ea",
@@ -21305,13 +21347,14 @@
    "cat": "musica",
    "name": "neorigen_niebla_completa.wav",
    "path": "archivos/marca-musica/neorigen_niebla_completa-2.wav",
-   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/marca-musica/neorigen_niebla_completa-2.wav",
+   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/marca-musica/neorigen_niebla_completa-2.wav",
    "sha": "1f1c014ffeaedce5bd124a0569d96f6a65e1df7a",
    "type": "audio/wav",
    "size": 12260670,
    "libre": false,
    "by": "javi",
-   "at": "2026-11-02T22:08:16.013Z"
+   "at": "2026-11-02T22:08:16.013Z",
+   "externo": "javimolin-rgb/cronograma-archivo-2026"
   },
   {
    "id": "e7561647-7e64-436d-88a6-f49fb5601d4e",
@@ -21331,13 +21374,14 @@
    "cat": "musica",
    "name": "neorigen_madera_completa.wav",
    "path": "archivos/marca-musica/neorigen_madera_completa.wav",
-   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/marca-musica/neorigen_madera_completa.wav",
+   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/marca-musica/neorigen_madera_completa.wav",
    "sha": "a3ce7a8e8012ce3505677f9b319eb8d19949963b",
    "type": "audio/wav",
    "size": 13593702,
    "libre": false,
    "by": "javi",
-   "at": "2026-11-02T22:08:04.240Z"
+   "at": "2026-11-02T22:08:04.240Z",
+   "externo": "javimolin-rgb/cronograma-archivo-2026"
   },
   {
    "id": "e0b3d04a-4f35-48c9-a4e2-dd27bdbf41a4",
@@ -21357,13 +21401,14 @@
    "cat": "musica",
    "name": "neorigen_cimientos_completa.wav",
    "path": "archivos/marca-musica/neorigen_cimientos_completa.wav",
-   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/marca-musica/neorigen_cimientos_completa.wav",
+   "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/marca-musica/neorigen_cimientos_completa.wav",
    "sha": "4f21671398e5c6339f1ae7ec3d17ee1e67ad0c12",
    "type": "audio/wav",
    "size": 10577556,
    "libre": false,
    "by": "javi",
-   "at": "2026-11-02T22:07:52.200Z"
+   "at": "2026-11-02T22:07:52.200Z",
+   "externo": "javimolin-rgb/cronograma-archivo-2026"
   },
   {
    "id": "e21f2a9d-8038-4bba-9dce-5bee66f8f851",

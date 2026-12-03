@@ -567,11 +567,403 @@
      "pieza": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-03T19:36:12.059Z",
+   "commit": "bedc301b04448fdbea3e519164fe9e42c18c97a4",
+   "modo": "todo",
+   "archivos": [
+    {
+     "path": "archivos/marca-musica/neorigen_pino_completa.wav",
+     "sha": "3a34a5dac1373dd7cba7a9fc6affb5252f9bd2f5",
+     "size": 14387844,
+     "de": "marca",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_madera_completa.wav",
+     "sha": "a3ce7a8e8012ce3505677f9b319eb8d19949963b",
+     "size": 13593702,
+     "de": "marca",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_terraza_completa.wav",
+     "sha": "ea68cf03e2dacde7236fff12e623c498c28c4663",
+     "size": 13115178,
+     "de": "marca",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_niebla_completa-2.wav",
+     "sha": "1f1c014ffeaedce5bd124a0569d96f6a65e1df7a",
+     "size": 12260670,
+     "de": "marca",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_origen_completa.wav",
+     "sha": "3fff387caa7c946e8d5d3d09e663848c8d118b47",
+     "size": 11520102,
+     "de": "marca",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_cimientos_completa.wav",
+     "sha": "4f21671398e5c6339f1ae7ec3d17ee1e67ad0c12",
+     "size": 10577556,
+     "de": "marca",
+     "pieza": null
+    },
+    {
+     "path": "archivos/publicaciones-informativas/05-agua-y-luz-v1.webp",
+     "sha": "25310235efa86fdd61e2939bee2b1b11934aff54",
+     "size": 173412,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/publicaciones-informativas/10-cierre-v1.webp",
+     "sha": "cc179ffdef04aea0fe68a35735731103f81928e2",
+     "size": 165420,
+     "de": "versiones",
+     "pieza": "5acaad61-db8d-4625-9fc2-112f3b8a0b94"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/10-cierre-v2.webp",
+     "sha": "01b394cfa8dcce1981fd6d01c3455d6f178ddfae",
+     "size": 161260,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_nevando-v2.webp",
+     "sha": "9c3c5f4ad1af23c798097cd8fc78d40bcf185b67",
+     "size": 158034,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/modelos/04-boldo-v2-2.webp",
+     "sha": "a499d8a4cc928c019534e6268dcbabef09aaa068",
+     "size": 156258,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/04-boldo-v2.webp",
+     "sha": "a499d8a4cc928c019534e6268dcbabef09aaa068",
+     "size": 156258,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v1.webp",
+     "sha": "87f93dab84cb85b85d3eebf61540fa59fb56ac83",
+     "size": 155646,
+     "de": "versiones",
+     "pieza": "c14e3171-4bf1-4be7-a2db-acec3a3fce60"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_nevando-v1.webp",
+     "sha": "6f6c69e11cb2ad37f1dbbf0fc16ada33569b56d5",
+     "size": 154412,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/modelos/04-boldo-v1.webp",
+     "sha": "c6bc4b284e339ba3757998ef45db337341e4370c",
+     "size": 153926,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/07-pendiente-y-suelo-v2.webp",
+     "sha": "71e448e342dcbfa3ed6814d15ed8b1040c608898",
+     "size": 153176,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/huingan_der-v1.png",
+     "sha": "f44072dd9fb384f91b819b376f4fa76de5b2dc28",
+     "size": 133041,
+     "de": "versiones",
+     "pieza": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq-v2.webp",
+     "sha": "89862c661a9008789a98b6f14d69f6566f5b0db5",
+     "size": 130840,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq-v1.webp",
+     "sha": "d62ad59138a12cee8a24d8fb9bf2e7e6df77f7cd",
+     "size": 127148,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/sin-proyecto/huingan_izq-v1.png",
+     "sha": "2e11005cddc467d20954550e77c77cf8a0b3873a",
+     "size": 126526,
+     "de": "versiones",
+     "pieza": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/aire-nuevo-01-portada-v1.webp",
+     "sha": "02b86553f578ed42a0dc75138ebf979939e9dba6",
+     "size": 118644,
+     "de": "versiones",
+     "pieza": "2fa98f13-69ae-40b5-9cea-3d63c396c517"
+    },
+    {
+     "path": "archivos/modelos/izq-v2.webp",
+     "sha": "ac7d926c99d67129f64d745fd4384ed046e4a26e",
+     "size": 117964,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/izq-v4.webp",
+     "sha": "f91d900c5ffc9bb99c3cd4be7fda09c3b5694868",
+     "size": 117570,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/izq-v3.webp",
+     "sha": "3af1f1fb2a4b3a149b2b127995e60c478a3a3855",
+     "size": 117144,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der-v1.webp",
+     "sha": "ffa3c6adae1485ae3a049efda2159881d1f56978",
+     "size": 116910,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der-v2.webp",
+     "sha": "ec16d59812292ae5a524861935435502d24ba16a",
+     "size": 116530,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/modelos/izq-v1.webp",
+     "sha": "92a6299e7579fe11bfefa7ed7739aafe54013e4b",
+     "size": 111034,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/der-v2.webp",
+     "sha": "0332ea440118607b735c22245f4030d6f4ff81f8",
+     "size": 110296,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/der-v4.webp",
+     "sha": "a518afb84768fb43bee4d52fbdad0ae2bad9d886",
+     "size": 109792,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/der-v3.webp",
+     "sha": "0834df4159507cc09d4a8dee480aebdb4c7612e8",
+     "size": 109524,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/der-v1.webp",
+     "sha": "ebc107012e6835d6d1e903800e52da938b1e6b2f",
+     "size": 107798,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/08-orientacion-y-sol-v1-2.webp",
+     "sha": "3939f5f73c1877eb84d4b8722460cbd63e2010df",
+     "size": 103402,
+     "de": "versiones",
+     "pieza": "5acaad61-db8d-4625-9fc2-112f3b8a0b94"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/08-orientacion-y-sol-v1.webp",
+     "sha": "3939f5f73c1877eb84d4b8722460cbd63e2010df",
+     "size": 103402,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/cerca-v1.webp",
+     "sha": "df9761083ec23b32314b6827dcd60593fe0e617a",
+     "size": 102376,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/08-orientacion-y-sol-v2.webp",
+     "sha": "6af388c09891382df1c48090c6f186ee4e0dcbc6",
+     "size": 101382,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/atras-v2.webp",
+     "sha": "c58fe1ab2181fcd23fa45ce9dd9a36b5792dff60",
+     "size": 97992,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/atras-v5.webp",
+     "sha": "cefdaf51b948d57926bdbf360c457e57eb12c09f",
+     "size": 97472,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/atras-v3.webp",
+     "sha": "6914bdfb438332cb4628e2c46125540095213453",
+     "size": 96964,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/atras-v4.webp",
+     "sha": "4ec442f600265a7f79f9878bf551a6f2c762dee4",
+     "size": 96900,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/portada_casa_manio-v1-2.webp",
+     "sha": "5ccdf8d3fad69c7a734726e3d1ca49be782aa67b",
+     "size": 87276,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/1.-modelos-3d/portada_casa_manio-v1.webp",
+     "sha": "5ccdf8d3fad69c7a734726e3d1ca49be782aa67b",
+     "size": 87276,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_atras-v2.webp",
+     "sha": "09c6de9b0acff3bc47e89fc4f39f171f5df54294",
+     "size": 85912,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/modelos/atras-v1.webp",
+     "sha": "16532d8a0d6282330c553193b2dcb65df3b0a0c7",
+     "size": 85778,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_atras-v1.webp",
+     "sha": "02c747b26ba4cd876264acb4b6a5d9e073001ae7",
+     "size": 84634,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/modelos/calle-v1.webp",
+     "sha": "3dafdcf8477126885aa84c1e9c5da061b2227403",
+     "size": 84492,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/modelos/der-v1-2.webp",
+     "sha": "88efbd948ff030fc584447e7860e3d06bf0326c5",
+     "size": 79816,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/03-papeles-v1.webp",
+     "sha": "941627e534b748878e4fbec30434adcd833b2cbc",
+     "size": 77754,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/izq_atras-v1.webp",
+     "sha": "6a2d29eef921e09a5adbfbd3b4d89c5ec72f6a3b",
+     "size": 69790,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/contexto-v1.webp",
+     "sha": "8915c4ba62da16e814d3a6e5b4d56eb6e703b8ee",
+     "size": 69164,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/contexto-v2.webp",
+     "sha": "01900d951adae198f31facc4a19a6a537c50e426",
+     "size": 68476,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/modelos/frente-v1.webp",
+     "sha": "6035b98fb9ab12f28e0b7af26047d60d1a77e1f0",
+     "size": 62296,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/02-por-que-importa-v1.webp",
+     "sha": "40128e7e2e547d087378311ae35c73eac63a6b76",
+     "size": 60866,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/izq-v1-2.webp",
+     "sha": "39fedb19a790f844f2c0ba6d903451cdadb634de",
+     "size": 57180,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_atras-v1.webp",
+     "sha": "a8c03a5ce12f417d383f1a2a9d73dd666792ab0b",
+     "size": 55758,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "sha": "83817aeef0837772373289e49e1899493d3fcef4",
+     "size": 54800,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-03T17:48:14.648Z",
+ "actualizado": "2026-12-03T19:36:12.059Z",
  "total": {
-  "archivos": 80,
-  "bytes": 269839149
+  "archivos": 135,
+  "bytes": 350623922
  }
 }

@@ -2,7 +2,7 @@
  "posts": [
   {
    "title": "Detalles Neorigen",
-   "caption": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: así avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "caption": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: paso a paso avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
    "notes": "Imágenes con animaciónes de paneo. un poco como lo de https://www.instagram.com/p/De2lBYYRLTg/ pero en formato carrusel por foto y sin textos",
    "hashtags": "",
    "guion": "",
@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:58:18.809Z",
+   "updatedAt": "2026-12-03T16:00:58.308Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -415,6 +415,13 @@
      "campo": "caption",
      "text": "Los detalles también se construyen 🪵\n\nAsí avanza una de nuestras obras en Itahue: el metal que se encuentra con la madera, vetas a la vista, ventanas que enmarcan el paisaje y aislación en cada muro.\n\nAntes de que la casa esté lista, ya se nota cómo se va a sentir vivir en ella.\n\n¿Qué detalle te gustó más? Cuéntanos en los comentarios 👇\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
      "hasta": "2026-12-03T15:50:50.243Z",
+     "by": "javi"
+    },
+    {
+     "id": "8aea67b8-e714-438a-872b-06b6db16c809",
+     "campo": "caption",
+     "text": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: así avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+     "hasta": "2026-12-03T16:00:58.308Z",
      "by": "javi"
     }
    ],
@@ -9607,6 +9614,13 @@
  ],
  "comments": [
   {
+   "id": "26ef45a5-fb86-49f3-80ae-36a10807a269",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "javi",
+   "text": "\"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada multimedia, las puedes ordenar de forma sencilla para marcar cuales si van en el contenido y cuales no. (tambien me las puedes marcar en comentarios o con el numero con el que están subidas, etc, lo que te salga mas facil)",
+   "createdAt": "2026-12-03T16:00:58.310Z"
+  },
+  {
    "id": "40bea46b-c29a-4e4d-b571-eeef9e926f6a",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13253,6 +13267,26 @@
  ],
  "activity": [
   {
+   "id": "31ee7d00-1aeb-4b04-ad82-32e314d111ab",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
+   "id": "8dff215d-0006-4eb9-94ca-07923e9ca8dc",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
    "id": "a78b2a8a-e692-4e0f-90b6-4264230a2238",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15311,6 +15345,51 @@
   }
  ],
  "notifications": [
+  {
+   "id": "926237b3-5edf-41b6-b256-426cd02e2d8a",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "review",
+   "text": "cambió el copy en “Detalles Neorigen” para revisar: \"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada multimedia, las puedes ordenar de forma sencilla para marcar cuales si van en el contenido y cuales no. (tambien me las puedes marcar en comentarios o con el numero con el que están subidas, etc, lo que te salga mas facil)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi te pide revisar: \"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada mul",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
+   "id": "db9a66f7-d15f-4490-ac77-a622aad7d36f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
+   "id": "e5e2dcc1-a6e7-46e2-b4a5-d9b1baf2bd41",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
   {
    "id": "de5d7ca7-9495-44a4-95f0-914038b095fd",
    "to": "javi",

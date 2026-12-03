@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T22:47:27.865Z",
+   "updatedAt": "2026-12-03T15:03:46.486Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "b54258d3-fd3c-4e39-95e6-bec162170102",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando puedas hablamos para avanzar. \nMientras te comento, por lo poco que logro ver , que hay que modificar título… no serían detalles … veamos algo que tenga relación con las imágenes. En el audio se explica mejor.",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:03:46.494Z"
+  },
+  {
    "id": "53269ad8-4597-418f-8eea-c9d9fc107bba",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13149,6 +13157,16 @@
  ],
  "activity": [
   {
+   "id": "eb42f76d-0d44-46d8-b907-3452d91a5359",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:03:46.499Z"
+  },
+  {
    "id": "706160b7-aade-4c31-b8a5-ee6c90a0baad",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15067,6 +15085,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6600544c-7644-4509-81d0-4b4946ecbba5",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando pueda…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando pueda…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:03:46.500Z"
+  },
+  {
+   "id": "0f30961a-4c77-4780-85e8-cdbf0c21eee9",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando pueda…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando pueda…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:03:46.499Z"
+  },
   {
    "id": "e6539da2-efe1-43c7-878e-bdfc00cc7e52",
    "to": "flavio",
@@ -20103,9 +20151,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T14:50:39.699Z",
-   "hasta": "2026-12-02T22:47:27.865Z",
-   "que": "pieza"
+   "at": "2026-12-03T15:03:46.493Z",
+   "hasta": "2026-12-03T15:03:46.486Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

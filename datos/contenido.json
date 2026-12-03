@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:11:04.401Z",
+   "updatedAt": "2026-12-03T15:11:53.887Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "9b3b1368-0a4b-4da7-9884-9dc11b5be31e",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Así  veo las imágenes y después tú les pones efecto o planeo",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:11:53.919Z"
+  },
+  {
    "id": "9f717ec6-fa57-49ae-ac9d-95edba9eb3e9",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13173,6 +13181,16 @@
  ],
  "activity": [
   {
+   "id": "044e5c84-a7f0-4857-8747-6f018c632ce6",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:11:53.931Z"
+  },
+  {
    "id": "169b1046-d292-4416-aaab-158d998a2364",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15121,6 +15139,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d0c03aa5-e0c2-4045-b3f9-93c50b449b58",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Así  veo las imágenes y después tú les pones efecto o planeo",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así  veo las imágenes y después tú les pones efecto o planeo",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:11:53.937Z"
+  },
+  {
+   "id": "da903c44-ce19-4f32-bbe1-2bd97d7c5b2c",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Así  veo las imágenes y después tú les pones efecto o planeo",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así  veo las imágenes y después tú les pones efecto o planeo",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:11:53.934Z"
+  },
   {
    "id": "3f753334-add9-4426-80e7-b7a4766d7eed",
    "to": "javi",
@@ -20254,8 +20302,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:11:04.406Z",
-   "hasta": "2026-12-03T15:11:04.401Z",
+   "at": "2026-12-03T15:11:53.916Z",
+   "hasta": "2026-12-03T15:11:53.887Z",
    "que": "comentario"
   },
   {

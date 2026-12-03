@@ -15352,13 +15352,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "cambió el copy en “Detalles Neorigen” para revisar: \"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada multimedia, las puedes ordenar de forma sencilla para marcar cuales si van en el contenido y cuales no. (tambien me las puedes marcar en comentarios o con el numero con el que están subidas, etc, lo que te salga mas facil)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: \"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada mul",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:00:58.309Z"
+   "createdAt": "2026-12-03T16:00:58.309Z",
+   "readAt": "2026-12-03T16:01:42.650Z"
   },
   {
    "id": "db9a66f7-d15f-4490-ac77-a622aad7d36f",
@@ -15367,13 +15368,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:00:58.309Z"
+   "createdAt": "2026-12-03T16:00:58.309Z",
+   "readAt": "2026-12-03T16:01:42.651Z"
   },
   {
    "id": "e5e2dcc1-a6e7-46e2-b4a5-d9b1baf2bd41",
@@ -20876,9 +20878,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:54:03.507Z",
-   "hasta": "2026-12-03T15:54:03.504Z",
-   "que": "comentario"
+   "at": "2026-12-03T16:01:42.652Z",
+   "hasta": "2026-12-03T16:00:58.308Z",
+   "que": "pieza"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

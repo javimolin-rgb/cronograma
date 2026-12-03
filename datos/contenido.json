@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:39:47.429Z",
+   "updatedAt": "2026-12-03T15:40:58.673Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "d31b09b4-e5f9-42da-9166-1588e04a331c",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Según lo que propongas como texto elegimos entre las imágenes que mandaste",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:40:58.674Z"
+  },
+  {
    "id": "fa1b3a6d-7e84-46af-abd9-33612ab7eae9",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13215,6 +13223,16 @@
  ],
  "activity": [
   {
+   "id": "61f694a1-ae96-4698-b483-3c958c99a3f1",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:40:58.675Z"
+  },
+  {
    "id": "6efd305a-b18e-4330-9324-f4d682c02ae8",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15223,6 +15241,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "84ae5f6b-34be-4103-a881-4a60ee41660e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:40:58.675Z"
+  },
+  {
+   "id": "f3628237-3187-49b1-b034-bce51ae18624",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:40:58.675Z"
+  },
   {
    "id": "abae8833-43c7-4eb0-8694-de3d5e6ae52b",
    "to": "javi",
@@ -20541,8 +20589,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:39:47.432Z",
-   "hasta": "2026-12-03T15:39:47.429Z",
+   "at": "2026-12-03T15:40:58.674Z",
+   "hasta": "2026-12-03T15:40:58.673Z",
    "que": "comentario"
   },
   {

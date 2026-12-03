@@ -1,0 +1,577 @@
+{
+ "repo": "javimolin-rgb/cronograma-archivo-2026",
+ "mudanzas": [
+  {
+   "fecha": "2026-12-03T17:48:14.648Z",
+   "commit": "8aa3d304215c0a828ce140ca36bed61fc768dbaa",
+   "modo": "todo",
+   "archivos": [
+    {
+     "path": "archivos/publicaciones-informativas/reel_son_prefabricadas-v2.mp4",
+     "sha": "b6ba604b0b3e6ed83165c64e7bd07991a17c8d60",
+     "size": 17077225,
+     "de": "versiones",
+     "pieza": "a013c4e6-c3bb-4d47-9667-5ee418b19336"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/reel_casa_manio-v1.mp4",
+     "sha": "4e67f20db44ce985eb6886f0eb29b260b7c384ba",
+     "size": 14874899,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/reel_casa_manio-v2.mp4",
+     "sha": "e28d3daeb76db42ca65ceb910992c81a64b6c348",
+     "size": 14867507,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/hq/parte_00.mp4",
+     "sha": "85759e2b896e8948f69f4dd2646904ce21c1baa1",
+     "size": 14000000,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/hq/parte_01.mp4",
+     "sha": "a96424f20df07fe08aa9f3a3a70cde2a3b1cf1c2",
+     "size": 14000000,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/hq/parte_02.mp4",
+     "sha": "15c96b3aa0beb994386d0872eb37e8b53048c922",
+     "size": 14000000,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/hq/parte_03.mp4",
+     "sha": "dfd11566c15be7502ebf164026079e259fccdc9b",
+     "size": 14000000,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/hq/parte_04.mp4",
+     "sha": "9f306719632b08af87718c35b0b7b9d32a296b05",
+     "size": 14000000,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/hq/parte_05.mp4",
+     "sha": "720cb28acbd434f23db8d1912cc388a1582d4768",
+     "size": 14000000,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/publicaciones-informativas/reel_son_prefabricadas-v1.mp4",
+     "sha": "6af77c5bafe76ceb6856b7256775b8538953d5d5",
+     "size": 12542440,
+     "de": "versiones",
+     "pieza": "a013c4e6-c3bb-4d47-9667-5ee418b19336"
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_niebla_completa.wav",
+     "sha": "1f1c014ffeaedce5bd124a0569d96f6a65e1df7a",
+     "size": 12260670,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/reel_casa_boldo-v1.mp4",
+     "sha": "c8bc3e460afe55bc2e91b1bcee4f4e11bbcd97f2",
+     "size": 8429208,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/reel_casa_manio-v3.mp4",
+     "sha": "1b1b3720aa69d8a0e7e747938f4373e2ea614a25",
+     "size": 7819767,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/reel_casa_manio-v4.mp4",
+     "sha": "dfca051ad28927b13a47f7a45251347ac2214abe",
+     "size": 7592635,
+     "de": "versiones",
+     "pieza": "804906ab-7f99-4598-afc6-ef726afa4e20"
+    },
+    {
+     "path": "archivos/sin-proyecto/reel_casa_peumo-v1.mp4",
+     "sha": "c5a942aa9f7c1d87a921437b5d8786d56c9e8ccc",
+     "size": 6766762,
+     "de": "versiones",
+     "pieza": "5ebdd461-a506-4c8c-b849-34c2290c0ae1"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/prueba-mixkit-smile-v1.mp4",
+     "sha": "a3904e69c82cbe4c8ef4c656199ef9d66ffd5f04",
+     "size": 6754546,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/prueba-mixkit-west-side-of-flo-v1.mp4",
+     "sha": "5495898d34bd944a26ac851a3263216ccbc296ff",
+     "size": 6343813,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/prueba-mixkit-a-happy-child-v1.mp4",
+     "sha": "0d21712723074efdf8ae342edab3e923fba887ca",
+     "size": 6286678,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/un-domingo-en-el-refugio-v26-sweet-embrace-v1.mp4",
+     "sha": "581404ae3b3524bfd481cfd1f712d6f140abe2a5",
+     "size": 5854117,
+     "de": "versiones",
+     "pieza": "c14e3171-4bf1-4be7-a2db-acec3a3fce60"
+    },
+    {
+     "path": "archivos/sin-proyecto/neorigen-pilotes-reel-1080x1920-v1.mp4",
+     "sha": "b3f648e66174f9d0392483fdfbf3c03514c9a37b",
+     "size": 4649088,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-15-v1.mp4",
+     "sha": "76b1057a6fb653c4a242448a2018ba98a3b17aab",
+     "size": 3032484,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-20-v1.mp4",
+     "sha": "91d8789a748d0bede9ea00733dad29c0af6f3012",
+     "size": 3020959,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-18-v1.mp4",
+     "sha": "4a5664191fdaf6a7079384d722d90ade0c812593",
+     "size": 2972331,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-22-v1.mp4",
+     "sha": "931b60b0ef662258cc6f4dadb814c8e8224516bf",
+     "size": 2913270,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_pino_completa.mp3",
+     "sha": "65ffd22b4f8a0144b0facba324f092aae75ed6b6",
+     "size": 2000685,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_terraza_completa.mp3",
+     "sha": "4767613fe63ec455cea448316d9294390ebb2d9a",
+     "size": 1824045,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/marca-musica/neorigen_cimientos_completa.mp3",
+     "sha": "0d464ba88a64e3b31fdbc65bc73ec0d473b7b3e1",
+     "size": 1471725,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-19-v1.mp4",
+     "sha": "5e9ba53579051a233acf6b8de876b5fc7e58877c",
+     "size": 1421227,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-17-v1.mp4",
+     "sha": "ec8fe34325b7a3b25b312dba727c35d9780d140f",
+     "size": 1345552,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-23-v1.mp4",
+     "sha": "ffd2a56fd4d1b233cca24876071232f387cebb2e",
+     "size": 1342715,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-16-v1.mp4",
+     "sha": "6ad717aff849cac2dc99d701414ce5a984e9ef81",
+     "size": 1340840,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-21-v1.mp4",
+     "sha": "08c14d8891d8de334a53ae8ed8b65d0ec44efa30",
+     "size": 1338410,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-14-v1.mp4",
+     "sha": "802756e54eb88043b9d7c01847483ae2155973a3",
+     "size": 1289336,
+     "de": "versiones",
+     "pieza": "e-fotos-itahue"
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/a_acustica_sinvoz.mp4",
+     "sha": "41ba81d04435b36420e32fd2263a7420ae5d5bbc",
+     "size": 1181439,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/a_acustica_voz.mp4",
+     "sha": "393cddec88348bb28ad250697ed89dc39368f606",
+     "size": 1179499,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/0_actual_voz.mp4",
+     "sha": "9974b9afb553a8613efb396759c2195ca33242b1",
+     "size": 1178446,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/c_house_organico_voz.mp4",
+     "sha": "baaffd7eafaf8a04e1e4e6d8f2ce19470147270c",
+     "size": 1176720,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/c_house_organico_sinvoz.mp4",
+     "sha": "cc185df1bf2133d8cb16b2871ee6179ce4298386",
+     "size": 1174321,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/h_minimal_voz.mp4",
+     "sha": "2e8f5771241461786005f1984b50b848cfd99a12",
+     "size": 1173093,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/0_actual_sinvoz.mp4",
+     "sha": "8bf1eb1f3e8353feb04436d4db4b3d8d22585f84",
+     "size": 1168361,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/d_lofi_voz.mp4",
+     "sha": "1205e71ea1dc726d84b692b65dc11b2ac3367aad",
+     "size": 1162163,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/d_lofi_sinvoz.mp4",
+     "sha": "5f7e5646c173a12929bec70d01184af40df1af1e",
+     "size": 1156671,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/b_piano_cine_voz.mp4",
+     "sha": "7822f1b0aa9bc207ca856f247d16935f9e60723b",
+     "size": 1154772,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/e_lujo_voz.mp4",
+     "sha": "02a1177fa0db963488f2a7e04f972949b78ed40d",
+     "size": 1154445,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/h_minimal_sinvoz.mp4",
+     "sha": "4a08a5abef552860112e8e7ebb70216a4bd64cc0",
+     "size": 1154273,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/g_elite_voz.mp4",
+     "sha": "6a37d2ec0f7c88427bfef0069ca0e3059e6f7f5b",
+     "size": 1151778,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/f_natural_voz.mp4",
+     "sha": "16b19d26a9c1722b514dd34c798acf4d6b3dcfe3",
+     "size": 1141777,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/e_lujo_sinvoz.mp4",
+     "sha": "d81d5f9b1fc164ca50c283521093a3e6f7e8575a",
+     "size": 1128742,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/g_elite_sinvoz.mp4",
+     "sha": "3534ce607bfdc25e32284700bde95d43c2c93a3d",
+     "size": 1126887,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/f_natural_sinvoz.mp4",
+     "sha": "4363c77e7274718d74553cc027a093cade877c2a",
+     "size": 1125602,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/musica-reel-casa-huingan/audio/b_piano_cine_sinvoz.mp4",
+     "sha": "344d424607786c792e745abb0749016357932228",
+     "size": 1124009,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v2.webp",
+     "sha": "d7619ff884c1bcead9b8d0579fc264ff07202812",
+     "size": 378212,
+     "de": "versiones",
+     "pieza": "c14e3171-4bf1-4be7-a2db-acec3a3fce60"
+    },
+    {
+     "path": "archivos/modelos/09-cipres-v1.webp",
+     "sha": "4f09d890cd8b0a74c9df8bb86f266710dc2b9050",
+     "size": 319886,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/09-cipres-v2-2.webp",
+     "sha": "63391fe9ed1562e233cc23751ba0c815b622de93",
+     "size": 317834,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/09-cipres-v2.webp",
+     "sha": "63391fe9ed1562e233cc23751ba0c815b622de93",
+     "size": 317834,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/01-lingue-v1.webp",
+     "sha": "5ef52bb38bba948d23615c962ee34b71b3dd0389",
+     "size": 295116,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/01-lingue-v2.webp",
+     "sha": "5223016f4db4b20367f0b9cf9976c7afebca1fa5",
+     "size": 294894,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/publicaciones-informativas/07-pendiente-y-suelo-v1-2.webp",
+     "sha": "2eb7e358b7ded7c27750f83183b8273234195250",
+     "size": 292734,
+     "de": "versiones",
+     "pieza": "5acaad61-db8d-4625-9fc2-112f3b8a0b94"
+    },
+    {
+     "path": "archivos/publicaciones-informativas/07-pendiente-y-suelo-v1.webp",
+     "sha": "2eb7e358b7ded7c27750f83183b8273234195250",
+     "size": 292734,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/07-maiten-v3.webp",
+     "sha": "285435f35a55762e968a81abec7f6e317fb9fc26",
+     "size": 286572,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/02-huingan-v2-2.webp",
+     "sha": "157af27b3d5e149289757c1f519b488c2487925f",
+     "size": 285900,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/02-huingan-v2.webp",
+     "sha": "157af27b3d5e149289757c1f519b488c2487925f",
+     "size": 285900,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/07-maiten-v2.webp",
+     "sha": "e769745710e9590a2eef575405b5e017ecdb4111",
+     "size": 283992,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/02-huingan-v1.webp",
+     "sha": "5018d00d22b566a489f0116535124f63d4db2bcb",
+     "size": 282630,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/casa-boldo-5-v1.jpg",
+     "sha": "8b2e4de7142eee472f2fe9b2cf42e208a920ebd0",
+     "size": 279329,
+     "de": "versiones",
+     "pieza": "03b2da82-2617-417b-8081-df3dadaefb31"
+    },
+    {
+     "path": "archivos/modelos/08-coihue-v2-2.webp",
+     "sha": "9f59cab188b2a44889e6888e60cce407205896d5",
+     "size": 270090,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/08-coihue-v2.webp",
+     "sha": "9f59cab188b2a44889e6888e60cce407205896d5",
+     "size": 270090,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/08-coihue-v1.webp",
+     "sha": "02abba8976334bcc3d0d764a685089752447e65b",
+     "size": 267870,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/07-maiten-v1.webp",
+     "sha": "e63eb903e53481549ef4d8d5b8b64840df92e4c1",
+     "size": 265248,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/05-manio-v2-2.webp",
+     "sha": "62dedcf83d8371befe64f99ed2cc3c1586775f81",
+     "size": 246200,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/05-manio-v2.webp",
+     "sha": "62dedcf83d8371befe64f99ed2cc3c1586775f81",
+     "size": 246200,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/05-manio-v1.webp",
+     "sha": "6ca8e944116487d043e7aa61fbc63b3e6770b6a4",
+     "size": 243364,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/06-roble-v1.webp",
+     "sha": "23f6f45c65e816381cab2beb442ed702ed60f60b",
+     "size": 220710,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/03-peumo-v2.webp",
+     "sha": "a670e2ca574877213ea233c567d73d07301c1eda",
+     "size": 202830,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/03-peumo-v1.webp",
+     "sha": "e3fec84a748e092aff2508f66ae4e23eb2e6f948",
+     "size": 202040,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/sin-proyecto/huingan_izq_atras-v1.png",
+     "sha": "60aaf810403d78e199df68d54e5d5480e64e646c",
+     "size": 197955,
+     "de": "versiones",
+     "pieza": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181"
+    },
+    {
+     "path": "archivos/modelos/06-roble-v2-2.webp",
+     "sha": "3aebfb5520dfad134950bd613c2ddc4580d442ba",
+     "size": 189486,
+     "de": "versiones",
+     "pieza": "db10db45-7eea-498b-bef7-0fc0093ab3b8"
+    },
+    {
+     "path": "archivos/modelos/06-roble-v3.webp",
+     "sha": "3aebfb5520dfad134950bd613c2ddc4580d442ba",
+     "size": 189486,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/modelos/06-roble-v2.webp",
+     "sha": "c634d21bee13a9724a1d1f08252ed518581c8744",
+     "size": 187484,
+     "de": "sueltos",
+     "pieza": null
+    },
+    {
+     "path": "archivos/sin-proyecto/huingan_der_atras-v1.png",
+     "sha": "1a188d079a2dd6da7e7c92d16ec2f8ab338769cd",
+     "size": 180597,
+     "de": "versiones",
+     "pieza": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181"
+    }
+   ]
+  }
+ ],
+ "actualizado": "2026-12-03T17:48:14.648Z",
+ "total": {
+  "archivos": 80,
+  "bytes": 269839149
+ }
+}

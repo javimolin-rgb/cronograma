@@ -525,11 +525,12 @@
      "shaOrigen": "ff8b80581584cee2c2075783ff9795666758d117",
      "name": "07-pendiente-y-suelo-v1.webp",
      "path": "archivos/publicaciones-informativas/07-pendiente-y-suelo-v1-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/publicaciones-informativas/07-pendiente-y-suelo-v1-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/publicaciones-informativas/07-pendiente-y-suelo-v1-2.webp",
      "sha": "2eb7e358b7ded7c27750f83183b8273234195250",
      "type": "image/webp",
      "size": 292734,
-     "orden": 1014
+     "orden": 1014,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "7c06eb38-5c0f-4d6b-92be-c07dfa99db98",
@@ -747,11 +748,12 @@
      "shaOrigen": "a11bd5f27b2cd70ea8627513d7c66937a93ec7d7",
      "name": "01-lingue-v1.webp",
      "path": "archivos/modelos/01-lingue-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/01-lingue-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/01-lingue-v1.webp",
      "sha": "5ef52bb38bba948d23615c962ee34b71b3dd0389",
      "type": "image/webp",
      "size": 295116,
-     "orden": 1013
+     "orden": 1013,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "5d305005-251d-4e0f-9527-0092bc5a1b8a",
@@ -762,11 +764,12 @@
      "shaOrigen": "943727c7bd211928ffdbbf0b841426575f7004bc",
      "name": "02-huingan-v1.webp",
      "path": "archivos/modelos/02-huingan-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/02-huingan-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/02-huingan-v1.webp",
      "sha": "5018d00d22b566a489f0116535124f63d4db2bcb",
      "type": "image/webp",
      "size": 282630,
-     "orden": 1014
+     "orden": 1014,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "aa8c54fb-a3c1-4399-b613-9a0368f5671a",
@@ -777,11 +780,12 @@
      "shaOrigen": "2b03e29c788120057ec4e1312fc0db8c933f72d1",
      "name": "03-peumo-v1.webp",
      "path": "archivos/modelos/03-peumo-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/03-peumo-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/03-peumo-v1.webp",
      "sha": "e3fec84a748e092aff2508f66ae4e23eb2e6f948",
      "type": "image/webp",
      "size": 202040,
-     "orden": 1015
+     "orden": 1015,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "82000a14-4a3b-4646-a0fa-1bbb7279859a",
@@ -807,11 +811,12 @@
      "shaOrigen": "589f916722455efcb2b0d466b7c74c25c434e456",
      "name": "05-manio-v1.webp",
      "path": "archivos/modelos/05-manio-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/05-manio-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/05-manio-v1.webp",
      "sha": "6ca8e944116487d043e7aa61fbc63b3e6770b6a4",
      "type": "image/webp",
      "size": 243364,
-     "orden": 1017
+     "orden": 1017,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "6d1df9e2-eb76-4cea-8629-f059823ade9a",
@@ -822,11 +827,12 @@
      "shaOrigen": "f4d49dd16825e6df0f5ad76a26eae49252e81897",
      "name": "06-roble-v1.webp",
      "path": "archivos/modelos/06-roble-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/06-roble-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/06-roble-v1.webp",
      "sha": "23f6f45c65e816381cab2beb442ed702ed60f60b",
      "type": "image/webp",
      "size": 220710,
-     "orden": 1018
+     "orden": 1018,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "57a182a2-06f9-4f2e-9c64-30d4ef0d6114",
@@ -837,11 +843,12 @@
      "shaOrigen": "7864beac892f40ba864bcd1b80459d5c1f364dc3",
      "name": "07-maiten-v1.webp",
      "path": "archivos/modelos/07-maiten-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/07-maiten-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/07-maiten-v1.webp",
      "sha": "e63eb903e53481549ef4d8d5b8b64840df92e4c1",
      "type": "image/webp",
      "size": 265248,
-     "orden": 1019
+     "orden": 1019,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f2b2e5f7-7185-4d3a-9663-dc4e31b7ab3d",
@@ -852,11 +859,12 @@
      "shaOrigen": "ceeda3e746fc368816a563c52f5943d4657ec52b",
      "name": "08-coihue-v1.webp",
      "path": "archivos/modelos/08-coihue-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/08-coihue-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/08-coihue-v1.webp",
      "sha": "02abba8976334bcc3d0d764a685089752447e65b",
      "type": "image/webp",
      "size": 267870,
-     "orden": 1020
+     "orden": 1020,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "58d7fac7-9d6c-41ee-b041-d9cf861df9b4",
@@ -867,11 +875,12 @@
      "shaOrigen": "da103cda28ceb87536a773c735a578a3b9e9a6bb",
      "name": "09-cipres-v1.webp",
      "path": "archivos/modelos/09-cipres-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/09-cipres-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/09-cipres-v1.webp",
      "sha": "4f09d890cd8b0a74c9df8bb86f266710dc2b9050",
      "type": "image/webp",
      "size": 319886,
-     "orden": 1021
+     "orden": 1021,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "2b15b4f3-1907-4caa-8812-2baff1537ac8",
@@ -897,11 +906,12 @@
      "shaOrigen": "095cc39fc4e6d39e81ff895d43ea07bd258bb9b4",
      "name": "02-huingan-v2.webp",
      "path": "archivos/modelos/02-huingan-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/02-huingan-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/02-huingan-v2-2.webp",
      "sha": "157af27b3d5e149289757c1f519b488c2487925f",
      "type": "image/webp",
      "size": 285900,
-     "orden": 1022
+     "orden": 1022,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "050d64fc-5742-40b4-8d3c-bb4b584c6069",
@@ -942,11 +952,12 @@
      "shaOrigen": "4a257747668c794ffcde006fa15ddb2d02693aeb",
      "name": "05-manio-v2.webp",
      "path": "archivos/modelos/05-manio-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/05-manio-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/05-manio-v2-2.webp",
      "sha": "62dedcf83d8371befe64f99ed2cc3c1586775f81",
      "type": "image/webp",
      "size": 246200,
-     "orden": 1024
+     "orden": 1024,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "83f926c2-6419-47a9-9c4d-0f942fa59903",
@@ -957,11 +968,12 @@
      "shaOrigen": "668fd8d3663b39db36ce1e77eacbf491318b0116",
      "name": "06-roble-v2.webp",
      "path": "archivos/modelos/06-roble-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/06-roble-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/06-roble-v2-2.webp",
      "sha": "3aebfb5520dfad134950bd613c2ddc4580d442ba",
      "type": "image/webp",
      "size": 189486,
-     "orden": 1025
+     "orden": 1025,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "c3a25fb4-352a-4f44-a26f-84e72aa61344",
@@ -987,11 +999,12 @@
      "shaOrigen": "5d8d3ed6fd563ddaeeb70597d5501fe92a7899ee",
      "name": "08-coihue-v2.webp",
      "path": "archivos/modelos/08-coihue-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/08-coihue-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/08-coihue-v2-2.webp",
      "sha": "9f59cab188b2a44889e6888e60cce407205896d5",
      "type": "image/webp",
      "size": 270090,
-     "orden": 1026
+     "orden": 1026,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "64b4752a-4914-474e-a474-6b24e6c84b6c",
@@ -1002,11 +1015,12 @@
      "shaOrigen": "5a3a2e0ac5d3de625978cb66f80b59203c5bb159",
      "name": "09-cipres-v2.webp",
      "path": "archivos/modelos/09-cipres-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/09-cipres-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/09-cipres-v2-2.webp",
      "sha": "63391fe9ed1562e233cc23751ba0c815b622de93",
      "type": "image/webp",
      "size": 317834,
-     "orden": 1027
+     "orden": 1027,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "e17cfc8b-3182-4da9-9432-42e724f3f4ca",
@@ -2535,11 +2549,12 @@
      "shaOrigen": "41347174f12c38e7baab145ace3490194f3618c2",
      "name": "portada-un-domingo-en-el-refugio-v2.webp",
      "path": "archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/3.-videos-lifestyle/portada-un-domingo-en-el-refugio-v2.webp",
      "sha": "d7619ff884c1bcead9b8d0579fc264ff07202812",
      "type": "image/webp",
      "size": 378212,
-     "orden": 1026
+     "orden": 1026,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f5c0828d-6688-43f2-94a7-df17dfdd8626",
@@ -2600,11 +2615,12 @@
      "h": 1920,
      "name": "un-domingo-en-el-refugio-v26-sweet-embrace-v1.mp4",
      "path": "archivos/3.-videos-lifestyle/un-domingo-en-el-refugio-v26-sweet-embrace-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/un-domingo-en-el-refugio-v26-sweet-embrace-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/3.-videos-lifestyle/un-domingo-en-el-refugio-v26-sweet-embrace-v1.mp4",
      "sha": "581404ae3b3524bfd481cfd1f712d6f140abe2a5",
      "type": "video/mp4",
      "size": 5854117,
-     "orden": 1
+     "orden": 1,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "cffcf7b3-efb1-496b-9446-3fb216b6107a",
@@ -2943,10 +2959,11 @@
      "h": 1920,
      "name": "reel_son_prefabricadas-v1.mp4",
      "path": "archivos/publicaciones-informativas/reel_son_prefabricadas-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/publicaciones-informativas/reel_son_prefabricadas-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/publicaciones-informativas/reel_son_prefabricadas-v1.mp4",
      "sha": "6af77c5bafe76ceb6856b7256775b8538953d5d5",
      "type": "video/mp4",
-     "size": 12542440
+     "size": 12542440,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f0200679-bf3b-4956-b1fd-dc417be0329c",
@@ -2974,10 +2991,11 @@
      "h": 1920,
      "name": "reel_son_prefabricadas-v2.mp4",
      "path": "archivos/publicaciones-informativas/reel_son_prefabricadas-v2.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/publicaciones-informativas/reel_son_prefabricadas-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/publicaciones-informativas/reel_son_prefabricadas-v2.mp4",
      "sha": "b6ba604b0b3e6ed83165c64e7bd07991a17c8d60",
      "type": "video/mp4",
-     "size": 17077225
+     "size": 17077225,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "cf35e86d-e4a9-4c93-a44d-fa4bff9913e6",
@@ -4748,11 +4766,12 @@
      "h": 1920,
      "name": "reel_casa_manio-v1.mp4",
      "path": "archivos/1.-modelos-3d/reel_casa_manio-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_manio-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/reel_casa_manio-v1.mp4",
      "sha": "4e67f20db44ce985eb6886f0eb29b260b7c384ba",
      "type": "video/mp4",
      "size": 14874899,
-     "orden": 1022
+     "orden": 1022,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "82e7fece-89a8-430f-9035-94a31ca0cfb6",
@@ -4781,11 +4800,12 @@
      "h": 1920,
      "name": "reel_casa_manio-v2.mp4",
      "path": "archivos/1.-modelos-3d/reel_casa_manio-v2.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_manio-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/reel_casa_manio-v2.mp4",
      "sha": "e28d3daeb76db42ca65ceb910992c81a64b6c348",
      "type": "video/mp4",
      "size": 14867507,
-     "orden": 1023
+     "orden": 1023,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f4a3cf61-b59e-4e6a-b7a6-c538a52d19f7",
@@ -4799,11 +4819,12 @@
      "h": 1920,
      "name": "reel_casa_manio-v3.mp4",
      "path": "archivos/1.-modelos-3d/reel_casa_manio-v3.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_manio-v3.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/reel_casa_manio-v3.mp4",
      "sha": "1b1b3720aa69d8a0e7e747938f4373e2ea614a25",
      "type": "video/mp4",
      "size": 7819767,
-     "orden": 1024
+     "orden": 1024,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "97a4200f-5cad-4b70-b8ed-c53edf471545",
@@ -4817,11 +4838,12 @@
      "h": 1920,
      "name": "reel_casa_manio-v4.mp4",
      "path": "archivos/1.-modelos-3d/reel_casa_manio-v4.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_manio-v4.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/reel_casa_manio-v4.mp4",
      "sha": "dfca051ad28927b13a47f7a45251347ac2214abe",
      "type": "video/mp4",
      "size": 7592635,
-     "orden": 13
+     "orden": 13,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "63c62856-eb98-42f8-9b44-df8da3b3d919",
@@ -5046,11 +5068,12 @@
      "shaOrigen": "3ce7e6ec931831c209d3d99029aa1c7f4d2bb724",
      "name": "casa-boldo-5-v1.jpg",
      "path": "archivos/modelos/casa-boldo-5-v1.jpg",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/casa-boldo-5-v1.jpg",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/casa-boldo-5-v1.jpg",
      "sha": "8b2e4de7142eee472f2fe9b2cf42e208a920ebd0",
      "type": "image/jpeg",
      "size": 279329,
-     "orden": 1008
+     "orden": 1008,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "2d701d6a-9443-4a12-b3f0-3a5da652075b",
@@ -5262,11 +5285,12 @@
      "h": 1080,
      "name": "reel_casa_boldo-v1.mp4",
      "path": "archivos/modelos/reel_casa_boldo-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/modelos/reel_casa_boldo-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/modelos/reel_casa_boldo-v1.mp4",
      "sha": "c8bc3e460afe55bc2e91b1bcee4f4e11bbcd97f2",
      "type": "video/mp4",
      "size": 8429208,
-     "orden": 1022
+     "orden": 1022,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "12ef978d-d9be-481e-800c-7cff7d7dcf5d",
@@ -5503,10 +5527,11 @@
      "h": 1920,
      "name": "reel_casa_peumo-v1.mp4",
      "path": "archivos/sin-proyecto/reel_casa_peumo-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/reel_casa_peumo-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/sin-proyecto/reel_casa_peumo-v1.mp4",
      "sha": "c5a942aa9f7c1d87a921437b5d8786d56c9e8ccc",
      "type": "video/mp4",
-     "size": 6766762
+     "size": 6766762,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "be76c92c-b69f-407d-8537-1df8da91e6fa",
@@ -6057,10 +6082,11 @@
      "version": 1,
      "name": "huingan_izq_atras-v1.png",
      "path": "archivos/sin-proyecto/huingan_izq_atras-v1.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/huingan_izq_atras-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/sin-proyecto/huingan_izq_atras-v1.png",
      "sha": "60aaf810403d78e199df68d54e5d5480e64e646c",
      "type": "image/jpeg",
-     "size": 197955
+     "size": 197955,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "df5b54e0-99ab-4fbe-aaf5-7717a06f6328",
@@ -6070,10 +6096,11 @@
      "version": 1,
      "name": "huingan_der_atras-v1.png",
      "path": "archivos/sin-proyecto/huingan_der_atras-v1.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/huingan_der_atras-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/sin-proyecto/huingan_der_atras-v1.png",
      "sha": "1a188d079a2dd6da7e7c92d16ec2f8ab338769cd",
      "type": "image/jpeg",
-     "size": 180597
+     "size": 180597,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "8074d7f5-fb8b-4f31-9449-81b8a50c6ede",
@@ -7339,10 +7366,11 @@
      "version": 1,
      "name": "edicion-de-fotos-de-obra-itahue-video-v1.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-14-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-14-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-14-v1.mp4",
      "sha": "802756e54eb88043b9d7c01847483ae2155973a3",
      "type": "video/mp4",
-     "size": 1289336
+     "size": 1289336,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "68a61832-5178-4260-a450-be0c187d16e7",
@@ -7352,10 +7380,11 @@
      "version": 2,
      "name": "edicion-de-fotos-de-obra-itahue-video-v2.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-15-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-15-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-15-v1.mp4",
      "sha": "76b1057a6fb653c4a242448a2018ba98a3b17aab",
      "type": "video/mp4",
-     "size": 3032484
+     "size": 3032484,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "2649caa2-3c74-433e-aa42-f30b7dc4529c",
@@ -7365,10 +7394,11 @@
      "version": 3,
      "name": "edicion-de-fotos-de-obra-itahue-video-v3.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-16-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-16-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-16-v1.mp4",
      "sha": "6ad717aff849cac2dc99d701414ce5a984e9ef81",
      "type": "video/mp4",
-     "size": 1340840
+     "size": 1340840,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "dd0141b9-8634-4822-ab68-b204bffb287d",
@@ -7378,10 +7408,11 @@
      "version": 4,
      "name": "edicion-de-fotos-de-obra-itahue-video-v4.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-17-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-17-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-17-v1.mp4",
      "sha": "ec8fe34325b7a3b25b312dba727c35d9780d140f",
      "type": "video/mp4",
-     "size": 1345552
+     "size": 1345552,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "82b72b8e-f945-4b3f-83e2-c4c097615d53",
@@ -7391,10 +7422,11 @@
      "version": 5,
      "name": "edicion-de-fotos-de-obra-itahue-video-v5.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-18-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-18-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-18-v1.mp4",
      "sha": "4a5664191fdaf6a7079384d722d90ade0c812593",
      "type": "video/mp4",
-     "size": 2972331
+     "size": 2972331,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "69ad92c7-0718-4a95-80b8-b9cc7558ecef",
@@ -7404,10 +7436,11 @@
      "version": 6,
      "name": "edicion-de-fotos-de-obra-itahue-video-v6.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-19-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-19-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-19-v1.mp4",
      "sha": "5e9ba53579051a233acf6b8de876b5fc7e58877c",
      "type": "video/mp4",
-     "size": 1421227
+     "size": 1421227,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "cb0dfc3e-19de-4a51-a267-30b86e9fc96b",
@@ -7417,10 +7450,11 @@
      "version": 7,
      "name": "edicion-de-fotos-de-obra-itahue-video-v7.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-20-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-20-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-20-v1.mp4",
      "sha": "91d8789a748d0bede9ea00733dad29c0af6f3012",
      "type": "video/mp4",
-     "size": 3020959
+     "size": 3020959,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "f2663d71-fbeb-4b3a-a56e-6b6a61b1f611",
@@ -7430,10 +7464,11 @@
      "version": 8,
      "name": "edicion-de-fotos-de-obra-itahue-video-v8.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-21-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-21-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-21-v1.mp4",
      "sha": "08c14d8891d8de334a53ae8ed8b65d0ec44efa30",
      "type": "video/mp4",
-     "size": 1338410
+     "size": 1338410,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "a9d501ce-6438-42af-8093-9617515ac650",
@@ -7443,10 +7478,11 @@
      "version": 9,
      "name": "edicion-de-fotos-de-obra-itahue-video-v9.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-22-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-22-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-22-v1.mp4",
      "sha": "931b60b0ef662258cc6f4dadb814c8e8224516bf",
      "type": "video/mp4",
-     "size": 2913270
+     "size": 2913270,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "156927b0-9dbb-427b-819f-771574a27bef",
@@ -7456,10 +7492,11 @@
      "version": 10,
      "name": "edicion-de-fotos-de-obra-itahue-video-v10.mp4",
      "path": "archivos/instagram/edicion-de-fotos-de-obra-itahue-23-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-23-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/instagram/edicion-de-fotos-de-obra-itahue-23-v1.mp4",
      "sha": "ffd2a56fd4d1b233cca24876071232f387cebb2e",
      "type": "video/mp4",
-     "size": 1342715
+     "size": 1342715,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "d94d0398-c7aa-4922-b6d8-ea3b0be0519f",

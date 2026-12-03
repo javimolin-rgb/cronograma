@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:40:58.673Z",
+   "updatedAt": "2026-12-03T15:50:32.457Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "2de04796-4678-4330-87f4-7049bae60d90",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Te mando las que considero pueden servir ….",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:50:32.463Z"
+  },
+  {
    "id": "d31b09b4-e5f9-42da-9166-1588e04a331c",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13223,6 +13231,16 @@
  ],
  "activity": [
   {
+   "id": "09bb3c8d-9d55-4c35-9b40-d59feaeaa288",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:50:32.466Z"
+  },
+  {
    "id": "61f694a1-ae96-4698-b483-3c958c99a3f1",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15241,6 +15259,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "27e1af53-445a-4e7d-b3a4-0d9bd41eb03b",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Te mando las que considero pueden servir ….",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Te mando las que considero pueden servir ….",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:50:32.468Z"
+  },
+  {
+   "id": "0cfefd38-0a0c-4329-ae37-4d4535d10bbf",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Te mando las que considero pueden servir ….",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Te mando las que considero pueden servir ….",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:50:32.468Z"
+  },
   {
    "id": "84ae5f6b-34be-4103-a881-4a60ee41660e",
    "to": "javi",
@@ -20592,8 +20640,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:40:58.674Z",
-   "hasta": "2026-12-03T15:40:58.673Z",
+   "at": "2026-12-03T15:50:32.462Z",
+   "hasta": "2026-12-03T15:50:32.457Z",
    "que": "comentario"
   },
   {

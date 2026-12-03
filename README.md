@@ -675,7 +675,7 @@ El sitio publicado de GitHub Pages tiene un tope **duro de 1 GB**. En noviembre 
 
 **Nada se borra.** El orden es siempre el mismo y no se salta: se copia al repositorio de archivo → **se comprueba** que la copia es idéntica → recién entonces se cambia la dirección en los datos y se saca de aquí. La comprobación compara el *sha de git*, que no es un parecido: el sha **es** el contenido, así que si cuadra la copia es idéntica byte a byte. Si algo falla a mitad de camino, lo peor que pasa es que el archivo quede en los dos lados; nunca en ninguno.
 
-En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, porque cada archivo guarda su dirección completa y esa dirección se actualiza en la misma operación.
+En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, porque cada archivo guarda su dirección completa y esa dirección se actualiza en la misma operación. Los **enlaces que se comparten** de un archivo mudado también salen por el Pages del archivo, no por la vía directa, para que un `.mp4` compartido se reproduzca en vez de descargarse.
 
 **Qué se muda, cada madrugada a las 05:43 de Chile:**
 
@@ -684,8 +684,9 @@ En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, por
 **Qué se muda solo si alguien lo pide** (Actions → *Mudar lo viejo al archivo* → modo `todo`):
 
 - Los **archivos sueltos**: están en el repositorio y ninguna pieza, ni Marca, ni ninguna página interactiva los usa. Van aparte porque conviene mirar la lista antes, y para eso el modo trae una casilla de **simulacro** que enseña qué haría sin tocar nada.
+- Los **formatos pesados de Marca**: cuando el mismo material está guardado en varios formatos (`neorigen_pino.mp3` y `neorigen_pino.wav`), el que la app reproduce se queda aquí y el pesado se muda. Marca sigue sonando igual, porque lo que suena es el `.mp3`; el `.wav` se descarga desde el archivo, como cualquier otro archivo mudado. Los seis masters de música eran 72 MB de los que el teléfono no usaba ni uno.
 
-**Qué no se muda nunca:** la última versión de cada archivo, las páginas interactivas, los archivos de Marca, y cualquier archivo cuyo nombre aparezca escrito dentro de un html, js o css del repositorio (puede que una página lo cargue sola).
+**Qué no se muda nunca:** la última versión de cada archivo, las páginas interactivas, el formato de Marca que la app reproduce o muestra (de cada material se queda el mejor, y si está en uno solo, ese), y cualquier archivo cuyo nombre aparezca escrito dentro de un html, js o css del repositorio (puede que una página lo cargue sola).
 
 El registro de todo lo mudado queda en `datos/mudanzas.json`: qué archivo, su sha, su peso y de qué pieza venía. De ahí sale el recuadro de Espacio.
 

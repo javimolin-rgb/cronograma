@@ -15248,13 +15248,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:40:58.675Z"
+   "createdAt": "2026-12-03T15:40:58.675Z",
+   "readAt": "2026-12-03T15:49:12.860Z"
   },
   {
    "id": "f3628237-3187-49b1-b034-bce51ae18624",
@@ -15278,13 +15279,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Está imagen sacarla",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Está imagen sacarla",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:39:47.436Z"
+   "createdAt": "2026-12-03T15:39:47.436Z",
+   "readAt": "2026-12-03T15:49:12.860Z"
   },
   {
    "id": "e0ea72f7-ec33-4330-8cde-58844750ba1c",
@@ -15308,13 +15310,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Hay que replantear la idea de este post. No puede decir cual detalle te gustó má…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Hay que replantear la idea de este post. No puede decir cual detalle te gustó má…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:38:06.533Z"
+   "createdAt": "2026-12-03T15:38:06.533Z",
+   "readAt": "2026-12-03T15:49:12.860Z"
   },
   {
    "id": "cc7a414f-61c5-4538-a824-d1034dbb0c36",

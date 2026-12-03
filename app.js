@@ -1722,6 +1722,118 @@ document.addEventListener('timeupdate', (e) => marcarSinSonido(e.target), true);
    y la del repositorio, que Safari no sabe reproducir. Se prueba la otra una sola vez;
    si tampoco, el recuadro lo dice en vez de quedarse en negro sin explicación. */
 const ES_MEDIA = { IMG: 1, VIDEO: 1, AUDIO: 1 };
+const CAJA_MEDIA = '.galslide, .slide, .preview, .thumb, .fthumb, .recthumb, .vprevwrap';
+
+/* ---------- Último recurso: traer el archivo y ponerle el tipo a mano ----------
+
+   Un video se queda en negro con el ▶ tachado cuando el servidor entrega los
+   bytes correctos con el tipo equivocado. Pasa en las dos direcciones de
+   repuesto: GitHub entrega por la vía directa (raw) cualquier .mp4 como
+   «application/octet-stream», y Safari no reproduce con ese tipo.
+
+   Las direcciones de GitHub Pages sí traen «video/mp4», pero tardan en
+   publicarse: cada cambio que guarda la app dispara una publicación y GitHub
+   cancela la que estuviera a medias, así que con muchos cambios seguidos la
+   publicación se demora. En ese rato un video recién subido solo existe en la
+   vía directa, y volvía a verse negro.
+
+   Esto lo cierra de raíz: si las dos direcciones ya fallaron, se baja el
+   archivo y se le entrega al reproductor como Blob con el tipo puesto por su
+   extensión. Desde ahí el tipo que mande el servidor deja de importar, hoy y
+   con cualquier dirección que se use mañana.
+
+   Se baja completo, así que solo se hace como último recurso: en el caso
+   normal (la dirección de esta página, ya publicada) no se baja nada de más.
+   No se hace desde el service worker, que sería más barato porque podría
+   arreglar la cabecera al pasar, porque en el iPhone un service worker metido
+   en medio de un video rompe el pedir por tramos (está explicado en sw.js). */
+const TIPO_POR_EXT = {
+  mp4: 'video/mp4', m4v: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm', ogv: 'video/ogg',
+  mp3: 'audio/mpeg', m4a: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav',
+  ogg: 'audio/ogg', oga: 'audio/ogg', flac: 'audio/flac', opus: 'audio/ogg'
+};
+const limpiaUrl = (u) => String(u || '').split('#')[0].split('?')[0];
+const tipoPorUrl = (u) => TIPO_POR_EXT[(limpiaUrl(u).split('.').pop() || '').toLowerCase()] || '';
+
+/* Los arreglados se reaprovechan, porque el mismo archivo puede estar a la vez
+   en la tira, en la galería y en la ficha: así se baja una sola vez.
+
+   Soltarlos (revokeObjectURL) rompe al que lo tenga puesto: el recuadro vuelve
+   a quedar en negro. Y saber quién lo tiene puesto no es fiable en el momento,
+   porque mirando la página no se ve ni el que acaba de bajarse y todavía no lo
+   tomó nadie, ni el que quedó fuera mientras se redibujaba la vista. Medido,
+   soltar por cuenta era lo único que rompía videos: con 27 videos fallando a
+   la vez, reciclando quedaban 16 de 31 andando; sin reciclar, 31 de 31.
+
+   Así que se suelta solo lo que es basura segura, con tres condiciones a la
+   vez: ya lo tomó un reproductor, ya no hay ninguno en la página usándolo, y
+   pasó más de medio minuto desde que se bajó. La edad es la que quita la
+   carrera: una etiqueta toma su blob en milisegundos, así que algo de hace
+   medio minuto que nadie usa no lo va a usar nadie.
+
+   Si nada cumple las tres, el cupo se pasa a propósito: esa memoria la está
+   ocupando algo que se está viendo. El freno de verdad es que la app mantiene
+   despiertos solo unos pocos videos a la vez (ver VIDEOS_DESPIERTOS), así que
+   en uso normal nunca hay muchos arreglados al mismo tiempo. */
+const REPARADO = new Map();      // dirección -> { blob, tomado, desde }
+const REPARANDO = new Map();     // dirección -> descarga en curso, para no bajarla dos veces
+const REPARADO_TOPE = 24;
+const REPARADO_EDAD = 30000;
+const enUsoEnPantalla = (blobUrl) =>
+  [...document.querySelectorAll('img, video, audio')]
+    .some((e) => (e.currentSrc || e.getAttribute('src') || '').startsWith(blobUrl));
+function recortarReparados() {
+  const ahora = Date.now();
+  while (REPARADO.size > REPARADO_TOPE) {
+    const sobra = [...REPARADO.entries()].find(([, v]) =>
+      v.tomado && ahora - v.desde > REPARADO_EDAD && !enUsoEnPantalla(v.blob));
+    if (!sobra) return;
+    REPARADO.delete(sobra[0]);
+    try { URL.revokeObjectURL(sobra[1].blob); } catch (e) { /* ya no estaba */ }
+  }
+}
+function prepararBlob(url) {
+  const hecho = REPARADO.get(url);
+  if (hecho) return Promise.resolve(hecho.blob);
+  if (REPARANDO.has(url)) return REPARANDO.get(url);
+  const tipo = tipoPorUrl(url);
+  const tarea = fetch(url)
+    .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.blob(); })
+    .then((b) => {
+      if (!b || !b.size) throw new Error('vino vacío');
+      const puesto = URL.createObjectURL(tipo ? new Blob([b], { type: tipo }) : b);
+      REPARADO.set(url, { blob: puesto, tomado: false, desde: Date.now() });
+      return puesto;
+    });
+  REPARANDO.set(url, tarea);
+  tarea.catch(() => { /* lo cuenta quien lo pidió */ }).then(() => REPARANDO.delete(url));
+  return tarea;
+}
+/* Devuelve true si quedó andando. Mientras baja, el recuadro lo dice: un .wav
+   de 13 MB tarda, y un recuadro quieto y en negro parece roto otra vez. */
+async function repararMedia(el) {
+  const url = limpiaUrl(el.currentSrc || el.src);
+  if (!url || url.startsWith('blob:') || !tipoPorUrl(url)) return false;
+  el.dataset.reparado = String((+el.dataset.reparado || 0) + 1);
+  const caja = el.closest(CAJA_MEDIA);
+  const puesto = el.getAttribute('src') || '';
+  const trozo = puesto.includes('#') ? '#' + puesto.split('#').slice(1).join('#') : '';
+  if (!el.dataset.origen) el.dataset.origen = puesto;   // de dónde salía, por si hay que rehacerlo
+  if (caja) { caja.classList.add('preparando'); caja.classList.remove('nocarga'); }
+  try {
+    const blobUrl = await prepararBlob(url);
+    el.src = blobUrl + trozo;
+    if (el.load) el.load();
+    const guardado = REPARADO.get(url);
+    if (guardado) guardado.tomado = true;      // recién ahora se puede soltar si sobrara
+    if (caja) caja.classList.remove('preparando');
+    recortarReparados();
+    return true;
+  } catch (e) {
+    if (caja) { caja.classList.remove('preparando'); caja.classList.add('nocarga'); }
+    return false;
+  }
+}
 document.addEventListener('error', (e) => {
   const el = e.target;
   if (!el || !el.tagName || !ES_MEDIA[el.tagName] || !el.dataset) return;
@@ -1732,7 +1844,16 @@ document.addEventListener('error', (e) => {
     if (el.load) el.load();
     return;
   }
-  const caja = el.closest('.galslide, .slide, .preview, .thumb, .fthumb');
+  /* Las dos direcciones fallaron: para video y audio queda bajarlo y ponerle el
+     tipo. Si ya estaba reparado y vuelve a fallar es porque se soltó su blob
+     para hacer sitio, así que se rehace desde la dirección de origen; se
+     permite una sola vez más, para no entrar en una rueda. */
+  if (el.tagName !== 'IMG' && (+el.dataset.reparado || 0) < 2) {
+    if (el.dataset.reparado && el.dataset.origen) { el.src = el.dataset.origen; if (el.load) el.load(); }
+    repararMedia(el);
+    return;
+  }
+  const caja = el.closest(CAJA_MEDIA);
   if (caja) caja.classList.add('nocarga');
 }, true);
 function galMover(d) {

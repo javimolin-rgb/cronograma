@@ -19,6 +19,8 @@
                  llegó bien (compara el sha de git, que ES el
                  contenido: si cuadra, la copia es idéntica)
      --aplicar   recién ahora cambia los datos y borra de aquí
+     --vigilar   mide el sitio publicado y, si se está llenando, deja un
+                 aviso para el celular. No muda ni borra nada.
 
    La comprobación va antes de borrar, siempre. Si algo falla a
    mitad de camino, lo peor que pasa es que el archivo queda en los
@@ -395,13 +397,142 @@ function aplicar() {
   console.log(`En el archivo hay ya ${libro.total.archivos} archivos (${mb(libro.total.bytes)}).`);
 }
 
+/* ---------- el vigilante del espacio ----------
+
+   La limpieza de cada madrugada se lleva las versiones anteriores, que es lo
+   que más se acumula, así que el sitio se mantiene solo. Pero puede llenarse
+   igual por otro lado: alguien sube masters pesados, la tarea se cae varios
+   días seguidos, o aparece un tipo de archivo que ninguna regla muda. Y el
+   repositorio de archivo tiene su propio tope de 1 GB: cuando se acerque hay
+   que crear el del año siguiente, o las mudanzas empiezan a fallar.
+
+   Si eso pasa, nadie se entera hasta que algo se rompe. Así que esto mide las
+   dos cosas todos los días y, cuando una cruza un nivel, deja un aviso con
+   `push` en los datos. De mandarlo al celular se encarga la tarea de avisos,
+   que ya corre con cada cambio de datos/contenido.json.
+
+   Avisa solo al CRUZAR de nivel, no cada madrugada; y en urgente lo repite
+   cada 7 días hasta que alguien lo baje. Si no hay nada que decir no escribe
+   nada, porque un registro reescrito a diario sería un commit de adorno y cada
+   commit dispara una publicación de Pages que cancela la anterior. */
+const TOPE_SITIO = Number(process.env.TOPE_SITIO_MB || 1024) * MB;
+const TOPE_ARCHIVO = Number(process.env.TOPE_ARCHIVO_MB || 1024) * MB;
+const NIVELES = ['bien', 'ojo', 'urgente'];
+const nivelDe = (parte) => (parte >= 0.85 ? 'urgente' : parte >= 0.70 ? 'ojo' : 'bien');
+const REPETIR_URGENTE = 7 * 86400000;
+
+/* Lo que GitHub Pages publica: todo el repositorio menos lo que empieza por
+   punto o por guión bajo, que Pages no sirve (.git, .github, _borradores…). */
+function pesoDelSitio(dir = RAIZ) {
+  let bytes = 0, n = 0;
+  let hijos = [];
+  try { hijos = fs.readdirSync(dir, { withFileTypes: true }); } catch (e) { return { bytes, n }; }
+  for (const h of hijos) {
+    if (h.name.startsWith('.') || h.name.startsWith('_')) continue;
+    const abs = path.join(dir, h.name);
+    if (h.isSymbolicLink()) continue;
+    if (h.isDirectory()) { const d = pesoDelSitio(abs); bytes += d.bytes; n += d.n; continue; }
+    try { bytes += fs.statSync(abs).size; n++; } catch (e) { /* desapareció mientras se miraba */ }
+  }
+  return { bytes, n };
+}
+
+function vigilar() {
+  const db = leer(DATOS, null);
+  if (!db) { console.log('No se pudieron leer los datos: no se vigila nada.'); return false; }
+  const libro = leer(LIBRO, null) || { repo: REPO, mudanzas: [] };
+  const sitio = pesoDelSitio();
+
+  /* El peso del archivo sale del registro, que es la única cosa que le escribe:
+     así se sabe sin preguntarle a GitHub ni gastar una llamada. */
+  const enArchivo = (libro.total && libro.total.bytes) || 0;
+  const nArchivo = (libro.total && libro.total.archivos) || 0;
+
+  const medidas = [
+    {
+      id: 'sitio', nombre: 'el sitio publicado', bytes: sitio.bytes, n: sitio.n, tope: TOPE_SITIO,
+      remedio: 'En Actions → “Mudar lo viejo al archivo”, modo “todo”, se muda lo que sobra.'
+    },
+    {
+      id: 'archivo', nombre: 'el repositorio de archivo', bytes: enArchivo, n: nArchivo, tope: TOPE_ARCHIVO,
+      remedio: 'Toca crear el archivo del año siguiente y cambiar ARCHIVO_REPO en mudanza.yml: lo ya mudado se queda donde está y se sigue viendo.'
+    }
+  ];
+
+  const previo = libro.vigilancia || {};
+  const ahora = Date.now();
+  const nuevo = {};
+  const avisan = [];
+
+  for (const m of medidas) {
+    m.parte = m.tope ? m.bytes / m.tope : 0;
+    m.pct = Math.round(m.parte * 100);
+    m.nivel = nivelDe(m.parte);
+    console.log(`${m.nombre}: ${mb(m.bytes)} en ${m.n} archivos, ${m.pct}% del tope. Nivel: ${m.nivel}.`);
+
+    const antes = previo[m.id] || { nivel: 'bien', aviso: null };
+    const subio = NIVELES.indexOf(m.nivel) > NIVELES.indexOf(antes.nivel);
+    const insiste = m.nivel === 'urgente' && antes.nivel === 'urgente' &&
+      ahora - Date.parse(antes.aviso || 0) > REPETIR_URGENTE;
+    if (subio || insiste) avisan.push(m);
+
+    nuevo[m.id] = {
+      nivel: m.nivel, mb: +(m.bytes / MB).toFixed(1), pct: m.pct,
+      aviso: (subio || insiste) ? new Date(ahora).toISOString() : (m.nivel === 'bien' ? null : antes.aviso || null)
+    };
+    m.cambio = m.nivel !== antes.nivel;
+  }
+
+  if (!avisan.length && !medidas.some((m) => m.cambio)) {
+    console.log('Sin novedades: no se escribe nada.');
+    return false;
+  }
+
+  libro.vigilancia = Object.assign({}, nuevo, { revisado: new Date(ahora).toISOString() });
+
+  if (!avisan.length) {
+    console.log('Cambió de nivel hacia abajo: se anota sin avisar.');
+    escribir(LIBRO, libro);
+    return true;
+  }
+
+  const peor = avisan.some((m) => m.nivel === 'urgente') ? 'urgente' : 'ojo';
+  const partes = avisan.map((m) => {
+    const queda = Math.max(0, (m.tope - m.bytes) / MB).toFixed(0);
+    return `${m.nombre} va en ${m.pct}% de su tope (${mb(m.bytes)} de ${mb(m.tope)}, quedan ${queda} MB). ${m.remedio}`;
+  });
+  const cierre = peor === 'urgente'
+    ? ' Cuando se llene, el sitio deja de publicarse.'
+    : ' Todavía hay margen, pero conviene hacerlo ahora.';
+
+  db.notifications = db.notifications || [];
+  db.notifications.push({
+    id: crypto.randomUUID(),
+    to: 'javi',
+    from: 'sistema',
+    type: 'espacio',
+    text: partes.join(' ') + cierre,
+    read: false,
+    inApp: true,
+    push: true,
+    title: peor === 'urgente' ? 'Cronograma: el espacio está por llenarse' : 'Cronograma: se está llenando el espacio',
+    body: avisan.map((m) => `${m.nombre}: ${m.pct}% (${mb(m.bytes)})`).join(' · '),
+    createdAt: new Date(ahora).toISOString()
+  });
+  escribir(DATOS, db);
+  escribir(LIBRO, libro);
+  console.log(`Aviso dejado para el celular (nivel ${peor}): ${avisan.map((m) => m.id).join(', ')}.`);
+  return true;
+}
+
 /* ---------- ---------- */
 const que = process.argv[2] || '--plan';
 try {
   if (que === '--plan') { if (!planear()) process.exit(0); }
   else if (que === '--subir') await subir();
   else if (que === '--aplicar') aplicar();
-  else { console.error('uso: mudar.mjs --plan | --subir | --aplicar'); process.exit(2); }
+  else if (que === '--vigilar') { if (!vigilar()) process.exit(0); }
+  else { console.error('uso: mudar.mjs --plan | --subir | --aplicar | --vigilar'); process.exit(2); }
 } catch (e) {
   console.error('Falló: ' + (e && e.message || e));
   process.exit(1);

@@ -8,6 +8,12 @@
 # Todos los días muda solo versiones anteriores de archivos, que es lo que
 # se va acumulando. Los archivos sueltos se mudan solo cuando alguien lo
 # pide a mano desde la pestaña Actions, porque conviene mirar la lista antes.
+#
+# Y todos los días, haya mudado algo o no, mide cuánto pesa el sitio publicado.
+# Si cruza el 70% del tope avisa al celular, y si cruza el 85% insiste cada
+# semana. Así el sitio no puede llenarse en silencio: la limpieza diaria se
+# lleva las versiones viejas, pero si alguna vez entra peso que ninguna regla
+# muda (masters pesados, un tipo de archivo nuevo) alguien se entera a tiempo.
 name: Mudar lo viejo al archivo
 
 on:
@@ -114,3 +120,34 @@ jobs:
             intento=$((intento + 1))
           done
           echo "no se pudo esta vez; mañana se vuelve a intentar"
+
+      # Corre siempre, incluso si arriba no había nada que mudar o falta el
+      # secreto: justamente entonces es cuando el sitio puede estar llenándose
+      # sin que nadie lo note. Mide y, si cruzó un nivel, deja el aviso en los
+      # datos; de mandarlo al celular se encarga la tarea de avisos, que ya
+      # corre con cada cambio de datos/contenido.json.
+      - name: Vigilar el espacio del sitio
+        if: ${{ inputs.simulacro != 'true' }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          intento=1
+          while [ $intento -le 3 ]; do
+            node .github/scripts/mudar.mjs --vigilar
+            if [ -z "$(git status --porcelain datos)" ]; then
+              echo "nada que anotar"
+              exit 0
+            fi
+            git add -A datos
+            git commit -m "Aviso: el sitio publicado se está llenando"
+            if git push; then exit 0; fi
+            # guardaron desde la app en el mismo momento: se vuelve a medir
+            # sobre lo último, que además es la medida que vale.
+            echo "guardaron al mismo tiempo: se reintenta sobre lo último"
+            git fetch origin ${{ github.ref_name }}
+            git reset --hard origin/${{ github.ref_name }}
+            sleep 5
+            intento=$((intento + 1))
+          done
+          echo "no se pudo anotar el aviso; mañana se vuelve a medir"

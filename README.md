@@ -690,6 +690,24 @@ En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, por
 
 El registro de todo lo mudado queda en `datos/mudanzas.json`: qué archivo, su sha, su peso y de qué pieza venía. De ahí sale el recuadro de Espacio.
 
+#### El aviso cuando se está llenando
+
+La limpieza de cada madrugada se lleva las versiones anteriores, que es lo que más se acumula, así que el sitio se mantiene solo sin que nadie haga nada. Pero puede llenarse igual por otro lado: alguien sube masters pesados, la tarea se cae varios días seguidos, o aparece un tipo de archivo que ninguna regla muda. Y el repositorio de archivo tiene **su propio tope de 1 GB**: cuando se acerque hay que crear el del año siguiente, o las mudanzas empiezan a fallar.
+
+Para que eso no pase en silencio, la misma tarea **mide las dos cosas todos los días**, haya mudado algo o no:
+
+| Nivel | Cuándo | Qué hace |
+|---|---|---|
+| **Holgado** | menos del 70% | nada |
+| **Ojo** | 70% o más | avisa al celular, con qué hacer |
+| **Urgente** | 85% o más | avisa, y **insiste cada 7 días** hasta que baje |
+
+El aviso llega al teléfono por el mismo camino que los demás (la tarea de *Avisos al celular*, que ya corre con cada cambio de datos) y queda también en la campanita. Dice en qué porcentaje va, cuántos MB quedan y qué hay que hacer: mudar en modo `todo` si es el sitio, crear el archivo del año siguiente si es el archivo.
+
+Avisa **solo al cruzar** un nivel, no todas las madrugadas, y si no hay nada que decir **no escribe nada**: un registro reescrito a diario sería un commit de adorno, y cada commit dispara una publicación de Pages que cancela la anterior. Cuando el nivel baja, se anota y se deja de avisar, listo para volver a avisar si sube otra vez.
+
+Los topes se pueden cambiar con `TOPE_SITIO_MB` y `TOPE_ARCHIVO_MB`, que es además la forma de probarlo sin esperar a que se llene de verdad.
+
 #### Dejarlo andando (una vez)
 
 La tarea no hace nada hasta que existan estas dos cosas; mientras tanto sale en el registro diciendo qué falta.
@@ -720,7 +738,19 @@ Cada archivo tiene dos direcciones y **para verlo no sirve cualquiera**:
 - La del repositorio (`raw.githubusercontent.com`), que es la que queda guardada en la pieza. Aparece apenas se sube, pero GitHub entrega ahí los `.mp4` como `application/octet-stream`. **Safari no reproduce un video con ese tipo**: deja el recuadro en negro con el ▶ tachado, igual que si no hubiera internet. Chrome sí lo reproduce porque adivina el formato, y por eso el problema solo se ve en iPhone y iPad.
 - La de esta misma página (GitHub Pages), que entrega `video/mp4` y admite pedir el video por tramos, que es lo que el iPhone necesita.
 
-Así que para **mostrar** se usa la de esta página, y si todavía no está publicada —Pages tarda unos minutos después de subir un archivo— la app reintenta sola con la del repositorio. Si ninguna de las dos carga, el recuadro dice *“No se pudo cargar”* en vez de quedarse en negro sin explicación. Para **descargar** da lo mismo cuál sea: las dos sirven.
+Así que para **mostrar** se usa la de esta página, y si todavía no está publicada —Pages tarda unos minutos después de subir un archivo— la app reintenta sola con la del repositorio. Para **descargar** da lo mismo cuál sea: las dos sirven.
+
+**Y si las dos fallan, el video se arregla solo.** Esta es la red de seguridad: cuando ninguna de las dos direcciones se puede reproducir, la app **se baja el archivo y se lo entrega al reproductor con el tipo puesto a mano**, deducido de su extensión. Desde ese momento el tipo que mande el servidor deja de importar, así que el recuadro en negro no puede volver: ni porque Pages tarde, ni porque la vía directa mande el tipo equivocado, ni con una dirección nueva que todavía no existe.
+
+Hacía falta porque la demora de Pages no siempre son unos minutos: **cada cambio que guarda la app dispara una publicación, y GitHub cancela la que estuviera a medias**. Con muchos cambios seguidos —y aquí son más de cien al día— la publicación se posterga, y en ese rato un video recién subido solo existe en la vía directa, la que Safari no reproduce.
+
+Mientras se baja, el recuadro dice *“Preparando…”*, porque un archivo pesado tarda y un recuadro quieto parece roto otra vez. Si tampoco así se puede, entonces sí dice *“No se pudo cargar”*, que a esas alturas significa que el archivo de verdad no está.
+
+Se baja completo, así que **solo se hace como último recurso**: en el caso normal no se baja nada de más. Medido sobre una pieza con 27 videos: cuando todos cargan bien, cero descargas extra; cuando ninguno se puede reproducir, 27 descargas para 31 reproductores, o sea una por archivo y no una por recuadro.
+
+Se hace en la app y no en el service worker —que sería más barato, porque podría corregir la cabecera al pasar— porque en el iPhone un service worker metido en medio de un video rompe el pedir por tramos; está explicado en `sw.js`.
+
+**Lo que se guarda en memoria.** Un archivo arreglado se reaprovecha, porque el mismo video puede estar a la vez en la tira, en la galería y en la ficha. Soltar esa memoria hay que hacerlo con cuidado: soltar un blob que un reproductor tiene puesto deja el recuadro en negro otra vez, y mirando la página no se distingue el que ya nadie usa del que acaba de bajarse y todavía no tomó nadie. Con 27 videos fallando a la vez, soltar por cuenta dejaba 16 de 31 andando; sin soltar nada, 31 de 31. Así que se suelta solo lo que es basura segura, con tres condiciones a la vez: que ya lo haya tomado un reproductor, que no quede ninguno usándolo, y que tenga más de medio minuto. Si nada cumple las tres, el cupo se pasa a propósito, porque esa memoria la está ocupando algo que se está viendo. Y si aun así un reproductor se queda sin su blob, se arregla una segunda vez en vez de quedarse roto.
 
 Lo mudado al repositorio de archivo funciona igual: la app arma la dirección del sitio publicado de ese repositorio a partir de su nombre, y si ese repositorio no tiene Pages, se queda con la del repositorio.
 

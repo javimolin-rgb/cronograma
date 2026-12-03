@@ -1189,6 +1189,14 @@ details.orig p{font-size:0.75rem;color:var(--muted)}
 .nocarga::after{content:"No se pudo cargar";position:absolute;inset:auto 10px 10px;z-index:3;pointer-events:none;
   text-align:center;font-size:0.6875rem;font-weight:700;color:#fff;background:rgba(20,16,40,.66);
   border-radius:999px;padding:3px 9px;backdrop-filter:blur(4px)}
+/* Mientras se baja un video para ponerle el tipo a mano (ver `repararMedia`):
+   un .wav de 13 MB tarda, y un recuadro quieto parece roto otra vez. */
+.preparando{position:relative}
+.preparando::after{content:"Preparando…";position:absolute;inset:auto 10px 10px;z-index:3;pointer-events:none;
+  text-align:center;font-size:0.6875rem;font-weight:700;color:#fff;background:rgba(20,16,40,.66);
+  border-radius:999px;padding:3px 9px;backdrop-filter:blur(4px);animation:palpita 1.4s ease-in-out infinite}
+@keyframes palpita{0%,100%{opacity:.62}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.preparando::after{animation:none}}
 .sinson{position:relative}
 .sinson::after{content:"sin sonido";position:absolute;top:10px;left:10px;z-index:3;pointer-events:none;
   font-size:0.6875rem;font-weight:700;letter-spacing:.03em;color:#fff;background:rgba(20,16,40,.66);

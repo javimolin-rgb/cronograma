@@ -2,7 +2,7 @@
  "posts": [
   {
    "title": "Detalles Neorigen",
-   "caption": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: así avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "caption": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, que aislación y terminaciones: paso a paso avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
    "notes": "Imágenes con animaciónes de paneo. un poco como lo de https://www.instagram.com/p/De2lBYYRLTg/ pero en formato carrusel por foto y sin textos",
    "hashtags": "",
    "guion": "",
@@ -389,8 +389,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:50:50.243Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-03T16:17:10.595Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -416,6 +416,20 @@
      "text": "Los detalles también se construyen 🪵\n\nAsí avanza una de nuestras obras en Itahue: el metal que se encuentra con la madera, vetas a la vista, ventanas que enmarcan el paisaje y aislación en cada muro.\n\nAntes de que la casa esté lista, ya se nota cómo se va a sentir vivir en ella.\n\n¿Qué detalle te gustó más? Cuéntanos en los comentarios 👇\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
      "hasta": "2026-12-03T15:50:50.243Z",
      "by": "javi"
+    },
+    {
+     "id": "8aea67b8-e714-438a-872b-06b6db16c809",
+     "campo": "caption",
+     "text": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: así avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+     "hasta": "2026-12-03T16:00:58.308Z",
+     "by": "javi"
+    },
+    {
+     "id": "f230ff06-c9ba-4799-8856-f09db9555247",
+     "campo": "caption",
+     "text": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: paso a paso avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+     "hasta": "2026-12-03T16:02:37.165Z",
+     "by": "maca"
     }
    ],
    "artefactos": [],
@@ -9607,6 +9621,61 @@
  ],
  "comments": [
   {
+   "id": "5aacd510-1afb-43d5-9fc7-b6261b1ae1f9",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi celular es el q está mareado. Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:17:10.596Z"
+  },
+  {
+   "id": "9a89f4dd-e06a-47cc-8a4c-54e1ff140ad7",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@Javi, este último texto es el que está ok 👆",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:12:35.816Z"
+  },
+  {
+   "id": "7d584318-e8f5-487b-9ecf-cec18e80f432",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y terminaciones. Etapa a etapa, la obra avanza y cada detalle va tomando forma.\n\nDesliza y recorre con nosotros el proceso ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:11:47.420Z"
+  },
+  {
+   "id": "409f170f-49a7-45d3-aedf-e518d0f6feab",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y terminaciones. Etapa a etapa, una de nuestras casas va tomando forma.\n\nDesliza y recorre con nosotros el proceso ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:10:11.105Z"
+  },
+  {
+   "id": "a3e81f81-aa75-4637-9864-8b5131639600",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Ok",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:02:37.170Z"
+  },
+  {
+   "id": "26ef45a5-fb86-49f3-80ae-36a10807a269",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "javi",
+   "text": "\"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada multimedia, las puedes ordenar de forma sencilla para marcar cuales si van en el contenido y cuales no. (tambien me las puedes marcar en comentarios o con el numero con el que están subidas, etc, lo que te salga mas facil)",
+   "createdAt": "2026-12-03T16:00:58.310Z"
+  },
+  {
+   "id": "40bea46b-c29a-4e4d-b571-eeef9e926f6a",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Eso!!!! Solo modificar el así que aparece dos veces",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:54:03.509Z"
+  },
+  {
    "id": "4c237124-831d-4c99-84fb-dc43493ae700",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "javi",
@@ -13245,6 +13314,96 @@
  ],
  "activity": [
   {
+   "id": "ceae59ba-4267-42b7-bbdb-9b5c4280bb40",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:17:10.598Z"
+  },
+  {
+   "id": "86461dcc-33cb-45e7-9cf4-353e70e92db0",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:12:35.818Z"
+  },
+  {
+   "id": "27f33b28-696b-499d-a66e-c3ba604d9106",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:11:47.423Z"
+  },
+  {
+   "id": "4f657b2b-29a0-4909-aebc-17253c3e13ab",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:10:11.113Z"
+  },
+  {
+   "id": "52d75936-7535-4ea9-88a9-737847a3d5fb",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:02:37.172Z"
+  },
+  {
+   "id": "dc593c2f-c0f1-4bc9-8805-ef99014f5aef",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-03T16:02:37.168Z"
+  },
+  {
+   "id": "31ee7d00-1aeb-4b04-ad82-32e314d111ab",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
+   "id": "8dff215d-0006-4eb9-94ca-07923e9ca8dc",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
+   "id": "a78b2a8a-e692-4e0f-90b6-4264230a2238",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:54:03.512Z"
+  },
+  {
    "id": "a6b974bd-6448-4ba4-a608-a078624d1d9f",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15294,19 +15453,281 @@
  ],
  "notifications": [
   {
+   "id": "978e2a4c-0cd0-4787-9930-371ec7308705",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi ce…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi ce…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:17:10.598Z"
+  },
+  {
+   "id": "a236975b-db74-4bb0-b4b7-69634af51db4",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi ce…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi ce…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:17:10.598Z"
+  },
+  {
+   "id": "3353e7fe-0ee0-4f6c-983e-627b63e56e75",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Javi, este último texto es el que está ok 👆",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @Javi, este último texto es el que está ok 👆",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:12:35.820Z"
+  },
+  {
+   "id": "8836d5a5-cb4d-4ec9-9973-9aee71e1eca6",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Javi, este último texto es el que está ok 👆",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @Javi, este último texto es el que está ok 👆",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:12:35.820Z"
+  },
+  {
+   "id": "89417e22-83ea-418b-a09d-39d6d92bf4e3",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:11:47.424Z"
+  },
+  {
+   "id": "c85c831d-a562-4a31-b4b4-7a4019f89e47",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:11:47.424Z"
+  },
+  {
+   "id": "4c4606ec-a33e-4227-9446-a25c681ca825",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:10:11.115Z"
+  },
+  {
+   "id": "28df50b5-52b7-40e4-ba3d-8dcb1a14fcdf",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:10:11.114Z"
+  },
+  {
+   "id": "e7bd671a-9908-4183-aba3-94ced2f0c61c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Ok",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Ok",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:02:37.172Z",
+   "readAt": "2026-12-03T16:04:12.566Z"
+  },
+  {
+   "id": "37c79d65-68a6-4641-a521-2147611b61b1",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Ok",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Ok",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:02:37.172Z"
+  },
+  {
+   "id": "dd3e83dc-1c3e-49f4-88e6-652dd98eb572",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "en “Detalles Neorigen”: editó copy",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:02:37.170Z",
+   "readAt": "2026-12-03T16:04:12.567Z"
+  },
+  {
+   "id": "6a83a891-75f8-4c5e-9a54-02f1a8983e92",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:02:37.169Z"
+  },
+  {
+   "id": "926237b3-5edf-41b6-b256-426cd02e2d8a",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "review",
+   "text": "cambió el copy en “Detalles Neorigen” para revisar: \"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada multimedia, las puedes ordenar de forma sencilla para marcar cuales si van en el contenido y cuales no. (tambien me las puedes marcar en comentarios o con el numero con el que están subidas, etc, lo que te salga mas facil)",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi te pide revisar: \"Así\" corregido. quedo pendiente a que videos utilizar. recuerda que si apretas el ojo o el cuadro en los simbolitos de cada mul",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:00:58.309Z",
+   "readAt": "2026-12-03T16:01:42.650Z"
+  },
+  {
+   "id": "db9a66f7-d15f-4490-ac77-a622aad7d36f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:00:58.309Z",
+   "readAt": "2026-12-03T16:01:42.651Z"
+  },
+  {
+   "id": "e5e2dcc1-a6e7-46e2-b4a5-d9b1baf2bd41",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:00:58.309Z"
+  },
+  {
+   "id": "de5d7ca7-9495-44a4-95f0-914038b095fd",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Eso!!!! Solo modificar el así que aparece dos veces",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Eso!!!! Solo modificar el así que aparece dos veces",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:54:03.514Z",
+   "readAt": "2026-12-03T15:58:19.816Z"
+  },
+  {
+   "id": "ffa860d4-fdb8-4cbc-ab8e-4aff038ef40e",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Eso!!!! Solo modificar el así que aparece dos veces",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Eso!!!! Solo modificar el así que aparece dos veces",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:54:03.513Z",
+   "readAt": "2026-12-03T15:55:26.180Z"
+  },
+  {
    "id": "58ae4993-e116-4626-ad43-6bb699f18ccb",
    "to": "maca",
    "from": "javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "cambió el copy en “Detalles Neorigen” para revisar: Texto actualizado.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: Texto actualizado.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:50.250Z"
+   "createdAt": "2026-12-03T15:50:50.250Z",
+   "readAt": "2026-12-03T15:52:31.818Z"
   },
   {
    "id": "08298674-f8fa-4427-9b70-de140df4a863",
@@ -15315,13 +15736,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:50.249Z"
+   "createdAt": "2026-12-03T15:50:50.249Z",
+   "readAt": "2026-12-03T15:52:31.819Z"
   },
   {
    "id": "eedebc67-a8c0-4d61-9d35-9ea9d06e1979",
@@ -15330,13 +15752,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:50.249Z"
+   "createdAt": "2026-12-03T15:50:50.249Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "27e1af53-445a-4e7d-b3a4-0d9bd41eb03b",
@@ -15345,13 +15768,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Te mando las que considero pueden servir ….",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Te mando las que considero pueden servir ….",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:32.468Z"
+   "createdAt": "2026-12-03T15:50:32.468Z",
+   "readAt": "2026-12-03T15:58:19.816Z"
   },
   {
    "id": "0cfefd38-0a0c-4329-ae37-4d4535d10bbf",
@@ -15360,13 +15784,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: Te mando las que considero pueden servir ….",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Te mando las que considero pueden servir ….",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:32.468Z"
+   "createdAt": "2026-12-03T15:50:32.468Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "84ae5f6b-34be-4103-a881-4a60ee41660e",
@@ -15391,13 +15816,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Según lo que propongas como texto elegimos entre las imágenes que mandaste",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:40:58.675Z"
+   "createdAt": "2026-12-03T15:40:58.675Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "abae8833-43c7-4eb0-8694-de3d5e6ae52b",
@@ -15422,13 +15848,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: Está imagen sacarla",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Está imagen sacarla",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:39:47.436Z"
+   "createdAt": "2026-12-03T15:39:47.436Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "b7cf0fc0-6648-4f37-bc05-1392c65c3afc",
@@ -15453,13 +15880,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: Hay que replantear la idea de este post. No puede decir cual detalle te gustó má…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Hay que replantear la idea de este post. No puede decir cual detalle te gustó má…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:38:06.533Z"
+   "createdAt": "2026-12-03T15:38:06.533Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "953ff610-8d35-4036-8fb6-6f8a7f39623c",
@@ -15468,13 +15896,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: @Maca Buenisimo. los videos si estan con los paneos, no son solo la imagen con m…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi comentó: @Maca Buenisimo. los videos si estan con los paneos, no son solo la imagen con m…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:34:35.924Z"
+   "createdAt": "2026-12-03T15:34:35.924Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "ff651e1f-1b96-4469-8570-ca6057cb74a9",
@@ -15499,13 +15928,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: @javi ahora puedo verlas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: @javi ahora puedo verlas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:32:55.716Z"
+   "createdAt": "2026-12-03T15:32:55.716Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "4b421cdb-63ab-4286-ba6a-cba9813455ee",
@@ -15546,13 +15976,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:31:35.424Z"
+   "createdAt": "2026-12-03T15:31:35.424Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "d0c03aa5-e0c2-4045-b3f9-93c50b449b58",
@@ -15577,13 +16008,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: Así  veo las imágenes y después tú les pones efecto o planeo",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Así  veo las imágenes y después tú les pones efecto o planeo",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:11:53.934Z"
+   "createdAt": "2026-12-03T15:11:53.934Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "3f753334-add9-4426-80e7-b7a4766d7eed",
@@ -15608,13 +16040,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:11:04.410Z"
+   "createdAt": "2026-12-03T15:11:04.410Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "ebc1df8c-7d35-4239-a739-b8c5157763cb",
@@ -15623,13 +16056,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi comentó: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:05:46.078Z"
+   "createdAt": "2026-12-03T15:05:46.078Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "9fd4c414-bbb8-45a4-82ff-3cda4c245206",
@@ -15654,13 +16088,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: @Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando pueda…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: @Javi, holaaa! Como te mandé en el audio no puedo ver las imágenes. Cuando pueda…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:03:46.500Z"
+   "createdAt": "2026-12-03T15:03:46.500Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "0f30961a-4c77-4780-85e8-cdbf0c21eee9",
@@ -15685,13 +16120,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "comment",
    "text": "comentó en “Detalles Neorigen”: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: @javi venimos de vuelta de terreno, lo veo en el compu llegando. No me muestra b…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T22:47:27.875Z"
+   "createdAt": "2026-12-02T22:47:27.875Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "13039dc6-54a7-46ab-8262-445fef7ad6e5",
@@ -15965,13 +16401,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "subió 7 archivos en “Detalles Neorigen” para revisar: Subí varias opciones para que puedan escoger las que mas les gusten",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: Subí varias opciones para que puedan escoger las que mas les gusten",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:18:20.933Z"
+   "createdAt": "2026-12-02T19:18:20.933Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "a205ae45-bc8e-4f49-b3c1-89bf5c5b0912",
@@ -15996,13 +16433,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:18:20.932Z"
+   "createdAt": "2026-12-02T19:18:20.932Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "c9154130-cc5e-41f0-a09c-cf1dd0690a26",
@@ -16027,13 +16465,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "subió 13 archivos y cambió el copy en “Detalles Neorigen” para revisar: Videos y caption subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: Videos y caption subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:03:21.899Z"
+   "createdAt": "2026-12-02T19:03:21.899Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "6f17d7d6-1e37-4810-a96f-d3d91076f188",
@@ -16058,13 +16497,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "tagged",
    "text": "te etiquetó en “Detalles Neorigen”",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te etiquetó como responsable",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-02T19:03:21.898Z"
+   "createdAt": "2026-12-02T19:03:21.898Z",
+   "readAt": "2026-12-03T15:55:26.181Z"
   },
   {
    "id": "568adb56-e032-4598-83da-f80eb61f5a31",
@@ -20502,10 +20942,10 @@
    "tipo": "pc",
    "instalada": false,
    "push": true,
-   "version": "2026.12.01-5",
+   "version": "2026.12.03-1",
    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
    "firstSeen": "2026-10-26T12:14:30.832Z",
-   "lastSeen": "2026-12-01T17:33:15.405Z"
+   "lastSeen": "2026-12-03T15:55:21.138Z"
   },
   {
    "id": "d_5888b1e332884189",
@@ -20528,10 +20968,10 @@
    "tipo": "cel",
    "instalada": true,
    "push": true,
-   "version": "2026.11.20-8",
+   "version": "2026.12.03-1",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-10-24T21:01:24.671Z",
-   "lastSeen": "2026-11-29T15:56:18.083Z"
+   "lastSeen": "2026-12-03T15:59:04.398Z"
   },
   {
    "id": "d_005f1d53f0f34e1a",
@@ -20708,6 +21148,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|flavio",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "person": "flavio",
+   "at": "2026-12-03T15:55:26.181Z",
+   "hasta": "2026-12-03T15:54:03.504Z",
+   "que": "pieza"
+  },
+  {
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
@@ -20719,8 +21167,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:50:32.462Z",
-   "hasta": "2026-12-03T15:50:32.457Z",
+   "at": "2026-12-03T16:17:10.596Z",
+   "hasta": "2026-12-03T16:17:10.595Z",
    "que": "comentario"
   },
   {
@@ -20743,8 +21191,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "javi",
-   "at": "2026-12-03T15:51:06.850Z",
-   "hasta": "2026-12-03T15:50:50.243Z",
+   "at": "2026-12-03T15:58:21.086Z",
+   "hasta": "2026-12-03T15:58:18.809Z",
    "que": "pieza"
   },
   {

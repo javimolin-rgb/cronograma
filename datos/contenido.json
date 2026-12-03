@@ -15300,13 +15300,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "review",
    "text": "cambió el copy en “Detalles Neorigen” para revisar: Texto actualizado.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te pide revisar: Texto actualizado.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:50.250Z"
+   "createdAt": "2026-12-03T15:50:50.250Z",
+   "readAt": "2026-12-03T15:52:31.818Z"
   },
   {
    "id": "08298674-f8fa-4427-9b70-de140df4a863",
@@ -15315,13 +15316,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:50:50.249Z"
+   "createdAt": "2026-12-03T15:50:50.249Z",
+   "readAt": "2026-12-03T15:52:31.819Z"
   },
   {
    "id": "eedebc67-a8c0-4d61-9d35-9ea9d06e1979",
@@ -20719,9 +20721,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:50:32.462Z",
-   "hasta": "2026-12-03T15:50:32.457Z",
-   "que": "comentario"
+   "at": "2026-12-03T15:52:31.820Z",
+   "hasta": "2026-12-03T15:50:50.243Z",
+   "que": "pieza"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

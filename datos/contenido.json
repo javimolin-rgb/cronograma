@@ -15387,13 +15387,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Ok",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Ok",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:02:37.172Z"
+   "createdAt": "2026-12-03T16:02:37.172Z",
+   "readAt": "2026-12-03T16:04:12.566Z"
   },
   {
    "id": "37c79d65-68a6-4641-a521-2147611b61b1",
@@ -15417,13 +15418,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "en “Detalles Neorigen”: editó copy",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:02:37.170Z"
+   "createdAt": "2026-12-03T16:02:37.170Z",
+   "readAt": "2026-12-03T16:04:12.567Z"
   },
   {
    "id": "6a83a891-75f8-4c5e-9a54-02f1a8983e92",

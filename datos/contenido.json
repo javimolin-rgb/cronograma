@@ -15474,13 +15474,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi ce…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca te mencionó: @Javi te escribo aquí cuáles imágenes van… 5-9-11-12-13-19-20. \nAl parecer mi ce…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:17:10.598Z"
+   "createdAt": "2026-12-03T16:17:10.598Z",
+   "readAt": "2026-12-03T16:59:12.543Z"
   },
   {
    "id": "3353e7fe-0ee0-4f6c-983e-627b63e56e75",
@@ -15504,13 +15505,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Javi, este último texto es el que está ok 👆",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca te mencionó: @Javi, este último texto es el que está ok 👆",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:12:35.820Z"
+   "createdAt": "2026-12-03T16:12:35.820Z",
+   "readAt": "2026-12-03T16:59:12.544Z"
   },
   {
    "id": "89417e22-83ea-418b-a09d-39d6d92bf4e3",
@@ -15519,13 +15521,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:11:47.424Z"
+   "createdAt": "2026-12-03T16:11:47.424Z",
+   "readAt": "2026-12-03T16:59:12.544Z"
   },
   {
    "id": "c85c831d-a562-4a31-b4b4-7a4019f89e47",
@@ -15549,13 +15552,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "supervision",
    "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T16:10:11.115Z"
+   "createdAt": "2026-12-03T16:10:11.115Z",
+   "readAt": "2026-12-03T16:59:12.544Z"
   },
   {
    "id": "28df50b5-52b7-40e4-ba3d-8dcb1a14fcdf",

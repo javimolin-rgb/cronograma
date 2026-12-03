@@ -2,7 +2,7 @@
  "posts": [
   {
    "title": "Detalles Neorigen",
-   "caption": "Los detalles también se construyen 🪵\n\nAsí avanza una de nuestras obras en Itahue: el metal que se encuentra con la madera, vetas a la vista, ventanas que enmarcan el paisaje y aislación en cada muro.\n\nAntes de que la casa esté lista, ya se nota cómo se va a sentir vivir en ella.\n\n¿Qué detalle te gustó más? Cuéntanos en los comentarios 👇\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "caption": "Así se construye un hogar 🪵\n\nEstructura, revestimiento, aislación y terminaciones: así avanza una de nuestras obras.\n\nDesliza y recórrela con nosotros ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
    "notes": "Imágenes con animaciónes de paneo. un poco como lo de https://www.instagram.com/p/De2lBYYRLTg/ pero en formato carrusel por foto y sin textos",
    "hashtags": "",
    "guion": "",
@@ -389,8 +389,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:50:32.457Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-03T15:50:50.243Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -408,6 +408,13 @@
      "campo": "caption",
      "text": "",
      "hasta": "2026-12-02T19:03:21.897Z",
+     "by": "javi"
+    },
+    {
+     "id": "c49b4036-c8a3-4147-8afc-205e19920f08",
+     "campo": "caption",
+     "text": "Los detalles también se construyen 🪵\n\nAsí avanza una de nuestras obras en Itahue: el metal que se encuentra con la madera, vetas a la vista, ventanas que enmarcan el paisaje y aislación en cada muro.\n\nAntes de que la casa esté lista, ya se nota cómo se va a sentir vivir en ella.\n\n¿Qué detalle te gustó más? Cuéntanos en los comentarios 👇\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+     "hasta": "2026-12-03T15:50:50.243Z",
      "by": "javi"
     }
    ],
@@ -9600,6 +9607,13 @@
  ],
  "comments": [
   {
+   "id": "4c237124-831d-4c99-84fb-dc43493ae700",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "javi",
+   "text": "Texto actualizado.",
+   "createdAt": "2026-12-03T15:50:50.250Z"
+  },
+  {
    "id": "2de04796-4678-4330-87f4-7049bae60d90",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13231,6 +13245,26 @@
  ],
  "activity": [
   {
+   "id": "a6b974bd-6448-4ba4-a608-a078624d1d9f",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-03T15:50:50.250Z"
+  },
+  {
+   "id": "903af2ab-cdc0-4411-abda-13d94669f2de",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-03T15:50:50.248Z"
+  },
+  {
    "id": "09bb3c8d-9d55-4c35-9b40-d59feaeaa288",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15259,6 +15293,51 @@
   }
  ],
  "notifications": [
+  {
+   "id": "58ae4993-e116-4626-ad43-6bb699f18ccb",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "review",
+   "text": "cambió el copy en “Detalles Neorigen” para revisar: Texto actualizado.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi te pide revisar: Texto actualizado.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:50:50.250Z"
+  },
+  {
+   "id": "08298674-f8fa-4427-9b70-de140df4a863",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:50:50.249Z"
+  },
+  {
+   "id": "eedebc67-a8c0-4d61-9d35-9ea9d06e1979",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:50:50.249Z"
+  },
   {
    "id": "27e1af53-445a-4e7d-b3a4-0d9bd41eb03b",
    "to": "javi",

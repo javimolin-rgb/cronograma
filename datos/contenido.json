@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "a2cdd7f0-510f-4173-a84d-5b24449a670b",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "javi",
+   "text": "@Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproducir, estoy revisando lo que no te aparece bien. el título es referencia de nosotros, eso no va en la publicación como tal",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:05:46.076Z"
+  },
+  {
    "id": "b54258d3-fd3c-4e39-95e6-bec162170102",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13157,6 +13165,16 @@
  ],
  "activity": [
   {
+   "id": "4af0e7de-7319-4f95-b649-8eb680f82ef9",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:05:46.077Z"
+  },
+  {
    "id": "eb42f76d-0d44-46d8-b907-3452d91a5359",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15085,6 +15103,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ebc1df8c-7d35-4239-a739-b8c5157763cb",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi comentó: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:05:46.078Z"
+  },
+  {
+   "id": "9fd4c414-bbb8-45a4-82ff-3cda4c245206",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi te mencionó: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:05:46.078Z"
+  },
   {
    "id": "6600544c-7644-4509-81d0-4b4946ecbba5",
    "to": "flavio",

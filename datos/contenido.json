@@ -15125,13 +15125,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te mencionó: @Maca Si te contesté! Ideal mientras si revisas aquellas que si puedes reproduci…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:05:46.078Z"
+   "createdAt": "2026-12-03T15:05:46.078Z",
+   "readAt": "2026-12-03T15:06:45.700Z"
   },
   {
    "id": "6600544c-7644-4509-81d0-4b4946ecbba5",

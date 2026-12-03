@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T16:02:37.165Z",
+   "updatedAt": "2026-12-03T16:10:11.094Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9621,6 +9621,14 @@
  ],
  "comments": [
   {
+   "id": "409f170f-49a7-45d3-aedf-e518d0f6feab",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y terminaciones. Etapa a etapa, una de nuestras casas va tomando forma.\n\nDesliza y recorre con nosotros el proceso ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:10:11.105Z"
+  },
+  {
    "id": "a3e81f81-aa75-4637-9864-8b5131639600",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13282,6 +13290,16 @@
  ],
  "activity": [
   {
+   "id": "4f657b2b-29a0-4909-aebc-17253c3e13ab",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:10:11.113Z"
+  },
+  {
    "id": "52d75936-7535-4ea9-88a9-737847a3d5fb",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15380,6 +15398,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "4c4606ec-a33e-4227-9446-a25c681ca825",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:10:11.115Z"
+  },
+  {
+   "id": "28df50b5-52b7-40e4-ba3d-8dcb1a14fcdf",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:10:11.114Z"
+  },
   {
    "id": "e7bd671a-9908-4183-aba3-94ced2f0c61c",
    "to": "javi",
@@ -20975,8 +21023,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T16:02:37.170Z",
-   "hasta": "2026-12-03T16:02:37.165Z",
+   "at": "2026-12-03T16:10:11.104Z",
+   "hasta": "2026-12-03T16:10:11.094Z",
    "que": "comentario"
   },
   {

@@ -15189,13 +15189,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @javi ahora puedo verlas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca te mencionó: @javi ahora puedo verlas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:32:55.715Z"
+   "createdAt": "2026-12-03T15:32:55.715Z",
+   "readAt": "2026-12-03T15:33:46.952Z"
   },
   {
    "id": "01abb44d-782d-4f1e-8411-e67db3d4e458",
@@ -20417,8 +20418,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "javi",
-   "at": "2026-12-03T15:31:37.930Z",
-   "hasta": "2026-12-03T15:31:35.417Z",
+   "at": "2026-12-03T15:33:48.012Z",
+   "hasta": "2026-12-03T15:32:55.706Z",
    "que": "pieza"
   },
   {

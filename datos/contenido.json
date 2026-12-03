@@ -15255,13 +15255,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Maca Buenisimo. los videos si estan con los paneos, no son solo la imagen con m…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te mencionó: @Maca Buenisimo. los videos si estan con los paneos, no son solo la imagen con m…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T15:34:35.923Z"
+   "createdAt": "2026-12-03T15:34:35.923Z",
+   "readAt": "2026-12-03T15:38:14.928Z"
   },
   {
    "id": "ad6e401f-259f-4fcf-a955-262cb18e73f2",

@@ -389,8 +389,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T15:05:47.970Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-03T15:11:04.401Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T19:03:21.897Z",
@@ -9600,6 +9600,14 @@
  ],
  "comments": [
   {
+   "id": "9f717ec6-fa57-49ae-ac9d-95edba9eb3e9",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo la imagen o no?",
+   "fileIds": [],
+   "createdAt": "2026-12-03T15:11:04.407Z"
+  },
+  {
    "id": "a2cdd7f0-510f-4173-a84d-5b24449a670b",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "javi",
@@ -13165,6 +13173,16 @@
  ],
  "activity": [
   {
+   "id": "169b1046-d292-4416-aaab-158d998a2364",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T15:11:04.409Z"
+  },
+  {
    "id": "4af0e7de-7319-4f95-b649-8eb680f82ef9",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15103,6 +15121,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3f753334-add9-4426-80e7-b7a4766d7eed",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "supervision",
+   "text": "comentó en “Detalles Neorigen”: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:11:04.411Z"
+  },
+  {
+   "id": "aa9e7180-435f-4ed4-ba42-cd4af27b7e5f",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: Si las mandas como fotos, porque en realidad no se mueven, solo dura mas tiempo …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T15:11:04.410Z"
+  },
   {
    "id": "ebc1df8c-7d35-4239-a739-b8c5157763cb",
    "to": "flavio",
@@ -20206,9 +20254,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T15:06:47.743Z",
-   "hasta": "2026-12-03T15:05:47.970Z",
-   "que": "pieza"
+   "at": "2026-12-03T15:11:04.406Z",
+   "hasta": "2026-12-03T15:11:04.401Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|flavio",

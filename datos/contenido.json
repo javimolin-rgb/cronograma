@@ -389,7 +389,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T16:11:47.413Z",
+   "updatedAt": "2026-12-03T16:12:35.811Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -9621,6 +9621,14 @@
  ],
  "comments": [
   {
+   "id": "9a89f4dd-e06a-47cc-8a4c-54e1ff140ad7",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@Javi, este último texto es el que está ok 👆",
+   "fileIds": [],
+   "createdAt": "2026-12-03T16:12:35.816Z"
+  },
+  {
    "id": "7d584318-e8f5-487b-9ecf-cec18e80f432",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "author": "maca",
@@ -13298,6 +13306,16 @@
  ],
  "activity": [
   {
+   "id": "86461dcc-33cb-45e7-9cf4-353e70e92db0",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T16:12:35.818Z"
+  },
+  {
    "id": "27f33b28-696b-499d-a66e-c3ba604d9106",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15416,6 +15434,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3353e7fe-0ee0-4f6c-983e-627b63e56e75",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Javi, este último texto es el que está ok 👆",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @Javi, este último texto es el que está ok 👆",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:12:35.820Z"
+  },
+  {
+   "id": "8836d5a5-cb4d-4ec9-9973-9aee71e1eca6",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Javi, este último texto es el que está ok 👆",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @Javi, este último texto es el que está ok 👆",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T16:12:35.820Z"
+  },
   {
    "id": "89417e22-83ea-418b-a09d-39d6d92bf4e3",
    "to": "javi",
@@ -21071,8 +21119,8 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T16:11:47.418Z",
-   "hasta": "2026-12-03T16:11:47.413Z",
+   "at": "2026-12-03T16:12:35.815Z",
+   "hasta": "2026-12-03T16:12:35.811Z",
    "que": "comentario"
   },
   {

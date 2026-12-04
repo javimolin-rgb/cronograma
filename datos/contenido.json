@@ -3689,8 +3689,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T12:54:25.397Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-04T12:56:17.630Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T20:28:38.505Z",
@@ -9946,6 +9946,14 @@
  ],
  "comments": [
   {
+   "id": "5152e61d-7791-4145-b761-5c954113b152",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "javi",
+   "text": "@Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que esto es un video en movimiento donde la luz va pegando de tal forma. la terraza es una estructura de compleja de agregar, necesitaria muchos mas detalles ya que no viene en este render. Recuerda ser super precisa para comentarios de render! y pedir cosas necesarias",
+   "fileIds": [],
+   "createdAt": "2026-12-04T12:56:17.631Z"
+  },
+  {
    "id": "f88e7a30-364f-4d9d-ad7b-477fb837e902",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13736,6 +13744,16 @@
  ],
  "activity": [
   {
+   "id": "6e02bc84-cf59-4810-8a59-84936652f001",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T12:56:17.633Z"
+  },
+  {
    "id": "89b593b7-c976-46e6-b494-dc3b6e3bf353",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16089,6 +16107,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "19c0faeb-03d5-4163-8a3b-0276e982ccc1",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: @Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que est…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi comentó: @Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que est…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:56:17.633Z"
+  },
+  {
+   "id": "033a87cf-6b53-4d63-b584-82f6ba2adf50",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "mention",
+   "text": "te mencionó en “Casa Coihue”: @Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que est…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi te mencionó: @Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que est…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:56:17.633Z"
+  },
   {
    "id": "74cdcbe0-4f26-4c11-9de0-cd88db8b7999",
    "to": "javi",
@@ -22622,9 +22670,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-04T12:55:24.084Z",
-   "hasta": "2026-12-04T12:54:25.397Z",
-   "que": "pieza"
+   "at": "2026-12-04T12:56:17.631Z",
+   "hasta": "2026-12-04T12:56:17.630Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|javi",

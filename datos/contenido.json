@@ -16129,13 +16129,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "mention",
    "text": "te mencionó en “Casa Coihue”: @Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que est…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te mencionó: @Maca Porfavor se mas precisa con \"ajustar colores de la casa\". recuerda que est…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T12:56:17.633Z"
+   "createdAt": "2026-12-04T12:56:17.633Z",
+   "readAt": "2026-12-04T12:59:59.909Z"
   },
   {
    "id": "74cdcbe0-4f26-4c11-9de0-cd88db8b7999",

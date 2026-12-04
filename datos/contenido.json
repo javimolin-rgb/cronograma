@@ -16096,13 +16096,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Igual que todas las anteriores y la que sigue. Arreglar los colores de la casa y…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Igual que todas las anteriores y la que sigue. Arreglar los colores de la casa y…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T12:54:25.409Z"
+   "createdAt": "2026-12-04T12:54:25.409Z",
+   "readAt": "2026-12-04T12:55:23.150Z"
   },
   {
    "id": "caec7410-520f-4dca-aead-7d717b3eae01",

@@ -458,12 +458,13 @@ const AJUSTES = [
 ];
 const defAjuste = (k) => (AJUSTES.find((a) => a.id === k) || {}).def || 'nadie';
 const filaAjustes = () => (S.db && S.db.prefs ? S.db.prefs.find((x) => x.id === AJ_ID) : null) || null;
-/* Hasta qué parte del equipo llega una función. Los valores viejos eran sí/no:
-   un true guardado antes vale por “todo el equipo” y un false por “nadie”. */
+/* Hasta qué parte del equipo llega una función. Los valores viejos eran sí/no, de
+   cuando esto era un interruptor: un “sí” guardado entonces quería decir “como
+   venía de fábrica” —compartir e importar eran cosa de Javi— así que vale por su
+   nivel de siempre, no por “todo el equipo”. Un “no” vale por “nadie”. */
 function nivelAjuste(k) {
   const f = filaAjustes(), v = f && f.ajustes ? f.ajustes[k] : undefined;
-  if (v === undefined) return defAjuste(k);
-  if (v === true) return 'todos';
+  if (v === undefined || v === true) return defAjuste(k);
   if (v === false) return 'nadie';
   return AJ_NIVELES.some(([n]) => n === v) ? v : defAjuste(k);
 }

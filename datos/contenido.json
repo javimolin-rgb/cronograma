@@ -553,7 +553,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-03T21:01:54.943Z",
+   "updatedAt": "2026-12-04T00:46:19.193Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T17:41:45.473Z",
    "createdBy": "javi",
@@ -3516,8 +3516,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/corte_sin-v1.webp",
      "sha": "bb5dd532c523019e3ec5f08b856ecb430e424eb8",
      "type": "image/webp",
-     "size": 161636,
-     "orden": 0
+     "size": 161636
     },
     {
      "id": "6213bae3-b0e1-4453-8930-eed2e8652ba1",
@@ -3532,7 +3531,7 @@
      "sha": "5533ad102a505c5c656a7ee0b4783a1a99c68113",
      "type": "image/webp",
      "size": 161874,
-     "orden": 1
+     "extra": true
     },
     {
      "id": "de83f849-f457-411a-8b45-851e52070334",
@@ -3546,8 +3545,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/trigo-v1.webp",
      "sha": "27279b9e041ef1a5947efd67199e8cdbb15f0d5e",
      "type": "image/webp",
-     "size": 108536,
-     "orden": 2
+     "size": 108536
     },
     {
      "id": "71413969-96d1-4e62-860c-2d03310650d2",
@@ -3561,8 +3559,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v1-3.webp",
      "sha": "1852b7eba93858741d3c5b1e0da277c0a69d27bc",
      "type": "image/webp",
-     "size": 132118,
-     "orden": 3
+     "size": 132118
     },
     {
      "id": "4b47bb4c-05f9-4e59-abd3-21cf68feee58",
@@ -3576,8 +3573,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v1-3.webp",
      "sha": "71f7148756723cef20263570abb10055dd6c6de3",
      "type": "image/webp",
-     "size": 116722,
-     "orden": 4
+     "size": 116722
     },
     {
      "id": "729499c9-81e1-4c9a-b567-5491821a6815",
@@ -3591,8 +3587,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v1-3.webp",
      "sha": "4e174610cf5fe4ed400643e07d07ae8eafa33c9e",
      "type": "image/webp",
-     "size": 128784,
-     "orden": 5
+     "size": 128784
     },
     {
      "id": "380c8678-f1d4-4afe-9841-eb948128e31e",
@@ -3606,13 +3601,96 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v1-3.webp",
      "sha": "96e7c6fe20a78bda58aa216899fc753b7074bfce",
      "type": "image/webp",
-     "size": 101302,
-     "orden": 6
+     "size": 101302
+    },
+    {
+     "id": "171d9895-ab80-4d8d-b349-5e772617a87b",
+     "by": "javi",
+     "at": "2026-12-04T00:43:21.341Z",
+     "base": "corte_sin",
+     "version": 2,
+     "shaOrigen": "4734819283a14bcf66550adb14fa5f81efdcb51f",
+     "name": "corte_sin-v2.webp",
+     "path": "archivos/1.-modelos-3d/corte_sin-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/corte_sin-v2.webp",
+     "sha": "6a20a2cd5886c869e4a0d5963cfea9b1ab76f1f8",
+     "type": "image/webp",
+     "size": 115546
+    },
+    {
+     "id": "602ce86c-004b-4a33-9921-76628fb7a58e",
+     "by": "javi",
+     "at": "2026-12-04T00:43:24.309Z",
+     "base": "trigo",
+     "version": 2,
+     "shaOrigen": "d64069b8b11a3a8cd33182360319ed11f602ca26",
+     "name": "trigo-v2.webp",
+     "path": "archivos/1.-modelos-3d/trigo-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/trigo-v2.webp",
+     "sha": "fd465215449ae180d6a299f1c45b12c5e715ed66",
+     "type": "image/webp",
+     "size": 59730
+    },
+    {
+     "id": "27cf367a-149d-4103-b3f0-29cec1932703",
+     "by": "javi",
+     "at": "2026-12-04T00:43:27.293Z",
+     "base": "izq_atras",
+     "version": 2,
+     "shaOrigen": "4250485bba3d78050e719644bab57c66f38a8cfd",
+     "name": "izq_atras-v2.webp",
+     "path": "archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "sha": "09e5f336bd325db44c658e9e97617dfd6f283ec7",
+     "type": "image/webp",
+     "size": 77016
+    },
+    {
+     "id": "1f483e82-58cd-41bc-96e5-54bae343fa98",
+     "by": "javi",
+     "at": "2026-12-04T00:43:30.355Z",
+     "base": "der_atras",
+     "version": 2,
+     "shaOrigen": "c2fbf72b680b490a5d5f095f56363be1571af84c",
+     "name": "der_atras-v2.webp",
+     "path": "archivos/1.-modelos-3d/der_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v2.webp",
+     "sha": "e67ec4b008bd92049c43307385d0ba4da7be9ef0",
+     "type": "image/webp",
+     "size": 61160
+    },
+    {
+     "id": "92e349d3-8dfd-46dc-996d-1748c07bf3f9",
+     "by": "javi",
+     "at": "2026-12-04T00:43:33.528Z",
+     "base": "izq",
+     "version": 2,
+     "shaOrigen": "3052e2a68a6d1cfe1a848a5ec5612004517e9d1f",
+     "name": "izq-v2.webp",
+     "path": "archivos/1.-modelos-3d/izq-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v2.webp",
+     "sha": "b15fedc20d469d362a28275ed9687c0484161989",
+     "type": "image/webp",
+     "size": 97482
+    },
+    {
+     "id": "1b3d8fef-d117-4bb4-a501-e54755eedfff",
+     "by": "javi",
+     "at": "2026-12-04T00:43:36.397Z",
+     "base": "der",
+     "version": 2,
+     "shaOrigen": "c06b25f1078ce6f6d6bef864ec20f118fe85bab4",
+     "name": "der-v2.webp",
+     "path": "archivos/1.-modelos-3d/der-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v2.webp",
+     "sha": "93a6d434d7df10918afda53abfe0d269efb5aa1c",
+     "type": "image/webp",
+     "size": 70278
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T22:42:58.935Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-04T00:44:37.272Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T20:28:38.505Z",
@@ -4157,7 +4235,7 @@
    "date": "2026-12-02",
    "inicio": "2026-11-19",
    "format": "story",
-   "status": "programado",
+   "status": "publicado",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -4513,12 +4591,12 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T16:07:21.520Z",
+   "updatedAt": "2026-12-04T00:44:43.261Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:01.849Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-02T16:07:21.520Z",
-   "publishedAt": null,
+   "statusChangedAt": "2026-12-04T00:44:43.261Z",
+   "publishedAt": "2026-12-04T00:44:43.261Z",
    "artefactos": [],
    "versionesTexto": [
     {
@@ -8535,8 +8613,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-03T21:02:10.583Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-03T22:53:15.228Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-03T21:02:10.583Z",
    "publishedAt": null
   },
@@ -9867,6 +9945,37 @@
   }
  ],
  "comments": [
+  {
+   "id": "aafee905-3891-4d72-a7c8-4881786a81b2",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "javi",
+   "text": "@Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cámara se acerca o se aleja suavecito, sin efectos entre una y otra.  Sobre los maestros, de las fotos que revisé no hay ninguna con gente trabajando, solo una mano midiendo con huincha.",
+   "fileIds": [],
+   "createdAt": "2026-12-04T00:46:18.078Z"
+  },
+  {
+   "id": "7f139233-e8c8-45e5-aebc-fac95520c8e6",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "javi",
+   "text": "El techo se veía azul por el mismo motivo por el que el mar se ve azul, el reflejo del cielo, le baje las luces. me avisas si hay algun otro cambio, si están terminadas.",
+   "createdAt": "2026-12-04T00:44:25.612Z"
+  },
+  {
+   "id": "09478be4-17f9-4013-9e50-cc6a59937d9d",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "@Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
+   "fileIds": [],
+   "createdAt": "2026-12-03T22:53:15.231Z"
+  },
+  {
+   "id": "414a28fa-6c53-4d92-89a4-a15abdce41e8",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "maca",
+   "text": "@Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone algún efecto, alejamiento???? \nY otra pregunta, en las fotos q subió Flavio, hay alguna buena con maestros trabajando?",
+   "fileIds": [],
+   "createdAt": "2026-12-03T22:28:10.518Z"
+  },
   {
    "id": "24a05437-17ec-4a85-a737-395cc9384009",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
@@ -13569,6 +13678,79 @@
  ],
  "activity": [
   {
+   "id": "9ce28b30-22d4-4d86-9bb5-a451ef4dfe8b",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T00:46:18.080Z"
+  },
+  {
+   "id": "1710b71a-dbc7-45d7-bb57-4956b0b2836e",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "postTitle": "Casa Roble",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-04T00:44:43.262Z"
+  },
+  {
+   "id": "41ec3808-b8b2-439a-82c7-0de37e1953c4",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-04T00:44:37.273Z"
+  },
+  {
+   "id": "b2514977-15a1-423f-ac24-23c4ea7d7eca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-04T00:44:25.612Z"
+  },
+  {
+   "id": "b8472c4a-24f1-440c-8b51-bd6b479a28bd",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-04T00:44:25.611Z"
+  },
+  {
+   "id": "d934308b-10a4-42ff-975b-1dafa85547e5",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T22:53:15.232Z"
+  },
+  {
+   "id": "2379fb82-4218-448b-beca-d0f256b016b0",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-03T22:28:10.522Z"
+  },
+  {
    "id": "077ec0f2-c347-4642-93fb-c94a4621c31b",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15790,6 +15972,203 @@
  ],
  "notifications": [
   {
+   "id": "980c798e-9da0-48cf-94b0-d87728dfc88c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi comentó: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-04T00:46:18.080Z"
+  },
+  {
+   "id": "130688e5-0483-4f7e-a38e-70ba36ba83d1",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi te mencionó: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-04T00:46:18.080Z"
+  },
+  {
+   "id": "88b38873-23d2-4e35-a208-7bbcd9815102",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "status",
+   "text": "movió “Casa Roble” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-04T00:44:43.262Z"
+  },
+  {
+   "id": "7eeb3eeb-638a-4004-8d69-fcb791da0dc9",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "status",
+   "text": "movió “Casa Roble” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-04T00:44:43.262Z"
+  },
+  {
+   "id": "c1ca3e08-6bc8-4771-905d-06b18f75ac48",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:37.273Z"
+  },
+  {
+   "id": "21a3e026-8f66-439a-acfb-ac84150f117e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:37.273Z"
+  },
+  {
+   "id": "14928410-2eb5-4fab-80ea-e0dfab75ffdf",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "review",
+   "text": "subió 6 archivos en “Casa Coihue” para revisar: El techo se veía azul por el mismo motivo por el que el mar se ve azul, el reflejo del cielo, le baje las luces. me avisas si hay algun otro cambio, si están terminadas.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi te pide revisar: El techo se veía azul por el mismo motivo por el que el mar se ve azul, el reflejo del cielo, le baje las luces. me avisas si ha",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:25.612Z"
+  },
+  {
+   "id": "11a07b7b-cc7d-4bb1-b2e9-b3537059d96e",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:25.612Z"
+  },
+  {
+   "id": "6d7ca1ce-b192-481b-85e4-f3422556b571",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:25.612Z"
+  },
+  {
+   "id": "ce80ee85-65e3-4f2c-8f2b-43265a439692",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: @Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: @Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-03T22:53:15.233Z"
+  },
+  {
+   "id": "778b4148-1f90-4bb2-84f9-ef0bca377b3f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "mention",
+   "text": "te mencionó en “Tu refugio en la parcela”: @Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca te mencionó: @Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-03T22:53:15.233Z",
+   "readAt": "2026-12-04T00:40:47.820Z"
+  },
+  {
+   "id": "93ec98a0-16ed-4403-8ed5-baae88b51635",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Maca comentó: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T22:28:10.524Z"
+  },
+  {
+   "id": "5e098e16-40fb-4004-b5a3-0d3778802ddf",
+   "to": "javi",
+   "from": "maca",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Maca te mencionó: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-03T22:28:10.523Z",
+   "readAt": "2026-12-04T00:40:47.820Z"
+  },
+  {
    "id": "f545ae53-a50d-493e-93c6-88251a436a60",
    "to": "flavio",
    "from": "javi",
@@ -15811,13 +16190,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:02:10.584Z"
+   "createdAt": "2026-12-03T21:02:10.584Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "6e88a0e2-66bd-4b97-b902-74e5620e4450",
@@ -15826,14 +16206,15 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Tu refugio en la parcela”: está esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi está esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:02:09.195Z"
+   "createdAt": "2026-12-03T21:02:09.195Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "01a8e2bb-5287-4a27-9e29-dc789651c124",
@@ -15842,13 +16223,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "status",
    "text": "movió “Detalles Neorigen” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T21:01:54.944Z"
+   "createdAt": "2026-12-03T21:01:54.944Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "a9af4340-3bb5-4a97-81b1-fc2817da38ab",
@@ -15887,13 +16269,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a Cambios",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a Cambios",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:01:48.836Z"
+   "createdAt": "2026-12-03T21:01:48.836Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "ceac9f44-27e0-475f-a449-e9406a376f19",
@@ -15917,13 +16300,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T21:01:42.473Z"
+   "createdAt": "2026-12-03T21:01:42.473Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "02226033-8547-4827-9b24-d783c916d643",
@@ -15947,13 +16331,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Maca Ahí me avisas si la nueva portada y las que dejé marcadas (y el orden) t p…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te mencionó: @Maca Ahí me avisas si la nueva portada y las que dejé marcadas (y el orden) t p…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T21:01:33.687Z"
+   "createdAt": "2026-12-03T21:01:33.687Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "2cd44d17-02e2-4ce6-89ed-670d2d2d40a4",
@@ -15962,13 +16347,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T17:00:04.884Z"
+   "createdAt": "2026-12-03T17:00:04.884Z",
+   "readAt": "2026-12-03T22:20:00.187Z"
   },
   {
    "id": "93a8a7e3-7be3-428f-b081-3ddf66865d16",
@@ -21290,10 +21676,10 @@
   {
    "id": "_equipo",
    "ajustes": {
-    "compartir": "nadie"
+    "compartir": "admin"
    },
    "createdAt": "2026-12-03T21:12:59.000Z",
-   "updatedAt": "2026-12-04T01:09:22.000Z",
+   "updatedAt": "2026-12-04T01:10:16.000Z",
    "updatedBy": "javi"
   }
  ],
@@ -21449,10 +21835,10 @@
    "tipo": "cel",
    "instalada": true,
    "push": true,
-   "version": "2026.12.03-1",
+   "version": "2026.12.03-3",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-11-03T18:21:22.854Z",
-   "lastSeen": "2026-12-03T15:31:26.672Z"
+   "lastSeen": "2026-12-03T22:20:00.170Z"
   },
   {
    "id": "d_b27bedff18f84af3",
@@ -21527,10 +21913,10 @@
    "tipo": "pc",
    "instalada": true,
    "push": true,
-   "version": "2026.12.03-2",
+   "version": "2026.12.03-3",
    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
    "firstSeen": "2026-10-24T20:56:25.891Z",
-   "lastSeen": "2026-12-03T20:49:09.896Z"
+   "lastSeen": "2026-12-03T21:20:57.662Z"
   }
  ],
  "recursos": [
@@ -21711,16 +22097,16 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-02T22:42:58.939Z",
+   "at": "2026-12-03T22:53:31.224Z",
    "hasta": "2026-12-02T22:42:58.935Z",
-   "que": "comentario"
+   "que": "pieza"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "maca",
-   "at": "2026-12-03T16:17:10.596Z",
-   "hasta": "2026-12-03T16:17:10.595Z",
+   "at": "2026-12-03T22:28:10.517Z",
+   "hasta": "2026-12-03T22:28:10.512Z",
    "que": "comentario"
   },
   {
@@ -21743,9 +22129,9 @@
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|javi",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "person": "javi",
-   "at": "2026-12-03T21:01:33.686Z",
-   "hasta": "2026-12-03T21:01:33.685Z",
-   "que": "comentario"
+   "at": "2026-12-04T00:40:52.564Z",
+   "hasta": "2026-12-03T22:28:10.512Z",
+   "que": "pieza"
   },
   {
    "id": "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc|javi",
@@ -21767,9 +22153,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-02T13:04:41.932Z",
-   "hasta": "2026-12-01T18:19:53.000Z",
-   "que": "pieza"
+   "at": "2026-12-03T22:53:15.229Z",
+   "hasta": "2026-12-03T22:53:15.228Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",
@@ -21831,8 +22217,8 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|javi",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "javi",
-   "at": "2026-12-03T21:02:33.493Z",
-   "hasta": "2026-12-03T21:02:10.583Z",
+   "at": "2026-12-04T00:46:23.625Z",
+   "hasta": "2026-12-03T22:53:15.228Z",
    "que": "pieza"
   },
   {
@@ -21927,8 +22313,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-03T21:02:31.137Z",
-   "hasta": "2026-12-02T22:42:58.935Z",
+   "at": "2026-12-04T00:44:27.329Z",
+   "hasta": "2026-12-04T00:44:25.610Z",
    "que": "pieza"
   },
   {
@@ -21943,8 +22329,8 @@
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|javi",
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "person": "javi",
-   "at": "2026-12-02T16:01:24.161Z",
-   "hasta": "2026-11-30T20:08:16.199Z",
+   "at": "2026-12-04T00:44:39.762Z",
+   "hasta": "2026-12-02T16:07:21.520Z",
    "que": "pieza"
   },
   {

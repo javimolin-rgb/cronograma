@@ -3516,8 +3516,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/corte_sin-v1.webp",
      "sha": "bb5dd532c523019e3ec5f08b856ecb430e424eb8",
      "type": "image/webp",
-     "size": 161636,
-     "orden": 0
+     "size": 161636
     },
     {
      "id": "6213bae3-b0e1-4453-8930-eed2e8652ba1",
@@ -3532,7 +3531,7 @@
      "sha": "5533ad102a505c5c656a7ee0b4783a1a99c68113",
      "type": "image/webp",
      "size": 161874,
-     "orden": 1
+     "extra": true
     },
     {
      "id": "de83f849-f457-411a-8b45-851e52070334",
@@ -3546,8 +3545,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/trigo-v1.webp",
      "sha": "27279b9e041ef1a5947efd67199e8cdbb15f0d5e",
      "type": "image/webp",
-     "size": 108536,
-     "orden": 2
+     "size": 108536
     },
     {
      "id": "71413969-96d1-4e62-860c-2d03310650d2",
@@ -3561,8 +3559,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v1-3.webp",
      "sha": "1852b7eba93858741d3c5b1e0da277c0a69d27bc",
      "type": "image/webp",
-     "size": 132118,
-     "orden": 3
+     "size": 132118
     },
     {
      "id": "4b47bb4c-05f9-4e59-abd3-21cf68feee58",
@@ -3576,8 +3573,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v1-3.webp",
      "sha": "71f7148756723cef20263570abb10055dd6c6de3",
      "type": "image/webp",
-     "size": 116722,
-     "orden": 4
+     "size": 116722
     },
     {
      "id": "729499c9-81e1-4c9a-b567-5491821a6815",
@@ -3591,8 +3587,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v1-3.webp",
      "sha": "4e174610cf5fe4ed400643e07d07ae8eafa33c9e",
      "type": "image/webp",
-     "size": 128784,
-     "orden": 5
+     "size": 128784
     },
     {
      "id": "380c8678-f1d4-4afe-9841-eb948128e31e",
@@ -3606,8 +3601,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v1-3.webp",
      "sha": "96e7c6fe20a78bda58aa216899fc753b7074bfce",
      "type": "image/webp",
-     "size": 101302,
-     "orden": 6
+     "size": 101302
     },
     {
      "id": "171d9895-ab80-4d8d-b349-5e772617a87b",
@@ -3621,8 +3615,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/corte_sin-v2.webp",
      "sha": "6a20a2cd5886c869e4a0d5963cfea9b1ab76f1f8",
      "type": "image/webp",
-     "size": 115546,
-     "orden": 7
+     "size": 115546
     },
     {
      "id": "602ce86c-004b-4a33-9921-76628fb7a58e",
@@ -3636,8 +3629,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/trigo-v2.webp",
      "sha": "fd465215449ae180d6a299f1c45b12c5e715ed66",
      "type": "image/webp",
-     "size": 59730,
-     "orden": 8
+     "size": 59730
     },
     {
      "id": "27cf367a-149d-4103-b3f0-29cec1932703",
@@ -3651,8 +3643,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
      "sha": "09e5f336bd325db44c658e9e97617dfd6f283ec7",
      "type": "image/webp",
-     "size": 77016,
-     "orden": 9
+     "size": 77016
     },
     {
      "id": "1f483e82-58cd-41bc-96e5-54bae343fa98",
@@ -3666,8 +3657,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v2.webp",
      "sha": "e67ec4b008bd92049c43307385d0ba4da7be9ef0",
      "type": "image/webp",
-     "size": 61160,
-     "orden": 10
+     "size": 61160
     },
     {
      "id": "92e349d3-8dfd-46dc-996d-1748c07bf3f9",
@@ -3681,8 +3671,7 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v2.webp",
      "sha": "b15fedc20d469d362a28275ed9687c0484161989",
      "type": "image/webp",
-     "size": 97482,
-     "orden": 11
+     "size": 97482
     },
     {
      "id": "1b3d8fef-d117-4bb4-a501-e54755eedfff",
@@ -3696,12 +3685,11 @@
      "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v2.webp",
      "sha": "93a6d434d7df10918afda53abfe0d269efb5aa1c",
      "type": "image/webp",
-     "size": 70278,
-     "orden": 12
+     "size": 70278
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T00:44:25.610Z",
+   "updatedAt": "2026-12-04T00:44:37.272Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -13682,6 +13670,16 @@
  ],
  "activity": [
   {
+   "id": "41ec3808-b8b2-439a-82c7-0de37e1953c4",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-04T00:44:37.273Z"
+  },
+  {
    "id": "b2514977-15a1-423f-ac24-23c4ea7d7eca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15942,6 +15940,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "c1ca3e08-6bc8-4771-905d-06b18f75ac48",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:37.273Z"
+  },
+  {
+   "id": "21a3e026-8f66-439a-acfb-ac84150f117e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T00:44:37.273Z"
+  },
   {
    "id": "14928410-2eb5-4fab-80ea-e0dfab75ffdf",
    "to": "maca",

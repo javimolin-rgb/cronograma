@@ -3689,7 +3689,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T12:50:08.750Z",
+   "updatedAt": "2026-12-04T12:51:00.382Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9946,6 +9946,16 @@
  ],
  "comments": [
   {
+   "id": "536788fc-9e08-4e27-81ad-91c97a40fcca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Si puedes agregar terraza",
+   "fileIds": [
+    "27cf367a-149d-4103-b3f0-29cec1932703"
+   ],
+   "createdAt": "2026-12-04T12:51:00.389Z"
+  },
+  {
    "id": "033104df-8f1a-46de-b7e8-e3269cec87fa",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13706,6 +13716,16 @@
  ],
  "activity": [
   {
+   "id": "a4739fbc-a453-4562-a2a5-7d7b2c015334",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T12:51:00.390Z"
+  },
+  {
    "id": "441e78b4-4e84-4c38-96cc-d28698485f54",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16029,6 +16049,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3449d6d4-6c89-4032-bdd4-8a764b404d30",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Si puedes agregar terraza",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Si puedes agregar terraza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:51:00.392Z"
+  },
+  {
+   "id": "383ceb76-db3e-4284-9340-4fcff825f580",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Si puedes agregar terraza",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Si puedes agregar terraza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:51:00.392Z"
+  },
   {
    "id": "3b239eab-a08e-4a6a-9f95-57587bc8b51d",
    "to": "javi",
@@ -22250,8 +22300,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T12:50:08.757Z",
-   "hasta": "2026-12-04T12:50:08.750Z",
+   "at": "2026-12-04T12:51:00.388Z",
+   "hasta": "2026-12-04T12:51:00.382Z",
    "que": "comentario"
   },
   {

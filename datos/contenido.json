@@ -15705,201 +15705,6 @@
    "createdAt": "2026-11-24T19:37:43.267Z"
   },
   {
-   "id": "abf3566f-563b-4dfe-a2c2-0082826339e8",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "javi",
-   "type": "review",
-   "text": "pidió revisión a Maca",
-   "meta": null,
-   "createdAt": "2026-11-24T16:53:38.975Z"
-  },
-  {
-   "id": "658351dd-be12-4b7a-8e1f-744ba35cfc57",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "javi",
-   "type": "edit",
-   "text": "editó archivos",
-   "meta": null,
-   "createdAt": "2026-11-24T16:53:38.974Z"
-  },
-  {
-   "id": "84375222-7183-470e-b8cf-fe9cf39c318f",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "postTitle": "Aire nuevo sin abrir la ventana",
-   "actor": "flavio",
-   "type": "status",
-   "text": "movió de Esperando aprobación a Aprobado",
-   "meta": {
-    "from": "espera",
-    "to": "aprobado"
-   },
-   "createdAt": "2026-11-23T20:47:20.477Z"
-  },
-  {
-   "id": "03247e0a-f787-4726-8e31-37dca90335eb",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-11-23T20:46:14.576Z"
-  },
-  {
-   "id": "6a2eb89c-678b-4942-ad89-07303b84bd6f",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-11-23T20:42:58.121Z"
-  },
-  {
-   "id": "209ff319-04a5-41a3-b012-d75fbc6bb265",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "postTitle": "Aire nuevo sin abrir la ventana",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-11-23T20:39:10.163Z"
-  },
-  {
-   "id": "e7774ca3-d3cc-42a5-a482-ef36fc167d44",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "postTitle": "Aire nuevo sin abrir la ventana",
-   "actor": "javi",
-   "type": "status",
-   "text": "movió de En revisión a Esperando aprobación",
-   "meta": {
-    "from": "revision",
-    "to": "espera"
-   },
-   "createdAt": "2026-11-23T20:15:41.699Z"
-  },
-  {
-   "id": "6613f37e-70b0-4d84-a20e-703edcfefb13",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "javi",
-   "type": "status",
-   "text": "movió de En revisión a Esperando aprobación",
-   "meta": {
-    "from": "revision",
-    "to": "espera"
-   },
-   "createdAt": "2026-11-23T20:15:37.554Z"
-  },
-  {
-   "id": "2cd131a2-1307-4431-bfcc-60b4e2e9cf1e",
-   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "postTitle": "Casa Roble",
-   "actor": "javi",
-   "type": "status",
-   "text": "movió de En revisión a En diseño",
-   "meta": {
-    "from": "revision",
-    "to": "diseno"
-   },
-   "createdAt": "2026-11-23T20:15:12.840Z"
-  },
-  {
-   "id": "6d998111-0e2f-4ba0-a629-be586331e410",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "postTitle": "Aire nuevo sin abrir la ventana",
-   "actor": "javi",
-   "type": "review",
-   "text": "pidió revisión a Maca",
-   "meta": null,
-   "createdAt": "2026-11-23T20:14:11.090Z"
-  },
-  {
-   "id": "34b0b7f8-a708-4a1f-a83a-9d5c1da12792",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "javi",
-   "type": "review",
-   "text": "pidió revisión a Flavio y Maca",
-   "meta": null,
-   "createdAt": "2026-11-23T20:12:03.367Z"
-  },
-  {
-   "id": "8b0e03f0-d5b8-4cc5-86c4-f2787360c002",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "javi",
-   "type": "edit",
-   "text": "editó archivos",
-   "meta": null,
-   "createdAt": "2026-11-23T20:12:03.366Z"
-  },
-  {
-   "id": "9b4eba74-13c6-47fa-ad9e-c21fa7e36249",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-11-23T19:17:14.090Z"
-  },
-  {
-   "id": "9e845b19-9a0b-4cba-b004-79977ec166f5",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-11-23T19:16:06.336Z"
-  },
-  {
-   "id": "0e212aa0-ff0c-4a05-b6be-8a77a0922c6d",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "postTitle": "Casa Mañío",
-   "actor": "javi",
-   "type": "review",
-   "text": "mandó un zumbido a Maca: está esperando tu respuesta",
-   "meta": null,
-   "createdAt": "2026-11-23T16:08:11.858Z"
-  },
-  {
-   "id": "6d61ace0-23fe-4666-b9df-c1ebe6ea257a",
-   "postId": "c14e3171-4bf1-4be7-a2db-acec3a3fce60",
-   "postTitle": "Un domingo en el refugio",
-   "actor": "javi",
-   "type": "status",
-   "text": "movió de Programado a Publicado",
-   "meta": {
-    "from": "programado",
-    "to": "publicado"
-   },
-   "createdAt": "2026-11-23T16:07:16.950Z"
-  },
-  {
-   "id": "8c18ec31-8714-455f-9645-740193918566",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "postTitle": "Aire nuevo sin abrir la ventana",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-11-23T12:14:56.528Z"
-  },
-  {
-   "id": "d1490c89-1969-4b5d-a6cc-78192100c734",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "postTitle": "Aire nuevo sin abrir la ventana",
-   "actor": "javi",
-   "type": "file",
-   "text": "subió la portada v2: mobiliario nórdico en tonos nude y lino, como pidió Maca",
-   "meta": null,
-   "createdAt": "2026-11-23T19:54:40.287Z"
-  },
-  {
    "id": "53b4b3aa-ef8a-4d6d-a725-ab2c25526cf0",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -20988,22 +20793,6 @@
    "readAt": "2026-11-24T21:24:50.858Z"
   },
   {
-   "id": "ffa52263-bc1b-4b88-a5c4-c1a89d0e6ad1",
-   "to": "maca",
-   "from": "javi",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "review",
-   "text": "subió 1 archivo en “Casa Mañío” para revisar: Ajustes de audio subidos",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Mañío",
-   "body": "Javi te pide revisar: Ajustes de audio subidos",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-24T16:53:38.975Z",
-   "readAt": "2026-11-24T21:24:50.860Z"
-  },
-  {
    "id": "6b8bdcb8-ac55-47bc-a988-226583f0ce78",
    "to": "flavio",
    "from": "javi",
@@ -21017,70 +20806,6 @@
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
    "createdAt": "2026-11-24T16:53:38.975Z"
-  },
-  {
-   "id": "32052a8d-56f9-46e9-a71a-00544e8279d1",
-   "to": "maca",
-   "from": "javi",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "update",
-   "text": "editó “Casa Mañío” (archivos)",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Casa Mañío",
-   "body": "Javi editó archivos",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-24T16:53:38.975Z",
-   "readAt": "2026-11-24T21:24:50.860Z"
-  },
-  {
-   "id": "89ae4ccc-5468-4a7c-aaf4-e5aa126bfaf0",
-   "to": "javi",
-   "from": "flavio",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "supervision",
-   "text": "en “Aire nuevo sin abrir la ventana”: la movió a Aprobado",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Flavio la movió a Aprobado",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T20:47:20.478Z",
-   "readAt": "2026-11-23T20:52:43.392Z"
-  },
-  {
-   "id": "819816ae-8b8c-4f90-9b09-bebfb5357b91",
-   "to": "maca",
-   "from": "flavio",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "status",
-   "text": "movió “Aire nuevo sin abrir la ventana” a Aprobado",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Flavio la movió a Aprobado",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T20:47:20.478Z",
-   "readAt": "2026-11-25T21:26:47.205Z"
-  },
-  {
-   "id": "6d60443a-1fe3-4658-b1b8-142bc605274c",
-   "to": "javi",
-   "from": "maca",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "supervision",
-   "text": "comentó en “Casa Mañío”: EN PANTALLA:\nDORMITORIOS · 3 dormitorios\nTodos en el mismo nivel\n\nVOZ EN OFF: ( …",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Mañío",
-   "body": "Maca comentó: EN PANTALLA:\nDORMITORIOS · 3 dormitorios\nTodos en el mismo nivel\n\nVOZ EN OFF: ( …",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T20:46:14.577Z",
-   "readAt": "2026-11-23T20:50:19.557Z"
   },
   {
    "id": "f166cb1b-fe8f-49c9-b5eb-6674a3cc0cc7",
@@ -21098,22 +20823,6 @@
    "createdAt": "2026-11-23T20:46:14.577Z"
   },
   {
-   "id": "68032d63-5ce7-427a-96a3-358e4be0f036",
-   "to": "javi",
-   "from": "maca",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "supervision",
-   "text": "comentó en “Casa Mañío”: Gracias Javi! Me parece ok! Pero el señor del audio dice Neorrigen , jaja!!!! Ha…",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Mañío",
-   "body": "Maca comentó: Gracias Javi! Me parece ok! Pero el señor del audio dice Neorrigen , jaja!!!! Ha…",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T20:42:58.123Z",
-   "readAt": "2026-11-23T20:50:19.558Z"
-  },
-  {
    "id": "adff31b5-def3-4428-b2d0-73a6a855f3ec",
    "to": "flavio",
    "from": "maca",
@@ -21129,38 +20838,6 @@
    "createdAt": "2026-11-23T20:42:58.122Z"
   },
   {
-   "id": "05d702be-86ff-4c2f-ae58-c803a4bd16fe",
-   "to": "javi",
-   "from": "maca",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "supervision",
-   "text": "comentó en “Aire nuevo sin abrir la ventana”: Ok con el cambio !!! \nFlavio revisará la info .",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Maca comentó: Ok con el cambio !!! \nFlavio revisará la info .",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T20:39:10.165Z",
-   "readAt": "2026-11-23T20:52:43.395Z"
-  },
-  {
-   "id": "c74d89a2-68f6-4c51-ad47-3ce0ecdcf162",
-   "to": "maca",
-   "from": "javi",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "status",
-   "text": "movió “Aire nuevo sin abrir la ventana” a Esperando aprobación",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Javi la movió a Esperando aprobación",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T20:15:41.699Z",
-   "readAt": "2026-11-23T20:36:28.206Z"
-  },
-  {
    "id": "49aed2c0-b9c3-4ede-acdd-b32fc56a01ce",
    "to": "flavio",
    "from": "javi",
@@ -21174,86 +20851,6 @@
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
    "createdAt": "2026-11-23T20:15:37.554Z"
-  },
-  {
-   "id": "60be5756-195c-4994-9827-1d66334f8116",
-   "to": "maca",
-   "from": "javi",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "status",
-   "text": "movió “Casa Mañío” a Esperando aprobación",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Casa Mañío",
-   "body": "Javi la movió a Esperando aprobación",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T20:15:37.554Z",
-   "readAt": "2026-11-23T20:35:49.186Z"
-  },
-  {
-   "id": "7dda19d2-f0c4-45ff-89d2-e209c6785b21",
-   "to": "flavio",
-   "from": "javi",
-   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "type": "status",
-   "text": "movió “Casa Roble” a En diseño",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Casa Roble",
-   "body": "Javi la movió a En diseño",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "createdAt": "2026-11-23T20:15:12.840Z",
-   "readAt": "2026-11-25T20:15:53.876Z"
-  },
-  {
-   "id": "db9475ee-aec2-4ad8-aec7-e81589f1284d",
-   "to": "maca",
-   "from": "javi",
-   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "type": "status",
-   "text": "movió “Casa Roble” a En diseño",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Casa Roble",
-   "body": "Javi la movió a En diseño",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "createdAt": "2026-11-23T20:15:12.840Z",
-   "readAt": "2026-11-23T20:36:44.279Z"
-  },
-  {
-   "id": "4d0c6d62-1e9f-4386-94b1-f54f88448cef",
-   "to": "maca",
-   "from": "javi",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "review",
-   "text": "subió 1 archivo en “Aire nuevo sin abrir la ventana” para revisar",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Javi subió 1 archivo para que lo revises",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T20:14:11.090Z",
-   "readAt": "2026-11-23T20:36:28.206Z"
-  },
-  {
-   "id": "204bb25f-e13c-481f-aeda-d22fc55d05e3",
-   "to": "maca",
-   "from": "javi",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "review",
-   "text": "subió 1 archivo en “Casa Mañío” para revisar",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Mañío",
-   "body": "Javi subió 1 archivo para que lo revises",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T20:12:03.367Z",
-   "readAt": "2026-11-23T20:35:49.189Z"
   },
   {
    "id": "51c78e8b-076b-4177-8f17-47bd0aecfe99",
@@ -21286,38 +20883,6 @@
    "createdAt": "2026-11-23T20:12:03.366Z"
   },
   {
-   "id": "2f24c7ac-c612-4ad7-bb58-668f88cdacc9",
-   "to": "maca",
-   "from": "javi",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "update",
-   "text": "editó “Casa Mañío” (archivos)",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Casa Mañío",
-   "body": "Javi editó archivos",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T20:12:03.366Z",
-   "readAt": "2026-11-23T20:35:49.189Z"
-  },
-  {
-   "id": "8b42f617-ffda-40ca-ab0e-e2e009e115ff",
-   "to": "javi",
-   "from": "maca",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "supervision",
-   "text": "comentó en “Casa Mañío”: Ahí está el texto y voz en off.",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Mañío",
-   "body": "Maca comentó: Ahí está el texto y voz en off.",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T19:17:14.091Z",
-   "readAt": "2026-11-23T19:32:12.987Z"
-  },
-  {
    "id": "1428a9fb-4ce7-4895-bf00-f222478f0e74",
    "to": "flavio",
    "from": "maca",
@@ -21331,22 +20896,6 @@
    "body": "Maca comentó: Ahí está el texto y voz en off.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
    "createdAt": "2026-11-23T19:17:14.091Z"
-  },
-  {
-   "id": "7a22aa39-a049-4543-af25-ea390f7f8e7c",
-   "to": "javi",
-   "from": "maca",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "supervision",
-   "text": "comentó en “Casa Mañío”: 1. APERTURA\n\nEN PANTALLA:\nMODELO DE LA SEMANA · Casa Mañío\nAbierta de punta a pu…",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Mañío",
-   "body": "Maca comentó: 1. APERTURA\n\nEN PANTALLA:\nMODELO DE LA SEMANA · Casa Mañío\nAbierta de punta a pu…",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T19:16:06.338Z",
-   "readAt": "2026-11-23T19:32:12.988Z"
   },
   {
    "id": "6e1587e6-1757-4366-be09-688a3d40463d",
@@ -21364,39 +20913,6 @@
    "createdAt": "2026-11-23T19:16:06.337Z"
   },
   {
-   "id": "4ab10d72-a0f9-47ac-be67-550b25035b6c",
-   "to": "maca",
-   "from": "javi",
-   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
-   "type": "zumbido",
-   "text": "te mandó un zumbido en “Casa Mañío”: está esperando tu respuesta",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "urgente": true,
-   "title": "Casa Mañío",
-   "body": "Javi está esperando tu respuesta",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
-   "createdAt": "2026-11-23T16:08:11.858Z",
-   "readAt": "2026-11-23T18:27:06.617Z"
-  },
-  {
-   "id": "cbbc2a57-5764-4700-a4f8-4c15fc122ec8",
-   "to": "maca",
-   "from": "javi",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "reaccion",
-   "text": "le puso 👍 a tu comentario en “Aire nuevo sin abrir la ventana”: Por mi parte lo encuentro excelente! Solo cambiaría el mobil",
-   "read": true,
-   "inApp": true,
-   "push": false,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Javi le puso 👍 a tu comentario: Por mi parte lo encuentro excelente! Solo cambiaría el mobil",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T16:07:54.294Z",
-   "readAt": "2026-11-23T18:26:52.561Z"
-  },
-  {
    "id": "d622aa53-a0be-4e93-82a6-c9459047806a",
    "to": "flavio",
    "from": "javi",
@@ -21410,22 +20926,6 @@
    "body": "Javi la movió a Publicado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c14e3171-4bf1-4be7-a2db-acec3a3fce60",
    "createdAt": "2026-11-23T16:07:16.951Z"
-  },
-  {
-   "id": "61d8b34e-75d4-4606-89d7-94341a9bee70",
-   "to": "javi",
-   "from": "maca",
-   "postId": "2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "type": "supervision",
-   "text": "comentó en “Aire nuevo sin abrir la ventana”: Por mi parte lo encuentro excelente! Solo cambiaría el mobiliario de la imagen p…",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Aire nuevo sin abrir la ventana",
-   "body": "Maca comentó: Por mi parte lo encuentro excelente! Solo cambiaría el mobiliario de la imagen p…",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=2fa98f13-69ae-40b5-9cea-3d63c396c517",
-   "createdAt": "2026-11-23T12:14:56.529Z",
-   "readAt": "2026-11-23T16:07:24.514Z"
   },
   {
    "id": "7fabe5f6-a78a-4472-ac76-c3c73f13405e",

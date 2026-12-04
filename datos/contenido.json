@@ -16076,13 +16076,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de l…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de l…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T12:52:16.403Z"
+   "createdAt": "2026-12-04T12:52:16.403Z",
+   "readAt": "2026-12-04T12:53:39.038Z"
   },
   {
    "id": "038ae37a-bf03-48ce-9f31-9b16102e0a70",
@@ -16106,13 +16107,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Si puedes agregar terraza",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Si puedes agregar terraza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T12:51:00.392Z"
+   "createdAt": "2026-12-04T12:51:00.392Z",
+   "readAt": "2026-12-04T12:53:39.038Z"
   },
   {
    "id": "383ceb76-db3e-4284-9340-4fcff825f580",
@@ -16136,13 +16138,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T12:50:08.765Z"
+   "createdAt": "2026-12-04T12:50:08.765Z",
+   "readAt": "2026-12-04T12:53:39.038Z"
   },
   {
    "id": "3e767c9f-9d4d-4b58-89d4-945cc07b3fad",
@@ -16166,13 +16169,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Modificar luz para que no se vea la casa verde. Porfa mantener lo más posible to…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Modificar luz para que no se vea la casa verde. Porfa mantener lo más posible to…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T12:47:45.800Z"
+   "createdAt": "2026-12-04T12:47:45.800Z",
+   "readAt": "2026-12-04T12:53:39.038Z"
   },
   {
    "id": "ca8ca702-0ae6-4d56-b47f-8f42159be229",
@@ -16211,13 +16215,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Javi  gracias! Estamos ok entonces para dejar programado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca te mencionó: @Javi  gracias! Estamos ok entonces para dejar programado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-04T12:38:40.322Z"
+   "createdAt": "2026-12-04T12:38:40.322Z",
+   "readAt": "2026-12-04T12:53:39.038Z"
   },
   {
    "id": "980c798e-9da0-48cf-94b0-d87728dfc88c",

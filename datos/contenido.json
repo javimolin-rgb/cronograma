@@ -9946,6 +9946,14 @@
  ],
  "comments": [
   {
+   "id": "aafee905-3891-4d72-a7c8-4881786a81b2",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "author": "javi",
+   "text": "@Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cámara se acerca o se aleja suavecito, sin efectos entre una y otra.  Sobre los maestros, de las fotos que revisé no hay ninguna con gente trabajando, solo una mano midiendo con huincha.",
+   "fileIds": [],
+   "createdAt": "2026-12-04T00:46:18.078Z"
+  },
+  {
    "id": "7f139233-e8c8-45e5-aebc-fac95520c8e6",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "javi",
@@ -13670,6 +13678,16 @@
  ],
  "activity": [
   {
+   "id": "9ce28b30-22d4-4d86-9bb5-a451ef4dfe8b",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T00:46:18.080Z"
+  },
+  {
    "id": "1710b71a-dbc7-45d7-bb57-4956b0b2836e",
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "postTitle": "Casa Roble",
@@ -15953,6 +15971,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "980c798e-9da0-48cf-94b0-d87728dfc88c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "comment",
+   "text": "comentó en “Detalles Neorigen”: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi comentó: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-04T00:46:18.080Z"
+  },
+  {
+   "id": "130688e5-0483-4f7e-a38e-70ba36ba83d1",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "mention",
+   "text": "te mencionó en “Detalles Neorigen”: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Detalles Neorigen",
+   "body": "Javi te mencionó: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-04T00:46:18.080Z"
+  },
   {
    "id": "88b38873-23d2-4e35-a208-7bbcd9815102",
    "to": "flavio",

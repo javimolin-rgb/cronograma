@@ -16183,13 +16183,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "mention",
    "text": "te mencionó en “Casa Coihue”: @Maca Te pregunto bien lo de los colores porque no vienen incluidos en los rende…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te mencionó: @Maca Te pregunto bien lo de los colores porque no vienen incluidos en los rende…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T13:13:28.069Z"
+   "createdAt": "2026-12-04T13:13:28.069Z",
+   "readAt": "2026-12-04T15:00:25.557Z"
   },
   {
    "id": "eb0ff8f6-41ba-4e57-82b3-cdf87dad41fc",
@@ -22601,9 +22602,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T13:07:38.951Z",
-   "hasta": "2026-12-04T13:07:38.949Z",
-   "que": "comentario"
+   "at": "2026-12-04T15:00:25.561Z",
+   "hasta": "2026-12-04T13:13:28.066Z",
+   "que": "pieza"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

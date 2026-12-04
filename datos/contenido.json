@@ -3689,7 +3689,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T12:47:45.782Z",
+   "updatedAt": "2026-12-04T12:50:08.750Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9946,6 +9946,16 @@
  ],
  "comments": [
   {
+   "id": "033104df-8f1a-46de-b7e8-e3269cec87fa",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
+   "fileIds": [
+    "27cf367a-149d-4103-b3f0-29cec1932703"
+   ],
+   "createdAt": "2026-12-04T12:50:08.760Z"
+  },
+  {
    "id": "e276604f-0290-47f7-a6cd-e1a1f45c42dc",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13696,6 +13706,16 @@
  ],
  "activity": [
   {
+   "id": "441e78b4-4e84-4c38-96cc-d28698485f54",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T12:50:08.763Z"
+  },
+  {
    "id": "523ad91a-539e-4933-812b-1cc3d742a990",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16009,6 +16029,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3b239eab-a08e-4a6a-9f95-57587bc8b51d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:50:08.765Z"
+  },
+  {
+   "id": "3e767c9f-9d4d-4b58-89d4-945cc07b3fad",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Sacar un palo alto que está en el pasto. Ajustar colores de la casa",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:50:08.764Z"
+  },
   {
    "id": "f84302fa-ecb9-4d7b-8704-901699df2f65",
    "to": "javi",
@@ -22200,8 +22250,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T12:47:45.793Z",
-   "hasta": "2026-12-04T12:47:45.782Z",
+   "at": "2026-12-04T12:50:08.757Z",
+   "hasta": "2026-12-04T12:50:08.750Z",
    "que": "comentario"
   },
   {

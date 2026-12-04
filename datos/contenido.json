@@ -15993,13 +15993,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Javi te mencionó: @Maca Cada video es una lámina del carrusel: se pasa deslizando, y adentro la cá…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-04T00:46:18.080Z"
+   "createdAt": "2026-12-04T00:46:18.080Z",
+   "readAt": "2026-12-04T12:36:24.616Z"
   },
   {
    "id": "88b38873-23d2-4e35-a208-7bbcd9815102",
@@ -16023,13 +16024,14 @@
    "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
    "type": "status",
    "text": "movió “Casa Roble” a Publicado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Roble",
    "body": "Javi la movió a Publicado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
-   "createdAt": "2026-12-04T00:44:43.262Z"
+   "createdAt": "2026-12-04T00:44:43.262Z",
+   "readAt": "2026-12-04T12:36:24.616Z"
   },
   {
    "id": "c1ca3e08-6bc8-4771-905d-06b18f75ac48",
@@ -16053,13 +16055,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "update",
    "text": "editó “Casa Coihue” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T00:44:37.273Z"
+   "createdAt": "2026-12-04T00:44:37.273Z",
+   "readAt": "2026-12-04T12:36:24.616Z"
   },
   {
    "id": "14928410-2eb5-4fab-80ea-e0dfab75ffdf",
@@ -16068,13 +16071,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "review",
    "text": "subió 6 archivos en “Casa Coihue” para revisar: El techo se veía azul por el mismo motivo por el que el mar se ve azul, el reflejo del cielo, le baje las luces. me avisas si hay algun otro cambio, si están terminadas.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te pide revisar: El techo se veía azul por el mismo motivo por el que el mar se ve azul, el reflejo del cielo, le baje las luces. me avisas si ha",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T00:44:25.612Z"
+   "createdAt": "2026-12-04T00:44:25.612Z",
+   "readAt": "2026-12-04T12:36:24.616Z"
   },
   {
    "id": "11a07b7b-cc7d-4bb1-b2e9-b3537059d96e",
@@ -16098,13 +16102,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "update",
    "text": "editó “Casa Coihue” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T00:44:25.612Z"
+   "createdAt": "2026-12-04T00:44:25.612Z",
+   "readAt": "2026-12-04T12:36:24.616Z"
   },
   {
    "id": "ce80ee85-65e3-4f2c-8f2b-43265a439692",

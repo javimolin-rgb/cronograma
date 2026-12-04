@@ -15847,13 +15847,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca te mencionó: @Javi vamos increíble! Me gusta mucho. Hice comentarios en los textos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-03T22:53:15.233Z"
+   "createdAt": "2026-12-03T22:53:15.233Z",
+   "readAt": "2026-12-04T00:40:47.820Z"
   },
   {
    "id": "93ec98a0-16ed-4403-8ed5-baae88b51635",
@@ -15877,13 +15878,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "mention",
    "text": "te mencionó en “Detalles Neorigen”: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Detalles Neorigen",
    "body": "Maca te mencionó: @Javi todo ok. No logro cachar Como  pasará de una imagen a otra. Se les pone al…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-03T22:28:10.523Z"
+   "createdAt": "2026-12-03T22:28:10.523Z",
+   "readAt": "2026-12-04T00:40:47.820Z"
   },
   {
    "id": "f545ae53-a50d-493e-93c6-88251a436a60",

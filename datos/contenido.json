@@ -3689,7 +3689,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T12:51:00.382Z",
+   "updatedAt": "2026-12-04T12:52:16.394Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9946,6 +9946,16 @@
  ],
  "comments": [
   {
+   "id": "45219d92-cfd0-4d2f-8967-f80eec52b0c0",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de la entrada y agregar terraza",
+   "fileIds": [
+    "1f483e82-58cd-41bc-96e5-54bae343fa98"
+   ],
+   "createdAt": "2026-12-04T12:52:16.400Z"
+  },
+  {
    "id": "536788fc-9e08-4e27-81ad-91c97a40fcca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13716,6 +13726,16 @@
  ],
  "activity": [
   {
+   "id": "6691a438-0e77-43de-99eb-8d4905176b73",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T12:52:16.401Z"
+  },
+  {
    "id": "a4739fbc-a453-4562-a2a5-7d7b2c015334",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16049,6 +16069,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "dcab3073-af48-4f6a-b22c-5b0fa080a5ac",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de l…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:52:16.403Z"
+  },
+  {
+   "id": "038ae37a-bf03-48ce-9f31-9b16102e0a70",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de l…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Lo mismo que la anterior. Ajustar, modificar colores de la casa, sacar palo de l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T12:52:16.402Z"
+  },
   {
    "id": "3449d6d4-6c89-4032-bdd4-8a764b404d30",
    "to": "javi",
@@ -22300,8 +22350,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T12:51:00.388Z",
-   "hasta": "2026-12-04T12:51:00.382Z",
+   "at": "2026-12-04T12:52:16.399Z",
+   "hasta": "2026-12-04T12:52:16.394Z",
    "que": "comentario"
   },
   {

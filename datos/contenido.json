@@ -3689,7 +3689,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T13:04:40.593Z",
+   "updatedAt": "2026-12-04T13:07:38.949Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9946,6 +9946,14 @@
  ],
  "comments": [
   {
+   "id": "8fda8131-b3c1-4fe9-8ccd-184a6e9740e7",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrandar terraza ok. No me refería a poner muebles de terraza, sino que hacer terraza más amplia q esa escalera. , para que tuviera “ entrada” . No a muebles eso sería mobiliario . Pero si es complejo no va y listo.",
+   "fileIds": [],
+   "createdAt": "2026-12-04T13:07:38.951Z"
+  },
+  {
    "id": "24d3f226-857c-47e2-910d-9d78419a205d",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13752,6 +13760,16 @@
  ],
  "activity": [
   {
+   "id": "f1d181d1-f074-4a5e-b5e7-2616fec2e0fc",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T13:07:38.955Z"
+  },
+  {
    "id": "ab05d71e-2f21-4170-92b8-6fe67b17d1f8",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16125,6 +16143,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "eb0ff8f6-41ba-4e57-82b3-cdf87dad41fc",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrand…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrand…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T13:07:38.956Z"
+  },
+  {
+   "id": "5d16b808-8b9e-45a4-bcd2-cba9dc357299",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrand…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrand…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T13:07:38.955Z"
+  },
   {
    "id": "4b705cc4-88c3-4265-a5be-249b4b6e9361",
    "to": "flavio",
@@ -22503,8 +22551,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T13:04:40.596Z",
-   "hasta": "2026-12-04T13:04:40.593Z",
+   "at": "2026-12-04T13:07:38.951Z",
+   "hasta": "2026-12-04T13:07:38.949Z",
    "que": "comentario"
   },
   {

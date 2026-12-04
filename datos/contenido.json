@@ -4235,7 +4235,7 @@
    "date": "2026-12-02",
    "inicio": "2026-11-19",
    "format": "story",
-   "status": "programado",
+   "status": "publicado",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -4591,12 +4591,12 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T16:07:21.520Z",
+   "updatedAt": "2026-12-04T00:44:43.261Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:01.849Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-02T16:07:21.520Z",
-   "publishedAt": null,
+   "statusChangedAt": "2026-12-04T00:44:43.261Z",
+   "publishedAt": "2026-12-04T00:44:43.261Z",
    "artefactos": [],
    "versionesTexto": [
     {
@@ -13670,6 +13670,19 @@
  ],
  "activity": [
   {
+   "id": "1710b71a-dbc7-45d7-bb57-4956b0b2836e",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "postTitle": "Casa Roble",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-04T00:44:43.262Z"
+  },
+  {
    "id": "41ec3808-b8b2-439a-82c7-0de37e1953c4",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15940,6 +15953,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "88b38873-23d2-4e35-a208-7bbcd9815102",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "status",
+   "text": "movió “Casa Roble” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-04T00:44:43.262Z"
+  },
+  {
+   "id": "7eeb3eeb-638a-4004-8d69-fcb791da0dc9",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "status",
+   "text": "movió “Casa Roble” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-12-04T00:44:43.262Z"
+  },
   {
    "id": "c1ca3e08-6bc8-4771-905d-06b18f75ac48",
    "to": "flavio",

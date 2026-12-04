@@ -959,11 +959,67 @@
      "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-04T17:24:40.923Z",
+   "commit": "c584a209ae7ee9a265ef5a2df1d44c599cea2d4e",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/1.-modelos-3d/reel_casa_roble-v1.mp4",
+     "sha": "4874ee9ffa27bc75372b0236bc66a7f5701420db",
+     "size": 8345226,
+     "de": "versiones",
+     "pieza": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_atras-v1-2.webp",
+     "sha": "e1ef75fa532cf385f62e12957d67349c59b14c11",
+     "size": 79812,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_atras-v1-2.webp",
+     "sha": "67a26edd1d363dd8a9fce67bbc3feb995ad88d96",
+     "size": 75448,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_cerca-v1.webp",
+     "sha": "65d54abd07b32975391600aa2b4e2666c36fddfd",
+     "size": 52832,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_cerca-v1.webp",
+     "sha": "06233c6e2d837daae76506fb5dd42d8d7771ea0b",
+     "size": 49662,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq-v1-2.webp",
+     "sha": "ee5a7cd2b270f56701fe0d38baa9af0f5d36a256",
+     "size": 43752,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der-v1-2.webp",
+     "sha": "d2e28b21133f1a384664ce6183b98d248b31955f",
+     "size": 43072,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-03T19:36:12.059Z",
+ "actualizado": "2026-12-04T17:24:40.923Z",
  "total": {
-  "archivos": 135,
-  "bytes": 350623922
+  "archivos": 142,
+  "bytes": 359313726
  }
 }

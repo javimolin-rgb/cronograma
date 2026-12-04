@@ -3689,8 +3689,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-04T13:13:28.066Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-04T15:33:21.492Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-02T20:28:38.505Z",
@@ -9946,6 +9946,14 @@
  ],
  "comments": [
   {
+   "id": "ceb5cab4-0d05-432a-b5fe-a030ebec831f",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "@Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y directa. \nCuando uno lee , en ocasiones el tono puede ser muy distinto a escucharlo . Ante estas dudas siempre aporta hablarlo para que se entienda mejor y no se generen malos entendidos. \nCon respecto a los colores me refiero a seguir los  tonos para que se vean como son  los modelos ( negro en Marcos, revestimiento, alero y madera clara en fachada) \nMuchas Gracias!!!!",
+   "fileIds": [],
+   "createdAt": "2026-12-04T15:33:21.500Z"
+  },
+  {
    "id": "49cbafab-092e-46d4-a1d5-6c173a9109af",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "javi",
@@ -13768,6 +13776,16 @@
  ],
  "activity": [
   {
+   "id": "62a625bc-35ed-4473-a630-16fd2b4e46a2",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-04T15:33:21.504Z"
+  },
+  {
    "id": "4f061704-7266-499b-aa6a-d653061e8030",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16161,6 +16179,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a38720a0-bc42-4488-8cca-4e8569bad654",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: @Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y dir…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: @Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y dir…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T15:33:21.506Z"
+  },
+  {
+   "id": "942d71f2-f40d-4720-888b-8468a1456c87",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "mention",
+   "text": "te mencionó en “Casa Coihue”: @Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y dir…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca te mencionó: @Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y dir…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-04T15:33:21.505Z"
+  },
   {
    "id": "5f3c717d-8b62-451e-bea6-d23e34346716",
    "to": "flavio",
@@ -22602,9 +22650,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T15:00:25.561Z",
-   "hasta": "2026-12-04T13:13:28.066Z",
-   "que": "pieza"
+   "at": "2026-12-04T15:33:21.499Z",
+   "hasta": "2026-12-04T15:33:21.492Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

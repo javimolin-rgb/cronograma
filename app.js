@@ -434,35 +434,54 @@ const DEFAULT_EV = {
    Para sumar un interruptor nuevo basta agregarlo a esta lista y preguntar por
    él con ajuste('…') donde corresponda. */
 const AJ_ID = '_equipo';
+/* Los permisos se reparten en tres: todo el equipo, solo quien administra (Javi),
+   o nadie. Los que no son permisos sino una manera de comportarse la app —como
+   archivar sola una pieza publicada— van encendidos o apagados para todos.
+   Cada “def” deja la función como estaba antes de que existiera este panel. */
+const AJ_NIVELES = [['todos', 'Todo el equipo'], ['admin', 'Solo yo'], ['nadie', 'Nadie']];
 const AJUSTES = [
-  { id: 'compartir', nombre: 'Compartir con enlace', def: true,
-    si: 'Se puede sacar el enlace de una pieza, un archivo o una carpeta y mandarlo por fuera.',
-    no: 'Sin botones de compartir: para ver algo hay que entrar al cronograma.' },
-  { id: 'zumbido', nombre: 'Zumbido', def: true,
-    si: 'Dentro de una pieza se puede mandar un aviso urgente al resto del equipo.',
-    no: 'Se saca el botón del rayo. Los avisos de siempre no cambian.' },
-  { id: 'importar', nombre: 'Importar mensajes de WhatsApp', def: true,
-    si: 'Se pueden volcar conversaciones de WhatsApp al cronograma.',
-    no: 'Se esconde la herramienta de importar.' },
-  { id: 'autoarchivo', nombre: 'Archivar sola una pieza publicada', def: true,
-    si: 'Al pasar a Publicado, la pieza sale de las listas y queda en el archivo.',
-    no: 'Las publicadas se quedan a la vista, junto con todo lo demás.' }
+  { id: 'compartir', nombre: 'Compartir con enlace', tipo: 'permiso', def: 'admin',
+    todos: 'Cualquiera del equipo puede sacar el enlace de una pieza, un archivo o una carpeta y mandarlo por fuera.',
+    admin: 'Solo tú sacas enlaces. A Flavio y a Maca no les aparece el botón.',
+    nadie: 'Nadie, ni tú. Para ver algo hay que entrar al cronograma.' },
+  { id: 'zumbido', nombre: 'Zumbido', tipo: 'permiso', def: 'todos',
+    todos: 'Cualquiera puede mandar un aviso urgente desde una pieza.',
+    admin: 'Solo tú mandas zumbidos. Los avisos de siempre no cambian.',
+    nadie: 'Se saca el botón del rayo para todos.' },
+  { id: 'importar', nombre: 'Importar mensajes de WhatsApp', tipo: 'permiso', def: 'admin',
+    todos: 'Cualquiera puede volcar conversaciones de WhatsApp al cronograma.',
+    admin: 'Solo tú puedes importar de WhatsApp.',
+    nadie: 'Se esconde la herramienta de importar.' },
+  { id: 'autoarchivo', nombre: 'Archivar sola una pieza publicada', tipo: 'modo', def: 'todos',
+    todos: 'Al pasar a Publicado, la pieza sale de las listas y queda en el archivo.',
+    nadie: 'Las publicadas se quedan a la vista, junto con todo lo demás.' }
 ];
+const defAjuste = (k) => (AJUSTES.find((a) => a.id === k) || {}).def || 'nadie';
 const filaAjustes = () => (S.db && S.db.prefs ? S.db.prefs.find((x) => x.id === AJ_ID) : null) || null;
-function ajuste(k) {
+/* Hasta qué parte del equipo llega una función. Los valores viejos eran sí/no:
+   un true guardado antes vale por “todo el equipo” y un false por “nadie”. */
+function nivelAjuste(k) {
   const f = filaAjustes(), v = f && f.ajustes ? f.ajustes[k] : undefined;
-  return v === undefined ? !!(AJUSTES.find((a) => a.id === k) || {}).def : !!v;
+  if (v === undefined) return defAjuste(k);
+  if (v === true) return 'todos';
+  if (v === false) return 'nadie';
+  return AJ_NIVELES.some(([n]) => n === v) ? v : defAjuste(k);
 }
-async function guardarAjuste(k, v) {
+// ¿Y a mí me alcanza?
+function ajuste(k) {
+  const n = nivelAjuste(k);
+  return n === 'todos' || (n === 'admin' && esAdmin());
+}
+async function guardarAjuste(k, nivel) {
   if (!esAdmin() || !requireWrite()) return false;
   const old = filaAjustes() || { id: AJ_ID, createdAt: nowISO() };
   await save('prefs', Object.assign({}, old, { id: AJ_ID,
-    ajustes: Object.assign({}, old.ajustes, { [k]: !!v }),
+    ajustes: Object.assign({}, old.ajustes, { [k]: nivel }),
     updatedAt: nowISO(), updatedBy: S.me.id }));
   return true;
 }
-// Compartir con enlace: además de estar encendido, sigue siendo cosa de Javi
-const puedeCompartir = () => esAdmin() && ajuste('compartir');
+// Compartir con enlace: ahora quién puede lo dice el panel, no el código
+const puedeCompartir = () => ajuste('compartir');
 
 function prefsOf(pid) {
   const p = S.db.prefs.find((x) => x.id === pid) || {};
@@ -2045,8 +2064,8 @@ function postHtml(p, t) {
         ${puedeAprobar ? `<button class="btn sm" data-act="feed-aprobar" data-id="${esc(p.id)}">${ic('check', 16)} ${p.status === 'estructura' ? 'Aprobar la estructura' : 'Aprobar'}</button>
         <button class="btn ghost sm" data-act="feed-cambios" data-id="${esc(p.id)}">Pedir cambios</button>` : `<span class="postok">${ic('check', 16)} ${esc(st.name)}</span>`}
         <button class="btn ghost sm postabrir" data-act="open-post" data-id="${esc(p.id)}">Abrir</button>
-        ${esAdmin() ? `<button class="iconbtn" data-act="exp-open" data-id="${esc(p.id)}" aria-label="Para publicar" title="Para publicar: bajar los archivos y copiar el texto">${ic('download', 16)}</button>
-        ${puedeCompartir() ? `<button class="iconbtn" data-act="compartir-pieza" data-id="${esc(p.id)}" aria-label="Compartir" title="Compartir">${ic('share', 16)}</button>` : ''}` : ''}
+        ${esAdmin() ? `<button class="iconbtn" data-act="exp-open" data-id="${esc(p.id)}" aria-label="Para publicar" title="Para publicar: bajar los archivos y copiar el texto">${ic('download', 16)}</button>` : ''}
+        ${puedeCompartir() ? `<button class="iconbtn" data-act="compartir-pieza" data-id="${esc(p.id)}" aria-label="Compartir" title="Compartir">${ic('share', 16)}</button>` : ''}
       </div>
       ${artefactoHtml(p, false)}
       ${marcaEnPiezaHtml(p, false)}
@@ -2975,9 +2994,9 @@ function viewMarca() {
         <span class="carpic">${ic(f.cat ? iconoCat(f.cat) : 'folder', 20)}</span>
         <span class="carpt"><b>${esc(f.nombre)}</b><small>${esc(det)}</small></span>
         <i class="carpfl">${ic('right', 17)}</i></button>
-      ${soyJavi ? `<div class="recacts">
+      ${soyJavi || puedeCompartir() ? `<div class="recacts">
         ${puedeCompartir() ? `<button class="iconbtn" data-act="marca-enlace-carpeta" data-c="${esc(f.id)}" aria-label="Compartir la carpeta" title="Compartir la carpeta">${ic('share', 16)}</button>` : ''}
-        <button class="iconbtn" data-act="marca-carpeta-menu" data-c="${esc(f.id)}" aria-label="Más" title="Más">${ic('sliders', 17)}</button>
+        ${soyJavi ? `<button class="iconbtn" data-act="marca-carpeta-menu" data-c="${esc(f.id)}" aria-label="Más" title="Más">${ic('sliders', 17)}</button>` : ''}
       </div>` : ''}
     </div>`;
   }).join('')}</div>`;
@@ -3722,8 +3741,11 @@ function openMe() {
       </div>
       <p class="hint">“App” = campana dentro de la aplicación. “Celular” = notificación del teléfono, incluso con la app cerrada.</p>
       ${esAdmin() ? `<label class="lbl">Equipo</label>
-      <button class="btn ghost block" data-act="ajustes-equipo">${ic('sliders', 18)} Ajustes del equipo <small style="margin-left:auto;color:var(--muted)">${AJUSTES.filter((a) => !ajuste(a.id)).length || ''}${AJUSTES.filter((a) => !ajuste(a.id)).length ? ' apagado' + (AJUSTES.filter((a) => !ajuste(a.id)).length === 1 ? '' : 's') : 'todo encendido'}</small></button>
-      <p class="hint">Encender y apagar funciones para todo el equipo, sin tener que pedirlo.</p>` : ''}
+      <button class="btn ghost block" data-act="ajustes-equipo">${ic('sliders', 18)} Ajustes del equipo <small style="margin-left:auto;color:var(--muted)">${(() => {
+        const n = AJUSTES.filter((a) => nivelAjuste(a.id) !== defAjuste(a.id)).length;
+        return n ? `${n} cambiado${n === 1 ? '' : 's'}` : 'todo como viene';
+      })()}</small></button>
+      <p class="hint">Quién puede hacer qué, y qué funciones están encendidas. Para todo el equipo, sin tener que pedirlo.</p>` : ''}
       ${esAdmin() && store.mode === 'github' ? `<button class="btn ghost block" data-act="disp-ver">${ic('phone', 18)} Dispositivos <small style="margin-left:auto;color:var(--muted)">${S.db.dispositivos.length || S.db.push_subs.length}</small></button>
       <p class="hint">Qué teléfonos y computadores tienen la app, con qué persona y si reciben notificaciones.</p>` : ''}
       ${puedeImportar() ? `<label class="lbl">Herramientas</label>
@@ -3745,11 +3767,15 @@ function openAjustes() {
   const f = filaAjustes(), puede = store.canWrite;
   openSheet(`<div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button><h2>Ajustes del equipo</h2><span style="width:40px"></span></div>
     <div class="pb">
-      <p class="hint" style="margin-top:0">Esto no es de este teléfono: lo que apagues aquí se apaga para <b>Flavio, Maca y tú</b> en cuanto abran la app. Esta pantalla solo la ves tú.</p>
+      <p class="hint" style="margin-top:0">Esto no es de este teléfono: lo que cambies aquí les llega a <b>Flavio y a Maca</b> en cuanto abran la app. Esta pantalla solo la ves tú.<br><b>Solo yo</b> quiere decir solo quien administre el cronograma; hoy, tú.</p>
       ${puede ? '' : '<p class="hint">Ahora mismo estás en <b>solo lectura</b>: para cambiarlos, entra con tu clave desde Ajustes.</p>'}
-      <div class="ajlist">${AJUSTES.map((a) => { const on = ajuste(a.id); return `<div class="ajrow${on ? '' : ' off'}">
-        <div class="ajtxt"><b>${esc(a.nombre)}</b><small>${esc(on ? a.si : a.no)}</small></div>
-        <label class="sw"><input type="checkbox" data-aj="${esc(a.id)}"${on ? ' checked' : ''}${puede ? '' : ' disabled'}><span></span></label>
+      <div class="ajlist">${AJUSTES.map((a) => {
+        const n = nivelAjuste(a.id), permiso = a.tipo === 'permiso';
+        const niveles = permiso ? AJ_NIVELES : [['todos', 'Encendido'], ['nadie', 'Apagado']];
+        return `<div class="ajrow${n === 'nadie' ? ' off' : ''}">
+        <div class="ajtxt"><b>${esc(a.nombre)}</b>${permiso ? '<i>¿quién puede?</i>' : ''}</div>
+        <div class="ajniv">${niveles.map(([v, et]) => `<button class="chip${n === v ? ' on' : ''}" data-act="aj-nivel" data-aj="${esc(a.id)}" data-v="${v}"${puede ? '' : ' disabled'}>${esc(et)}</button>`).join('')}</div>
+        <small>${esc(a[n] || a[defAjuste(a.id)] || '')}</small>
       </div>`; }).join('')}</div>
       ${f && f.updatedAt ? `<p class="hint">Último cambio: ${esc(person(f.updatedBy || 'javi').name)}, ${esc(ago(f.updatedAt))}.</p>`
         : '<p class="hint">Todavía no has cambiado ninguno: están todos como vienen de fábrica.</p>'}
@@ -4326,8 +4352,8 @@ function renderEditor() {
       <div class="chips">${P.filter((x) => x.id !== S.me.id).map((x) => `<button class="chip" data-act="ed-mention" data-v="${esc(x.name)}">@${esc(x.name)}</button>`).join('')}<button class="btn sm" data-act="ed-comment" style="margin-left:auto">Comentar</button></div></div>
     ` : '<p class="hint" style="margin-top:20px">Guarda la pieza para poder comentar y ver el historial.</p>'}
   </div>
-  <div class="pf">${old && esAdmin() ? `${puedeCompartir() ? `<button class="btn ghost" data-act="compartir-pieza" data-id="${esc(d.id)}" aria-label="Compartir" title="Compartir con enlace">${ic('share', 18)}</button>` : ''}
-    <button class="btn ghost" data-act="pr-open" data-id="${esc(d.id)}" aria-label="Prompt para la IA">${ic('copy', 18)}</button>` : ''}
+  <div class="pf">${old && puedeCompartir() ? `<button class="btn ghost" data-act="compartir-pieza" data-id="${esc(d.id)}" aria-label="Compartir" title="Compartir con enlace">${ic('share', 18)}</button>` : ''}
+    ${old && esAdmin() ? `<button class="btn ghost" data-act="pr-open" data-id="${esc(d.id)}" aria-label="Prompt para la IA">${ic('copy', 18)}</button>` : ''}
     ${esAdmin() && store.canWrite ? `<button class="btn ghost" data-act="aviso-abrir" aria-label="Avisar para revisar" title="Avisar para revisar">${ic('send', 18)}</button>` : ''}
     <button class="btn block" data-act="ed-save">${old ? 'Guardar cambios' : 'Crear pieza'}${old && ((ED.comment || '').trim() || (ED.comFiles || []).length) ? ' y comentar' : ''}</button></div>`;
   $('#panel').innerHTML = html;
@@ -5481,7 +5507,7 @@ function pedirContrasena() {
 /* ---------- importar conversaciones (pegadas o reenviadas desde WhatsApp) ---------- */
 let IMP = null;
 const W = () => window.WhatsApp;
-const puedeImportar = () => (CFG.IMPORT_PEOPLE || []).includes(S.me.id) && store.canWrite && ajuste('importar');
+const puedeImportar = () => store.canWrite && ajuste('importar');
 const hashCorto = (t) => { let h = 0; for (let i = 0; i < t.length; i++) { h = (h * 31 + t.charCodeAt(i)) | 0; } return Math.abs(h).toString(36); };
 const impId = (m) => 'wa_' + m.at.slice(0, 16) + '_' + (m.persona || m.autor || 'x').toLowerCase().slice(0, 6) + '_' + hashCorto((m.original || m.texto || '').slice(0, 60));
 const idsImportados = (postId) => new Set(S.db.comments.filter((c) => c.postId === postId).flatMap((c) => [c.impId || c.waId].concat(c.impIds || [])).filter(Boolean));
@@ -6512,7 +6538,7 @@ const ACTS = {
     toast('Carpeta quitada');
   },
   'marca-enlace-carpeta': async (el) => {
-    if (!esAdmin()) return;
+    if (!puedeCompartir()) return;
     const f = infoCarpeta(el.dataset.c) || infoCarpeta('');
     await compartir(enlaceCarpeta(f.id), `${f.raiz ? 'Marca' : f.nombre} · ${CFG.APP_NAME}`);
   },
@@ -7149,8 +7175,17 @@ const ACTS = {
     if (!txt) { toast('Todavía no hay texto'); return; }
     toast(await copiarTexto(txt) ? `Copiado · ${txt.length} caracteres${(ED.d.hashtags || '').trim() ? ' (con los hashtags)' : ''}` : 'No se pudo copiar; selecciona el texto a mano', 3500);
   },
-  'compartir-pieza': (el, e) => { if (e) e.stopPropagation(); if (esAdmin()) compartirPieza(el.dataset.id); },
+  'compartir-pieza': (el, e) => { if (e) e.stopPropagation(); compartirPieza(el.dataset.id); },
   'ajustes-equipo': () => openAjustes(),
+  'aj-nivel': async (el) => {
+    const k = el.dataset.aj, v = el.dataset.v, a = AJUSTES.find((x) => x.id === k);
+    if (!a || nivelAjuste(k) === v) return;
+    if (!await guardarAjuste(k, v)) return;
+    renderAll();                                   // aparecen o desaparecen los botones
+    openAjustes();                                 // y el panel se redibuja con el texto nuevo
+    const et = (AJ_NIVELES.find(([x]) => x === v) || [, v])[1];
+    toast(`${a.nombre}: ${a.tipo === 'permiso' ? et.toLowerCase() : (v === 'todos' ? 'encendido' : 'apagado')}`, 3600);
+  },
   'comp-uno': async (el) => {
     const c = COMPARTIR && COMPARTIR.cosas[+el.dataset.i]; if (!c) return;
     if (c.texto && !c.url) { toast(await copiarTexto(c.texto) ? `Copiado · ${c.texto.length} caracteres` : 'No se pudo copiar', 3000); return; }
@@ -7398,18 +7433,6 @@ document.addEventListener('input', (e) => {
 });
 document.addEventListener('change', (e) => {
   const t = e.target;
-  // los interruptores del panel de ajustes del equipo
-  if (t.dataset && t.dataset.aj) {
-    const k = t.dataset.aj, v = t.checked;
-    const a = AJUSTES.find((x) => x.id === k);
-    guardarAjuste(k, v).then((ok) => {
-      if (!ok) { t.checked = !v; return; }                 // no se pudo guardar: vuelve como estaba
-      renderAll();                                         // aparecen o desaparecen los botones
-      openAjustes();                                       // y el panel se redibuja con el texto nuevo
-      toast(`${a ? a.nombre : k}: ${v ? 'encendido' : 'apagado'} para todo el equipo`, 3600);
-    });
-    return;
-  }
   if (t.dataset && t.dataset.impFoto != null && t.files && t.files[0]) { ponerFoto(+t.dataset.impFoto, t.files[0]); return; }
   if (t.dataset && t.dataset.act === 'imp-usar') {
     const m = IMP.msgs[+t.dataset.i]; m.usar = t.checked;

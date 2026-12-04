@@ -466,18 +466,21 @@ Donde antes estaban los *hashtags* ahora está el **guión / voz en off**, porqu
 
 ## Ajustes del equipo: encender y apagar funciones desde la app
 
-Dentro de **Ajustes → Equipo** hay un panel, **Ajustes del equipo**, que solo ve Javi. Son interruptores para prender y apagar funciones **de toda la app, para todos**, sin tener que pedir un cambio de código:
+Dentro de **Ajustes → Equipo** hay un panel, **Ajustes del equipo**, que solo ve Javi. Sirve para decidir **quién puede hacer qué**, sin tener que pedir un cambio de código.
 
-| Interruptor | Apagado… |
+Los **permisos** se reparten en tres: *Todo el equipo*, *Solo yo* (quien administre el cronograma; hoy, Javi) y *Nadie*, que lo apaga incluso para él.
+
+| Permiso | De qué se trata |
 |---|---|
-| **Compartir con enlace** | Desaparecen los botones de compartir de las piezas, los archivos y las carpetas de Marca. Para ver algo hay que entrar al cronograma. |
-| **Zumbido** | Se saca el botón del rayo de la pieza. Los avisos de siempre no cambian. |
-| **Importar mensajes de WhatsApp** | Se esconde la herramienta de importar. |
-| **Archivar sola una pieza publicada** | Las publicadas se quedan a la vista junto con todo lo demás, en vez de irse al archivo. |
+| **Compartir con enlace** | Sacar el enlace de una pieza, un archivo o una carpeta de Marca y mandarlo por fuera. |
+| **Zumbido** | Mandar el aviso urgente desde una pieza. |
+| **Importar mensajes de WhatsApp** | Volcar conversaciones al cronograma. |
 
-No es un ajuste del teléfono: **viaja en los datos compartidos**, así que lo que Javi apague se apaga también para Flavio y para Maca en cuanto abran la app. Cada interruptor dice, debajo, qué está pasando ahora mismo según esté encendido o apagado, y el panel muestra quién hizo el último cambio y cuándo. En solo lectura se ven pero no se pueden mover.
+Y aparte está **Archivar sola una pieza publicada**, que no es un permiso sino una manera de comportarse la app, así que va encendida o apagada para todos: con ella encendida, al pasar a Publicado la pieza sale de las listas y queda en el archivo; apagada, se queda a la vista.
 
-Ahora mismo **Compartir con enlace está apagado**: la idea es que lo que se sube se revise dentro del cronograma y no de a enlaces sueltos por fuera. Se vuelve a encender desde el mismo panel.
+No es un ajuste del teléfono: **viaja en los datos compartidos**, así que lo que Javi elija le llega a Flavio y a Maca en cuanto abran la app. Debajo de cada uno se lee en una línea qué significa el nivel elegido, y el panel muestra quién hizo el último cambio y cuándo. En solo lectura se ve pero no se puede tocar.
+
+Cada permiso arranca **como estaba antes de que existiera el panel**: compartir e importar en *Solo yo*, zumbido en *Todo el equipo*. Ahora mismo **Compartir con enlace está en *Nadie***: la idea es que lo que se sube se revise dentro del cronograma y no de a enlaces sueltos por fuera. Se cambia desde el mismo panel, en un toque.
 
 ## Compartir con enlace directo (solo Javi)
 

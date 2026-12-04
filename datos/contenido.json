@@ -21290,10 +21290,10 @@
   {
    "id": "_equipo",
    "ajustes": {
-    "compartir": false
+    "compartir": "nadie"
    },
    "createdAt": "2026-12-03T21:12:59.000Z",
-   "updatedAt": "2026-12-03T21:12:59.000Z",
+   "updatedAt": "2026-12-04T01:09:22.000Z",
    "updatedBy": "javi"
   }
  ],

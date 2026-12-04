@@ -16150,13 +16150,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrand…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Con respecto a la terraza por eso te pregunté si se podía , sino se puede agrand…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T13:07:38.956Z"
+   "createdAt": "2026-12-04T13:07:38.956Z",
+   "readAt": "2026-12-04T13:09:44.534Z"
   },
   {
    "id": "5d16b808-8b9e-45a4-bcd2-cba9dc357299",
@@ -16195,13 +16196,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "mention",
    "text": "te mencionó en “Casa Coihue”: @Javi en ajustar colores me refiero a como te escribo en el primer comentario , …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca te mencionó: @Javi en ajustar colores me refiero a como te escribo en el primer comentario , …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T13:04:40.602Z"
+   "createdAt": "2026-12-04T13:04:40.602Z",
+   "readAt": "2026-12-04T13:09:44.534Z"
   },
   {
    "id": "19c0faeb-03d5-4163-8a3b-0276e982ccc1",

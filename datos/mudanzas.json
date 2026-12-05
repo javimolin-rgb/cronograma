@@ -1015,11 +1015,60 @@
      "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-05T17:28:52.922Z",
+   "commit": "497a28996534888943c9a3ec376193e185392f2d",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/1.-modelos-3d/der_atras-v2-2.webp",
+     "sha": "cc5a6344f1997d2c108940eeb8c6939938044b1e",
+     "size": 80254,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_cerca-v2.webp",
+     "sha": "0db0322d619e47742da32b7907230ab3785c95f2",
+     "size": 76588,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_cerca-v2.webp",
+     "sha": "ef407b7c4b5a6102b4eb3778d5b7d41c3770e29d",
+     "size": 75774,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_atras-v2-2.webp",
+     "sha": "b8428db4ee95ddc9d4c527f7047beeac4cde1095",
+     "size": 64860,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der-v2-2.webp",
+     "sha": "2647acf2a26d11e9681a2557c744a05203cb8abf",
+     "size": 63592,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq-v2-2.webp",
+     "sha": "84f6c8b7b00d40b0077fc9b12be2faba73b8ff77",
+     "size": 56264,
+     "de": "versiones",
+     "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-04T17:24:40.923Z",
+ "actualizado": "2026-12-05T17:28:52.922Z",
  "total": {
-  "archivos": 142,
-  "bytes": 359313726
+  "archivos": 148,
+  "bytes": 359731058
  }
 }

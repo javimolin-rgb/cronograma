@@ -3914,11 +3914,12 @@
      "shaOrigen": "7fe394f008bbf19b63aa38b6796c77d395c65efb",
      "name": "der_atras-v2.webp",
      "path": "archivos/1.-modelos-3d/der_atras-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der_atras-v2-2.webp",
      "sha": "cc5a6344f1997d2c108940eeb8c6939938044b1e",
      "type": "image/webp",
      "size": 80254,
-     "orden": 1009
+     "orden": 1009,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "0638240d-6438-405a-80e9-48cf08f01fd3",
@@ -3929,11 +3930,12 @@
      "shaOrigen": "069b68e7367892127509043e02d92aea92d4ba28",
      "name": "izq_atras-v2.webp",
      "path": "archivos/1.-modelos-3d/izq_atras-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_atras-v2-2.webp",
      "sha": "b8428db4ee95ddc9d4c527f7047beeac4cde1095",
      "type": "image/webp",
      "size": 64860,
-     "orden": 1010
+     "orden": 1010,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "e73a876c-0fcd-4c30-88b6-5ac308555e07",
@@ -3944,11 +3946,12 @@
      "shaOrigen": "e3b4cf7209d1bf46cef208a2432de64b6d5f6798",
      "name": "izq_cerca-v2.webp",
      "path": "archivos/1.-modelos-3d/izq_cerca-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_cerca-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_cerca-v2.webp",
      "sha": "ef407b7c4b5a6102b4eb3778d5b7d41c3770e29d",
      "type": "image/webp",
      "size": 75774,
-     "orden": 1011
+     "orden": 1011,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "8e0d54ca-dd0c-4529-acd5-b811d492c987",
@@ -3959,11 +3962,12 @@
      "shaOrigen": "25b473090b509c4796f5f8047837a4388379d2ca",
      "name": "der_cerca-v2.webp",
      "path": "archivos/1.-modelos-3d/der_cerca-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_cerca-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der_cerca-v2.webp",
      "sha": "0db0322d619e47742da32b7907230ab3785c95f2",
      "type": "image/webp",
      "size": 76588,
-     "orden": 1012
+     "orden": 1012,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "b285c9ff-4762-4520-8ff5-038ceabaa280",
@@ -3974,11 +3978,12 @@
      "shaOrigen": "977c90af4ef034e55e9a7cef3e44fb8c6ac58b05",
      "name": "izq-v2.webp",
      "path": "archivos/1.-modelos-3d/izq-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq-v2-2.webp",
      "sha": "84f6c8b7b00d40b0077fc9b12be2faba73b8ff77",
      "type": "image/webp",
      "size": 56264,
-     "orden": 1013
+     "orden": 1013,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "5d33d0b9-d7f5-4507-806b-aac4cc2bda15",
@@ -3989,11 +3994,12 @@
      "shaOrigen": "f79416f802792e5f80c412e195a711a6bbdb245e",
      "name": "der-v2.webp",
      "path": "archivos/1.-modelos-3d/der-v2-2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v2-2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der-v2-2.webp",
      "sha": "2647acf2a26d11e9681a2557c744a05203cb8abf",
      "type": "image/webp",
      "size": 63592,
-     "orden": 1014
+     "orden": 1014,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "7a5ec9ff-bd12-4965-8214-f0746d1deb5b",

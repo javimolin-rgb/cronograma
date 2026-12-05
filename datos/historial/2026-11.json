@@ -6303,6 +6303,36 @@
    "text": "pidió revisión a Maca",
    "meta": null,
    "createdAt": "2026-11-24T16:53:38.975Z"
+  },
+  {
+   "id": "864dffdf-ff5f-44f3-9969-179bc1f7b4b6",
+   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
+   "postTitle": "Casa Mañío",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: está esperando tu aprobación para poder publicar",
+   "meta": null,
+   "createdAt": "2026-11-24T19:37:43.267Z"
+  },
+  {
+   "id": "5b398118-850b-450c-9595-102c7d2b3ec2",
+   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
+   "postTitle": "Casa Mañío",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-24T21:26:46.316Z"
+  },
+  {
+   "id": "ec2a70c2-0e3f-4485-8657-71bdb33fd6b4",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "postTitle": "Casa Roble",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-11-25T16:04:50.482Z"
   }
  ],
  "notifications": [
@@ -19337,6 +19367,71 @@
    "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
    "createdAt": "2026-11-24T16:53:38.975Z",
    "readAt": "2026-11-24T21:24:50.860Z"
+  },
+  {
+   "id": "ba7acfc1-cf06-47b7-adb8-4ccf9eee5746",
+   "to": "maca",
+   "from": "javi",
+   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “Casa Mañío”: está esperando tu aprobación para poder publicar",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "Casa Mañío",
+   "body": "Javi está esperando tu aprobación para poder publicar",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
+   "createdAt": "2026-11-24T19:37:43.266Z",
+   "readAt": "2026-11-24T21:24:50.858Z"
+  },
+  {
+   "id": "725f600d-da2c-44ba-b121-cf56ee359a28",
+   "to": "javi",
+   "from": "maca",
+   "postId": "804906ab-7f99-4598-afc6-ef726afa4e20",
+   "type": "mention",
+   "text": "te mencionó en “Casa Mañío”: @Javi, secaaaaaa!!!! Lo lograste 👏👏.quedó buenísimo! Estamos ok. Gracias",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Mañío",
+   "body": "Maca te mencionó: @Javi, secaaaaaa!!!! Lo lograste 👏👏.quedó buenísimo! Estamos ok. Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=804906ab-7f99-4598-afc6-ef726afa4e20",
+   "createdAt": "2026-11-24T21:26:46.317Z",
+   "readAt": "2026-11-25T16:04:20.308Z"
+  },
+  {
+   "id": "c9de150f-cb9b-48e7-b72e-7cd1ef8d571c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "comment",
+   "text": "comentó en “Casa Roble”: @Maca Hay cambios en textos o voz en off?",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Roble",
+   "body": "Javi comentó: @Maca Hay cambios en textos o voz en off?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-11-25T16:04:50.483Z",
+   "readAt": "2026-11-25T20:15:53.876Z"
+  },
+  {
+   "id": "9fecf4b6-5c6f-40ae-b41c-c246475a94bf",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "type": "mention",
+   "text": "te mencionó en “Casa Roble”: @Maca Hay cambios en textos o voz en off?",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Roble",
+   "body": "Javi te mencionó: @Maca Hay cambios en textos o voz en off?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e2e69c7f-c96f-41d1-9f29-6f57e2be4125",
+   "createdAt": "2026-11-25T16:04:50.483Z",
+   "readAt": "2026-11-25T20:10:56.786Z"
   }
  ]
 }

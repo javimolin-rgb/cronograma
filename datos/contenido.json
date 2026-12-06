@@ -15989,13 +15989,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "mention",
    "text": "te mencionó en “Casa Coihue”: @Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y dir…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca te mencionó: @Javi la intención no ha sido ser agresiva, sino que  escribí más concreta y dir…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-04T15:33:21.505Z"
+   "createdAt": "2026-12-04T15:33:21.505Z",
+   "readAt": "2026-12-06T16:21:57.132Z"
   },
   {
    "id": "5f3c717d-8b62-451e-bea6-d23e34346716",
@@ -22284,9 +22285,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-04T13:13:28.067Z",
-   "hasta": "2026-12-04T13:13:28.066Z",
-   "que": "comentario"
+   "at": "2026-12-06T16:21:53.670Z",
+   "hasta": "2026-12-04T15:33:21.492Z",
+   "que": "pieza"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|javi",

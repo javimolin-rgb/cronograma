@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:16:40.798Z",
+ "actualizado": "2026-12-06T17:13:41.271Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -7,9 +7,9 @@
   "2026-11"
  ],
  "total": {
-  "comments": 19,
-  "activity": 729,
-  "notifications": 929
+  "comments": 24,
+  "activity": 743,
+  "notifications": 948
  },
  "piezas": {
   "e-c1": {
@@ -72,22 +72,22 @@
    "activity": 2,
    "notifications": 0
   },
-  "e-c-fachada": {
-   "comments": 0,
-   "activity": 2,
-   "notifications": 0
-  },
-  "e-c-cipres": {
-   "comments": 0,
-   "activity": 2,
-   "notifications": 0
-  },
   "e-carpeta-1": {
-   "comments": 0,
+   "comments": 1,
+   "activity": 2,
+   "notifications": 0
+  },
+  "e-c-fachada": {
+   "comments": 3,
    "activity": 2,
    "notifications": 0
   },
   "e-carpeta-2": {
+   "comments": 1,
+   "activity": 2,
+   "notifications": 0
+  },
+  "e-c-cipres": {
    "comments": 0,
    "activity": 2,
    "notifications": 0
@@ -184,13 +184,13 @@
   },
   "804906ab-7f99-4598-afc6-ef726afa4e20": {
    "comments": 0,
-   "activity": 46,
-   "notifications": 59
+   "activity": 47,
+   "notifications": 60
   },
   "e2e69c7f-c96f-41d1-9f29-6f57e2be4125": {
    "comments": 0,
-   "activity": 31,
-   "notifications": 48
+   "activity": 35,
+   "notifications": 56
   },
   "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b": {
    "comments": 0,
@@ -219,8 +219,8 @@
   },
   "549a3272-d695-4f76-9011-a252831ac96c": {
    "comments": 0,
-   "activity": 9,
-   "notifications": 7
+   "activity": 12,
+   "notifications": 10
   },
   "2fa98f13-69ae-40b5-9cea-3d63c396c517": {
    "comments": 0,
@@ -274,13 +274,13 @@
   },
   "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7": {
    "comments": 0,
-   "activity": 1,
-   "notifications": 0
+   "activity": 2,
+   "notifications": 1
   },
   "637d9c7f-fa66-42cb-b1c2-dc7d52628540": {
    "comments": 0,
-   "activity": 3,
-   "notifications": 0
+   "activity": 4,
+   "notifications": 2
   },
   "09ab3948-b5bb-47ba-971a-812561698e9b": {
    "comments": 0,
@@ -299,23 +299,23 @@
   },
   "22ba5b64-b19b-4472-95f1-79b70966fa28": {
    "comments": 0,
-   "activity": 1,
-   "notifications": 0
+   "activity": 2,
+   "notifications": 1
   },
   "5e8167b4-6659-4af9-af95-5739523291f0": {
    "comments": 0,
-   "activity": 3,
-   "notifications": 0
+   "activity": 4,
+   "notifications": 1
   },
   "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca": {
    "comments": 0,
-   "activity": 4,
-   "notifications": 0
+   "activity": 5,
+   "notifications": 1
   },
   "c2bc9d6a-c5b4-4489-99c0-0385419bcae9": {
    "comments": 0,
-   "activity": 4,
-   "notifications": 0
+   "activity": 5,
+   "notifications": 1
   },
   "1da2d0ca-ec53-4847-81f7-32b741a367a8": {
    "comments": 0,

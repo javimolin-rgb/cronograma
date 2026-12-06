@@ -1,5 +1,45 @@
 {
- "comments": [],
+ "comments": [
+  {
+   "id": "e-carpeta-1-c2",
+   "postId": "e-carpeta-1",
+   "author": "flavio",
+   "text": "Seleccionadas: el interior de la 06, la 18 (con observaciones) y la 29. No incluir información que pueda cambiar (metrajes, modelos, plantas).",
+   "createdAt": "2026-10-06T20:11:00.000Z",
+   "via": "imp"
+  },
+  {
+   "id": "e-c-fachada-i2",
+   "postId": "e-c-fachada",
+   "author": "flavio",
+   "text": "Lámina 01: más gancho. Lámina 02: dejar solo los enunciados. Cambiar «confort» por «bienestar». Otro título en la lámina 07. Otra tipografía para el teléfono.",
+   "createdAt": "2026-10-06T21:00:00.000Z",
+   "via": "imp"
+  },
+  {
+   "id": "e-c-fachada-i3",
+   "postId": "e-c-fachada",
+   "author": "maca",
+   "text": "Cambiar «tecnología» por «estrategia sustentable». Agrandar los encabezados y los «desliza».",
+   "createdAt": "2026-10-06T21:30:00.000Z",
+   "via": "imp"
+  },
+  {
+   "id": "e-c-fachada-c1",
+   "postId": "e-c-fachada",
+   "author": "maca",
+   "text": "Aprobado sin cambios.",
+   "createdAt": "2026-10-07T12:01:00.000Z",
+   "via": "imp"
+  },
+  {
+   "id": "e-carpeta-2-d1",
+   "postId": "e-carpeta-2",
+   "author": "maca",
+   "text": "Tiro de la 10. Retiro de la 10 o de la 9, con la casa invertida. Sustituir la marca de agua de la casa por el sello circular de la 1.",
+   "createdAt": "2026-10-07T17:13:00.000Z"
+  }
+ ],
  "activity": [
   {
    "id": "e-c-fachada-a1",

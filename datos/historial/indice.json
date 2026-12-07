@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T17:13:41.271Z",
+ "actualizado": "2026-12-07T21:56:45.750Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -7,9 +7,9 @@
   "2026-11"
  ],
  "total": {
-  "comments": 24,
-  "activity": 743,
-  "notifications": 948
+  "comments": 27,
+  "activity": 773,
+  "notifications": 1004
  },
  "piezas": {
   "e-c1": {
@@ -60,7 +60,7 @@
   "e-c4": {
    "comments": 0,
    "activity": 2,
-   "notifications": 0
+   "notifications": 1
   },
   "e-web-textos": {
    "comments": 0,
@@ -83,16 +83,16 @@
    "notifications": 0
   },
   "e-carpeta-2": {
-   "comments": 1,
-   "activity": 2,
-   "notifications": 0
-  },
-  "e-c-cipres": {
-   "comments": 0,
+   "comments": 2,
    "activity": 2,
    "notifications": 0
   },
   "e-carpeta-3": {
+   "comments": 2,
+   "activity": 2,
+   "notifications": 0
+  },
+  "e-c-cipres": {
    "comments": 0,
    "activity": 2,
    "notifications": 0
@@ -130,7 +130,7 @@
   "e-fotos-itahue": {
    "comments": 0,
    "activity": 10,
-   "notifications": 1
+   "notifications": 6
   },
   "e-carpetas-impresas": {
    "comments": 0,
@@ -189,13 +189,13 @@
   },
   "e2e69c7f-c96f-41d1-9f29-6f57e2be4125": {
    "comments": 0,
-   "activity": 35,
-   "notifications": 56
+   "activity": 46,
+   "notifications": 77
   },
   "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b": {
    "comments": 0,
-   "activity": 5,
-   "notifications": 0
+   "activity": 19,
+   "notifications": 24
   },
   "bb42e33d-36ab-4a0d-a913-b8b5185b775f": {
    "comments": 0,
@@ -219,13 +219,13 @@
   },
   "549a3272-d695-4f76-9011-a252831ac96c": {
    "comments": 0,
-   "activity": 12,
-   "notifications": 10
+   "activity": 13,
+   "notifications": 11
   },
   "2fa98f13-69ae-40b5-9cea-3d63c396c517": {
    "comments": 0,
-   "activity": 28,
-   "notifications": 28
+   "activity": 31,
+   "notifications": 31
   },
   "76bfb3d4-fbf3-4b23-9f7d-178fe02050cd": {
    "comments": 0,
@@ -274,8 +274,8 @@
   },
   "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7": {
    "comments": 0,
-   "activity": 2,
-   "notifications": 1
+   "activity": 3,
+   "notifications": 2
   },
   "637d9c7f-fa66-42cb-b1c2-dc7d52628540": {
    "comments": 0,

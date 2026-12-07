@@ -38,6 +38,28 @@
    "author": "maca",
    "text": "Tiro de la 10. Retiro de la 10 o de la 9, con la casa invertida. Sustituir la marca de agua de la casa por el sello circular de la 1.",
    "createdAt": "2026-10-07T17:13:00.000Z"
+  },
+  {
+   "id": "e-carpeta-2-d2",
+   "postId": "e-carpeta-2",
+   "author": "maca",
+   "text": "Descartado el café: va en verde o en el gris propuesto.",
+   "createdAt": "2026-10-07T17:17:00.000Z"
+  },
+  {
+   "id": "e-carpeta-3-d1",
+   "postId": "e-carpeta-3",
+   "author": "maca",
+   "text": "Sacar la casita sobre “vive lo natural” y dejar solo la de la pestaña, que no queda tapada por los papeles.",
+   "createdAt": "2026-10-07T19:14:00.000Z"
+  },
+  {
+   "id": "e-carpeta-3-c1",
+   "postId": "e-carpeta-3",
+   "author": "maca",
+   "text": "Aprobada la opción final.",
+   "createdAt": "2026-10-07T22:37:00.000Z",
+   "via": "imp"
   }
  ],
  "activity": [
@@ -1119,6 +1141,36 @@
    "createdAt": "2026-10-22T20:38:08.955Z"
   },
   {
+   "id": "a45c6b20-97bb-4a27-ab98-ad62f61b11c8",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-fotos-itahue",
+   "type": "update",
+   "text": "editó “Edición de fotos de obra — Itahue” (formato)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi editó “Edición de fotos de obra — Itahue” (formato)",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-22T20:43:18.248Z"
+  },
+  {
+   "id": "c027b907-b2e9-48a7-ab78-8664c9bec06e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-fotos-itahue",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Edición de fotos de obra — Itahue” a 22 oct",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Cronograma de contenido",
+   "body": "Javi cambió la fecha de “Edición de fotos de obra — Itahue” a 22 oct",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-22T20:43:32.149Z"
+  },
+  {
    "id": "b5d57353-9588-4ec3-8300-4b29f4513345",
    "to": "flavio",
    "from": "javi",
@@ -1132,6 +1184,21 @@
    "body": "Javi movió “Formulario de contacto de la web → bandeja de entrada” a Publicado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=e-web-formulario",
    "createdAt": "2026-10-22T22:02:21.154Z"
+  },
+  {
+   "id": "f92aaa9d-102c-4c5c-925d-42f8dc24a0e7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-c4",
+   "type": "status",
+   "text": "movió “Carrusel: terminaciones y llave en mano” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi movió “Carrusel: terminaciones y llave en mano” a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-c4",
+   "createdAt": "2026-10-22T22:02:34.433Z"
   },
   {
    "id": "8a5a0234-a153-4122-834f-7e4db3d7ea11",
@@ -1177,6 +1244,51 @@
    "body": "Flavio comentó en “Edición de fotos de obra — Itahue”: La foto la dejamos fuera. No va! Gx!",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
    "createdAt": "2026-10-22T22:17:19.429Z"
+  },
+  {
+   "id": "cc001870-cb08-42ed-ab4c-e631b4249736",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "e-fotos-itahue",
+   "type": "comment",
+   "text": "comentó en “Edición de fotos de obra — Itahue”: La foto la dejamos fuera. No va! Gx!",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Flavio comentó en “Edición de fotos de obra — Itahue”: La foto la dejamos fuera. No va! Gx!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-22T22:17:19.429Z"
+  },
+  {
+   "id": "9fc7bae0-9914-4dfe-8547-e64d84d2f2f3",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-fotos-itahue",
+   "type": "status",
+   "text": "movió “Edición de fotos de obra — Itahue” a En revisión",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi movió “Edición de fotos de obra — Itahue” a En revisión",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-22T23:50:51.612Z"
+  },
+  {
+   "id": "71ed42f4-d541-4280-936c-ce071621870e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-fotos-itahue",
+   "type": "status",
+   "text": "movió “Edición de fotos de obra — Itahue” a Cambios",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi movió “Edición de fotos de obra — Itahue” a Cambios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-23T14:45:49.918Z"
   },
   {
    "id": "80285f4e-7b83-4472-b231-8664c77a55f9",

@@ -3702,7 +3702,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-07T13:11:51.564Z",
+   "updatedAt": "2026-12-07T18:30:21.720Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -9972,6 +9972,14 @@
  ],
  "comments": [
   {
+   "id": "7ba7fb28-d1b2-44b5-90e2-bc4f7f057704",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "javi",
+   "text": "Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
+   "fileIds": [],
+   "createdAt": "2026-12-07T18:30:21.722Z"
+  },
+  {
    "id": "ceb5cab4-0d05-432a-b5fe-a030ebec831f",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13766,6 +13774,16 @@
  ],
  "activity": [
   {
+   "id": "8497fc4c-7837-49e1-99ef-140ddc61d360",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-07T18:30:21.725Z"
+  },
+  {
    "id": "7b89c941-46c5-4e53-8ae7-27e5aeebff12",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15857,6 +15875,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e1af4116-0310-4351-9dde-e5f881e54a7f",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi comentó: Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-07T18:30:21.726Z"
+  },
+  {
+   "id": "ed9a27d6-d9b8-4456-9854-08c0a4db0d59",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi comentó: Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-07T18:30:21.726Z"
+  },
   {
    "id": "86762503-0da7-43aa-accb-81c7f18e6dcf",
    "to": "maca",
@@ -22022,9 +22070,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-07T18:29:53.585Z",
-   "hasta": "2026-12-07T13:11:51.564Z",
-   "que": "pieza"
+   "at": "2026-12-07T18:30:21.722Z",
+   "hasta": "2026-12-07T18:30:21.720Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|javi",

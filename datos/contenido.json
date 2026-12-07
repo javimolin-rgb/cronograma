@@ -15906,13 +15906,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "update",
    "text": "editó “Casa Coihue” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-07T13:11:51.565Z"
+   "createdAt": "2026-12-07T13:11:51.565Z",
+   "readAt": "2026-12-07T14:10:57.234Z"
   },
   {
    "id": "7af8410d-6f4d-41e6-bf3f-4b07dcfd9c08",
@@ -15921,14 +15922,15 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Casa Coihue”: te está esperando para poder seguir",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "Casa Coihue",
    "body": "Javi te está esperando para poder seguir",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-07T13:11:50.663Z"
+   "createdAt": "2026-12-07T13:11:50.663Z",
+   "readAt": "2026-12-07T14:10:57.234Z"
   },
   {
    "id": "2ae53b60-86b5-4457-8665-81d8c64c368c",
@@ -21786,8 +21788,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-04T20:52:44.116Z",
-   "hasta": "2026-12-04T15:33:21.492Z",
+   "at": "2026-12-07T14:10:57.235Z",
+   "hasta": "2026-12-07T13:11:51.564Z",
    "que": "pieza"
   },
   {

@@ -13752,6 +13752,16 @@
  ],
  "activity": [
   {
+   "id": "4a33838f-e1ae-47cc-bfb3-921eb1743ba1",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: necesita esto con urgencia",
+   "meta": null,
+   "createdAt": "2026-12-07T22:15:08.435Z"
+  },
+  {
    "id": "2ed9bac4-ecb3-4155-aaba-be63b7e3c3dc",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15536,6 +15546,22 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7bf20c43-16b4-4345-b228-88d9fa20a8ff",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “Casa Coihue”: necesita esto con urgencia",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "Casa Coihue",
+   "body": "Javi necesita esto con urgencia",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-07T22:15:08.434Z"
+  },
   {
    "id": "bf6474cd-6970-4913-b974-d8ca7c69d40e",
    "to": "flavio",

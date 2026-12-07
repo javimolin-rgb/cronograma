@@ -13750,6 +13750,16 @@
  ],
  "activity": [
   {
+   "id": "0d6eeaef-8fe3-41a2-ad66-76821003d144",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: te está esperando para poder seguir",
+   "meta": null,
+   "createdAt": "2026-12-07T13:11:50.663Z"
+  },
+  {
    "id": "91f13b84-31fc-4d34-9563-0dfa760b8b74",
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "postTitle": "Detalles Neorigen",
@@ -15808,6 +15818,22 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7af8410d-6f4d-41e6-bf3f-4b07dcfd9c08",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “Casa Coihue”: te está esperando para poder seguir",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "Casa Coihue",
+   "body": "Javi te está esperando para poder seguir",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-07T13:11:50.663Z"
+  },
   {
    "id": "2ae53b60-86b5-4457-8665-81d8c64c368c",
    "to": "maca",
@@ -21236,8 +21262,7 @@
    "createdAt": "2026-10-22T20:38:02.121Z",
    "silenciadas": [
     "e-fotos-itahue",
-    "db10db45-7eea-498b-bef7-0fc0093ab3b8",
-    "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    "db10db45-7eea-498b-bef7-0fc0093ab3b8"
    ],
    "seguidas": []
   },

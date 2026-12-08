@@ -15855,13 +15855,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Ahí si se subieron. Están OK . Gracias",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Ahí si se subieron. Están OK . Gracias",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-08T14:29:54.382Z"
+   "createdAt": "2026-12-08T14:29:54.382Z",
+   "readAt": "2026-12-08T14:42:06.852Z"
   },
   {
    "id": "94c56ad6-2c4f-415e-8617-e8bfffb4e917",

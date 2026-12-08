@@ -15586,13 +15586,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "mention",
    "text": "te mencionó en “Casa Coihue”: Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso rein…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca te mencionó: Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso rein…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-08T03:44:11.870Z"
+   "createdAt": "2026-12-08T03:44:11.870Z",
+   "readAt": "2026-12-08T13:01:06.357Z"
   },
   {
    "id": "7bf20c43-16b4-4345-b228-88d9fa20a8ff",
@@ -20951,8 +20952,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-07T22:14:50.759Z",
-   "hasta": "2026-12-07T22:14:47.192Z",
+   "at": "2026-12-08T13:01:06.358Z",
+   "hasta": "2026-12-08T03:44:11.858Z",
    "que": "pieza"
   },
   {

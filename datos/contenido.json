@@ -15553,14 +15553,15 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Casa Coihue”: necesita esto con urgencia",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "Casa Coihue",
    "body": "Javi necesita esto con urgencia",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-07T22:15:08.434Z"
+   "createdAt": "2026-12-07T22:15:08.434Z",
+   "readAt": "2026-12-08T03:36:09.642Z"
   },
   {
    "id": "bf6474cd-6970-4913-b974-d8ca7c69d40e",
@@ -15584,13 +15585,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "status",
    "text": "movió “Casa Coihue” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-07T22:14:47.196Z"
+   "createdAt": "2026-12-07T22:14:47.196Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   },
   {
    "id": "e1af4116-0310-4351-9dde-e5f881e54a7f",
@@ -15614,13 +15616,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "comment",
    "text": "comentó en “Casa Coihue”: Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi comentó: Me avisas por favor cuando revises las nuevas imágenes para empezar a renderizar",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-07T18:30:21.726Z"
+   "createdAt": "2026-12-07T18:30:21.726Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   },
   {
    "id": "86762503-0da7-43aa-accb-81c7f18e6dcf",
@@ -15629,13 +15632,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Casa Coihue”: @Javi la intención no ha sido ser agresiva, sino que  escrib",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi le puso 👍 a tu comentario: @Javi la intención no ha sido ser agresiva, sino que  escrib",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-07T18:30:02.630Z"
+   "createdAt": "2026-12-07T18:30:02.630Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   },
   {
    "id": "9f94e886-4d7f-40b8-8be5-edadf6985bd7",
@@ -15644,13 +15648,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "status",
    "text": "movió “Detalles Neorigen” a Publicado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi la movió a Publicado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-07T13:12:07.913Z"
+   "createdAt": "2026-12-07T13:12:07.913Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   },
   {
    "id": "3e0aa60a-e099-4c3f-9b9c-c0c2764d0ec6",
@@ -15722,13 +15727,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "update",
    "text": "editó “Detalles Neorigen” (hora)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi editó hora",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-06T16:27:41.923Z"
+   "createdAt": "2026-12-06T16:27:41.923Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   },
   {
    "id": "8e0769aa-ec00-4519-a666-8d826241f313",
@@ -15752,13 +15758,14 @@
    "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "type": "status",
    "text": "movió “Detalles Neorigen” a Programado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Detalles Neorigen",
    "body": "Javi la movió a Programado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
-   "createdAt": "2026-12-06T16:27:41.922Z"
+   "createdAt": "2026-12-06T16:27:41.922Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   },
   {
    "id": "f184ec78-fb4c-450d-ab49-cb2dd732c0f6",

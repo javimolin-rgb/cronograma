@@ -1755,8 +1755,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T13:09:45.255Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-08T14:33:14.961Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-11-30T14:11:08.345Z",
    "publishedAt": null
   },
@@ -10047,6 +10047,14 @@
  ],
  "comments": [
   {
+   "id": "e882ecab-a798-4a98-a951-5852c5ca3ab4",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "@Javi  lo reviso mañana, dejemos ok primero lo que viene próxima semana",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:33:14.968Z"
+  },
+  {
    "id": "d59a824b-8519-4909-a336-73b647199c67",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -13874,6 +13882,16 @@
  ],
  "activity": [
   {
+   "id": "df1ec937-8c71-4248-950e-435a228a46b0",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:33:14.973Z"
+  },
+  {
    "id": "07bf86bf-b13e-48a4-b30b-19325347457f",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15751,6 +15769,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3deba1bb-84f5-4033-90ea-1d215cdc7377",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  lo reviso mañana, dejemos ok primero lo que viene próxima semana",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: @Javi  lo reviso mañana, dejemos ok primero lo que viene próxima semana",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-08T14:33:14.974Z"
+  },
+  {
+   "id": "1012a407-97df-4c7e-ad95-f8ea037e9f49",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  lo reviso mañana, dejemos ok primero lo que viene próxima semana",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca te mencionó: @Javi  lo reviso mañana, dejemos ok primero lo que viene próxima semana",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-08T14:33:14.973Z"
+  },
   {
    "id": "e516392a-492d-4bd5-b347-4225275f371f",
    "to": "javi",
@@ -21259,9 +21307,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-08T14:16:47.129Z",
-   "hasta": "2026-12-08T13:09:45.255Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:33:14.967Z",
+   "hasta": "2026-12-08T14:33:14.961Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

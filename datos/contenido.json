@@ -8714,8 +8714,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T14:27:53.511Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-08T14:40:29.251Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
   },
@@ -10046,6 +10046,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "cc039471-217e-4342-a8be-82cfa6f5ab9c",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "javi",
+   "text": "@Maca No sé cuáles son los comentarios que me mencionas, ya que todo lo que sale es consistente con las gráficas que aparecen subidas",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:40:29.256Z"
+  },
   {
    "id": "e882ecab-a798-4a98-a951-5852c5ca3ab4",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
@@ -13882,6 +13890,16 @@
  ],
  "activity": [
   {
+   "id": "e386e671-bf48-477e-9a6b-802abc78dcd4",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:40:29.258Z"
+  },
+  {
    "id": "df1ec937-8c71-4248-950e-435a228a46b0",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15769,6 +15787,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "312bbe44-b742-4524-9ab8-9980fe62f54d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: @Maca No sé cuáles son los comentarios que me mencionas, ya que todo lo que sale…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi comentó: @Maca No sé cuáles son los comentarios que me mencionas, ya que todo lo que sale…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:40:29.260Z"
+  },
+  {
+   "id": "b0866743-52c1-4667-bcd1-e6efc8619efc",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "mention",
+   "text": "te mencionó en “Tu refugio en la parcela”: @Maca No sé cuáles son los comentarios que me mencionas, ya que todo lo que sale…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi te mencionó: @Maca No sé cuáles son los comentarios que me mencionas, ya que todo lo que sale…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:40:29.259Z"
+  },
   {
    "id": "3deba1bb-84f5-4033-90ea-1d215cdc7377",
    "to": "flavio",
@@ -21292,9 +21340,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|javi",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "javi",
-   "at": "2026-12-08T14:39:30.531Z",
-   "hasta": "2026-12-08T14:27:53.511Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:40:29.254Z",
+   "hasta": "2026-12-08T14:40:29.251Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|javi",

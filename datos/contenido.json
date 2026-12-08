@@ -10052,7 +10052,10 @@
    "author": "maca",
    "text": "Pucha , Que fome!!!por eso hace 5 días escribí q estaban los comentarios en los textos. Imaginé los habías visto . Bueno, mañana los hago denuevo.",
    "fileIds": [],
-   "createdAt": "2026-12-08T14:55:08.016Z"
+   "createdAt": "2026-12-08T14:55:08.016Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "1d32430d-d154-4ab0-98d8-30ccc4a95b0a",
@@ -15863,6 +15866,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a6acc521-7309-4226-937e-058cab754c09",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Tu refugio en la parcela”: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi le puso 👍 a tu comentario: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:56:15.114Z"
+  },
   {
    "id": "803ab936-3eb0-42e5-887c-55de0cac14b0",
    "to": "javi",

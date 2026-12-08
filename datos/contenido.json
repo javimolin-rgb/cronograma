@@ -8714,8 +8714,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T14:44:50.541Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-08T14:50:01.687Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
   },
@@ -10046,6 +10046,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "1d32430d-d154-4ab0-98d8-30ccc4a95b0a",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "javi",
+   "text": "@Maca nunca publicaste ningún cambio, incluso revisé el historial de la aplicacion, en donde quedan registrados todos los cambios que se hacen y nada, probablemente no los guardaste",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:50:01.690Z"
+  },
   {
    "id": "555a2838-c0d2-43a1-930e-28f5056b7140",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
@@ -13910,6 +13918,16 @@
  ],
  "activity": [
   {
+   "id": "59f7a72f-ab0b-4781-9571-311a98e3a4c1",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:50:01.691Z"
+  },
+  {
    "id": "ad639bc2-f659-4dc2-b492-ede67c43f2a3",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15827,6 +15845,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b94bbb2c-8011-4304-98ed-cd4d11d54cb8",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: @Maca nunca publicaste ningún cambio, incluso revisé el historial de la aplicaci…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi comentó: @Maca nunca publicaste ningún cambio, incluso revisé el historial de la aplicaci…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:50:01.693Z"
+  },
+  {
+   "id": "5c43798b-a5a0-47e0-aa50-465e334b44f3",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "mention",
+   "text": "te mencionó en “Tu refugio en la parcela”: @Maca nunca publicaste ningún cambio, incluso revisé el historial de la aplicaci…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi te mencionó: @Maca nunca publicaste ningún cambio, incluso revisé el historial de la aplicaci…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:50:01.692Z"
+  },
   {
    "id": "853e5e36-052e-497c-8783-ec689dbda58e",
    "to": "javi",
@@ -21429,9 +21477,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|javi",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "javi",
-   "at": "2026-12-08T14:46:05.905Z",
-   "hasta": "2026-12-08T14:44:50.541Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:50:01.690Z",
+   "hasta": "2026-12-08T14:50:01.687Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|javi",

@@ -8541,7 +8541,7 @@
    "date": "2026-12-13",
    "inicio": "2026-11-30",
    "format": "carrusel",
-   "status": "revision",
+   "status": "espera",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -8714,9 +8714,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T13:09:08.063Z",
+   "updatedAt": "2026-12-08T13:09:19.066Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-03T21:02:10.583Z",
+   "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
   },
   {
@@ -13850,6 +13850,19 @@
  ],
  "activity": [
   {
+   "id": "ad7eae6d-8dac-4dd5-9bda-c0550a452563",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Esperando aprobación",
+   "meta": {
+    "from": "revision",
+    "to": "espera"
+   },
+   "createdAt": "2026-12-08T13:09:19.066Z"
+  },
+  {
    "id": "5fff9d7e-8d8c-4482-ba62-996d3e834eb1",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15684,6 +15697,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e3955458-710b-4dd7-823b-5e01a8712d8b",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Esperando aprobación",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Esperando aprobación",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T13:09:19.066Z"
+  },
+  {
+   "id": "89eb50d4-a4a2-4d7f-b6be-261e67b3c96d",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Esperando aprobación",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Esperando aprobación",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T13:09:19.066Z"
+  },
   {
    "id": "ef57b17e-b5d1-46ce-a044-c864834f4a4b",
    "to": "flavio",

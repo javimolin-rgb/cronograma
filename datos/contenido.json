@@ -15737,13 +15737,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca sigo esperando respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca sigo esperando respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-08T13:09:45.257Z"
+   "createdAt": "2026-12-08T13:09:45.257Z",
+   "readAt": "2026-12-08T14:15:41.205Z"
   },
   {
    "id": "e3955458-710b-4dd7-823b-5e01a8712d8b",
@@ -15767,13 +15768,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-08T13:09:19.066Z"
+   "createdAt": "2026-12-08T13:09:19.066Z",
+   "readAt": "2026-12-08T14:15:41.206Z"
   },
   {
    "id": "ef57b17e-b5d1-46ce-a044-c864834f4a4b",
@@ -15797,13 +15799,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @Maca un cambio. por favor avisar si hay que modificar algo para poder avanzar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi te mencionó: @Maca un cambio. por favor avisar si hay que modificar algo para poder avanzar",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-08T13:09:08.066Z"
+   "createdAt": "2026-12-08T13:09:08.066Z",
+   "readAt": "2026-12-08T14:15:41.206Z"
   },
   {
    "id": "bfbf5856-dbf1-4fb4-a878-f4f3c5d1635f",
@@ -15812,13 +15815,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "review",
    "text": "subió 5 archivos en “Casa Coihue” para revisar: vueltas a subir",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te pide revisar: vueltas a subir",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-08T13:08:06.977Z"
+   "createdAt": "2026-12-08T13:08:06.977Z",
+   "readAt": "2026-12-08T14:15:41.206Z"
   },
   {
    "id": "737627ec-2882-48d4-8cac-96e4bc185fde",
@@ -15842,13 +15846,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "update",
    "text": "editó “Casa Coihue” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-08T13:08:06.977Z"
+   "createdAt": "2026-12-08T13:08:06.977Z",
+   "readAt": "2026-12-08T14:15:41.206Z"
   },
   {
    "id": "c0b8176e-9a62-420a-892a-a9b6effd44f1",

@@ -8714,8 +8714,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T14:44:28.252Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-08T14:44:50.541Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
   },
@@ -10046,6 +10046,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "555a2838-c0d2-43a1-930e-28f5056b7140",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "Hice hace varios días atrás comentarios anexados a cada texto. Ahora no puedo verlos hasta mañana. Espero hayan aparecido . Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:44:50.546Z"
+  },
   {
    "id": "cc039471-217e-4342-a8be-82cfa6f5ab9c",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
@@ -13902,6 +13910,16 @@
  ],
  "activity": [
   {
+   "id": "ad639bc2-f659-4dc2-b492-ede67c43f2a3",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:44:50.551Z"
+  },
+  {
    "id": "077b83b3-f487-4054-a286-325f2b8457a2",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15809,6 +15827,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "853e5e36-052e-497c-8783-ec689dbda58e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "supervision",
+   "text": "comentó en “Tu refugio en la parcela”: Hice hace varios días atrás comentarios anexados a cada texto. Ahora no puedo ve…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Hice hace varios días atrás comentarios anexados a cada texto. Ahora no puedo ve…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:44:50.553Z"
+  },
+  {
+   "id": "a944ad50-b450-41dc-a9b2-ba619b05bc6e",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: Hice hace varios días atrás comentarios anexados a cada texto. Ahora no puedo ve…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Hice hace varios días atrás comentarios anexados a cada texto. Ahora no puedo ve…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:44:50.552Z"
+  },
   {
    "id": "a7060815-5636-4050-a8eb-49ee9b122993",
    "to": "maca",
@@ -21316,9 +21364,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-08T14:42:17.572Z",
-   "hasta": "2026-12-08T14:40:29.251Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:44:50.544Z",
+   "hasta": "2026-12-08T14:44:50.541Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",

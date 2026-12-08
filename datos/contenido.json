@@ -8714,8 +8714,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T13:09:19.066Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-08T14:27:53.511Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
   },
@@ -10046,6 +10046,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "9fba0b5d-2d39-4513-9087-fe64a4bd73b5",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "@Javi hola, pudiste ver los comentarios que hice en los textos? Faltan algunos ajustes que no alcanzo a analizar ahora, por ejemplo lo de sustituir parcela . . Estoy en una actividad familiar importante . Mañana miércoles lo vemos. Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:27:53.518Z"
+  },
   {
    "id": "e15bc010-4e48-4684-bbad-37917c7c8260",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
@@ -13858,6 +13866,16 @@
  ],
  "activity": [
   {
+   "id": "833ef37e-29a1-45d8-96fc-ad4f7b808129",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:27:53.521Z"
+  },
+  {
    "id": "b8f4fee6-9087-4c45-97bd-2c5c2480526f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15715,6 +15733,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "37ea5cc1-64bc-4504-baf0-86a288fa6bcf",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: @Javi hola, pudiste ver los comentarios que hice en los textos? Faltan algunos a…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: @Javi hola, pudiste ver los comentarios que hice en los textos? Faltan algunos a…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:27:53.523Z"
+  },
+  {
+   "id": "e4518109-3057-466b-9fa1-341b0cafabfd",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "mention",
+   "text": "te mencionó en “Tu refugio en la parcela”: @Javi hola, pudiste ver los comentarios que hice en los textos? Faltan algunos a…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca te mencionó: @Javi hola, pudiste ver los comentarios que hice en los textos? Faltan algunos a…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:27:53.522Z"
+  },
   {
    "id": "18ed6b7f-3a3e-4a0e-bc98-3dbc63bbba6a",
    "to": "flavio",
@@ -21083,9 +21131,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-08T14:18:20.447Z",
-   "hasta": "2026-12-08T13:09:19.066Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:27:53.516Z",
+   "hasta": "2026-12-08T14:27:53.511Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",

@@ -10068,7 +10068,10 @@
    "author": "maca",
    "text": "Ahí si se subieron. Están OK . Gracias",
    "fileIds": [],
-   "createdAt": "2026-12-08T14:29:54.378Z"
+   "createdAt": "2026-12-08T14:29:54.378Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "9fba0b5d-2d39-4513-9087-fe64a4bd73b5",
@@ -15787,6 +15790,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a7060815-5636-4050-a8eb-49ee9b122993",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Casa Coihue”: Ahí si se subieron. Están OK . Gracias",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi le puso 👍 a tu comentario: Ahí si se subieron. Están OK . Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-08T14:42:16.068Z"
+  },
   {
    "id": "312bbe44-b742-4524-9ab8-9980fe62f54d",
    "to": "flavio",

@@ -8714,8 +8714,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T14:50:01.687Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-08T14:55:08.013Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
   },
@@ -10046,6 +10046,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "167883f8-c339-4378-b8ff-c7df3b383a56",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "Pucha , Que fome!!!por eso hace 5 días escribí q estaban los comentarios en los textos. Imaginé los habías visto . Bueno, mañana los hago denuevo.",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:55:08.016Z"
+  },
   {
    "id": "1d32430d-d154-4ab0-98d8-30ccc4a95b0a",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
@@ -13918,6 +13926,16 @@
  ],
  "activity": [
   {
+   "id": "33428a0b-9ab0-4356-8b74-aed3f161e5c4",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:55:08.018Z"
+  },
+  {
    "id": "59f7a72f-ab0b-4781-9571-311a98e3a4c1",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15845,6 +15863,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "803ab936-3eb0-42e5-887c-55de0cac14b0",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "supervision",
+   "text": "comentó en “Tu refugio en la parcela”: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los comentarios en los …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los comentarios en los …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:55:08.020Z"
+  },
+  {
+   "id": "812df41c-4335-4877-8f14-43dcf4c37ce7",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los comentarios en los …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los comentarios en los …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-08T14:55:08.019Z"
+  },
   {
    "id": "b94bbb2c-8011-4304-98ed-cd4d11d54cb8",
    "to": "flavio",
@@ -21414,9 +21462,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-08T14:52:49.698Z",
-   "hasta": "2026-12-08T14:50:01.687Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:55:08.015Z",
+   "hasta": "2026-12-08T14:55:08.013Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",

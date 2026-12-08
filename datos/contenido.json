@@ -3777,8 +3777,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-08T13:08:06.976Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-08T14:29:54.371Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-07T22:14:47.192Z",
@@ -10047,6 +10047,14 @@
  ],
  "comments": [
   {
+   "id": "d59a824b-8519-4909-a336-73b647199c67",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Ahí si se subieron. Están OK . Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-08T14:29:54.378Z"
+  },
+  {
    "id": "9fba0b5d-2d39-4513-9087-fe64a4bd73b5",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "author": "maca",
@@ -13866,6 +13874,16 @@
  ],
  "activity": [
   {
+   "id": "07bf86bf-b13e-48a4-b30b-19325347457f",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T14:29:54.381Z"
+  },
+  {
    "id": "833ef37e-29a1-45d8-96fc-ad4f7b808129",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15733,6 +15751,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e516392a-492d-4bd5-b347-4225275f371f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Ahí si se subieron. Están OK . Gracias",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Ahí si se subieron. Están OK . Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-08T14:29:54.382Z"
+  },
+  {
+   "id": "94c56ad6-2c4f-415e-8617-e8bfffb4e917",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Ahí si se subieron. Están OK . Gracias",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Ahí si se subieron. Están OK . Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-08T14:29:54.382Z"
+  },
   {
    "id": "37ea5cc1-64bc-4504-baf0-86a288fa6bcf",
    "to": "flavio",
@@ -21075,9 +21123,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-08T14:28:09.043Z",
-   "hasta": "2026-12-08T13:08:06.976Z",
-   "que": "pieza"
+   "at": "2026-12-08T14:29:54.377Z",
+   "hasta": "2026-12-08T14:29:54.371Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

@@ -3702,8 +3702,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-07T22:15:09.362Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-08T03:44:11.858Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-07T22:14:47.192Z",
@@ -9972,6 +9972,14 @@
  ],
  "comments": [
   {
+   "id": "1c8e2bd3-c799-41e1-a220-5c16459ddd4f",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso reinicie durante la tarde.",
+   "fileIds": [],
+   "createdAt": "2026-12-08T03:44:11.864Z"
+  },
+  {
    "id": "7ba7fb28-d1b2-44b5-90e2-bc4f7f057704",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "javi",
@@ -13752,6 +13760,16 @@
  ],
  "activity": [
   {
+   "id": "5ede3764-98df-433e-80b0-1d68d2b3b9bb",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-08T03:44:11.869Z"
+  },
+  {
    "id": "4a33838f-e1ae-47cc-bfb3-921eb1743ba1",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15546,6 +15564,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "c0b8176e-9a62-420a-892a-a9b6effd44f1",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso rein…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso rein…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-08T03:44:11.870Z"
+  },
+  {
+   "id": "8b40f233-aa5b-41da-9eae-5ffa2754f597",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "mention",
+   "text": "te mencionó en “Casa Coihue”: Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso rein…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca te mencionó: Hola @Javi, he revisado varias veces pero no tengo imágenes nuevas. Incluso rein…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-08T03:44:11.870Z"
+  },
   {
    "id": "7bf20c43-16b4-4345-b228-88d9fa20a8ff",
    "to": "maca",
@@ -20687,9 +20735,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-08T03:37:41.277Z",
-   "hasta": "2026-12-07T22:15:09.362Z",
-   "que": "pieza"
+   "at": "2026-12-08T03:44:11.861Z",
+   "hasta": "2026-12-08T03:44:11.858Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

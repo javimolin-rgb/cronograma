@@ -15762,13 +15762,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Tu refugio en la parcela”: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi le puso 👍 a tu comentario: Pucha , Que fome!!!por eso hace 5 días escribí q estaban los",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-08T14:56:15.114Z"
+   "createdAt": "2026-12-08T14:56:15.114Z",
+   "readAt": "2026-12-09T14:46:58.377Z"
   },
   {
    "id": "803ab936-3eb0-42e5-887c-55de0cac14b0",
@@ -21162,9 +21163,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-08T14:55:08.015Z",
+   "at": "2026-12-09T14:46:58.379Z",
    "hasta": "2026-12-08T14:55:08.013Z",
-   "que": "comentario"
+   "que": "pieza"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",

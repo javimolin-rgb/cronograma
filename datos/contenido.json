@@ -8714,7 +8714,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-08T14:55:08.013Z",
+   "updatedAt": "2026-12-09T16:12:58.217Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-08T13:09:19.066Z",
    "publishedAt": null
@@ -10046,6 +10046,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "58b909f4-2049-465d-9f78-4df5783726de",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre pilotes al atardecer.\n\nGuía · Casa de descanso. Tu refugio en el lugar que elegiste. Cómo elegir el modelo según quién la usará y cuánto tiempo.\n\n02 · Cómo la vas a usar\n\nFondo Azul Origen, 3 perfiles.\n\n¿Cómo la vas a usar?01 Refugio de fin de semana: dos o tres personas, estadías cortas; espacio común cómodo y bajo mantenimiento.02 Casa de temporada: semanas seguidas, con familia o amigos; más dormitorios, buen almacenaje y dos baños.03 Futura casa principal: considera desde el inicio el tamaño y los espacios que necesitarás para vivir todo el año.\n\n03 · Cuántas personas\n\nFondo Niebla, lista de modelos.\n\n¿Cuántas personas la usarán?Lingue · 57 m² · 1D 1B · 6 meses · pareja o refugio personal.Huingán · 73 m² · 2D 2B · 7 meses · pareja que recibe invitados.Peumo · 87 m² · 2D 2B · 7 meses · familia pequeña.Ciprés · 95 m² · 2D 2B · 7 meses · más espacio común.Mañío · 106 m² · 3D 2B · 8 meses · familia que recibe visitas seguido.\n\n04 · El segundo baño\n\nGalería: baño terminado.\n\nSi vas a recibir invitados, el segundo baño vale más que unos m² extra de living. Por eso la Casa Huingán, con 2 dormitorios y 2 baños en 73 m², es una de las opciones más equilibradas para descanso.\n\n05 · Se cuida sola\n\nFondo Verde Pino.\n\nEficiencia y aislación desde su construcción.Aislación multicapa en muros, piso y cielo · fachada ventilada · ventanas termopanel · fundación de pilotes.\n\n06 · Antes de cerrar\n\nGalería: terraza con celosía en el bosque.\n\nChecklist antes de dejar tu casa por varias semanas:• Cierra la llave de paso del agua.• Desconecta los equipos eléctricos que no necesiten permanecer encendidos.• Verifica que ventanas y puertas queden bien cerradas.• Revisa canaletas y desagües, especialmente antes del invierno.\n\n07 · Energía y agua\n\nFondo Azul Origen, 4 tarjetas.\n\nSoluciones para una mayor autonomía: paneles solares · sistemas off-grid · reutilización de aguas grises · recuperadores de calor, que se evalúan e incorporan según las características y necesidades de cada proyecto.\n\n08 · Piensa en el futuro\n\nGalería: living con estufa y escalera.\n\nMuchas casas de descanso terminan siendo la principal. Considera desde ya: al menos 2 dormitorios y 2 baños · espacio para bodega, taller o estacionamiento techado.\n\n09 · Cierre\n\nGalería: cocina de madera + logo.\n\n¿Imaginas tu refugio?Cuéntanos dónde quieres construir y cómo quieres usar tu casa. Te ayudamos a encontrar el modelo que mejor responda a lo que necesitas.WhatsApp o neorigen.cl · Guía completa en el blog, link en la bio.",
+   "fileIds": [],
+   "createdAt": "2026-12-09T16:12:58.219Z"
+  },
   {
    "id": "167883f8-c339-4378-b8ff-c7df3b383a56",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
@@ -13894,6 +13902,16 @@
  ],
  "activity": [
   {
+   "id": "490ede58-edd4-4daa-8d79-6907cc2215de",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-09T16:12:58.224Z"
+  },
+  {
    "id": "33428a0b-9ab0-4356-8b74-aed3f161e5c4",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15755,6 +15773,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3ae16253-d16d-4339-b1d8-68bee2ec8d9c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "supervision",
+   "text": "comentó en “Tu refugio en la parcela”: Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre p…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre p…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-09T16:12:58.226Z"
+  },
+  {
+   "id": "9125e2b6-d48f-4ccc-a66c-aa02653144eb",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre p…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre p…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-09T16:12:58.225Z"
+  },
   {
    "id": "a6acc521-7309-4226-937e-058cab754c09",
    "to": "maca",
@@ -21163,9 +21211,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-09T16:12:38.245Z",
-   "hasta": "2026-12-08T14:55:08.013Z",
-   "que": "pieza"
+   "at": "2026-12-09T16:12:58.219Z",
+   "hasta": "2026-12-09T16:12:58.217Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",

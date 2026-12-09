@@ -20734,7 +20734,9 @@
     }
    },
    "createdAt": "2026-11-17T20:52:37.647Z",
-   "silenciadas": [],
+   "silenciadas": [
+    "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+   ],
    "seguidas": []
   },
   {

@@ -8849,7 +8849,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-09T23:11:49.013Z",
+   "updatedAt": "2026-12-09T23:13:45.487Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-09T21:55:49.000Z",
    "publishedAt": null
@@ -10181,6 +10181,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "9ab4ed62-054b-4c24-9061-0a02187b3d4b",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casas de descanso se viven de la misma manera\\. Puede ser un lugar para escaparse algunos fines de semana, pasar el verano en familia o, más adelante, convertirse en tu casa principal\\.\n\nEn Neorigen tenemos distintas propuestas de arquitectura que puedes conocer, personalizar y adaptar a tu terreno y a lo que necesitas\\.\n\nTe contamos qué considerar para tener una casa eficiente y bien aislada, y cómo prepararla para dejarla por varias semanas\\.\n\nGuarda esta información y compártela con quien va a disfrutar ese refugio contigo\\.\n\nEncuentra la guía completa en nuestro blog \\(link en la bio\\)\\.\n\nCuéntanos dónde quieres construir\\. Escríbenos por WhatsApp o a través de neorigen\\.cl y conversemos sobre tu proyecto\\.\n\nVive lo natural, a tu manera\\.\n\n\\#Neorigen \\#CasaDeDescanso \\#CasaEnParcela \\#ParcelaDeAgrado \\#ArquitecturaEnMadera",
+   "fileIds": [],
+   "createdAt": "2026-12-09T23:13:45.491Z"
+  },
   {
    "id": "4cc2fceb-3de1-43ba-bfd1-0ef694238dc3",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
@@ -14087,6 +14095,16 @@
  ],
  "activity": [
   {
+   "id": "74588d22-82c1-4e22-84f5-0daaed8b185c",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-09T23:13:45.492Z"
+  },
+  {
    "id": "fbdfbc0b-0621-42cc-b9cb-8c14188ad0a9",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -16054,6 +16072,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3f2926ad-e644-4235-808e-a4bfec7a4b4f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "supervision",
+   "text": "comentó en “Tu refugio en la parcela”: Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casa…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casa…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-09T23:13:45.494Z"
+  },
+  {
+   "id": "6e4a551b-c9c5-41da-b662-6af13b2d27f5",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casa…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casa…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-09T23:13:45.493Z"
+  },
   {
    "id": "a91a2cbe-ce4b-4302-8cfa-16fccee5805f",
    "to": "javi",
@@ -21678,8 +21726,8 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-09T23:11:49.020Z",
-   "hasta": "2026-12-09T23:11:49.013Z",
+   "at": "2026-12-09T23:13:45.491Z",
+   "hasta": "2026-12-09T23:13:45.487Z",
    "que": "comentario"
   },
   {

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T20:31:48.753Z",
+ "actualizado": "2026-12-09T23:29:42.092Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -9,7 +9,7 @@
  "total": {
   "comments": 32,
   "activity": 780,
-  "notifications": 1017
+  "notifications": 1019
  },
  "piezas": {
   "e-c1": {
@@ -130,7 +130,7 @@
   "e-fotos-itahue": {
    "comments": 0,
    "activity": 10,
-   "notifications": 6
+   "notifications": 8
   },
   "e-carpetas-impresas": {
    "comments": 0,

@@ -1371,6 +1371,36 @@
    "createdAt": "2026-10-24T20:58:21.033Z"
   },
   {
+   "id": "cc07d940-f7a7-4bba-8cbf-6631aae81193",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-fotos-itahue",
+   "type": "status",
+   "text": "movió “Edición de fotos de obra — Itahue” a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi movió “Edición de fotos de obra — Itahue” a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-24T22:11:58.182Z"
+  },
+  {
+   "id": "b364f4aa-b5e3-443a-8cfc-8ea693415240",
+   "to": "maca",
+   "from": "javi",
+   "postId": "e-fotos-itahue",
+   "type": "update",
+   "text": "sumó 6 cambios pendientes en “Edición de fotos de obra — Itahue”",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi sumó 6 cambios pendientes en “Edición de fotos de obra — Itahue”",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=e-fotos-itahue",
+   "createdAt": "2026-10-24T22:11:58.192Z"
+  },
+  {
    "id": "0c160ba2-c1da-403e-a682-952ab3048248",
    "to": "maca",
    "from": "javi",

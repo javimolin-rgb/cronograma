@@ -8849,7 +8849,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-09T23:15:22.181Z",
+   "updatedAt": "2026-12-09T23:16:20.988Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-09T21:55:49.000Z",
    "publishedAt": null
@@ -10181,6 +10181,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "ef63a6be-97f6-47ec-92a9-3c739ccf2f40",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "@Javi los ajustes a las láminas están ok.",
+   "fileIds": [],
+   "createdAt": "2026-12-09T23:16:20.990Z"
+  },
   {
    "id": "7b1391d1-2cee-4db8-a62f-d3a9a4a14b2f",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
@@ -14103,6 +14111,16 @@
  ],
  "activity": [
   {
+   "id": "37bf3a3f-050d-410d-82f0-3bbbf914295d",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-09T23:16:20.990Z"
+  },
+  {
    "id": "7b66147b-18c3-4bb5-8680-c6dc5914a3ca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -16090,6 +16108,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e43ffa74-d0f2-4da9-93ff-fa4791fc0b63",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: @Javi los ajustes a las láminas están ok.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: @Javi los ajustes a las láminas están ok.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-09T23:16:20.991Z"
+  },
+  {
+   "id": "fc0a0be9-0613-43e5-9ac4-20d0563297f7",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "mention",
+   "text": "te mencionó en “Tu refugio en la parcela”: @Javi los ajustes a las láminas están ok.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca te mencionó: @Javi los ajustes a las láminas están ok.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-09T23:16:20.990Z"
+  },
   {
    "id": "47c4efd2-4bef-4ba5-b112-2ab96d09e310",
    "to": "flavio",
@@ -21774,8 +21822,8 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-09T23:15:22.183Z",
-   "hasta": "2026-12-09T23:15:22.181Z",
+   "at": "2026-12-09T23:16:20.990Z",
+   "hasta": "2026-12-09T23:16:20.988Z",
    "que": "comentario"
   },
   {

@@ -15816,13 +15816,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "supervision",
    "text": "comentó en “Tu refugio en la parcela”: Estamos en terreno hoy pero estoy atenta . Gracias",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca comentó: Estamos en terreno hoy pero estoy atenta . Gracias",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T16:15:36.043Z"
+   "createdAt": "2026-12-09T16:15:36.043Z",
+   "readAt": "2026-12-09T16:23:55.555Z"
   },
   {
    "id": "b44d7ed5-46fb-404c-81c1-16baa960ebe4",
@@ -15861,13 +15862,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @javi hola!!!! Mandé la tabla  entera con ajustes, para q no se borraran denuevo…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca te mencionó: @javi hola!!!! Mandé la tabla  entera con ajustes, para q no se borraran denuevo…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T16:14:31.742Z"
+   "createdAt": "2026-12-09T16:14:31.742Z",
+   "readAt": "2026-12-09T16:23:55.555Z"
   },
   {
    "id": "3ae16253-d16d-4339-b1d8-68bee2ec8d9c",
@@ -15876,13 +15878,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "supervision",
    "text": "comentó en “Tu refugio en la parcela”: Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre p…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca comentó: Lámina\n\nImagen\n\nTexto en pantalla\n\n01 · Portada\n\nGalería: casa iluminada sobre p…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T16:12:58.226Z"
+   "createdAt": "2026-12-09T16:12:58.226Z",
+   "readAt": "2026-12-09T16:23:55.555Z"
   },
   {
    "id": "9125e2b6-d48f-4ccc-a66c-aa02653144eb",
@@ -21057,7 +21060,7 @@
    "version": "2026.12.04-1",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-10-24T21:01:24.671Z",
-   "lastSeen": "2026-12-08T13:01:08.916Z"
+   "lastSeen": "2026-12-09T16:15:57.434Z"
   },
   {
    "id": "d_005f1d53f0f34e1a",
@@ -21371,8 +21374,8 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|javi",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "javi",
-   "at": "2026-12-08T14:55:48.011Z",
-   "hasta": "2026-12-08T14:55:08.013Z",
+   "at": "2026-12-09T16:23:55.555Z",
+   "hasta": "2026-12-09T16:15:36.033Z",
    "que": "pieza"
   },
   {

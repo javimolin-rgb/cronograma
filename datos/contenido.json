@@ -16130,13 +16130,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @Javi los ajustes a las láminas están ok.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca te mencionó: @Javi los ajustes a las láminas están ok.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T23:16:20.990Z"
+   "createdAt": "2026-12-09T23:16:20.990Z",
+   "readAt": "2026-12-09T23:20:49.010Z"
   },
   {
    "id": "47c4efd2-4bef-4ba5-b112-2ab96d09e310",
@@ -16160,13 +16161,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @Javi dejé dos opciones de copy… cuál crees funciona mejor para IG?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca te mencionó: @Javi dejé dos opciones de copy… cuál crees funciona mejor para IG?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T23:15:22.189Z"
+   "createdAt": "2026-12-09T23:15:22.189Z",
+   "readAt": "2026-12-09T23:20:49.010Z"
   },
   {
    "id": "3f2926ad-e644-4235-808e-a4bfec7a4b4f",
@@ -16175,13 +16177,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "supervision",
    "text": "comentó en “Tu refugio en la parcela”: Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casa…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca comentó: Ya tienes el terreno donde te gustaría construir tu refugio? \n\nNo todas las casa…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T23:13:45.494Z"
+   "createdAt": "2026-12-09T23:13:45.494Z",
+   "readAt": "2026-12-09T23:20:49.010Z"
   },
   {
    "id": "6e4a551b-c9c5-41da-b662-6af13b2d27f5",
@@ -16205,13 +16208,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "supervision",
    "text": "comentó en “Tu refugio en la parcela”: Tu refugio soñado ya tiene terreno? 🌲\n\nUna casa de descanso puede ser mucho más…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Maca comentó: Tu refugio soñado ya tiene terreno? 🌲\n\nUna casa de descanso puede ser mucho más…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T23:11:49.028Z"
+   "createdAt": "2026-12-09T23:11:49.028Z",
+   "readAt": "2026-12-09T23:20:49.010Z"
   },
   {
    "id": "97bdc94a-c1ca-478b-86e4-c5efbbf073f6",

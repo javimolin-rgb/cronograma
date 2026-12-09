@@ -15870,13 +15870,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Casa Coihue”: Ahí si se subieron. Están OK . Gracias",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Coihue",
    "body": "Javi le puso 👍 a tu comentario: Ahí si se subieron. Están OK . Gracias",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-08T14:42:16.068Z"
+   "createdAt": "2026-12-08T14:42:16.068Z",
+   "readAt": "2026-12-09T14:46:45.902Z"
   },
   {
    "id": "312bbe44-b742-4524-9ab8-9980fe62f54d",
@@ -21105,9 +21106,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-08T14:29:54.377Z",
+   "at": "2026-12-09T14:46:45.905Z",
    "hasta": "2026-12-08T14:29:54.371Z",
-   "que": "comentario"
+   "que": "pieza"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

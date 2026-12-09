@@ -1064,11 +1064,123 @@
      "pieza": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-09T23:42:24.151Z",
+   "commit": "32d7e575193bfa73184a42ee22a94ac5a6dbe441",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/1.-modelos-3d/corte_sin-v1.webp",
+     "sha": "bb5dd532c523019e3ec5f08b856ecb430e424eb8",
+     "size": 161636,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-01-portada-v1.webp",
+     "sha": "33e8acb33393506e9bd302795a1f37602d70fb46",
+     "size": 159056,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_atras-v1-3.webp",
+     "sha": "1852b7eba93858741d3c5b1e0da277c0a69d27bc",
+     "size": 132118,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq-v1-3.webp",
+     "sha": "4e174610cf5fe4ed400643e07d07ae8eafa33c9e",
+     "size": 128784,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_atras-v1-3.webp",
+     "sha": "71f7148756723cef20263570abb10055dd6c6de3",
+     "size": 116722,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-06-antes-de-cerrar-v1.webp",
+     "sha": "a5a0adec27e1e0a02aca77321d00432f1bbc1335",
+     "size": 116444,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/trigo-v1.webp",
+     "sha": "27279b9e041ef1a5947efd67199e8cdbb15f0d5e",
+     "size": 108536,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-04-el-segundo-bano-v1.webp",
+     "sha": "711a93b48b490060b81df6b4df68884d3613cb32",
+     "size": 103246,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der-v1-3.webp",
+     "sha": "96e7c6fe20a78bda58aa216899fc753b7074bfce",
+     "size": 101302,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-09-cierre-v1.webp",
+     "sha": "0ea1a9f0d07598206672d388c5f0c621998c2bbb",
+     "size": 98292,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-08-piensa-en-el-futuro-v1.webp",
+     "sha": "650fb6cdb94d69347f99de153c03deec1e8d65f9",
+     "size": 87078,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-02-como-la-vas-a-usar-v1.webp",
+     "sha": "08f0421918aaa6a5c0ff5e952cb591782889fda8",
+     "size": 75848,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-05-se-cuida-sola-v1.webp",
+     "sha": "2953668bc3a675d49e294b0090ac2609091e37c9",
+     "size": 67796,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-03-cuantas-personas-v1.webp",
+     "sha": "440182cab1e880455e47fae86120b1e6a1f93329",
+     "size": 57194,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    },
+    {
+     "path": "archivos/carruseles-informativos/refugio-07-energia-y-agua-v1.webp",
+     "sha": "c6978bfd76c6624e65b04b01c24f3ca6eced061c",
+     "size": 49624,
+     "de": "versiones",
+     "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-05T17:28:52.922Z",
+ "actualizado": "2026-12-09T23:42:24.151Z",
  "total": {
-  "archivos": 148,
-  "bytes": 359731058
+  "archivos": 163,
+  "bytes": 361294734
  }
 }

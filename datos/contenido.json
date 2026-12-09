@@ -3513,11 +3513,12 @@
      "shaOrigen": "e0e664951f11588dd0d5e5f4fbeae080ad4984eb",
      "name": "corte_sin-v1.webp",
      "path": "archivos/1.-modelos-3d/corte_sin-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/corte_sin-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/corte_sin-v1.webp",
      "sha": "bb5dd532c523019e3ec5f08b856ecb430e424eb8",
      "type": "image/webp",
      "size": 161636,
-     "orden": 1013
+     "orden": 1013,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "6213bae3-b0e1-4453-8930-eed2e8652ba1",
@@ -3544,11 +3545,12 @@
      "shaOrigen": "4549e4b14a3c4f545fcaf4664d526c0ee517ccf2",
      "name": "trigo-v1.webp",
      "path": "archivos/1.-modelos-3d/trigo-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/trigo-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/trigo-v1.webp",
      "sha": "27279b9e041ef1a5947efd67199e8cdbb15f0d5e",
      "type": "image/webp",
      "size": 108536,
-     "orden": 1014
+     "orden": 1014,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "71413969-96d1-4e62-860c-2d03310650d2",
@@ -3559,11 +3561,12 @@
      "shaOrigen": "20f0d01a9dcfd681a204f8510a053cf35c794791",
      "name": "izq_atras-v1.webp",
      "path": "archivos/1.-modelos-3d/izq_atras-v1-3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v1-3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_atras-v1-3.webp",
      "sha": "1852b7eba93858741d3c5b1e0da277c0a69d27bc",
      "type": "image/webp",
      "size": 132118,
-     "orden": 1015
+     "orden": 1015,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "4b47bb4c-05f9-4e59-abd3-21cf68feee58",
@@ -3574,11 +3577,12 @@
      "shaOrigen": "3a6f5ad2dd3895002c00bcbd9e556a69d88c41fa",
      "name": "der_atras-v1.webp",
      "path": "archivos/1.-modelos-3d/der_atras-v1-3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v1-3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der_atras-v1-3.webp",
      "sha": "71f7148756723cef20263570abb10055dd6c6de3",
      "type": "image/webp",
      "size": 116722,
-     "orden": 1016
+     "orden": 1016,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "729499c9-81e1-4c9a-b567-5491821a6815",
@@ -3589,11 +3593,12 @@
      "shaOrigen": "82c43353eef39c7a9cd47a0eb67316ea9a8d3e06",
      "name": "izq-v1.webp",
      "path": "archivos/1.-modelos-3d/izq-v1-3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v1-3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq-v1-3.webp",
      "sha": "4e174610cf5fe4ed400643e07d07ae8eafa33c9e",
      "type": "image/webp",
      "size": 128784,
-     "orden": 1017
+     "orden": 1017,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "380c8678-f1d4-4afe-9841-eb948128e31e",
@@ -3604,11 +3609,12 @@
      "shaOrigen": "cdf0c71c4705d2db81a2d39a891ca589fac43ca7",
      "name": "der-v1.webp",
      "path": "archivos/1.-modelos-3d/der-v1-3.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v1-3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der-v1-3.webp",
      "sha": "96e7c6fe20a78bda58aa216899fc753b7074bfce",
      "type": "image/webp",
      "size": 101302,
-     "orden": 1018
+     "orden": 1018,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "171d9895-ab80-4d8d-b349-5e772617a87b",
@@ -8716,11 +8722,12 @@
      "shaOrigen": "b0d2797254e4d2f4c8f5e7928e82a363815e669a",
      "name": "refugio-01-portada-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-01-portada-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-01-portada-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-01-portada-v1.webp",
      "sha": "33e8acb33393506e9bd302795a1f37602d70fb46",
      "type": "image/webp",
      "size": 159056,
-     "orden": 1000
+     "orden": 1000,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "81b81c31-c3bc-4c09-8ff2-ceda993fc4a4",
@@ -8731,11 +8738,12 @@
      "shaOrigen": "a455263000f7fed9d956f75fed2ed12895d99a3e",
      "name": "refugio-02-como-la-vas-a-usar-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-02-como-la-vas-a-usar-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-02-como-la-vas-a-usar-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-02-como-la-vas-a-usar-v1.webp",
      "sha": "08f0421918aaa6a5c0ff5e952cb591782889fda8",
      "type": "image/webp",
      "size": 75848,
-     "orden": 1001
+     "orden": 1001,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "ba9d9fbe-cbb4-40ef-ac63-8e2a78cfef0d",
@@ -8746,11 +8754,12 @@
      "shaOrigen": "7872d9032d679f73c65893611051d28edfecd4ad",
      "name": "refugio-03-cuantas-personas-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-03-cuantas-personas-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-03-cuantas-personas-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-03-cuantas-personas-v1.webp",
      "sha": "440182cab1e880455e47fae86120b1e6a1f93329",
      "type": "image/webp",
      "size": 57194,
-     "orden": 1002
+     "orden": 1002,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "b9cf77b3-1281-44ba-b439-5380253fbd91",
@@ -8761,11 +8770,12 @@
      "shaOrigen": "4441848e9360d58750d0d9ba9f56dd3c4af71a6c",
      "name": "refugio-04-el-segundo-bano-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-04-el-segundo-bano-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-04-el-segundo-bano-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-04-el-segundo-bano-v1.webp",
      "sha": "711a93b48b490060b81df6b4df68884d3613cb32",
      "type": "image/webp",
      "size": 103246,
-     "orden": 1003
+     "orden": 1003,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "9958d46a-e8f3-4b34-a97a-1d05d5c9c083",
@@ -8776,11 +8786,12 @@
      "shaOrigen": "d036d7727679f064fcb365c286d537c02d3b8c51",
      "name": "refugio-05-se-cuida-sola-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-05-se-cuida-sola-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-05-se-cuida-sola-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-05-se-cuida-sola-v1.webp",
      "sha": "2953668bc3a675d49e294b0090ac2609091e37c9",
      "type": "image/webp",
      "size": 67796,
-     "orden": 1004
+     "orden": 1004,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "d0eda7f2-0a98-4441-9ed6-3f09e1f54f50",
@@ -8791,11 +8802,12 @@
      "shaOrigen": "d8a949815be33ddfd2d9006776965f5d1ff530ff",
      "name": "refugio-06-antes-de-cerrar-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-06-antes-de-cerrar-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-06-antes-de-cerrar-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-06-antes-de-cerrar-v1.webp",
      "sha": "a5a0adec27e1e0a02aca77321d00432f1bbc1335",
      "type": "image/webp",
      "size": 116444,
-     "orden": 1005
+     "orden": 1005,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "684984df-e225-4826-bd9c-759db3982f58",
@@ -8806,11 +8818,12 @@
      "shaOrigen": "9c9fbbcc7e311f3f61c92607cda3f6e05fb79ad7",
      "name": "refugio-07-energia-y-agua-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-07-energia-y-agua-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-07-energia-y-agua-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-07-energia-y-agua-v1.webp",
      "sha": "c6978bfd76c6624e65b04b01c24f3ca6eced061c",
      "type": "image/webp",
      "size": 49624,
-     "orden": 1006
+     "orden": 1006,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "2152d1c7-9461-4f51-bcb7-d175daf43995",
@@ -8821,11 +8834,12 @@
      "shaOrigen": "b4bfe647681a4d35fac391d92ee159218a105342",
      "name": "refugio-08-piensa-en-el-futuro-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-08-piensa-en-el-futuro-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-08-piensa-en-el-futuro-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-08-piensa-en-el-futuro-v1.webp",
      "sha": "650fb6cdb94d69347f99de153c03deec1e8d65f9",
      "type": "image/webp",
      "size": 87078,
-     "orden": 1007
+     "orden": 1007,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "6287b535-a4ea-4014-b288-7aa1e0ba37c7",
@@ -8836,11 +8850,12 @@
      "shaOrigen": "0bb959d12cbb41061e937fcb8c041429229c8a82",
      "name": "refugio-09-cierre-v1.webp",
      "path": "archivos/carruseles-informativos/refugio-09-cierre-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/carruseles-informativos/refugio-09-cierre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/carruseles-informativos/refugio-09-cierre-v1.webp",
      "sha": "0ea1a9f0d07598206672d388c5f0c621998c2bbb",
      "type": "image/webp",
      "size": 98292,
-     "orden": 1008
+     "orden": 1008,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     }
    ],
    "checklist": [],

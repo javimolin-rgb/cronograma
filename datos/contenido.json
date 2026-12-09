@@ -3491,7 +3491,7 @@
    "date": "2026-12-16",
    "inicio": "2026-12-03",
    "format": "story",
-   "status": "espera",
+   "status": "diseno",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -3777,11 +3777,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-08T14:29:54.371Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-09T22:32:17.940Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-07T22:14:47.192Z",
+   "statusChangedAt": "2026-12-09T22:32:17.940Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -14071,6 +14071,19 @@
  ],
  "activity": [
   {
+   "id": "0d209750-323c-455e-a0a8-fe152de66b32",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Esperando aprobación a En diseño",
+   "meta": {
+    "from": "espera",
+    "to": "diseno"
+   },
+   "createdAt": "2026-12-09T22:32:17.940Z"
+  },
+  {
    "id": "ec0054d6-62fc-4370-a485-d4798280686d",
    "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
    "postTitle": "Casa Maitén",
@@ -16005,6 +16018,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "585feac3-6ebf-44b3-808d-4e57160c8536",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "status",
+   "text": "movió “Casa Coihue” a En diseño",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi la movió a En diseño",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-09T22:32:17.940Z"
+  },
   {
    "id": "210a26d5-ee9b-4ba2-a97a-8ddb3a841f85",
    "to": "maca",

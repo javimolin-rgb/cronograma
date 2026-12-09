@@ -16118,13 +16118,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "mention",
    "text": "te mencionó en “Tu refugio en la parcela”: @Maca listos los ajustes de textos que pegaste: subí la versión 2 de las 9 lámin…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tu refugio en la parcela",
    "body": "Javi te mencionó: @Maca listos los ajustes de textos que pegaste: subí la versión 2 de las 9 lámin…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-09T21:55:49.000Z"
+   "createdAt": "2026-12-09T21:55:49.000Z",
+   "readAt": "2026-12-09T22:33:51.242Z"
   },
   {
    "id": "5c2acf2c-c776-49dc-b215-1699193a8de4",
@@ -21629,8 +21630,8 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-09T20:20:16.139Z",
-   "hasta": "2026-12-09T16:15:36.033Z",
+   "at": "2026-12-09T22:33:51.245Z",
+   "hasta": "2026-12-09T22:32:36.549Z",
    "que": "pieza"
   },
   {

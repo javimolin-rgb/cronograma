@@ -3884,7 +3884,7 @@
    "date": "2026-12-08",
    "inicio": "2026-11-25",
    "format": "story",
-   "status": "programado",
+   "status": "publicado",
    "priority": "normal",
    "revisions": 1,
    "desarchivada": false,
@@ -4220,12 +4220,12 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-02T16:10:09.822Z",
+   "updatedAt": "2026-12-09T22:32:07.086Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:32.432Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-02T16:10:09.822Z",
-   "publishedAt": null,
+   "statusChangedAt": "2026-12-09T22:32:07.086Z",
+   "publishedAt": "2026-12-09T22:32:07.086Z",
    "artefactos": [],
    "versionesTexto": [
     {
@@ -14071,6 +14071,19 @@
  ],
  "activity": [
   {
+   "id": "ec0054d6-62fc-4370-a485-d4798280686d",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "postTitle": "Casa Maitén",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-09T22:32:07.087Z"
+  },
+  {
    "id": "c9c95afa-7f38-4b2e-a666-4273da69f2b5",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -15992,6 +16005,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "210a26d5-ee9b-4ba2-a97a-8ddb3a841f85",
+   "to": "maca",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "status",
+   "text": "movió “Casa Maitén” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-09T22:32:07.087Z"
+  },
+  {
+   "id": "a2c24b19-8bb1-4c39-9ba8-340e45824449",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "type": "status",
+   "text": "movió “Casa Maitén” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Maitén",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=01d59c6a-ae8d-4be7-9f59-aec8ddd0168b",
+   "createdAt": "2026-12-09T22:32:07.087Z"
+  },
   {
    "id": "10ac5c58-859c-4ff2-9bba-f14000dc22df",
    "to": "maca",

@@ -8864,8 +8864,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-09T23:56:14.134Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-10T11:54:08.435Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-09T21:55:49.000Z",
    "publishedAt": null
   },
@@ -10196,6 +10196,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "05b82a56-a0ac-4222-914f-bd68f73d5baf",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "author": "maca",
+   "text": "Super! Ajusta la segunda y estamos  ok. Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-10T11:54:08.439Z"
+  },
   {
    "id": "e46f5c0e-d0bb-4473-8143-1c2e3b41abb8",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
@@ -14142,6 +14150,16 @@
  ],
  "activity": [
   {
+   "id": "fb337057-da50-47e3-80c4-be3b208e811c",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-10T11:54:08.444Z"
+  },
+  {
    "id": "90cfda7f-cac1-4ed6-ad43-7dfdb5ab115b",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16169,6 +16187,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5a549b4c-48b8-465a-b22f-e4bef7f21b9f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "supervision",
+   "text": "comentó en “Tu refugio en la parcela”: Super! Ajusta la segunda y estamos  ok. Gracias",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Super! Ajusta la segunda y estamos  ok. Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-10T11:54:08.446Z"
+  },
+  {
+   "id": "023b0bf8-b148-46c1-9358-8b0e7bf909f4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "comment",
+   "text": "comentó en “Tu refugio en la parcela”: Super! Ajusta la segunda y estamos  ok. Gracias",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Maca comentó: Super! Ajusta la segunda y estamos  ok. Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-10T11:54:08.446Z"
+  },
   {
    "id": "d49cf732-7c9b-4313-86cf-5cbcd13515bd",
    "to": "flavio",
@@ -21972,9 +22020,9 @@
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "person": "maca",
-   "at": "2026-12-10T11:52:37.807Z",
-   "hasta": "2026-12-09T23:56:14.134Z",
-   "que": "pieza"
+   "at": "2026-12-10T11:54:08.438Z",
+   "hasta": "2026-12-10T11:54:08.435Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|maca",

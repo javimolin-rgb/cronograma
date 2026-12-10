@@ -1,6 +1,38 @@
 {
  "posts": [
   {
+   "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "title": "CARTEL HORZINOTAL",
+   "caption": "",
+   "notes": "",
+   "hashtags": "",
+   "guion": "",
+   "guionTabla": null,
+   "campaign": "",
+   "date": "",
+   "time": "",
+   "platforms": [
+    "impreso"
+   ],
+   "format": "grafica",
+   "status": "diseno",
+   "assignees": [
+    "javi"
+   ],
+   "inicio": "",
+   "priority": "alta",
+   "links": [],
+   "files": [],
+   "checklist": [],
+   "updatedAt": "2026-12-10T15:22:30.999Z",
+   "updatedBy": "javi",
+   "createdAt": "2026-12-10T15:22:30.999Z",
+   "createdBy": "javi",
+   "statusChangedAt": "2026-12-10T15:22:30.999Z",
+   "revisions": 0,
+   "publishedAt": null
+  },
+  {
    "title": "Detalles Neorigen",
    "caption": "Así se construye una Casa Neorigen 🪵\n\nEstructura, revestimientos, aislación y terminaciones. Etapa a etapa, la obra avanza y cada detalle va tomando forma.\n\nDesliza y recorre con nosotros el proceso ➡️\n\n#Neorigen #CasasPrediseñadas #ConstrucciónSustentable #ArquitecturaEnMadera #ObraEnProceso",
    "notes": "Imágenes con animaciónes de paneo. un poco como lo de https://www.instagram.com/p/De2lBYYRLTg/ pero en formato carrusel por foto y sin textos",
@@ -14165,6 +14197,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "2ad6c47e-0d1d-42c6-ad37-405e26a3446d",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "created",
+   "text": "creó la pieza",
+   "meta": null,
+   "createdAt": "2026-12-10T15:22:31.000Z"
+  },
   {
    "id": "ac7c7855-5ef9-4264-bf4f-f3a417e6c89b",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",

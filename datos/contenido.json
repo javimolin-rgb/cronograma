@@ -16287,13 +16287,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "mention",
    "text": "te mencionó en “Casa Coihue”: @Maca Los textos y voz están aprobados cierto?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te mencionó: @Maca Los textos y voz están aprobados cierto?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-10T13:36:18.526Z"
+   "createdAt": "2026-12-10T13:36:18.526Z",
+   "readAt": "2026-12-10T15:29:50.748Z"
   },
   {
    "id": "483ef209-5554-494b-9e43-b3ca91b3af21",
@@ -22113,8 +22114,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-09T23:16:36.332Z",
-   "hasta": "2026-12-09T22:32:17.940Z",
+   "at": "2026-12-10T15:29:50.750Z",
+   "hasta": "2026-12-10T13:36:18.521Z",
    "que": "pieza"
   },
   {

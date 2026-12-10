@@ -3783,7 +3783,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-09T22:32:17.940Z",
+   "updatedAt": "2026-12-10T13:36:18.521Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -10197,6 +10197,14 @@
  ],
  "comments": [
   {
+   "id": "efef9a89-6d98-40b7-9d51-ffadde15de88",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "javi",
+   "text": "@Maca Los textos y voz están aprobados cierto?",
+   "fileIds": [],
+   "createdAt": "2026-12-10T13:36:18.522Z"
+  },
+  {
    "id": "d8963eb9-d2aa-4fdc-b53b-0cbfbd8a00ec",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14158,6 +14166,16 @@
  ],
  "activity": [
   {
+   "id": "ac7c7855-5ef9-4264-bf4f-f3a417e6c89b",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-10T13:36:18.526Z"
+  },
+  {
    "id": "5271ce02-6b21-4109-a165-6ff3b5160f3e",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16205,6 +16223,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fb5ce112-568b-4196-a77d-beb8f37f423c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: @Maca Los textos y voz están aprobados cierto?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi comentó: @Maca Los textos y voz están aprobados cierto?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-10T13:36:18.526Z"
+  },
+  {
+   "id": "2798b02e-92c1-4313-ba9e-9fca11e0f0a9",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "mention",
+   "text": "te mencionó en “Casa Coihue”: @Maca Los textos y voz están aprobados cierto?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi te mencionó: @Maca Los textos y voz están aprobados cierto?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-10T13:36:18.526Z"
+  },
   {
    "id": "483ef209-5554-494b-9e43-b3ca91b3af21",
    "to": "javi",
@@ -22231,9 +22279,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-10T13:35:49.360Z",
-   "hasta": "2026-12-09T22:32:17.940Z",
-   "que": "pieza"
+   "at": "2026-12-10T13:36:18.522Z",
+   "hasta": "2026-12-10T13:36:18.521Z",
+   "que": "comentario"
   },
   {
    "id": "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b|javi",

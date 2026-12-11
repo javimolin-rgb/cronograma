@@ -10235,6 +10235,14 @@
  ],
  "comments": [
   {
+   "id": "6e186dc9-39af-48ae-bfa7-461d56cdabfe",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMúsica y voz más dinámica\n5 cambiar la imagen\notro cierre cuando está hablando el 6 (algo mas power)",
+   "fileIds": [],
+   "createdAt": "2026-12-11T16:43:17.000Z"
+  },
+  {
    "id": "92d7647f-bbb6-45b6-ac84-1cb746662399",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -14220,6 +14228,16 @@
  ],
  "activity": [
   {
+   "id": "84a98169-3c2a-44a9-abbc-0163cfc3a37a",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-11T16:43:17.001Z"
+  },
+  {
    "id": "243f817c-360f-4af0-83a7-caa5af8a73fd",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16134,6 +16152,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cb61531e-95cd-45ad-b547-c9b6046d9a3c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMús…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMús…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T16:43:17.003Z"
+  },
+  {
+   "id": "ab2b3a00-235a-486f-8d93-ef04b74ad6cb",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMús…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMús…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T16:43:17.003Z"
+  },
   {
    "id": "610ac054-5d90-4fdb-b3d5-bfc9d73f9059",
    "to": "flavio",

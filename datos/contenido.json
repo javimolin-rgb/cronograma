@@ -16447,13 +16447,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "status",
    "text": "movió “Del primer mensaje a la obra, en 6 pasos” a Esperando aprobación",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi la movió a Esperando aprobación",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T17:44:58.129Z"
+   "createdAt": "2026-12-11T17:44:58.129Z",
+   "readAt": "2026-12-11T19:01:37.172Z"
   },
   {
    "id": "6902adba-99e6-41a3-8f80-f60b1da4c850",
@@ -16477,13 +16478,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "update",
    "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T17:44:51.733Z"
+   "createdAt": "2026-12-11T17:44:51.733Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "0f4fa404-c11e-493b-a251-9e6848407c43",
@@ -16492,13 +16494,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "review",
    "text": "subió 1 archivo en “Del primer mensaje a la obra, en 6 pasos” para revisar: También dejé una portada alternativa para que me comentes cual prefieres",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te pide revisar: También dejé una portada alternativa para que me comentes cual prefieres",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T17:41:44.543Z"
+   "createdAt": "2026-12-11T17:41:44.543Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "56f97395-a6b9-4b09-af8a-847c2974507c",
@@ -16522,13 +16525,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "update",
    "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T17:41:44.540Z"
+   "createdAt": "2026-12-11T17:41:44.540Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "8d417d15-5d2f-4e9d-8ae2-d0d242946e16",
@@ -16552,13 +16556,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (hora)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó hora",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-11T17:04:33.236Z"
+   "createdAt": "2026-12-11T17:04:33.236Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "3e23bcd3-0e12-45fc-bf05-9f5a2e3384d8",
@@ -16582,13 +16587,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "status",
    "text": "movió “Tu refugio en la parcela” a Programado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi la movió a Programado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-11T17:04:33.236Z"
+   "createdAt": "2026-12-11T17:04:33.236Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "b1f7e602-6204-4acf-aa4f-79718dd559ad",
@@ -16612,13 +16618,14 @@
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "type": "update",
    "text": "editó “Tu refugio en la parcela” (copy)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tu refugio en la parcela",
    "body": "Javi editó copy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
-   "createdAt": "2026-12-11T17:00:35.270Z"
+   "createdAt": "2026-12-11T17:00:35.270Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "7e74171f-103a-43c0-9b97-6089749a63d3",
@@ -16627,13 +16634,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "review",
    "text": "subió 2 archivos en “Casa Coihue” para revisar: Video y portada subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te pide revisar: Video y portada subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-11T16:58:46.003Z"
+   "createdAt": "2026-12-11T16:58:46.003Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "b4526309-5f72-40f7-9a9a-e570f6a6dcf7",
@@ -16702,13 +16710,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Te dejo opciones para cambiar el titulo:\n\nTu casa empieza en una conversac…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca Te dejo opciones para cambiar el titulo:\n\nTu casa empieza en una conversac…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T16:52:54.047Z"
+   "createdAt": "2026-12-11T16:52:54.047Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "cb61531e-95cd-45ad-b547-c9b6046d9a3c",
@@ -16732,13 +16741,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "comment",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMús…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi comentó: Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definido)\nMús…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T16:43:17.003Z"
+   "createdAt": "2026-12-11T16:43:17.003Z",
+   "readAt": "2026-12-11T19:01:37.173Z"
   },
   {
    "id": "610ac054-5d90-4fdb-b3d5-bfc9d73f9059",

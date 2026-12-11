@@ -3821,7 +3821,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-11T15:17:47.336Z",
+   "updatedAt": "2026-12-11T15:19:33.875Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -10235,6 +10235,14 @@
  ],
  "comments": [
   {
+   "id": "92d7647f-bbb6-45b6-ac84-1cb746662399",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "@Javi Hola!!! Ahí te mandé los textos de pantalla y voz en off.",
+   "fileIds": [],
+   "createdAt": "2026-12-11T15:19:33.878Z"
+  },
+  {
    "id": "02453c31-62a8-4b6c-9ab4-0c64b8b2ed80",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -14212,6 +14220,16 @@
  ],
  "activity": [
   {
+   "id": "243f817c-360f-4af0-83a7-caa5af8a73fd",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-11T15:19:33.881Z"
+  },
+  {
    "id": "b6b118c4-ff8b-4ecb-b138-6ebbdc1c59a7",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16116,6 +16134,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "610ac054-5d90-4fdb-b3d5-bfc9d73f9059",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: @Javi Hola!!! Ahí te mandé los textos de pantalla y voz en off.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: @Javi Hola!!! Ahí te mandé los textos de pantalla y voz en off.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T15:19:33.882Z"
+  },
+  {
+   "id": "89b66d0e-100f-467a-a8f8-778a696b957c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "mention",
+   "text": "te mencionó en “Casa Coihue”: @Javi Hola!!! Ahí te mandé los textos de pantalla y voz en off.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca te mencionó: @Javi Hola!!! Ahí te mandé los textos de pantalla y voz en off.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T15:19:33.882Z"
+  },
   {
    "id": "49b1c0a0-3e3a-4d1e-95d8-7c223061dc72",
    "to": "javi",
@@ -21564,8 +21612,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-11T15:17:47.340Z",
-   "hasta": "2026-12-11T15:17:47.336Z",
+   "at": "2026-12-11T15:19:33.878Z",
+   "hasta": "2026-12-11T15:19:33.875Z",
    "que": "comentario"
   },
   {

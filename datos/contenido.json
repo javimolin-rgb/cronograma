@@ -14,7 +14,7 @@
    "date": "",
    "inicio": "",
    "format": "grafica",
-   "status": "diseno",
+   "status": "revision",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -23,16 +23,79 @@
     "impreso"
    ],
    "assignees": [
-    "javi"
+    "javi",
+    "flavio",
+    "maca"
    ],
    "links": [],
-   "files": [],
+   "files": [
+    {
+     "id": "8c89db3c-41ae-4933-bf3d-f2d5763e58ff",
+     "by": "javi",
+     "at": "2026-12-11T19:03:46.735Z",
+     "base": "a",
+     "version": 1,
+     "shaOrigen": "0ba3f82065d6f0eea6e397ad1faf253a0220fb11",
+     "name": "a-v1.webp",
+     "path": "archivos/sin-proyecto/a-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/a-v1.webp",
+     "sha": "9f6435000d26781e698a5ca0ba8af13fa8706969",
+     "type": "image/webp",
+     "size": 49048,
+     "orden": 0
+    },
+    {
+     "id": "55df83c9-8731-4f27-983c-57b478073595",
+     "by": "javi",
+     "at": "2026-12-11T19:03:49.442Z",
+     "base": "b",
+     "version": 1,
+     "shaOrigen": "148ce19f7f71ae399b9b3f167b3df9ed374ee713",
+     "name": "b-v1.webp",
+     "path": "archivos/sin-proyecto/b-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/b-v1.webp",
+     "sha": "30836e8011387f364a165a62c7f3da87911e1029",
+     "type": "image/webp",
+     "size": 35494,
+     "orden": 1
+    },
+    {
+     "id": "0deddba2-69d5-4509-95ca-5282a4128fe2",
+     "by": "javi",
+     "at": "2026-12-11T19:03:52.324Z",
+     "base": "c",
+     "version": 1,
+     "shaOrigen": "7d7750797a41d3913743bd0804ba1fbedbbb7ec6",
+     "name": "c-v1.webp",
+     "path": "archivos/sin-proyecto/c-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/c-v1.webp",
+     "sha": "3e634fef75f20deaf4c1dbd02bf8a52acf250aae",
+     "type": "image/webp",
+     "size": 47010,
+     "orden": 2
+    },
+    {
+     "id": "2376957b-5511-4ad4-be8b-8febd6bc0ae8",
+     "by": "javi",
+     "at": "2026-12-11T19:03:55.291Z",
+     "base": "d",
+     "version": 1,
+     "shaOrigen": "46b89c20d7cd8bc4a237bff232675cbf76801fe8",
+     "name": "d-v1.webp",
+     "path": "archivos/sin-proyecto/d-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/d-v1.webp",
+     "sha": "9a755a1affe7a5139c783e545c7af91e17630847",
+     "type": "image/webp",
+     "size": 102306,
+     "orden": 3
+    }
+   ],
    "checklist": [],
-   "updatedAt": "2026-12-11T16:45:24.400Z",
+   "updatedAt": "2026-12-11T19:04:19.243Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-10T15:22:30.999Z",
+   "statusChangedAt": "2026-12-11T19:04:19.243Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -10329,6 +10392,13 @@
  ],
  "comments": [
   {
+   "id": "de1896d3-8e3c-4ff1-959e-d8aae0643f35",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "@Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
    "id": "c6ff98e4-c022-47cd-84f1-5bbbe325f86d",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "javi",
@@ -14344,6 +14414,49 @@
  ],
  "activity": [
   {
+   "id": "6380768d-ea60-484d-9990-b3634f1b8e91",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
+   "id": "e7d66d68-5b95-454f-bfc0-d3d5559e42c5",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
+   "id": "be120589-5a12-4c09-b7b8-3e73fdd69008",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En diseño a En revisión",
+   "meta": {
+    "from": "diseno",
+    "to": "revision"
+   },
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
+   "id": "60700733-2774-441a-82d3-95435246c56b",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "tag",
+   "text": "etiquetó a Flavio, Maca",
+   "meta": null,
+   "createdAt": "2026-12-11T19:04:19.245Z"
+  },
+  {
    "id": "ab6aaba2-3082-4e74-b8f5-fbf05b8e4acc",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16410,6 +16523,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ed6738a9-0314-4bce-adca-93758b8f3dde",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "review",
+   "text": "subió 4 archivos en “CARTEL HORZINOTAL” para revisar: @Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te pide revisar: @Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
+   "id": "afd7bc94-9a17-4c53-90f7-f32db4be9387",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "review",
+   "text": "subió 4 archivos en “CARTEL HORZINOTAL” para revisar: @Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te pide revisar: @Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
+   "id": "56f36776-28d7-46c0-b2e4-3b7c6cc13d63",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "tagged",
+   "text": "te etiquetó en “CARTEL HORZINOTAL”",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te etiquetó como responsable",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-11T19:04:19.246Z"
+  },
+  {
+   "id": "0ddd1754-f4fa-4c35-a80b-44c1b610fb5d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "tagged",
+   "text": "te etiquetó en “CARTEL HORZINOTAL”",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te etiquetó como responsable",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-11T19:04:19.245Z"
+  },
   {
    "id": "08282e11-f23f-4e73-a617-1c8901a47ec2",
    "to": "flavio",

@@ -1176,11 +1176,60 @@
      "pieza": "637d9c7f-fa66-42cb-b1c2-dc7d52628540"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-11T01:58:40.181Z",
+   "commit": "657040a9dc1ad15fc144ee994b333236e90fd2f3",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/4.-imagenes/01-ventana-al-bosque-v1.mp4",
+     "sha": "b8035c7845750ae4e1c90615a8f6af1571863550",
+     "size": 1441778,
+     "de": "versiones",
+     "pieza": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq-v2.webp",
+     "sha": "b15fedc20d469d362a28275ed9687c0484161989",
+     "size": 97482,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "sha": "09e5f336bd325db44c658e9e97617dfd6f283ec7",
+     "size": 77016,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der-v2.webp",
+     "sha": "93a6d434d7df10918afda53abfe0d269efb5aa1c",
+     "size": 70278,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/der_atras-v2.webp",
+     "sha": "e67ec4b008bd92049c43307385d0ba4da7be9ef0",
+     "size": 61160,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/trigo-v2.webp",
+     "sha": "fd465215449ae180d6a299f1c45b12c5e715ed66",
+     "size": 59730,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-09T23:42:24.151Z",
+ "actualizado": "2026-12-11T01:58:40.181Z",
  "total": {
-  "archivos": 163,
-  "bytes": 361294734
+  "archivos": 169,
+  "bytes": 363102178
  }
 }

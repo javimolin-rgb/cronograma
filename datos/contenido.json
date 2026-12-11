@@ -89,11 +89,12 @@
      "h": 1350,
      "name": "01-ventana-al-bosque-v1.mp4",
      "path": "archivos/4.-imagenes/01-ventana-al-bosque-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/01-ventana-al-bosque-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/4.-imagenes/01-ventana-al-bosque-v1.mp4",
      "sha": "b8035c7845750ae4e1c90615a8f6af1571863550",
      "type": "video/mp4",
      "size": 1441778,
-     "orden": 27
+     "orden": 27,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "5af56840-b6b3-4eee-8de0-b98c5db46dfb",
@@ -3672,11 +3673,12 @@
      "shaOrigen": "d64069b8b11a3a8cd33182360319ed11f602ca26",
      "name": "trigo-v2.webp",
      "path": "archivos/1.-modelos-3d/trigo-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/trigo-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/trigo-v2.webp",
      "sha": "fd465215449ae180d6a299f1c45b12c5e715ed66",
      "type": "image/webp",
      "size": 59730,
-     "orden": 4
+     "orden": 4,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "27cf367a-149d-4103-b3f0-29cec1932703",
@@ -3687,11 +3689,12 @@
      "shaOrigen": "4250485bba3d78050e719644bab57c66f38a8cfd",
      "name": "izq_atras-v2.webp",
      "path": "archivos/1.-modelos-3d/izq_atras-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
      "sha": "09e5f336bd325db44c658e9e97617dfd6f283ec7",
      "type": "image/webp",
      "size": 77016,
-     "orden": 1
+     "orden": 1,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "1f483e82-58cd-41bc-96e5-54bae343fa98",
@@ -3702,11 +3705,12 @@
      "shaOrigen": "c2fbf72b680b490a5d5f095f56363be1571af84c",
      "name": "der_atras-v2.webp",
      "path": "archivos/1.-modelos-3d/der_atras-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der_atras-v2.webp",
      "sha": "e67ec4b008bd92049c43307385d0ba4da7be9ef0",
      "type": "image/webp",
      "size": 61160,
-     "orden": 3
+     "orden": 3,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "92e349d3-8dfd-46dc-996d-1748c07bf3f9",
@@ -3717,11 +3721,12 @@
      "shaOrigen": "3052e2a68a6d1cfe1a848a5ec5612004517e9d1f",
      "name": "izq-v2.webp",
      "path": "archivos/1.-modelos-3d/izq-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/izq-v2.webp",
      "sha": "b15fedc20d469d362a28275ed9687c0484161989",
      "type": "image/webp",
      "size": 97482,
-     "orden": 2
+     "orden": 2,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "1b3d8fef-d117-4bb4-a501-e54755eedfff",
@@ -3732,11 +3737,12 @@
      "shaOrigen": "c06b25f1078ce6f6d6bef864ec20f118fe85bab4",
      "name": "der-v2.webp",
      "path": "archivos/1.-modelos-3d/der-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/der-v2.webp",
      "sha": "93a6d434d7df10918afda53abfe0d269efb5aa1c",
      "type": "image/webp",
      "size": 70278,
-     "orden": 0
+     "orden": 0,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "9c84c7f2-05b2-4a12-b6ea-3923090cfff5",

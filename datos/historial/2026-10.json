@@ -1626,6 +1626,21 @@
    "createdAt": "2026-10-26T15:08:02.520Z"
   },
   {
+   "id": "60cae953-015f-402d-8d15-9489863131e1",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "type": "tagged",
+   "text": "te etiquetó en “Cambio de modulo - Web Neorigen”",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Cronograma de contenido",
+   "body": "Flavio te etiquetó en “Cambio de modulo - Web Neorigen”",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "createdAt": "2026-10-26T15:08:02.520Z"
+  },
+  {
    "id": "a37786d2-1823-45fa-8638-5b41c5beafe9",
    "to": "flavio",
    "from": "javi",

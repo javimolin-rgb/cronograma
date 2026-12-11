@@ -3821,8 +3821,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-10T13:36:18.521Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-11T15:17:47.336Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-09T22:32:17.940Z",
@@ -10235,6 +10235,14 @@
  ],
  "comments": [
   {
+   "id": "02453c31-62a8-4b6c-9ab4-0c64b8b2ed80",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Momento\n\nEn pantalla (rótulo · titular · bajada)\n\nVoz\n\n1\n\nApertura\n\nMODELO DE LA SEMANA · Casa Coihue · Horizontal como el campo.\n\nEn el campo, todo se extiende… y esta casa también.\n\n2\n\nSuperficie\n\nSUPERFICIE ÚTIL · 167 m² · El modelo más grande de los 9.\n\nUna arquitectura de líneas horizontales que dialoga con su entorno.\n\n3\n\nFachada\n\nFACHADA VIDRIADA · De punta a punta · El paisaje como fondo.\n\nEl paisaje se vuelve el fondo de cada día.\n\n4\n\nSustentable\n\nVIVE LO NATURAL · Confort todo el año · Diseño sustentable de origen.\n\nDiseño y eficiencia se unen para disfrutar de la comodidad durante todo el año.\n\n5\n\nDormitorios\n\nDORMITORIOS · 3 dormitorios · Y 3 baños.\n\nCada uno con su baño, y su propio rincón de calma.\n\n6\n\nEscritorio\n\nESCRITORIO · Espacio para trabajar · Mirando el campo.\n\nTambién hay espacio para trabajar, con vistas al entorno natural.\n\n7\n\nPlanta\n\nPLANTA DE ARQUITECTURA · Plantas y ficha técnica en neorigen.cl.\n\nDisfrutar de la naturaleza, sin dejar de lado todo lo que forma parte de tu vida.\n\n8\n\nCierre\n\nLlave en mano · Plazo estimado: 10 meses.\n\nCasa Coihue. El campo, a tu medida.\n\n9\n\nLlamado\n\nDESCUBRE MÁS EN NEORIGEN.CL\n\nConoce Casa Coihue en neorigen.cl.",
+   "fileIds": [],
+   "createdAt": "2026-12-11T15:17:47.341Z"
+  },
+  {
    "id": "efef9a89-6d98-40b7-9d51-ffadde15de88",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "javi",
@@ -14204,6 +14212,16 @@
  ],
  "activity": [
   {
+   "id": "b6b118c4-ff8b-4ecb-b138-6ebbdc1c59a7",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-11T15:17:47.345Z"
+  },
+  {
    "id": "2ad6c47e-0d1d-42c6-ad37-405e26a3446d",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16098,6 +16116,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "49b1c0a0-3e3a-4d1e-95d8-7c223061dc72",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Momento\n\nEn pantalla (rótulo · titular · bajada)\n\nVoz\n\n1\n\nApertura\n\nMODELO DE LA…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Momento\n\nEn pantalla (rótulo · titular · bajada)\n\nVoz\n\n1\n\nApertura\n\nMODELO DE LA…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T15:17:47.347Z"
+  },
+  {
+   "id": "63d5905d-0e66-40e9-af34-35afb9c23724",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Momento\n\nEn pantalla (rótulo · titular · bajada)\n\nVoz\n\n1\n\nApertura\n\nMODELO DE LA…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Momento\n\nEn pantalla (rótulo · titular · bajada)\n\nVoz\n\n1\n\nApertura\n\nMODELO DE LA…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T15:17:47.347Z"
+  },
   {
    "id": "fb5ce112-568b-4196-a77d-beb8f37f423c",
    "to": "flavio",
@@ -21516,9 +21564,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-11T15:17:27.523Z",
-   "hasta": "2026-12-10T13:36:18.521Z",
-   "que": "pieza"
+   "at": "2026-12-11T15:17:47.340Z",
+   "hasta": "2026-12-11T15:17:47.336Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

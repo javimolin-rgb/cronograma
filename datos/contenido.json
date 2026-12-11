@@ -3970,8 +3970,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-11T17:45:02.828Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-11T19:23:05.202Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T17:45:02.828Z",
@@ -10392,6 +10392,14 @@
  ],
  "comments": [
   {
+   "id": "f15b2ef7-978a-4240-a25c-59df650e9b05",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "En portada cambiar plazo estimado por plazo de obra",
+   "fileIds": [],
+   "createdAt": "2026-12-11T19:23:05.208Z"
+  },
+  {
    "id": "fbbf0030-3c27-4244-a44f-d53a48d9c96a",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14424,6 +14432,16 @@
  ],
  "activity": [
   {
+   "id": "be0be28a-0d44-4e30-8742-e274d0efd486",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-11T19:23:05.211Z"
+  },
+  {
    "id": "40b2dc62-428c-4e00-8cef-6b21f406d392",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16566,6 +16584,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2d6c05ac-f09b-4d1d-93a7-28d33c28602f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: En portada cambiar plazo estimado por plazo de obra",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: En portada cambiar plazo estimado por plazo de obra",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T19:23:05.211Z"
+  },
+  {
+   "id": "d8fa2089-b1f7-4304-9f65-803ae93e32a4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: En portada cambiar plazo estimado por plazo de obra",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: En portada cambiar plazo estimado por plazo de obra",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T19:23:05.211Z"
+  },
   {
    "id": "6fb8c673-ff1f-4ceb-a62d-42b3f748732d",
    "to": "flavio",
@@ -22536,9 +22584,9 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-11T19:12:31.219Z",
-   "hasta": "2026-12-11T17:45:02.828Z",
-   "que": "pieza"
+   "at": "2026-12-11T19:23:05.208Z",
+   "hasta": "2026-12-11T19:23:05.202Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|maca",

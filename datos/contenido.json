@@ -3571,7 +3571,7 @@
    "date": "2026-12-16",
    "inicio": "2026-12-03",
    "format": "story",
-   "status": "revision",
+   "status": "espera",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -3907,11 +3907,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-11T16:58:46.001Z",
+   "updatedAt": "2026-12-11T17:45:02.828Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-11T16:58:46.001Z",
+   "statusChangedAt": "2026-12-11T17:45:02.828Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -14344,6 +14344,19 @@
  ],
  "activity": [
   {
+   "id": "ab6aaba2-3082-4e74-b8f5-fbf05b8e4acc",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Esperando aprobación",
+   "meta": {
+    "from": "revision",
+    "to": "espera"
+   },
+   "createdAt": "2026-12-11T17:45:02.829Z"
+  },
+  {
    "id": "777bb4e9-dd91-4ede-9408-d64f2b38354e",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16397,6 +16410,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "08282e11-f23f-4e73-a617-1c8901a47ec2",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "status",
+   "text": "movió “Casa Coihue” a Esperando aprobación",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi la movió a Esperando aprobación",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T17:45:02.829Z"
+  },
   {
    "id": "f9b8671c-8d81-4268-b056-da2244d293e3",
    "to": "flavio",
@@ -22408,8 +22436,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "javi",
-   "at": "2026-12-11T16:39:10.231Z",
-   "hasta": "2026-12-11T15:19:33.875Z",
+   "at": "2026-12-11T17:45:00.222Z",
+   "hasta": "2026-12-11T16:58:46.001Z",
    "que": "pieza"
   },
   {

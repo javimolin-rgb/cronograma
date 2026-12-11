@@ -8561,7 +8561,7 @@
   },
   {
    "title": "Tu refugio en la parcela",
-   "caption": "¿Sueñas con una casa de descanso en el lugar que elegiste? 🌲\n\nAntes de mirar planos, hazte una pregunta: ¿cómo la vas a usar? No es lo mismo un refugio para escaparse dos fines de semana al mes que una casa para pasar el verano entero, o una que algún día será tu casa principal.\n\nTe dejamos los modelos que mejor funcionan como casa de descanso, cómo se construye una casa eficiente y bien aislada, y un checklist para dejarla por varias semanas. Guárdalo y envíaselo a quien va a compartir el refugio contigo. La guía completa está en el blog de neorigen.cl (link en la bio).\n\nCuéntanos dónde quieres construir por WhatsApp o en neorigen.cl y te ayudamos a encontrar el modelo.\n\nVive lo natural, a tu manera.\n\n#Neorigen #CasaDeDescanso #CasaEnParcela #ParcelaDeAgrado #CasasPrediseñadas",
+   "caption": "¿Ya tienes el terreno donde te gustaría construir tu refugio?\n\nNo todas las casas de descanso se viven de la misma manera. Puede ser un lugar para escaparse algunos fines de semana, pasar el verano en familia o, más adelante, convertirse en tu casa principal.\n\nEn Neorigen tenemos distintas propuestas de arquitectura que puedes conocer, personalizar y adaptar a tu terreno y a lo que necesitas.\n\nTe contamos qué considerar para tener una casa eficiente y bien aislada, y cómo prepararla para dejarla por varias semanas.\n\nGuarda esta información y compártela con quien va a disfrutar ese refugio contigo.\n\nEncuentra la guía completa en nuestro blog (link en la bio).\n\nCuéntanos dónde quieres construir. Escríbenos por WhatsApp o a través de neorigen.cl y conversemos sobre tu proyecto.\n\nVive lo natural, a tu manera.\n\n#Neorigen #CasaDeDescanso #CasaEnParcela #ParcelaDeAgrado #ArquitecturaEnMadera",
    "notes": "Carrusel · 9 láminas · busca guardados y envíos\n\nIdea. Versión para Instagram del Blog 3 (Casa de descanso en tu parcela: cómo elegir el modelo ideal). Sale en enero, cuando muchos visitan su parcela. Parte por cómo se va a usar la casa (refugio, temporada o futura casa principal), cruza los 5 modelos que mejor funcionan como descanso y termina con lo práctico: qué hace que una casa se cuide sola cuando está cerrada, energía sin red y pensar en el futuro.\n\nFuente. Blog 3 · Casa de descanso en tu parcela · Casas · Galería de proyectos",
    "hashtags": "",
    "guion": "",
@@ -8951,12 +8951,20 @@
    ],
    "checklist": [],
    "artefactos": [],
-   "versionesTexto": [],
+   "versionesTexto": [
+    {
+     "id": "d422f02a-bc37-4f71-935c-8bab6e53b829",
+     "campo": "caption",
+     "text": "¿Sueñas con una casa de descanso en el lugar que elegiste? 🌲\n\nAntes de mirar planos, hazte una pregunta: ¿cómo la vas a usar? No es lo mismo un refugio para escaparse dos fines de semana al mes que una casa para pasar el verano entero, o una que algún día será tu casa principal.\n\nTe dejamos los modelos que mejor funcionan como casa de descanso, cómo se construye una casa eficiente y bien aislada, y un checklist para dejarla por varias semanas. Guárdalo y envíaselo a quien va a compartir el refugio contigo. La guía completa está en el blog de neorigen.cl (link en la bio).\n\nCuéntanos dónde quieres construir por WhatsApp o en neorigen.cl y te ayudamos a encontrar el modelo.\n\nVive lo natural, a tu manera.\n\n#Neorigen #CasaDeDescanso #CasaEnParcela #ParcelaDeAgrado #CasasPrediseñadas",
+     "hasta": "2026-12-11T17:00:35.269Z",
+     "by": "javi"
+    }
+   ],
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-10T11:54:08.435Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-11T17:00:35.269Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-09T21:55:49.000Z",
    "publishedAt": null
   },
@@ -14296,6 +14304,16 @@
  ],
  "activity": [
   {
+   "id": "90b65f61-cfb1-4d53-a92c-fdcaa059a19b",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-11T17:00:35.270Z"
+  },
+  {
    "id": "e2a3f483-7123-4790-9049-a9e0dd81214e",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16273,6 +16291,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b1f7e602-6204-4acf-aa4f-79718dd559ad",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "update",
+   "text": "editó “Tu refugio en la parcela” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-11T17:00:35.270Z"
+  },
+  {
+   "id": "3a197614-0d24-4822-b07b-7115b2c2de28",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "update",
+   "text": "editó “Tu refugio en la parcela” (copy)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi editó copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-11T17:00:35.270Z"
+  },
   {
    "id": "7e74171f-103a-43c0-9b97-6089749a63d3",
    "to": "maca",

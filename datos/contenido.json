@@ -1898,8 +1898,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-11T17:44:58.129Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-11T19:11:07.859Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10392,6 +10392,16 @@
  ],
  "comments": [
   {
+   "id": "fbbf0030-3c27-4244-a44f-d53a48d9c96a",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "@Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( me gusta mucho)",
+   "fileIds": [
+    "543faa8e-21c8-4fbd-8687-ce7975be665e"
+   ],
+   "createdAt": "2026-12-11T19:11:07.866Z"
+  },
+  {
    "id": "de1896d3-8e3c-4ff1-959e-d8aae0643f35",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "javi",
@@ -14414,6 +14424,16 @@
  ],
  "activity": [
   {
+   "id": "40b2dc62-428c-4e00-8cef-6b21f406d392",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-11T19:11:07.870Z"
+  },
+  {
    "id": "4d7bc18b-f5fc-4cfa-a67d-3651491e0f67",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16546,6 +16566,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6fb8c673-ff1f-4ceb-a62d-42b3f748732d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( m…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: @Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( m…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T19:11:07.872Z"
+  },
+  {
+   "id": "fea7a86a-8b42-48f5-a680-1243c58eed5a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( m…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca te mencionó: @Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( m…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T19:11:07.871Z"
+  },
   {
    "id": "5e6de614-5177-48d4-9e74-3f95d7f254b2",
    "to": "maca",
@@ -22622,9 +22672,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-11T19:02:31.146Z",
-   "hasta": "2026-12-11T17:44:58.129Z",
-   "que": "pieza"
+   "at": "2026-12-11T19:11:07.864Z",
+   "hasta": "2026-12-11T19:11:07.859Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

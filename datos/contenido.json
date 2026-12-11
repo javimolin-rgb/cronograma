@@ -1779,6 +1779,21 @@
      "type": "image/webp",
      "size": 194026,
      "orden": 1
+    },
+    {
+     "id": "818cd163-b104-4b4c-930e-84e048cd5e44",
+     "by": "javi",
+     "at": "2026-12-11T17:41:25.649Z",
+     "base": "portada-tu-casa-empieza-en-una-conversacion",
+     "version": 1,
+     "shaOrigen": "05df7dbe5bb9e1ede5e57e58b4cbaca929fb3cbc",
+     "name": "portada-tu-casa-empieza-en-una-conversacion-v1.webp",
+     "path": "archivos/3.-videos-lifestyle/portada-tu-casa-empieza-en-una-conversacion-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/portada-tu-casa-empieza-en-una-conversacion-v1.webp",
+     "sha": "317cd1ea747ef1bcc25d46d1a1436dd0511bee0d",
+     "type": "image/webp",
+     "size": 181318,
+     "orden": 2
     }
    ],
    "checklist": [],
@@ -1802,7 +1817,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-11T16:52:54.044Z",
+   "updatedAt": "2026-12-11T17:41:44.537Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-30T14:11:08.345Z",
    "publishedAt": null
@@ -10296,6 +10311,13 @@
  ],
  "comments": [
   {
+   "id": "c6ff98e4-c022-47cd-84f1-5bbbe325f86d",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "También dejé una portada alternativa para que me comentes cual prefieres",
+   "createdAt": "2026-12-11T17:41:44.544Z"
+  },
+  {
    "id": "56ed6a5c-09fb-4fac-9468-72f33ee9ae97",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "javi",
@@ -14304,6 +14326,26 @@
  ],
  "activity": [
   {
+   "id": "44553d9b-7186-4ce3-98fb-d09f7e13d448",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-11T17:41:44.544Z"
+  },
+  {
+   "id": "c3b0957f-dfdd-4a8c-8759-80f17b0c8922",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-11T17:41:44.540Z"
+  },
+  {
    "id": "c3187aa3-ddb9-4aff-868b-da80617da8c0",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -16314,6 +16356,51 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0f4fa404-c11e-493b-a251-9e6848407c43",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "review",
+   "text": "subió 1 archivo en “Del primer mensaje a la obra, en 6 pasos” para revisar: También dejé una portada alternativa para que me comentes cual prefieres",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te pide revisar: También dejé una portada alternativa para que me comentes cual prefieres",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T17:41:44.543Z"
+  },
+  {
+   "id": "56f97395-a6b9-4b09-af8a-847c2974507c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T17:41:44.540Z"
+  },
+  {
+   "id": "4fddb612-46d1-4844-acf4-9de72e35305c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T17:41:44.540Z"
+  },
   {
    "id": "8d417d15-5d2f-4e9d-8ae2-d0d242946e16",
    "to": "flavio",

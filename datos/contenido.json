@@ -3970,7 +3970,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-11T19:23:05.202Z",
+   "updatedAt": "2026-12-11T19:25:16.062Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
@@ -10392,6 +10392,14 @@
  ],
  "comments": [
   {
+   "id": "f3d4636a-885e-4542-b890-9de3a4c8bcd8",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "maca",
+   "text": "Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el resto está ok.",
+   "fileIds": [],
+   "createdAt": "2026-12-11T19:25:16.064Z"
+  },
+  {
    "id": "f15b2ef7-978a-4240-a25c-59df650e9b05",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -14432,6 +14440,16 @@
  ],
  "activity": [
   {
+   "id": "65ffee55-32a3-4203-b2db-99d746fe6609",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-11T19:25:16.065Z"
+  },
+  {
    "id": "be0be28a-0d44-4e30-8742-e274d0efd486",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16584,6 +16602,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7d18fe40-a8b2-47c1-a729-b05daef5e59c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "supervision",
+   "text": "comentó en “Casa Coihue”: Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el res…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el res…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T19:25:16.066Z"
+  },
+  {
+   "id": "8ca9b50a-e70a-4442-ac36-f29223a642e1",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "comment",
+   "text": "comentó en “Casa Coihue”: Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el res…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Maca comentó: Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el res…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-11T19:25:16.065Z"
+  },
   {
    "id": "2d6c05ac-f09b-4d1d-93a7-28d33c28602f",
    "to": "javi",
@@ -22584,8 +22632,8 @@
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|maca",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "person": "maca",
-   "at": "2026-12-11T19:23:05.208Z",
-   "hasta": "2026-12-11T19:23:05.202Z",
+   "at": "2026-12-11T19:25:16.064Z",
+   "hasta": "2026-12-11T19:25:16.062Z",
    "que": "comentario"
   },
   {

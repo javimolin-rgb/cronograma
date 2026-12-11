@@ -1,36 +1,50 @@
 {
  "posts": [
   {
-   "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "title": "CARTEL HORZINOTAL",
-   "caption": "",
+   "caption": "cartel horizontal de 2 metros de ancho\ntodo lo de contacto (correos, numero, web rss, etc)",
    "notes": "",
    "hashtags": "",
    "guion": "",
    "guionTabla": null,
+   "guionNotas": [],
+   "spotify": "",
    "campaign": "",
-   "date": "",
    "time": "",
+   "date": "",
+   "inicio": "",
+   "format": "grafica",
+   "status": "diseno",
+   "priority": "alta",
+   "revisions": 0,
+   "desarchivada": false,
+   "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "platforms": [
     "impreso"
    ],
-   "format": "grafica",
-   "status": "diseno",
    "assignees": [
     "javi"
    ],
-   "inicio": "",
-   "priority": "alta",
    "links": [],
    "files": [],
    "checklist": [],
-   "updatedAt": "2026-12-10T15:22:30.999Z",
+   "updatedAt": "2026-12-11T16:45:24.400Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-10T15:22:30.999Z",
-   "revisions": 0,
-   "publishedAt": null
+   "publishedAt": null,
+   "artefactos": [],
+   "versionesTexto": [
+    {
+     "id": "d078aa0a-a2bd-461a-a9f8-ac99bb7712c3",
+     "campo": "caption",
+     "text": "",
+     "hasta": "2026-12-11T16:45:24.400Z",
+     "by": "javi"
+    }
+   ],
+   "marca": []
   },
   {
    "title": "Detalles Neorigen",
@@ -14227,6 +14241,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "69e53e68-7714-403f-ba7d-e97ccd56ca0e",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-11T16:45:24.401Z"
+  },
   {
    "id": "84a98169-3c2a-44a9-abbc-0163cfc3a37a",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",

@@ -8634,11 +8634,11 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "2. Carruseles informativos",
-   "time": "19:00",
+   "time": "22:00",
    "date": "2026-12-13",
    "inicio": "2026-11-30",
    "format": "carrusel",
-   "status": "revision",
+   "status": "programado",
    "priority": "normal",
    "revisions": 2,
    "desarchivada": false,
@@ -8963,9 +8963,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-11T17:00:35.269Z",
+   "updatedAt": "2026-12-11T17:04:33.235Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-09T21:55:49.000Z",
+   "statusChangedAt": "2026-12-11T17:04:33.235Z",
    "publishedAt": null
   },
   {
@@ -14304,6 +14304,29 @@
  ],
  "activity": [
   {
+   "id": "c3187aa3-ddb9-4aff-868b-da80617da8c0",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-11T17:04:33.236Z"
+  },
+  {
+   "id": "68b8ac12-ceec-446d-b107-b9ff533eda11",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Programado",
+   "meta": {
+    "from": "revision",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-11T17:04:33.235Z"
+  },
+  {
    "id": "90b65f61-cfb1-4d53-a92c-fdcaa059a19b",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
    "postTitle": "Tu refugio en la parcela",
@@ -16291,6 +16314,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8d417d15-5d2f-4e9d-8ae2-d0d242946e16",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "update",
+   "text": "editó “Tu refugio en la parcela” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-11T17:04:33.236Z"
+  },
+  {
+   "id": "f956dea9-ca64-45d7-b9a1-f0ead0e4b68a",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "update",
+   "text": "editó “Tu refugio en la parcela” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-11T17:04:33.236Z"
+  },
+  {
+   "id": "3e23bcd3-0e12-45fc-bf05-9f5a2e3384d8",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-11T17:04:33.236Z"
+  },
+  {
+   "id": "dccb6a50-f87b-4046-9ee7-47e83dddb22c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-11T17:04:33.236Z"
+  },
   {
    "id": "b1f7e602-6204-4acf-aa4f-79718dd559ad",
    "to": "flavio",

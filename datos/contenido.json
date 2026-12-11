@@ -1794,6 +1794,24 @@
      "type": "image/webp",
      "size": 181318,
      "orden": 2
+    },
+    {
+     "id": "7a94ff28-f071-4824-876a-690764115601",
+     "by": "javi",
+     "at": "2026-12-11T17:44:49.094Z",
+     "base": "del-primer-mensaje-a-la-obra-reel",
+     "version": 3,
+     "shaOrigen": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
+     "dur": 27.3,
+     "w": 1080,
+     "h": 1920,
+     "name": "del-primer-mensaje-a-la-obra-reel-v3.mp4",
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v3.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v3.mp4",
+     "sha": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
+     "type": "video/mp4",
+     "size": 6516146,
+     "orden": 3
     }
    ],
    "checklist": [],
@@ -1817,7 +1835,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-11T17:41:44.537Z",
+   "updatedAt": "2026-12-11T17:44:51.733Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-30T14:11:08.345Z",
    "publishedAt": null
@@ -14326,6 +14344,16 @@
  ],
  "activity": [
   {
+   "id": "2a3cbf02-7180-4a8b-8046-98753adb7130",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-11T17:44:51.733Z"
+  },
+  {
    "id": "44553d9b-7186-4ce3-98fb-d09f7e13d448",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16356,6 +16384,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6902adba-99e6-41a3-8f80-f60b1da4c850",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T17:44:51.733Z"
+  },
+  {
+   "id": "d16f014f-4e7e-406c-b8b6-749537b535ea",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-11T17:44:51.733Z"
+  },
   {
    "id": "0f4fa404-c11e-493b-a251-9e6848407c43",
    "to": "maca",

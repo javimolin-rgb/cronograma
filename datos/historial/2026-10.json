@@ -1641,6 +1641,36 @@
    "createdAt": "2026-10-26T15:08:02.520Z"
   },
   {
+   "id": "23ecaab3-eb2f-4d1e-b853-5fe02bab9e23",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "type": "status",
+   "text": "movió “Cambio de modulo - Web Neorigen” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi movió “Cambio de modulo - Web Neorigen” a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "createdAt": "2026-10-27T16:09:58.927Z"
+  },
+  {
+   "id": "b0942d6e-4360-4e91-899e-0c9da2c98437",
+   "to": "maca",
+   "from": "javi",
+   "postId": "ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "type": "status",
+   "text": "movió “Cambio de modulo - Web Neorigen” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi movió “Cambio de modulo - Web Neorigen” a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "createdAt": "2026-10-27T16:09:58.928Z"
+  },
+  {
    "id": "a37786d2-1823-45fa-8638-5b41c5beafe9",
    "to": "flavio",
    "from": "javi",
@@ -1699,6 +1729,36 @@
    "body": "Javi movió “Video 3D Huingan” a En diseño",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181",
    "createdAt": "2026-10-27T16:30:44.192Z"
+  },
+  {
+   "id": "81c0385f-541c-4c33-bff2-039d0f7f323f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "type": "comment",
+   "text": "comentó en “Cambio de modulo - Web Neorigen”: Ya publicado!",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi comentó en “Cambio de modulo - Web Neorigen”: Ya publicado!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "createdAt": "2026-10-27T18:32:13.994Z"
+  },
+  {
+   "id": "ffc43d1b-86d4-4951-888b-6fcf63516de1",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "type": "comment",
+   "text": "comentó en “Cambio de modulo - Web Neorigen”: Ya publicado!",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Cronograma de contenido",
+   "body": "Javi comentó en “Cambio de modulo - Web Neorigen”: Ya publicado!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=ec3bd573-ce00-4354-8349-7c18087e12ed",
+   "createdAt": "2026-10-27T18:32:13.994Z"
   },
   {
    "id": "f490b7c7-c6e5-40c2-895b-34eafdfe2487",

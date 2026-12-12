@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-11T01:37:46.605Z",
+ "actualizado": "2026-12-12T01:35:44.991Z",
  "meses": [
   "2026-08",
   "2026-09",
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "total": {
   "comments": 32,
-  "activity": 797,
-  "notifications": 1046
+  "activity": 863,
+  "notifications": 1099
  },
  "piezas": {
   "e-c1": {
@@ -160,7 +161,7 @@
   "ec3bd573-ce00-4354-8349-7c18087e12ed": {
    "comments": 0,
    "activity": 5,
-   "notifications": 4
+   "notifications": 8
   },
   "aa409560-033d-4424-b548-ce59905530cd": {
    "comments": 0,
@@ -194,8 +195,8 @@
   },
   "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b": {
    "comments": 0,
-   "activity": 30,
-   "notifications": 45
+   "activity": 35,
+   "notifications": 55
   },
   "bb42e33d-36ab-4a0d-a913-b8b5185b775f": {
    "comments": 0,
@@ -209,17 +210,17 @@
   },
   "b7258377-7bcd-4a03-b7d4-ed25bf0220e4": {
    "comments": 0,
-   "activity": 3,
+   "activity": 4,
    "notifications": 2
   },
   "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661": {
    "comments": 0,
-   "activity": 6,
-   "notifications": 2
+   "activity": 15,
+   "notifications": 10
   },
   "549a3272-d695-4f76-9011-a252831ac96c": {
    "comments": 0,
-   "activity": 21,
+   "activity": 23,
    "notifications": 24
   },
   "2fa98f13-69ae-40b5-9cea-3d63c396c517": {
@@ -229,12 +230,12 @@
   },
   "76bfb3d4-fbf3-4b23-9f7d-178fe02050cd": {
    "comments": 0,
-   "activity": 3,
+   "activity": 4,
    "notifications": 2
   },
   "06d85fd3-83d5-4de0-a4e8-38c7e9bca2bf": {
    "comments": 0,
-   "activity": 5,
+   "activity": 6,
    "notifications": 3
   },
   "c14e3171-4bf1-4be7-a2db-acec3a3fce60": {
@@ -244,12 +245,12 @@
   },
   "30efd072-8377-4a3a-96f6-e2a60dab643d": {
    "comments": 0,
-   "activity": 3,
+   "activity": 4,
    "notifications": 2
   },
   "b9d0787e-0ba6-48a3-b13a-64bc5242e57f": {
    "comments": 0,
-   "activity": 4,
+   "activity": 5,
    "notifications": 2
   },
   "a013c4e6-c3bb-4d47-9667-5ee418b19336": {
@@ -274,52 +275,77 @@
   },
   "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7": {
    "comments": 0,
-   "activity": 7,
-   "notifications": 6
+   "activity": 12,
+   "notifications": 11
   },
   "637d9c7f-fa66-42cb-b1c2-dc7d52628540": {
    "comments": 0,
-   "activity": 4,
-   "notifications": 2
+   "activity": 9,
+   "notifications": 10
   },
   "09ab3948-b5bb-47ba-971a-812561698e9b": {
    "comments": 0,
-   "activity": 4,
-   "notifications": 0
+   "activity": 8,
+   "notifications": 2
   },
   "176039f8-8a42-41b9-8b21-f01a7cce8d03": {
    "comments": 0,
-   "activity": 3,
-   "notifications": 0
+   "activity": 8,
+   "notifications": 4
   },
   "86d5909b-6bb8-4cba-b38d-8bb6eddfacfc": {
    "comments": 0,
-   "activity": 3,
-   "notifications": 0
+   "activity": 6,
+   "notifications": 3
   },
   "22ba5b64-b19b-4472-95f1-79b70966fa28": {
    "comments": 0,
-   "activity": 2,
+   "activity": 3,
    "notifications": 1
   },
   "5e8167b4-6659-4af9-af95-5739523291f0": {
    "comments": 0,
-   "activity": 4,
-   "notifications": 1
+   "activity": 7,
+   "notifications": 2
   },
   "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca": {
    "comments": 0,
-   "activity": 5,
-   "notifications": 1
+   "activity": 9,
+   "notifications": 4
   },
   "c2bc9d6a-c5b4-4489-99c0-0385419bcae9": {
    "comments": 0,
-   "activity": 5,
-   "notifications": 1
+   "activity": 8,
+   "notifications": 3
   },
   "1da2d0ca-ec53-4847-81f7-32b741a367a8": {
    "comments": 0,
+   "activity": 8,
+   "notifications": 3
+  },
+  "a9c0cdf6-b1db-4020-bcc5-09a31a05743a": {
+   "comments": 0,
    "activity": 4,
+   "notifications": 0
+  },
+  "17cf9096-3d09-40ff-8cff-4d9363c12496": {
+   "comments": 0,
+   "activity": 1,
+   "notifications": 0
+  },
+  "391377b6-dee5-4080-a412-6d815fa2fce7": {
+   "comments": 0,
+   "activity": 1,
+   "notifications": 0
+  },
+  "9195f33e-0e0f-4bcb-811b-240c13ed5d3b": {
+   "comments": 0,
+   "activity": 1,
+   "notifications": 0
+  },
+  "b04015b3-675f-40d2-8069-0eb8fbe2a5c2": {
+   "comments": 0,
+   "activity": 1,
    "notifications": 0
   }
  }

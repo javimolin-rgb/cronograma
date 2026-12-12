@@ -1225,11 +1225,25 @@
      "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-12T01:53:08.022Z",
+   "commit": "0c1d5bccc811f66403e9e10b5787fd7b52b70008",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v2.mp4",
+     "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
+     "size": 13350181,
+     "de": "versiones",
+     "pieza": "549a3272-d695-4f76-9011-a252831ac96c"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-11T01:58:40.181Z",
+ "actualizado": "2026-12-12T01:53:08.022Z",
  "total": {
-  "archivos": 169,
-  "bytes": 363102178
+  "archivos": 170,
+  "bytes": 376452359
  }
 }

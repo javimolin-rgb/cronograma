@@ -1822,11 +1822,12 @@
      "h": 1920,
      "name": "del-primer-mensaje-a-la-obra-reel-v2.mp4",
      "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v2.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v2.mp4",
      "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
      "type": "video/mp4",
      "size": 13350181,
-     "orden": 0
+     "orden": 0,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "543faa8e-21c8-4fbd-8687-ce7975be665e",

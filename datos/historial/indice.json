@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T01:35:44.991Z",
+ "actualizado": "2026-12-13T00:12:27.936Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,9 +8,9 @@
   "2026-12"
  ],
  "total": {
-  "comments": 32,
-  "activity": 863,
-  "notifications": 1099
+  "comments": 36,
+  "activity": 882,
+  "notifications": 1122
  },
  "piezas": {
   "e-c1": {
@@ -94,7 +94,7 @@
    "notifications": 0
   },
   "e-c-personalizables": {
-   "comments": 5,
+   "comments": 9,
    "activity": 2,
    "notifications": 0
   },
@@ -171,7 +171,7 @@
   "309f771f-1276-4384-95ed-3e597aac5756": {
    "comments": 0,
    "activity": 15,
-   "notifications": 21
+   "notifications": 23
   },
   "5ebdd461-a506-4c8c-b849-34c2290c0ae1": {
    "comments": 0,
@@ -190,18 +190,18 @@
   },
   "e2e69c7f-c96f-41d1-9f29-6f57e2be4125": {
    "comments": 0,
-   "activity": 47,
-   "notifications": 78
+   "activity": 49,
+   "notifications": 80
   },
   "01d59c6a-ae8d-4be7-9f59-aec8ddd0168b": {
    "comments": 0,
-   "activity": 35,
-   "notifications": 55
+   "activity": 36,
+   "notifications": 56
   },
   "bb42e33d-36ab-4a0d-a913-b8b5185b775f": {
    "comments": 0,
-   "activity": 8,
-   "notifications": 4
+   "activity": 17,
+   "notifications": 12
   },
   "323a4823-a2d6-4dcf-ba09-8d0f60536507": {
    "comments": 0,
@@ -325,8 +325,8 @@
   },
   "a9c0cdf6-b1db-4020-bcc5-09a31a05743a": {
    "comments": 0,
-   "activity": 4,
-   "notifications": 0
+   "activity": 11,
+   "notifications": 10
   },
   "17cf9096-3d09-40ff-8cff-4d9363c12496": {
    "comments": 0,

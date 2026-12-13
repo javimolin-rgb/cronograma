@@ -95,6 +95,35 @@
    "author": "maca",
    "text": "“Terminaciones” en vez de “acabados”. Las ventanas y los materiales no se eligen a gusto del cliente.",
    "createdAt": "2026-10-09T16:39:00.000Z"
+  },
+  {
+   "id": "e-c-personalizables-d6",
+   "postId": "e-c-personalizables",
+   "author": "maca",
+   "text": "Cambiar “Casa Real - Teno” por “Casa Maitén personalizada”. Sacar la escalera y los elementos de la entrada.",
+   "createdAt": "2026-10-13T14:30:00.000Z"
+  },
+  {
+   "id": "e-c-personalizables-d8",
+   "postId": "e-c-personalizables",
+   "author": "maca",
+   "text": "Textos con letra más grande: en Instagram, lo que no se lee rápido se salta.",
+   "createdAt": "2026-10-13T18:10:00.000Z"
+  },
+  {
+   "id": "e-c-personalizables-d7",
+   "postId": "e-c-personalizables",
+   "author": "maca",
+   "text": "La última lámina es un render: reemplazarla por una foto real, como el resto.",
+   "createdAt": "2026-10-13T18:47:00.000Z"
+  },
+  {
+   "id": "e-c-personalizables-c1",
+   "postId": "e-c-personalizables",
+   "author": "maca",
+   "text": "Aprobado.",
+   "createdAt": "2026-10-13T19:04:00.000Z",
+   "via": "imp"
   }
  ],
  "activity": [
@@ -1986,6 +2015,21 @@
    "createdAt": "2026-10-28T15:41:01.430Z"
   },
   {
+   "id": "df485d43-9823-42e9-a430-2cfddf84acd5",
+   "to": "maca",
+   "from": "javi",
+   "postId": "309f771f-1276-4384-95ed-3e597aac5756",
+   "type": "tagged",
+   "text": "te etiquetó en “Opciones foto portada web”",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Cronograma de contenido",
+   "body": "Javi te etiquetó en “Opciones foto portada web”",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=309f771f-1276-4384-95ed-3e597aac5756",
+   "createdAt": "2026-10-28T15:41:01.430Z"
+  },
+  {
    "id": "087f7ac3-c465-4428-9a1e-1e53efdb2fb2",
    "to": "flavio",
    "from": "javi",
@@ -1993,6 +2037,21 @@
    "type": "review",
    "text": "subió 1 archivo en “Opciones foto portada web” para revisar: Así queda la página con la foto 3, guarde los cambios pero no he publicado, me avisan si está okay para publicar (lo de abajo de la derecha de casa roble se lo dejé hasta que me den el okay para no borrarlo en caso de que prefieran igual la foto anterior)",
    "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Para revisar · Opciones foto portada web",
+   "body": "Javi: Así queda la página con la foto 3, guarde los cambios pero no he publicado, me avisan si está okay para publicar (lo de abajo de la derecha de casa roble se lo dejé hasta que",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=309f771f-1276-4384-95ed-3e597aac5756",
+   "createdAt": "2026-10-28T15:41:01.431Z"
+  },
+  {
+   "id": "17ea0982-1760-44a2-8389-949e91dd3ffc",
+   "to": "maca",
+   "from": "javi",
+   "postId": "309f771f-1276-4384-95ed-3e597aac5756",
+   "type": "review",
+   "text": "subió 1 archivo en “Opciones foto portada web” para revisar: Así queda la página con la foto 3, guarde los cambios pero no he publicado, me avisan si está okay para publicar (lo de abajo de la derecha de casa roble se lo dejé hasta que me den el okay para no borrarlo en caso de que prefieran igual la foto anterior)",
+   "read": false,
    "inApp": true,
    "push": true,
    "title": "Para revisar · Opciones foto portada web",

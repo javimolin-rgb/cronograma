@@ -3676,7 +3676,7 @@
      "sha": "bb5dd532c523019e3ec5f08b856ecb430e424eb8",
      "type": "image/webp",
      "size": 161636,
-     "orden": 1003,
+     "orden": 1012,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3693,7 +3693,7 @@
      "type": "image/webp",
      "size": 161874,
      "extra": true,
-     "orden": 1004
+     "orden": 2
     },
     {
      "id": "de83f849-f457-411a-8b45-851e52070334",
@@ -3708,7 +3708,7 @@
      "sha": "27279b9e041ef1a5947efd67199e8cdbb15f0d5e",
      "type": "image/webp",
      "size": 108536,
-     "orden": 1005,
+     "orden": 1013,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3724,7 +3724,7 @@
      "sha": "1852b7eba93858741d3c5b1e0da277c0a69d27bc",
      "type": "image/webp",
      "size": 132118,
-     "orden": 1006,
+     "orden": 1014,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3740,7 +3740,7 @@
      "sha": "71f7148756723cef20263570abb10055dd6c6de3",
      "type": "image/webp",
      "size": 116722,
-     "orden": 1007,
+     "orden": 1015,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3756,7 +3756,7 @@
      "sha": "4e174610cf5fe4ed400643e07d07ae8eafa33c9e",
      "type": "image/webp",
      "size": 128784,
-     "orden": 1008,
+     "orden": 1016,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3772,7 +3772,7 @@
      "sha": "96e7c6fe20a78bda58aa216899fc753b7074bfce",
      "type": "image/webp",
      "size": 101302,
-     "orden": 1009,
+     "orden": 1017,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3788,7 +3788,7 @@
      "sha": "6a20a2cd5886c869e4a0d5963cfea9b1ab76f1f8",
      "type": "image/webp",
      "size": 115546,
-     "orden": 1010,
+     "orden": 3,
      "extra": true
     },
     {
@@ -3804,7 +3804,7 @@
      "sha": "fd465215449ae180d6a299f1c45b12c5e715ed66",
      "type": "image/webp",
      "size": 59730,
-     "orden": 1011,
+     "orden": 1018,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3820,7 +3820,7 @@
      "sha": "09e5f336bd325db44c658e9e97617dfd6f283ec7",
      "type": "image/webp",
      "size": 77016,
-     "orden": 1012,
+     "orden": 1019,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3836,7 +3836,7 @@
      "sha": "e67ec4b008bd92049c43307385d0ba4da7be9ef0",
      "type": "image/webp",
      "size": 61160,
-     "orden": 1013,
+     "orden": 1020,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3852,7 +3852,7 @@
      "sha": "b15fedc20d469d362a28275ed9687c0484161989",
      "type": "image/webp",
      "size": 97482,
-     "orden": 1014,
+     "orden": 1021,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3868,7 +3868,7 @@
      "sha": "93a6d434d7df10918afda53abfe0d269efb5aa1c",
      "type": "image/webp",
      "size": 70278,
-     "orden": 1015,
+     "orden": 1022,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3884,7 +3884,7 @@
      "sha": "83c52d7d84292b3197681d1b8942f69edbfed3c4",
      "type": "image/webp",
      "size": 87560,
-     "orden": 1016,
+     "orden": 4,
      "extra": true
     },
     {
@@ -3900,7 +3900,7 @@
      "sha": "760a8d2e99d8d1fddcc63eb7cea5077e00017ccf",
      "type": "image/webp",
      "size": 76008,
-     "orden": 1017,
+     "orden": 5,
      "extra": true
     },
     {
@@ -3916,7 +3916,7 @@
      "sha": "6dfe22a5326b5cf9dedb8db68d14f2757588905b",
      "type": "image/webp",
      "size": 99030,
-     "orden": 1018,
+     "orden": 6,
      "extra": true
     },
     {
@@ -3932,7 +3932,7 @@
      "sha": "2957d56f3eb7395141a42288d25e4245b0fcb2bb",
      "type": "image/webp",
      "size": 103464,
-     "orden": 1019,
+     "orden": 7,
      "extra": true
     },
     {
@@ -3948,7 +3948,7 @@
      "sha": "1fc55c91aa89146485c830a32543f6a57dd4f62f",
      "type": "image/webp",
      "size": 77766,
-     "orden": 1020,
+     "orden": 8,
      "extra": true
     },
     {
@@ -3983,11 +3983,44 @@
      "type": "video/mp4",
      "size": 7866261,
      "orden": 1
+    },
+    {
+     "id": "82edb97e-5295-4433-bf39-18ae5e81e28a",
+     "by": "javi",
+     "at": "2026-12-14T15:31:37.342Z",
+     "base": "reel_casa_coihue_musica_nueva",
+     "version": 1,
+     "shaOrigen": "431be309a997cf658fd03b1735f16f5715849d7c",
+     "dur": 48,
+     "w": 1080,
+     "h": 1920,
+     "name": "reel_casa_coihue_musica_nueva-v1.mp4",
+     "path": "archivos/1.-modelos-3d/reel_casa_coihue_musica_nueva-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_coihue_musica_nueva-v1.mp4",
+     "sha": "431be309a997cf658fd03b1735f16f5715849d7c",
+     "type": "video/mp4",
+     "size": 2017588,
+     "orden": 9
+    },
+    {
+     "id": "5fbf9aa8-dcce-4361-90b9-4583ebe9e06a",
+     "by": "javi",
+     "at": "2026-12-14T15:31:42.142Z",
+     "base": "portada_casa_coihue",
+     "version": 2,
+     "shaOrigen": "7374d19961a4426a255806ddb7b0921c6bd3492c",
+     "name": "portada_casa_coihue-v2.webp",
+     "path": "archivos/1.-modelos-3d/portada_casa_coihue-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/portada_casa_coihue-v2.webp",
+     "sha": "8d492b1b52e25ea2d6459c70ba2c712d381faa4b",
+     "type": "image/webp",
+     "size": 88232,
+     "orden": 10
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-11T19:25:16.062Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T15:31:59.184Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T17:45:02.828Z",
@@ -10408,6 +10441,13 @@
  ],
  "comments": [
   {
+   "id": "294266b6-f76c-4f10-86a5-d84f6880ad8b",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "author": "javi",
+   "text": "Subo portada con ajustes y reel con musica alternativa",
+   "createdAt": "2026-12-14T15:31:59.189Z"
+  },
+  {
    "id": "5d7f6aa5-f60c-429e-9ac0-e5c970720087",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14461,6 +14501,26 @@
  ],
  "activity": [
   {
+   "id": "809c03e4-20bd-4ee0-9ce5-dc828b620387",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-14T15:31:59.189Z"
+  },
+  {
+   "id": "1e63b35b-5203-43fe-a784-2e52b137f666",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-14T15:31:59.186Z"
+  },
+  {
    "id": "1ab31676-97a8-4a69-8409-6ecbb8198644",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15391,6 +15451,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ff6f41c6-426e-442d-b0a1-3fffe36ab855",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "review",
+   "text": "subió 2 archivos en “Casa Coihue” para revisar: Subo portada con ajustes y reel con musica alternativa",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi te pide revisar: Subo portada con ajustes y reel con musica alternativa",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-14T15:31:59.189Z"
+  },
+  {
+   "id": "007f3b04-8760-418b-9e3c-8330ba255ce7",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-14T15:31:59.187Z"
+  },
   {
    "id": "131b6dac-f1ed-4b87-9902-35c3560e40e9",
    "to": "javi",

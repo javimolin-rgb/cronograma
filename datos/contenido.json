@@ -2028,6 +2028,21 @@
      "size": 24304,
      "extra": true,
      "orden": 1009
+    },
+    {
+     "id": "46f73efe-058c-4d5b-af97-22d65bfd12fd",
+     "by": "maca",
+     "at": "2026-12-14T20:28:23.824Z",
+     "base": "del-primer-mensaje-a-la-obra-en-6-pasos-1",
+     "version": 1,
+     "shaOrigen": "bbfee2e2544c16791407b0a779c41616f2e31181",
+     "name": "del-primer-mensaje-a-la-obra-en-6-pasos-1-v1.jpg",
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-en-6-pasos-1-v1.jpg",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-en-6-pasos-1-v1.jpg",
+     "sha": "9329c95c0e9c472907a4c08bc9fc9b814574fad0",
+     "type": "image/jpeg",
+     "size": 294215,
+     "extra": true
     }
    ],
    "checklist": [],
@@ -2051,8 +2066,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:27:08.048Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T20:28:23.825Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
    "quitados": [
@@ -15131,6 +15146,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "40eed71e-7365-4e23-8bec-a9d332509337",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-14T20:28:23.831Z"
+  },
   {
    "id": "0048050d-4de5-4f25-800c-dda37131ddd6",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",

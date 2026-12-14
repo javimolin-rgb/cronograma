@@ -8993,7 +8993,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:23:13.114Z",
+   "updatedAt": "2026-12-14T20:23:24.866Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -10734,6 +10734,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "3f10f41f-a255-4eb3-977e-7dbc5cd3f1d2",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "javi",
+   "text": "Estas son algunas de las alternativas para que las revises, esta todo subido en el crono",
+   "fileIds": [
+    "6fb287b7-9413-4249-b5d3-390d713d4992"
+   ],
+   "createdAt": "2026-12-14T20:23:24.867Z"
+  },
   {
    "id": "cef4796a-5afe-4277-8e74-2faa4dc30b8f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
@@ -15106,6 +15116,16 @@
  ],
  "activity": [
   {
+   "id": "eb80b9f2-b570-48f2-9a55-5b598888ab6b",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:23:24.869Z"
+  },
+  {
    "id": "8a4eda7d-d601-419b-82af-92157e8cec8b",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -16685,6 +16705,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "bd365e2c-fa24-4ff4-9423-4208f36fffdb",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Estas son algunas de las alternativas para que las revises, esta todo subido en …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi comentó: Estas son algunas de las alternativas para que las revises, esta todo subido en …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T20:23:24.869Z"
+  },
   {
    "id": "6323ab5d-0ca0-45d2-87da-e59daee30089",
    "to": "flavio",
@@ -22497,8 +22532,8 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|javi",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "javi",
-   "at": "2026-12-14T20:18:16.972Z",
-   "hasta": "2026-12-14T20:18:16.971Z",
+   "at": "2026-12-14T20:23:24.867Z",
+   "hasta": "2026-12-14T20:23:24.866Z",
    "que": "comentario"
   },
   {

@@ -14420,6 +14420,16 @@
  ],
  "activity": [
   {
+   "id": "5b2a081d-d0c4-4484-9490-51ac5ee87f37",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Flavio y Maca: está esperando tu respuesta",
+   "meta": null,
+   "createdAt": "2026-12-14T15:16:17.261Z"
+  },
+  {
    "id": "6caee6b2-77b2-4954-9328-909c5ec52121",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -15300,6 +15310,38 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b185392f-5d8d-452a-881a-5b5cc6118d8c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T15:16:17.261Z"
+  },
+  {
+   "id": "e8efdacf-0fa5-4f97-a504-79ea7ace181d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T15:16:17.261Z"
+  },
   {
    "id": "e937beb3-673e-4540-99a5-09bb44d04724",
    "to": "flavio",

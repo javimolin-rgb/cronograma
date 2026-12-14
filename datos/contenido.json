@@ -3900,7 +3900,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T23:09:32.588Z",
+   "updatedAt": "2026-12-14T23:11:15.562Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10829,6 +10829,16 @@
  ],
  "comments": [
   {
+   "id": "904f64de-1178-496f-a888-8ef02cff21eb",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "La idea es más sensación de estar con la playa rica al frente… osea bajar a la playa",
+   "fileIds": [
+    "0e4bf9c0-f341-4f7c-bd2e-c95ab9837bca"
+   ],
+   "createdAt": "2026-12-14T23:11:15.564Z"
+  },
+  {
    "id": "287050da-7cc5-4c0f-a6b0-efbfcdb1a57f",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15305,6 +15315,16 @@
  ],
  "activity": [
   {
+   "id": "87171280-15a3-4be7-965e-cc988862a768",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T23:11:15.564Z"
+  },
+  {
    "id": "efac23b1-2042-4e88-ae57-e303bea741ad",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17054,6 +17074,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5ae35036-3d93-4e7e-80c8-147047d2b282",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: La idea es más sensación de estar con la playa rica al frente… osea bajar a la p…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: La idea es más sensación de estar con la playa rica al frente… osea bajar a la p…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:11:15.565Z"
+  },
+  {
+   "id": "76370ba9-0869-4093-b9f2-54e3aa52f62b",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: La idea es más sensación de estar con la playa rica al frente… osea bajar a la p…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: La idea es más sensación de estar con la playa rica al frente… osea bajar a la p…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:11:15.565Z"
+  },
   {
    "id": "5ff6a56f-09a1-4677-87f7-e162c3d75ac2",
    "to": "javi",
@@ -23122,8 +23172,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T23:09:32.590Z",
-   "hasta": "2026-12-14T23:09:32.588Z",
+   "at": "2026-12-14T23:11:15.564Z",
+   "hasta": "2026-12-14T23:11:15.562Z",
    "que": "comentario"
   },
   {

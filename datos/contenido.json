@@ -155,7 +155,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T20:13:10.191Z",
+   "updatedAt": "2026-12-14T20:44:29.857Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -10751,6 +10751,17 @@
  ],
  "comments": [
   {
+   "id": "f14ba0fb-4f27-4855-9587-436595e8acca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesitamos algo más creativo, que genere impacto.",
+   "fileIds": [
+    "1027bd87-756d-49aa-91a8-0be553f83b7f",
+    "8c89db3c-41ae-4933-bf3d-f2d5763e58ff"
+   ],
+   "createdAt": "2026-12-14T20:44:29.866Z"
+  },
+  {
    "id": "877c215c-41bb-4054-972c-a9cf85d1aad1",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -15154,6 +15165,16 @@
  ],
  "activity": [
   {
+   "id": "ade95f33-b07c-459f-8c89-e464797dfd7e",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:44:29.870Z"
+  },
+  {
    "id": "ade7ccc5-0847-468b-8010-438accd311cc",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16813,6 +16834,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8a7e51de-b3d3-4446-9781-acad09a3b003",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T20:44:29.872Z"
+  },
+  {
+   "id": "3bc731c0-6d32-41d5-8c65-d18c6f592b43",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T20:44:29.872Z"
+  },
   {
    "id": "276cb48b-29f5-4d53-9be6-8f0f1127c8d5",
    "to": "flavio",
@@ -22611,9 +22662,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T20:14:18.506Z",
-   "hasta": "2026-12-14T20:13:10.191Z",
-   "que": "pieza"
+   "at": "2026-12-14T20:44:29.865Z",
+   "hasta": "2026-12-14T20:44:29.857Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

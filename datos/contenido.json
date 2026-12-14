@@ -91,8 +91,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:06:17.244Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T19:39:40.155Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "17a2f6fb-a11f-4b6c-b7aa-55e777a33d1f",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Gracias Javi!!! Jaja… se lee bien raro en transcripción pero sirve pa tener seguimiento… si hay dudas escuchamos el audio o hablamos 😘",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:39:40.158Z"
+  },
+  {
    "id": "c0a4df3f-cf10-4bf2-bc13-d966235bdc52",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "author": "maca",
@@ -14818,6 +14826,16 @@
  ],
  "activity": [
   {
+   "id": "adbcfee1-d5fe-44d8-a673-e37946fa9f83",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:39:40.166Z"
+  },
+  {
    "id": "81c3715f-d8f8-4e3a-b2f8-e7838c8c1a6a",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -16084,6 +16102,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7e54ceae-576f-4190-91a7-bf808d0ee006",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi!!! Jaja… se lee bien raro en transcripción pero sirve pa tener segu…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias Javi!!! Jaja… se lee bien raro en transcripción pero sirve pa tener segu…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:39:40.168Z"
+  },
+  {
+   "id": "9b9a633a-0f87-4d95-a705-0cd63822668a",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi!!! Jaja… se lee bien raro en transcripción pero sirve pa tener segu…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias Javi!!! Jaja… se lee bien raro en transcripción pero sirve pa tener segu…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:39:40.167Z"
+  },
   {
    "id": "82e4322d-3e57-4a3a-9058-ad027b28aeca",
    "to": "javi",
@@ -21027,9 +21075,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T19:36:48.500Z",
-   "hasta": "2026-12-14T19:06:17.244Z",
-   "que": "pieza"
+   "at": "2026-12-14T19:39:40.157Z",
+   "hasta": "2026-12-14T19:39:40.155Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

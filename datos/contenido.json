@@ -10698,16 +10698,6 @@
  ],
  "comments": [
   {
-   "id": "abd5844e-c254-4fd2-8746-3d76f8361270",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "author": "javi",
-   "text": "@Maca En esta captura puedes ver todo el contenido que está bajo esa categoría, hay hartos",
-   "fileIds": [
-    "9673a178-901d-46c0-9c8f-5139e1ecce13"
-   ],
-   "createdAt": "2026-12-14T20:13:46.079Z"
-  },
-  {
    "id": "8593ce2a-c0f7-4c9c-993f-994925f47644",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15036,6 +15026,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "dedab9f8-2981-4100-8789-18a2cdb30c0e",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "borró un comentario de Javi",
+   "meta": null,
+   "createdAt": "2026-12-14T20:17:17.825Z"
+  },
   {
    "id": "0314cf42-609a-4f1d-ab57-3dd6d30a572f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",

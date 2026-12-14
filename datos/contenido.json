@@ -8831,7 +8831,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T19:33:14.755Z",
+   "updatedAt": "2026-12-14T19:34:25.940Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -10572,6 +10572,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "c0a4df3f-cf10-4bf2-bc13-d966235bdc52",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "maca",
+   "text": "Si tienes fotos, le damos con eso",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:34:25.942Z"
+  },
   {
    "id": "0de5decf-c8b6-4b16-a0c7-3678ff9d1ba7",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
@@ -14810,6 +14818,16 @@
  ],
  "activity": [
   {
+   "id": "81c3715f-d8f8-4e3a-b2f8-e7838c8c1a6a",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:34:25.942Z"
+  },
+  {
    "id": "5b2ac37d-4dd6-46a5-a019-8bbeed2bfaca",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -16066,6 +16084,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "82e4322d-3e57-4a3a-9058-ad027b28aeca",
+   "to": "javi",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "supervision",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Si tienes fotos, le damos con eso",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Si tienes fotos, le damos con eso",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T19:34:25.943Z"
+  },
+  {
+   "id": "69c6470c-2c1c-4f8f-9291-c80a7da7d2f4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Si tienes fotos, le damos con eso",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Si tienes fotos, le damos con eso",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T19:34:25.943Z"
+  },
   {
    "id": "ad6bcfae-befb-4455-8ff2-3af519afb1a4",
    "to": "javi",
@@ -21074,8 +21122,8 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|maca",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "maca",
-   "at": "2026-12-14T19:33:14.761Z",
-   "hasta": "2026-12-14T19:33:14.755Z",
+   "at": "2026-12-14T19:34:25.942Z",
+   "hasta": "2026-12-14T19:34:25.940Z",
    "que": "comentario"
   },
   {

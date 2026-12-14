@@ -1914,8 +1914,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T15:53:39.230Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T15:56:19.055Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10441,6 +10441,16 @@
  ],
  "comments": [
   {
+   "id": "f0366830-3b47-45e0-b9c2-e86fe3b7a23f",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "este que es el que está subido con los ajustes",
+   "fileIds": [
+    "7a94ff28-f071-4824-876a-690764115601"
+   ],
+   "createdAt": "2026-12-14T15:56:19.056Z"
+  },
+  {
    "id": "c87d280f-692e-4ec0-adf8-8e8e0da29ffa",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14525,6 +14535,16 @@
  ],
  "activity": [
   {
+   "id": "de3ca850-8278-499a-a86f-c5ea8d63a2e4",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T15:56:19.057Z"
+  },
+  {
    "id": "c9a59619-7af1-4b02-bdee-51ac9b34c5a8",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15505,6 +15525,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2465775d-285d-4012-be62-50eca6ec1cd9",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: este que es el que está subido con los ajustes",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: este que es el que está subido con los ajustes",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:56:19.059Z"
+  },
+  {
+   "id": "d085f685-6500-47ea-a364-b8a3953957f6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: este que es el que está subido con los ajustes",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: este que es el que está subido con los ajustes",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:56:19.058Z"
+  },
   {
    "id": "0941131c-bdba-416a-845a-29bd19539e22",
    "to": "javi",
@@ -19876,9 +19926,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T15:54:43.674Z",
-   "hasta": "2026-12-14T15:53:39.230Z",
-   "que": "pieza"
+   "at": "2026-12-14T15:56:19.056Z",
+   "hasta": "2026-12-14T15:56:19.055Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

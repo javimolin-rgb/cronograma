@@ -91,7 +91,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T16:03:42.264Z",
+   "updatedAt": "2026-12-14T19:06:17.244Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "f2261565-959b-4ad5-88a9-2b84b53a554e",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento por aquí con respecto al cartel cualquier cosa nos cuentas De de los propuesta, la que más nos tinka sería la que es con imagen como lo hablamos que también podía hacer una alternativa. La idea es que fuera una imagen más difuminada que no esté como tan apartada del texto propiamente tal no sé si me explico y tal vez no con ese fondo te fijas ahí no con ese color tendríamos que verlo ahí. Tal vez si se difumina un poco más la imagen se vea como más entretenida E y tendría que ser una imagen de una casa en este caso si tiene que ser un rénder porque no podemos ocupar una casa de algún cliente. En este caso ideal pudiese ser tal vez la casa Wigan puede funcionar bien para cambiar un poquitito lo que se ve siempre que es la de un piso. Podríamos probar con alguna rénder bonito de esas y darle una vuelta, un poquitito más al texto siguiendo esa línea Tal vez la forma de llamarlos como a a contactarnos, puede ser otro más que cotiza con nosotros o algo así. No sé alguien algo más como más creativo, pero por ahí va la cosa por por por por por la imagen y ti ___ ___ __________ algo algo más con respecto al texto eso. Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:06:17.244Z"
+  },
+  {
    "id": "db6c6be6-e24e-40e7-8aad-c1c38e570138",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14754,6 +14762,16 @@
  ],
  "activity": [
   {
+   "id": "54cc1d9c-bf17-4873-8669-2edbdb13032a",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:06:17.247Z"
+  },
+  {
    "id": "17c69f07-f04f-45c7-a5dc-416775794b7d",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15930,6 +15948,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2f15136a-3278-4677-8f6e-f7db4817eec2",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:06:17.247Z"
+  },
+  {
+   "id": "3237e3ce-adc6-4188-b11c-0f4a80cf52a9",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:06:17.247Z"
+  },
   {
    "id": "7237934b-3735-4e30-bdd8-c241f615188a",
    "to": "javi",
@@ -20605,9 +20653,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "javi",
-   "at": "2026-12-14T19:05:51.124Z",
-   "hasta": "2026-12-14T16:03:42.264Z",
-   "que": "pieza"
+   "at": "2026-12-14T19:06:17.244Z",
+   "hasta": "2026-12-14T19:06:17.244Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|flavio",

@@ -10744,16 +10744,6 @@
    "createdAt": "2026-12-14T20:18:47.291Z"
   },
   {
-   "id": "f11a6d85-ab89-482c-bf3f-fe2f05148e2c",
-   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "author": "javi",
-   "text": "@Maca la idea es que sean de la categoría de video lifestyle para que continuemos con el orden que establecimos de publicacion más emotiva de video (el de tijeral viene después como carrusel de imagenes). en la vista del calendario en carta gantt se pueden apreciar mejor cuales son las propuestas en esa categoría. Te dejo una captura igual donde se ven los que son de esa categoría, hay varios para que los revises",
-   "fileIds": [
-    "cbf26b74-9c51-4ee2-bc16-c40f9ec1b81a"
-   ],
-   "createdAt": "2026-12-14T20:18:16.972Z"
-  },
-  {
    "id": "f4dd01d8-f3ec-4bbe-b983-b775c6697eca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -15090,6 +15080,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "762e383d-657e-4cb2-a1d9-5309ef6e42a2",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "comment",
+   "text": "borró un comentario de Javi",
+   "meta": null,
+   "createdAt": "2026-12-14T20:22:03.227Z"
+  },
   {
    "id": "86ecd48e-f1b4-47ac-b38e-e18ca064080e",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",

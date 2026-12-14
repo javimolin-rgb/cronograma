@@ -91,7 +91,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:39:40.155Z",
+   "updatedAt": "2026-12-14T19:42:25.533Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "dd5dc12d-4755-48ed-af0b-9da2953790a9",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "En resumen: \nOcupar render de casa Huingan \nHacer otra propuesta de texto \nMantener datos contactos \nIntegrar con difuminado o como se vea bien la foto de la casa con el resto del cartel. \nQue no se vean como “ aislados”",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:42:25.534Z"
+  },
+  {
    "id": "17a2f6fb-a11f-4b6c-b7aa-55e777a33d1f",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -14826,6 +14834,16 @@
  ],
  "activity": [
   {
+   "id": "96726511-fde7-41d6-957d-9f75856bd748",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:42:25.535Z"
+  },
+  {
    "id": "adbcfee1-d5fe-44d8-a673-e37946fa9f83",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16102,6 +16120,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2de68bbc-51a6-4206-baf2-d0af79000aca",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: En resumen: \nOcupar render de casa Huingan \nHacer otra propuesta de texto \nMante…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: En resumen: \nOcupar render de casa Huingan \nHacer otra propuesta de texto \nMante…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:42:25.536Z"
+  },
+  {
+   "id": "82d79e2b-555d-4d73-bceb-f7a3b4e82715",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: En resumen: \nOcupar render de casa Huingan \nHacer otra propuesta de texto \nMante…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: En resumen: \nOcupar render de casa Huingan \nHacer otra propuesta de texto \nMante…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:42:25.535Z"
+  },
   {
    "id": "7e54ceae-576f-4190-91a7-bf808d0ee006",
    "to": "javi",
@@ -21075,8 +21123,8 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T19:39:40.157Z",
-   "hasta": "2026-12-14T19:39:40.155Z",
+   "at": "2026-12-14T19:42:25.534Z",
+   "hasta": "2026-12-14T19:42:25.533Z",
    "que": "comentario"
   },
   {

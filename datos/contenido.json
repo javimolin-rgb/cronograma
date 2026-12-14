@@ -1914,8 +1914,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:04:09.044Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T16:06:10.040Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10441,6 +10441,14 @@
  ],
  "comments": [
   {
+   "id": "3e0743d0-b574-46a1-89d2-fd850b91886f",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "@Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que he generado en la parte de marca que te tinquen más? quieres que cambie por completo la voz del tipo?",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:06:10.041Z"
+  },
+  {
    "id": "345c2ede-8853-4332-abb9-7ecedc1ffaf2",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14567,6 +14575,16 @@
  ],
  "activity": [
   {
+   "id": "07b36658-3fb4-4553-a6a2-e7cebaa3dec0",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:06:10.043Z"
+  },
+  {
    "id": "6f4bd595-cf65-494f-a021-5ee31f4e4bac",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15597,6 +15615,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "bcf0e7db-23c9-4c13-9910-2a6a1be8b59b",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: @Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:06:10.043Z"
+  },
+  {
+   "id": "186eec03-0541-408a-8504-f60d649e18c7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te mencionó: @Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:06:10.043Z"
+  },
   {
    "id": "2bbf640f-e93f-46c1-b2b5-91bf1a5252d1",
    "to": "javi",
@@ -20124,9 +20172,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T16:05:15.008Z",
-   "hasta": "2026-12-14T16:04:09.044Z",
-   "que": "pieza"
+   "at": "2026-12-14T16:06:10.041Z",
+   "hasta": "2026-12-14T16:06:10.040Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

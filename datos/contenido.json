@@ -91,8 +91,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T15:50:44.328Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T16:03:42.264Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -10441,6 +10441,14 @@
  ],
  "comments": [
   {
+   "id": "5288f650-e047-452f-bf64-7524ac8d498b",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "@Maca dale.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:03:42.264Z"
+  },
+  {
    "id": "21cbbf9e-f3b6-449f-91d3-4538ae009473",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "author": "javi",
@@ -14551,6 +14559,16 @@
  ],
  "activity": [
   {
+   "id": "ab48008d-e715-4ddd-887d-6025e2c50cf2",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:03:42.265Z"
+  },
+  {
    "id": "c287323b-f23d-4491-b018-32aebf5066e8",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -15561,6 +15579,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "01267634-3fc8-4485-aeec-9fb0cceb9474",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Maca dale.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: @Maca dale.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T16:03:42.266Z"
+  },
+  {
+   "id": "f2a8d91d-0e86-466c-bcf2-494376bb1d27",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Maca dale.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te mencionó: @Maca dale.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T16:03:42.265Z"
+  },
   {
    "id": "b80c1c44-76e8-4ce4-a5bd-931b861e3958",
    "to": "flavio",
@@ -19864,9 +19912,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "javi",
-   "at": "2026-12-14T16:03:02.304Z",
-   "hasta": "2026-12-14T15:50:44.328Z",
-   "que": "pieza"
+   "at": "2026-12-14T16:03:42.264Z",
+   "hasta": "2026-12-14T16:03:42.264Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|flavio",

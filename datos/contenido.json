@@ -8699,8 +8699,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T15:16:07.806Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T16:00:57.988Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
   },
@@ -10440,6 +10440,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "185b0d47-7a67-4d63-8613-a50dc5522228",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "maca",
+   "text": "Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publicaciones.  Necesitamos algo con menos texto informativo y que llame la atención de nuestro target. \nAtenta a 💡 ideas! 😉☺️\nImágenes reales siempre aportan.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:00:57.992Z"
+  },
   {
    "id": "f0366830-3b47-45e0-b9c2-e86fe3b7a23f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
@@ -14535,6 +14543,16 @@
  ],
  "activity": [
   {
+   "id": "e5da7e9a-d30c-4c8e-a1c4-90d081a77c40",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:00:57.993Z"
+  },
+  {
    "id": "de3ca850-8278-499a-a86f-c5ea8d63a2e4",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15525,6 +15543,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "dcb3bfe9-7b6b-4b90-b8c2-d15ff579369d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "supervision",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publi…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publi…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T16:00:57.994Z"
+  },
+  {
+   "id": "acf3b78f-3860-486a-97c8-db9401612cc6",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publi…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Maca comentó: Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publi…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T16:00:57.993Z"
+  },
   {
    "id": "2465775d-285d-4012-be62-50eca6ec1cd9",
    "to": "flavio",
@@ -19854,9 +19902,9 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|maca",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "maca",
-   "at": "2026-12-14T15:54:42.152Z",
-   "hasta": "2026-12-14T15:16:07.806Z",
-   "que": "pieza"
+   "at": "2026-12-14T16:00:57.991Z",
+   "hasta": "2026-12-14T16:00:57.988Z",
+   "que": "comentario"
   },
   {
    "id": "b7258377-7bcd-4a03-b7d4-ed25bf0220e4|maca",

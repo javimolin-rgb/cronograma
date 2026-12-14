@@ -1968,8 +1968,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T17:47:41.904Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T19:07:29.739Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "a7edcf73-5307-40f8-b932-808baa6cb278",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "@Maca Te subí varias opciones de video, a cual te refieres?",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:07:29.740Z"
+  },
+  {
    "id": "f2261565-959b-4ad5-88a9-2b84b53a554e",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "javi",
@@ -14762,6 +14770,16 @@
  ],
  "activity": [
   {
+   "id": "97df5df4-45a4-4d66-9ff5-1e532467363d",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:07:29.741Z"
+  },
+  {
    "id": "54cc1d9c-bf17-4873-8669-2edbdb13032a",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -15948,6 +15966,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8b6cd7ec-3575-445b-9ec7-c81d98f17f3a",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Te subí varias opciones de video, a cual te refieres?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: @Maca Te subí varias opciones de video, a cual te refieres?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:07:29.741Z"
+  },
+  {
+   "id": "0dba89a4-94f0-4f50-9d9e-bbbff5efaf80",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Te subí varias opciones de video, a cual te refieres?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te mencionó: @Maca Te subí varias opciones de video, a cual te refieres?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:07:29.741Z"
+  },
   {
    "id": "2f15136a-3278-4677-8f6e-f7db4817eec2",
    "to": "maca",
@@ -20815,9 +20863,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T19:07:03.516Z",
-   "hasta": "2026-12-14T17:47:41.904Z",
-   "que": "pieza"
+   "at": "2026-12-14T19:07:29.740Z",
+   "hasta": "2026-12-14T19:07:29.739Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

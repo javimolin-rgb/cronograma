@@ -15604,13 +15604,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letra…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letra…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T16:04:09.045Z"
+   "createdAt": "2026-12-14T16:04:09.045Z",
+   "readAt": "2026-12-14T16:05:14.208Z"
   },
   {
    "id": "c3750347-7be5-4f97-9bb3-b4dec3080539",
@@ -20123,9 +20124,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T15:56:19.056Z",
-   "hasta": "2026-12-14T15:56:19.055Z",
-   "que": "comentario"
+   "at": "2026-12-14T16:05:15.008Z",
+   "hasta": "2026-12-14T16:04:09.044Z",
+   "que": "pieza"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

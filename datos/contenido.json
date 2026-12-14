@@ -1914,8 +1914,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T15:18:24.060Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T15:29:42.569Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10408,6 +10408,14 @@
  ],
  "comments": [
   {
+   "id": "a590ce3a-0bdd-4254-a275-50986e2b0eed",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Super la portada nueva . Ok",
+   "fileIds": [],
+   "createdAt": "2026-12-14T15:29:42.574Z"
+  },
+  {
    "id": "734ff147-c374-4c21-bcdf-8ca26998205e",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "javi",
@@ -14445,6 +14453,16 @@
  ],
  "activity": [
   {
+   "id": "b0eee931-1346-4ce6-bd16-3edc1860268f",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T15:29:42.578Z"
+  },
+  {
    "id": "698a4d47-250a-4c16-8b3d-247955870b66",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15355,6 +15373,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "62143ab8-8adc-476e-bbb5-abf317fd6c30",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Super la portada nueva . Ok",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Super la portada nueva . Ok",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:29:42.580Z"
+  },
+  {
+   "id": "2956d4ed-c538-4fb1-abe4-82c13d6d5ec3",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Super la portada nueva . Ok",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Super la portada nueva . Ok",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:29:42.579Z"
+  },
   {
    "id": "59ba6108-acac-4bbb-aa3b-8b4931b746eb",
    "to": "maca",
@@ -19524,9 +19572,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T15:27:20.284Z",
-   "hasta": "2026-12-14T15:18:24.060Z",
-   "que": "pieza"
+   "at": "2026-12-14T15:29:42.573Z",
+   "hasta": "2026-12-14T15:29:42.569Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

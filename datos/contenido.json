@@ -2051,7 +2051,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:24:53.257Z",
+   "updatedAt": "2026-12-14T20:26:10.566Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
@@ -10735,6 +10735,14 @@
  ],
  "comments": [
   {
+   "id": "3806911f-e903-4e76-8339-2504500067ac",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "La portada que dejaste NO es!!! Era la otra",
+   "fileIds": [],
+   "createdAt": "2026-12-14T20:26:10.568Z"
+  },
+  {
    "id": "b512e9d0-c3cd-4382-a34c-8ee279a02b6f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -15124,6 +15132,16 @@
  ],
  "activity": [
   {
+   "id": "dc9c9c64-106a-4942-8d68-ff7c209fb8bc",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:26:10.568Z"
+  },
+  {
    "id": "8737721b-5847-4b20-b979-284525402de2",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16723,6 +16741,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "1d0ce134-82cd-45c8-895f-013baf1909c6",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: La portada que dejaste NO es!!! Era la otra",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: La portada que dejaste NO es!!! Era la otra",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:26:10.569Z"
+  },
+  {
+   "id": "72c2be20-6f5d-4254-87bd-3f13fccdf873",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: La portada que dejaste NO es!!! Era la otra",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: La portada que dejaste NO es!!! Era la otra",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:26:10.569Z"
+  },
   {
    "id": "f08ebe0e-52c4-4ddf-a439-2765d9a4218d",
    "to": "javi",
@@ -22558,8 +22606,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T20:24:53.261Z",
-   "hasta": "2026-12-14T20:24:53.257Z",
+   "at": "2026-12-14T20:26:10.568Z",
+   "hasta": "2026-12-14T20:26:10.566Z",
    "que": "comentario"
   },
   {

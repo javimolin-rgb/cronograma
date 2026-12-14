@@ -3932,7 +3932,7 @@
      "sha": "bb5dd532c523019e3ec5f08b856ecb430e424eb8",
      "type": "image/webp",
      "size": 161636,
-     "orden": 1012,
+     "orden": 1003,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3949,7 +3949,7 @@
      "type": "image/webp",
      "size": 161874,
      "extra": true,
-     "orden": 2
+     "orden": 1004
     },
     {
      "id": "de83f849-f457-411a-8b45-851e52070334",
@@ -3964,7 +3964,7 @@
      "sha": "27279b9e041ef1a5947efd67199e8cdbb15f0d5e",
      "type": "image/webp",
      "size": 108536,
-     "orden": 1013,
+     "orden": 1005,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3980,7 +3980,7 @@
      "sha": "1852b7eba93858741d3c5b1e0da277c0a69d27bc",
      "type": "image/webp",
      "size": 132118,
-     "orden": 1014,
+     "orden": 1006,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -3996,7 +3996,7 @@
      "sha": "71f7148756723cef20263570abb10055dd6c6de3",
      "type": "image/webp",
      "size": 116722,
-     "orden": 1015,
+     "orden": 1007,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4012,7 +4012,7 @@
      "sha": "4e174610cf5fe4ed400643e07d07ae8eafa33c9e",
      "type": "image/webp",
      "size": 128784,
-     "orden": 1016,
+     "orden": 1008,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4028,7 +4028,7 @@
      "sha": "96e7c6fe20a78bda58aa216899fc753b7074bfce",
      "type": "image/webp",
      "size": 101302,
-     "orden": 1017,
+     "orden": 1009,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4044,7 +4044,7 @@
      "sha": "6a20a2cd5886c869e4a0d5963cfea9b1ab76f1f8",
      "type": "image/webp",
      "size": 115546,
-     "orden": 3,
+     "orden": 1010,
      "extra": true
     },
     {
@@ -4060,7 +4060,7 @@
      "sha": "fd465215449ae180d6a299f1c45b12c5e715ed66",
      "type": "image/webp",
      "size": 59730,
-     "orden": 1018,
+     "orden": 1011,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4076,7 +4076,7 @@
      "sha": "09e5f336bd325db44c658e9e97617dfd6f283ec7",
      "type": "image/webp",
      "size": 77016,
-     "orden": 1019,
+     "orden": 1012,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4092,7 +4092,7 @@
      "sha": "e67ec4b008bd92049c43307385d0ba4da7be9ef0",
      "type": "image/webp",
      "size": 61160,
-     "orden": 1020,
+     "orden": 1013,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4108,7 +4108,7 @@
      "sha": "b15fedc20d469d362a28275ed9687c0484161989",
      "type": "image/webp",
      "size": 97482,
-     "orden": 1021,
+     "orden": 1014,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4124,7 +4124,7 @@
      "sha": "93a6d434d7df10918afda53abfe0d269efb5aa1c",
      "type": "image/webp",
      "size": 70278,
-     "orden": 1022,
+     "orden": 1015,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -4140,7 +4140,7 @@
      "sha": "83c52d7d84292b3197681d1b8942f69edbfed3c4",
      "type": "image/webp",
      "size": 87560,
-     "orden": 4,
+     "orden": 1016,
      "extra": true
     },
     {
@@ -4156,7 +4156,7 @@
      "sha": "760a8d2e99d8d1fddcc63eb7cea5077e00017ccf",
      "type": "image/webp",
      "size": 76008,
-     "orden": 5,
+     "orden": 1017,
      "extra": true
     },
     {
@@ -4172,7 +4172,7 @@
      "sha": "6dfe22a5326b5cf9dedb8db68d14f2757588905b",
      "type": "image/webp",
      "size": 99030,
-     "orden": 6,
+     "orden": 1018,
      "extra": true
     },
     {
@@ -4188,7 +4188,7 @@
      "sha": "2957d56f3eb7395141a42288d25e4245b0fcb2bb",
      "type": "image/webp",
      "size": 103464,
-     "orden": 7,
+     "orden": 1019,
      "extra": true
     },
     {
@@ -4204,7 +4204,7 @@
      "sha": "1fc55c91aa89146485c830a32543f6a57dd4f62f",
      "type": "image/webp",
      "size": 77766,
-     "orden": 8,
+     "orden": 1020,
      "extra": true
     },
     {
@@ -4220,7 +4220,7 @@
      "sha": "1ae73720ddca6a77caaa2b03e3871f32a625ddcd",
      "type": "image/webp",
      "size": 88520,
-     "orden": 0
+     "orden": 1021
     },
     {
      "id": "4ff4c6f3-d7b4-4747-a285-481096bfb5f9",
@@ -4238,7 +4238,8 @@
      "sha": "93e3f7b45f3881e941551b04232c1b4dda78c1e0",
      "type": "video/mp4",
      "size": 7866261,
-     "orden": 1
+     "orden": 1022,
+     "extra": true
     },
     {
      "id": "82edb97e-5295-4433-bf39-18ae5e81e28a",
@@ -4256,7 +4257,7 @@
      "sha": "431be309a997cf658fd03b1735f16f5715849d7c",
      "type": "video/mp4",
      "size": 2017588,
-     "orden": 9
+     "orden": 0
     },
     {
      "id": "5fbf9aa8-dcce-4361-90b9-4583ebe9e06a",
@@ -4271,12 +4272,12 @@
      "sha": "8d492b1b52e25ea2d6459c70ba2c712d381faa4b",
      "type": "image/webp",
      "size": 88232,
-     "orden": 10
+     "orden": 1
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:19:50.997Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T20:16:06.231Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T17:45:02.828Z",
@@ -15044,6 +15045,16 @@
  ],
  "activity": [
   {
+   "id": "3f57f8e9-fc6f-4f6c-89a7-4b1e48d09a70",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-14T20:16:06.232Z"
+  },
+  {
    "id": "e3271a6a-1c24-4197-8210-a4a99ea80607",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16480,6 +16491,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "19c3daf4-bc82-485e-b254-287bc93823e5",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-14T20:16:06.232Z"
+  },
   {
    "id": "f4a66306-2d99-4ffd-a7c2-b0c3e8ead12d",
    "to": "flavio",

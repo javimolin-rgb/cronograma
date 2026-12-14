@@ -16457,13 +16457,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:12:14.447Z"
+   "createdAt": "2026-12-14T20:12:14.447Z",
+   "readAt": "2026-12-14T20:13:26.264Z"
   },
   {
    "id": "44fceb8d-7af3-4c3c-b8e4-07a910b1c44a",
@@ -21955,9 +21956,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T19:28:00.680Z",
-   "hasta": "2026-12-14T19:28:00.676Z",
-   "que": "comentario"
+   "at": "2026-12-14T20:13:26.264Z",
+   "hasta": "2026-12-14T20:12:14.442Z",
+   "que": "pieza"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

@@ -3675,8 +3675,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:07:44.894Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T19:49:59.975Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-14T16:24:09.801Z",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "22a4d3c8-fa03-4ea1-b506-9a665cad6cbd",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Hola! Los textos tendrán ajustes pero eso lo vemos después.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:49:59.976Z"
+  },
+  {
    "id": "78a0566a-480e-410d-a209-d1ccb8b30389",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -14850,6 +14858,16 @@
  ],
  "activity": [
   {
+   "id": "39a18bca-860a-4b17-85a6-90d5a88dd78b",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:49:59.977Z"
+  },
+  {
    "id": "f658d8a4-92f7-4a9c-9e40-15f7cc125997",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16156,6 +16174,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d48a581a-2fef-4c10-b3f6-95e705c91367",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Hola! Los textos tendrán ajustes pero eso lo vemos después.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Hola! Los textos tendrán ajustes pero eso lo vemos después.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:49:59.977Z"
+  },
+  {
+   "id": "a3595f78-d145-4a12-9d27-cdc281cd8d40",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Hola! Los textos tendrán ajustes pero eso lo vemos después.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Hola! Los textos tendrán ajustes pero eso lo vemos después.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:49:59.977Z"
+  },
   {
    "id": "ecf0f0a4-19ce-437b-88d2-e4ceb80b85ef",
    "to": "javi",
@@ -21204,9 +21252,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T19:46:48.721Z",
-   "hasta": "2026-12-14T19:07:44.894Z",
-   "que": "pieza"
+   "at": "2026-12-14T19:49:59.976Z",
+   "hasta": "2026-12-14T19:49:59.975Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

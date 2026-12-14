@@ -16949,13 +16949,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "review",
    "text": "subió 5 archivos en “Casa Ciprés” para revisar: Imagenes con vistas actualizadas subidas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te pide revisar: Imagenes con vistas actualizadas subidas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T22:39:19.588Z"
+   "createdAt": "2026-12-14T22:39:19.588Z",
+   "readAt": "2026-12-14T22:49:23.193Z"
   },
   {
    "id": "02ec0281-d264-4463-aa8a-20ec562731f6",
@@ -16979,13 +16980,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "update",
    "text": "editó “Casa Ciprés” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Casa Ciprés",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T22:39:19.588Z"
+   "createdAt": "2026-12-14T22:39:19.588Z",
+   "readAt": "2026-12-14T22:49:23.191Z"
   },
   {
    "id": "68ce75e0-ea9e-43ba-8b9c-8ba375d55c4d",
@@ -17009,13 +17011,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “CARTEL HORZINOTAL”: Voy a darle una vuelta para proponerte ideas. Pero estos tex",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi le puso 👍 a tu comentario: Voy a darle una vuelta para proponerte ideas. Pero estos tex",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T21:19:35.476Z"
+   "createdAt": "2026-12-14T21:19:35.476Z",
+   "readAt": "2026-12-14T22:49:23.193Z"
   },
   {
    "id": "8a7e51de-b3d3-4446-9781-acad09a3b003",
@@ -17070,13 +17073,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Del primer mensaje a la obra, en 6 pasos”: Está es la que teníamos aprobada",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi le puso 👍 a tu comentario: Está es la que teníamos aprobada",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:30:38.803Z"
+   "createdAt": "2026-12-14T20:30:38.803Z",
+   "readAt": "2026-12-14T22:49:23.193Z"
   },
   {
    "id": "5d044dcb-9361-4c28-accc-afad075a3464",
@@ -17116,13 +17120,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Del primer mensaje a la obra, en 6 pasos”: La portada que dejaste NO es!!! Era la otra",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi le puso 👍 a tu comentario: La portada que dejaste NO es!!! Era la otra",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:28:29.086Z"
+   "createdAt": "2026-12-14T20:28:29.086Z",
+   "readAt": "2026-12-14T22:49:23.193Z"
   },
   {
    "id": "96bbb837-ccc1-4df0-a1dc-68428aa366d9",
@@ -17346,13 +17351,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "mention",
    "text": "te mencionó en “¿Cuánto demora construir tu casa?”: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi te mencionó: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-14T20:18:16.973Z"
+   "createdAt": "2026-12-14T20:18:16.973Z",
+   "readAt": "2026-12-14T22:49:23.193Z"
   },
   {
    "id": "ca417931-410b-4874-9a79-dcb86b96c362",

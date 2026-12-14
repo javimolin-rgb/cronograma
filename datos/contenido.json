@@ -3900,7 +3900,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T23:08:23.949Z",
+   "updatedAt": "2026-12-14T23:09:32.588Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10829,6 +10829,14 @@
  ],
  "comments": [
   {
+   "id": "287050da-7cc5-4c0f-a6b0-efbfcdb1a57f",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Porque hay tomas q muestran el mar . Lo importante es que se vea  la vista con el mar …",
+   "fileIds": [],
+   "createdAt": "2026-12-14T23:09:32.590Z"
+  },
+  {
    "id": "3ca7b7e4-4aaa-428a-8ec8-490cbe708ca8",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15297,6 +15305,16 @@
  ],
  "activity": [
   {
+   "id": "efac23b1-2042-4e88-ae57-e303bea741ad",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T23:09:32.590Z"
+  },
+  {
    "id": "d1a997fe-7a56-43b5-8689-c9b7da795e06",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17036,6 +17054,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5ff6a56f-09a1-4677-87f7-e162c3d75ac2",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Porque hay tomas q muestran el mar . Lo importante es que se vea  la vista con e…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Porque hay tomas q muestran el mar . Lo importante es que se vea  la vista con e…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:09:32.591Z"
+  },
+  {
+   "id": "334ff46b-4044-41fe-9b32-73ad2cba4636",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Porque hay tomas q muestran el mar . Lo importante es que se vea  la vista con e…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Porque hay tomas q muestran el mar . Lo importante es que se vea  la vista con e…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:09:32.591Z"
+  },
   {
    "id": "6e484b91-b164-42f0-9f36-599f3f547f9d",
    "to": "javi",
@@ -23074,8 +23122,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T23:08:23.951Z",
-   "hasta": "2026-12-14T23:08:23.949Z",
+   "at": "2026-12-14T23:09:32.590Z",
+   "hasta": "2026-12-14T23:09:32.588Z",
    "que": "comentario"
   },
   {

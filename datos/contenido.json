@@ -3690,7 +3690,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:57:55.654Z",
+   "updatedAt": "2026-12-14T19:58:30.822Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10588,6 +10588,16 @@
  ],
  "comments": [
   {
+   "id": "6497f472-e249-46f4-9a64-b4b8f10cb44f",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Como así, en la playa pero no en arena desertica",
+   "fileIds": [
+    "0a5db96a-3c09-4650-81eb-fc2abe92b166"
+   ],
+   "createdAt": "2026-12-14T19:58:30.827Z"
+  },
+  {
    "id": "fa27a8b8-6a45-4661-9262-b9d4aa5245f6",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -14889,6 +14899,16 @@
  ],
  "activity": [
   {
+   "id": "3e62edaa-54ef-4262-8baf-ab752f934c3c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:58:30.830Z"
+  },
+  {
    "id": "939df1b5-6730-4a30-8bac-ea18d5101378",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16235,6 +16255,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "55a83747-5b34-4cc2-be95-4bb07e4235ad",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Como así, en la playa pero no en arena desertica",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Como así, en la playa pero no en arena desertica",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:58:30.833Z"
+  },
+  {
+   "id": "43e2cc9b-6038-4dc0-b07a-efba93f0fb55",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Como así, en la playa pero no en arena desertica",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Como así, en la playa pero no en arena desertica",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:58:30.832Z"
+  },
   {
    "id": "1ce04e9e-8d26-4434-bdeb-b82caa55192c",
    "to": "javi",
@@ -21385,8 +21435,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T19:54:57.994Z",
-   "hasta": "2026-12-14T19:54:57.992Z",
+   "at": "2026-12-14T19:58:30.826Z",
+   "hasta": "2026-12-14T19:58:30.822Z",
    "que": "comentario"
   },
   {

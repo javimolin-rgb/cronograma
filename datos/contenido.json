@@ -16702,13 +16702,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: No sé dónde mandar audio aquí , lo mando a tu chat",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: No sé dónde mandar audio aquí , lo mando a tu chat",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:18:51.113Z"
+   "createdAt": "2026-12-14T20:18:51.113Z",
+   "readAt": "2026-12-14T20:20:38.473Z"
   },
   {
    "id": "5299aa5d-2d23-40be-bc93-7794145b92d4",

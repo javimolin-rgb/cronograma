@@ -10829,6 +10829,14 @@
  ],
  "comments": [
   {
+   "id": "95312bc1-410f-4e1a-8b85-7202975a7068",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "@Maca A que te refieres con bajar más?",
+   "fileIds": [],
+   "createdAt": "2026-12-14T23:01:46.758Z"
+  },
+  {
    "id": "ca83c784-4cb4-4c93-ad07-562dc5ff4730",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15263,6 +15271,16 @@
  ],
  "activity": [
   {
+   "id": "0a9c31cc-e999-4d08-906d-25cf7aceebf1",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T23:01:46.759Z"
+  },
+  {
    "id": "930ef887-f6d1-4cd6-b325-fbc6c35d7de2",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16962,6 +16980,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "bbb3cded-9f68-4c0b-a9c2-b196a81474bb",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: @Maca A que te refieres con bajar más?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi comentó: @Maca A que te refieres con bajar más?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:01:46.760Z"
+  },
+  {
+   "id": "09104c95-9471-4b1c-aff5-f27acac40f7e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "mention",
+   "text": "te mencionó en “Casa Ciprés”: @Maca A que te refieres con bajar más?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te mencionó: @Maca A que te refieres con bajar más?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:01:46.760Z"
+  },
   {
    "id": "21f5d637-3b89-4031-967c-9ca6a3d33d80",
    "to": "javi",

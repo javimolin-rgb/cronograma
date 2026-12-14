@@ -15550,13 +15550,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "supervision",
    "text": "comentó en “¿Cuánto demora construir tu casa?”: Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publi…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Maca comentó: Dejémoslo standby, porque no estamos recibiendo contactos con este tipo de publi…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-14T16:00:57.994Z"
+   "createdAt": "2026-12-14T16:00:57.994Z",
+   "readAt": "2026-12-14T16:01:41.812Z"
   },
   {
    "id": "acf3b78f-3860-486a-97c8-db9401612cc6",

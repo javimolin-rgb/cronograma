@@ -15901,13 +15901,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "review",
    "text": "subió 5 archivos en “Casa Ciprés” para revisar: me avisas si hay ajustes para empezar a renderizar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te pide revisar: me avisas si hay ajustes para empezar a renderizar",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T16:24:09.806Z"
+   "createdAt": "2026-12-14T16:24:09.806Z",
+   "readAt": "2026-12-14T17:33:15.677Z"
   },
   {
    "id": "b289d60e-c22a-48f5-8d3f-243c9058089b",
@@ -15931,13 +15932,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "tagged",
    "text": "te etiquetó en “Casa Ciprés”",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te etiquetó como responsable",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T16:24:09.805Z"
+   "createdAt": "2026-12-14T16:24:09.805Z",
+   "readAt": "2026-12-14T17:33:15.679Z"
   },
   {
    "id": "874e2def-cc44-4644-a465-09a22106835a",

@@ -1968,8 +1968,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:30:28.066Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T17:46:05.708Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "26ffd2ea-9ced-4e76-b6ff-1cb41145f578",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "@Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY con respecto a tu acotación de tenerlo por escrito, creí estaba entendiendo cuando lo conversamos, por eso dice a “ algo más power” . \nTambién siempre puedes llamarme si tienes dudas y no quedan claras en los comentarios.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T17:46:05.715Z"
+  },
+  {
    "id": "c348e018-0591-474a-9704-c41d2cfc476d",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -14738,6 +14746,16 @@
  ],
  "activity": [
   {
+   "id": "f78b8d03-1848-457e-987b-4a7cd1a7d857",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T17:46:05.721Z"
+  },
+  {
    "id": "7d509e0b-3888-47db-8caa-aecab934fcfa",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15894,6 +15912,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "35d0e910-7d25-4dde-9f59-bb05f3ee1730",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY co…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: @Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T17:46:05.723Z"
+  },
+  {
+   "id": "eb95e243-10e6-4fdd-9f4a-5687a8f50f7f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY co…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca te mencionó: @Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T17:46:05.722Z"
+  },
   {
    "id": "a5117946-5106-4e02-82d8-af27c0f89c03",
    "to": "maca",
@@ -20661,9 +20709,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T17:33:29.836Z",
-   "hasta": "2026-12-14T16:30:28.066Z",
-   "que": "pieza"
+   "at": "2026-12-14T17:46:05.714Z",
+   "hasta": "2026-12-14T17:46:05.708Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

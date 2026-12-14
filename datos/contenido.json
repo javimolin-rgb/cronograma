@@ -15680,13 +15680,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca Que pasa con las letras en amarillo? y hay alguna de las otras musicas que…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T16:06:10.043Z"
+   "createdAt": "2026-12-14T16:06:10.043Z",
+   "readAt": "2026-12-14T16:06:53.097Z"
   },
   {
    "id": "2bbf640f-e93f-46c1-b2b5-91bf1a5252d1",
@@ -20207,9 +20208,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T16:04:09.045Z",
-   "hasta": "2026-12-14T16:04:09.044Z",
-   "que": "comentario"
+   "at": "2026-12-14T16:06:53.098Z",
+   "hasta": "2026-12-14T16:06:10.040Z",
+   "que": "pieza"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

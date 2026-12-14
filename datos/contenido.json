@@ -10755,7 +10755,10 @@
    "author": "maca",
    "text": "La portada que dejaste NO es!!! Era la otra",
    "fileIds": [],
-   "createdAt": "2026-12-14T20:26:10.568Z"
+   "createdAt": "2026-12-14T20:26:10.568Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "b512e9d0-c3cd-4382-a34c-8ee279a02b6f",
@@ -16776,6 +16779,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7031cd61-cc57-44b6-a308-fdf4475b8591",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Del primer mensaje a la obra, en 6 pasos”: La portada que dejaste NO es!!! Era la otra",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi le puso 👍 a tu comentario: La portada que dejaste NO es!!! Era la otra",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:28:29.086Z"
+  },
   {
    "id": "96bbb837-ccc1-4df0-a1dc-68428aa366d9",
    "to": "flavio",

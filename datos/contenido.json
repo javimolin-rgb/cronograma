@@ -16463,14 +16463,15 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Casa Ciprés”: necesita que revises esto hoy",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "Casa Ciprés",
    "body": "Javi necesita que revises esto hoy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T19:07:37.927Z"
+   "createdAt": "2026-12-14T19:07:37.927Z",
+   "readAt": "2026-12-14T19:46:40.764Z"
   },
   {
    "id": "8b6cd7ec-3575-445b-9ec7-c81d98f17f3a",

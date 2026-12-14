@@ -3675,7 +3675,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:49:59.975Z",
+   "updatedAt": "2026-12-14T19:50:51.249Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "cb359b8c-e859-4005-8792-3f5bca16b5c8",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Con respecto al render la casa no puede ir justo sobre arena ( no se construye arriba de arena 😬😬🙏🙏",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:50:51.251Z"
+  },
+  {
    "id": "22a4d3c8-fa03-4ea1-b506-9a665cad6cbd",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -14858,6 +14866,16 @@
  ],
  "activity": [
   {
+   "id": "abc1fa48-4ddd-4104-98bf-e75e813d5876",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:50:51.257Z"
+  },
+  {
    "id": "39a18bca-860a-4b17-85a6-90d5a88dd78b",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16174,6 +16192,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6370f5fb-5637-46b9-9edf-47534b68db26",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Con respecto al render la casa no puede ir justo sobre arena ( no se construye a…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Con respecto al render la casa no puede ir justo sobre arena ( no se construye a…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:50:51.257Z"
+  },
+  {
+   "id": "6722fe8d-ae4b-43ef-a6ea-c3aea58c803d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Con respecto al render la casa no puede ir justo sobre arena ( no se construye a…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Con respecto al render la casa no puede ir justo sobre arena ( no se construye a…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:50:51.257Z"
+  },
   {
    "id": "d48a581a-2fef-4c10-b3f6-95e705c91367",
    "to": "javi",
@@ -21252,8 +21300,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T19:49:59.976Z",
-   "hasta": "2026-12-14T19:49:59.975Z",
+   "at": "2026-12-14T19:50:51.251Z",
+   "hasta": "2026-12-14T19:50:51.249Z",
    "que": "comentario"
   },
   {

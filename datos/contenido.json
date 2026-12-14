@@ -8651,7 +8651,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T18:19:53.000Z",
+   "updatedAt": "2026-12-14T15:16:07.806Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -10392,6 +10392,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "55fd6e49-f4c6-46bf-86ca-6f9088dd5027",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "author": "javi",
+   "text": "@Maca me avisas si continuamos con este enfoque para este",
+   "fileIds": [],
+   "createdAt": "2026-12-14T15:16:07.807Z"
+  },
   {
    "id": "f3d4636a-885e-4542-b890-9de3a4c8bcd8",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
@@ -14412,6 +14420,16 @@
  ],
  "activity": [
   {
+   "id": "6caee6b2-77b2-4954-9328-909c5ec52121",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T15:16:07.810Z"
+  },
+  {
    "id": "65ffee55-32a3-4203-b2db-99d746fe6609",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15282,6 +15300,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e937beb3-673e-4540-99a5-09bb44d04724",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "comment",
+   "text": "comentó en “¿Cuánto demora construir tu casa?”: @Maca me avisas si continuamos con este enfoque para este",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi comentó: @Maca me avisas si continuamos con este enfoque para este",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T15:16:07.815Z"
+  },
+  {
+   "id": "7ca5c8bb-0711-49ad-bd11-a5668e8acde1",
+   "to": "maca",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "mention",
+   "text": "te mencionó en “¿Cuánto demora construir tu casa?”: @Maca me avisas si continuamos con este enfoque para este",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi te mencionó: @Maca me avisas si continuamos con este enfoque para este",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-14T15:16:07.814Z"
+  },
   {
    "id": "7d18fe40-a8b2-47c1-a729-b05daef5e59c",
    "to": "javi",
@@ -19391,9 +19439,9 @@
    "id": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7|javi",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "person": "javi",
-   "at": "2026-12-14T15:15:42.654Z",
-   "hasta": "2026-12-01T18:19:53.000Z",
-   "que": "pieza"
+   "at": "2026-12-14T15:16:07.807Z",
+   "hasta": "2026-12-14T15:16:07.806Z",
+   "que": "comentario"
   },
   {
    "id": "2fa98f13-69ae-40b5-9cea-3d63c396c517|flavio",

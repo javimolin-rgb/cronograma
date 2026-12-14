@@ -16742,13 +16742,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca de la voz de hombre te había subido como 3 alternativas distintas, pero de…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca de la voz de hombre te había subido como 3 alternativas distintas, pero de…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:20:25.291Z"
+   "createdAt": "2026-12-14T20:20:25.291Z",
+   "readAt": "2026-12-14T20:23:29.158Z"
   },
   {
    "id": "c9b650af-ed88-40d0-b3e6-770fbab0dfbe",
@@ -16818,13 +16819,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Sii me equivoqué yo, ahi lo copié en el otro",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca Sii me equivoqué yo, ahi lo copié en el otro",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:18:47.292Z"
+   "createdAt": "2026-12-14T20:18:47.292Z",
+   "readAt": "2026-12-14T20:23:29.160Z"
   },
   {
    "id": "c0a8d6b6-72d0-4fe5-861d-339257623578",
@@ -22508,9 +22510,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T20:18:51.112Z",
-   "hasta": "2026-12-14T20:18:51.110Z",
-   "que": "comentario"
+   "at": "2026-12-14T20:23:29.161Z",
+   "hasta": "2026-12-14T20:21:18.392Z",
+   "que": "pieza"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

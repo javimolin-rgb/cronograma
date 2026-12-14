@@ -8970,6 +8970,21 @@
      "type": "image/webp",
      "size": 24304,
      "extra": true
+    },
+    {
+     "id": "6fb287b7-9413-4249-b5d3-390d713d4992",
+     "by": "javi",
+     "at": "2026-12-14T20:23:13.114Z",
+     "base": "captura-de-pantalla-2026-12-14-a-las-17.22.28",
+     "version": 1,
+     "shaOrigen": "1329f262259aa351b28bfdbc36ac1febb5a5ba5f",
+     "name": "captura-de-pantalla-2026-12-14-a-las-17.22.28-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/captura-de-pantalla-2026-12-14-a-las-17.22.28-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/captura-de-pantalla-2026-12-14-a-las-17.22.28-v1.webp",
+     "sha": "accf464f7b5b6f3461306dbdda954de2e4e9fd92",
+     "type": "image/webp",
+     "size": 10994,
+     "extra": true
     }
    ],
    "checklist": [],
@@ -8978,7 +8993,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:18:16.971Z",
+   "updatedAt": "2026-12-14T20:23:13.114Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -15090,6 +15105,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "8a4eda7d-d601-419b-82af-92157e8cec8b",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-14T20:23:13.114Z"
+  },
   {
    "id": "762e383d-657e-4cb2-a1d9-5309ef6e42a2",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",

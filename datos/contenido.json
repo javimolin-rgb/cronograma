@@ -1932,7 +1932,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:13:01.575Z",
+   "updatedAt": "2026-12-14T16:14:58.969Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -10459,6 +10459,14 @@
  ],
  "comments": [
   {
+   "id": "04ed0e8d-de30-4d71-8533-c579742de870",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:14:58.977Z"
+  },
+  {
    "id": "707a5105-8724-4c8d-819c-9df88ff8d01e",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14601,6 +14609,16 @@
  ],
  "activity": [
   {
+   "id": "d93dc387-88c6-451a-aec9-e12de90450f9",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:14:58.977Z"
+  },
+  {
    "id": "282ecafd-7a6a-4c19-92d2-f36104e6c730",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15684,6 +15702,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5d3dcea6-6310-4835-8c71-8977820af376",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:14:58.978Z"
+  },
+  {
+   "id": "87354d25-7296-4e21-97d1-b3726ff31dd0",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:14:58.978Z"
+  },
   {
    "id": "4d977cc9-b89a-4e14-8383-20fa7ee1b6c5",
    "to": "javi",
@@ -20326,8 +20374,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T16:13:01.582Z",
-   "hasta": "2026-12-14T16:13:01.575Z",
+   "at": "2026-12-14T16:14:58.975Z",
+   "hasta": "2026-12-14T16:14:58.969Z",
    "que": "comentario"
   },
   {

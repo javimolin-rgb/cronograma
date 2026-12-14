@@ -1914,8 +1914,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T15:32:41.236Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T15:53:39.230Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10441,6 +10441,14 @@
  ],
  "comments": [
   {
+   "id": "c87d280f-692e-4ec0-adf8-8e8e0da29ffa",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes denuevo porfa",
+   "fileIds": [],
+   "createdAt": "2026-12-14T15:53:39.234Z"
+  },
+  {
    "id": "658d2372-9a04-4d1f-8e34-4dd46a53897e",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -14517,6 +14525,16 @@
  ],
  "activity": [
   {
+   "id": "c9a59619-7af1-4b02-bdee-51ac9b34c5a8",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T15:53:39.239Z"
+  },
+  {
    "id": "96ac06ec-3802-4f92-9be8-280b74d5955b",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -15487,6 +15505,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0941131c-bdba-416a-845a-29bd19539e22",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes de…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes de…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:53:39.241Z"
+  },
+  {
+   "id": "cf6fb432-760a-4773-91cf-c03950c76611",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes de…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes de…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:53:39.240Z"
+  },
   {
    "id": "0b48956a-f927-4797-85c5-3937023b6af7",
    "to": "flavio",
@@ -19818,9 +19866,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T15:51:01.289Z",
-   "hasta": "2026-12-14T15:32:41.236Z",
-   "que": "pieza"
+   "at": "2026-12-14T15:53:39.233Z",
+   "hasta": "2026-12-14T15:53:39.230Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

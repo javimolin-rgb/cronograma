@@ -3906,7 +3906,7 @@
    "date": "2026-12-16",
    "inicio": "2026-12-03",
    "format": "story",
-   "status": "espera",
+   "status": "aprobado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -4276,11 +4276,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T20:16:06.231Z",
+   "updatedAt": "2026-12-14T20:16:24.808Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-11T17:45:02.828Z",
+   "statusChangedAt": "2026-12-14T20:16:24.808Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -15045,6 +15045,19 @@
  ],
  "activity": [
   {
+   "id": "4f18d0c2-aeca-4157-b36b-c88c3482d947",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Esperando aprobación a Aprobado",
+   "meta": {
+    "from": "espera",
+    "to": "aprobado"
+   },
+   "createdAt": "2026-12-14T20:16:24.809Z"
+  },
+  {
    "id": "3f57f8e9-fc6f-4f6c-89a7-4b1e48d09a70",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -16491,6 +16504,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "86a81018-5ed4-4323-8b2f-7087fc5af668",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "status",
+   "text": "movió “Casa Coihue” a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-14T20:16:24.809Z"
+  },
   {
    "id": "19c3daf4-bc82-485e-b254-287bc93823e5",
    "to": "flavio",

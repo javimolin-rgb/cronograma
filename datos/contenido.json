@@ -15512,13 +15512,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes de…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: No se subió , me aparece la misma anterior. Por eso te los pedí 🥴 . La subes de…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:53:39.241Z"
+   "createdAt": "2026-12-14T15:53:39.241Z",
+   "readAt": "2026-12-14T15:54:41.120Z"
   },
   {
    "id": "cf6fb432-760a-4773-91cf-c03950c76611",
@@ -15557,13 +15558,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "mention",
    "text": "te mencionó en “CARTEL HORZINOTAL”: @Javi Te mando audio para pulir idea .",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Maca te mencionó: @Javi Te mando audio para pulir idea .",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T15:50:44.334Z"
+   "createdAt": "2026-12-14T15:50:44.334Z",
+   "readAt": "2026-12-14T15:54:41.121Z"
   },
   {
    "id": "d5e7bc30-2363-4bfe-9756-695b4998933b",

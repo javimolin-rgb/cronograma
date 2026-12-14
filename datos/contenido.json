@@ -16619,13 +16619,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Javi, esto que me escribiste recién es de la otra publicación. \nParece que estam…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Javi, esto que me escribiste recién es de la otra publicación. \nParece que estam…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:17:58.239Z"
+   "createdAt": "2026-12-14T20:17:58.239Z",
+   "readAt": "2026-12-14T20:18:21.320Z"
   },
   {
    "id": "edfc6070-1125-411e-b0aa-babec3aaae99",

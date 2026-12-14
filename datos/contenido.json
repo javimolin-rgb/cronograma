@@ -1968,7 +1968,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T17:47:02.137Z",
+   "updatedAt": "2026-12-14T17:47:41.904Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "db6c6be6-e24e-40e7-8aad-c1c38e570138",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Texto ( copy) tb ok . Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-14T17:47:41.909Z"
+  },
+  {
    "id": "26ffd2ea-9ced-4e76-b6ff-1cb41145f578",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14746,6 +14754,16 @@
  ],
  "activity": [
   {
+   "id": "17c69f07-f04f-45c7-a5dc-416775794b7d",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T17:47:41.914Z"
+  },
+  {
    "id": "f78b8d03-1848-457e-987b-4a7cd1a7d857",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15912,6 +15930,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7237934b-3735-4e30-bdd8-c241f615188a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Texto ( copy) tb ok . Gracias",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Texto ( copy) tb ok . Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T17:47:41.915Z"
+  },
+  {
+   "id": "7503752b-0577-4792-9867-8a31aa3f4a47",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Texto ( copy) tb ok . Gracias",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Texto ( copy) tb ok . Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T17:47:41.915Z"
+  },
   {
    "id": "35d0e910-7d25-4dde-9f59-bb05f3ee1730",
    "to": "flavio",
@@ -20709,9 +20757,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T17:47:06.029Z",
-   "hasta": "2026-12-14T17:47:02.137Z",
-   "que": "pieza"
+   "at": "2026-12-14T17:47:41.908Z",
+   "hasta": "2026-12-14T17:47:41.904Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

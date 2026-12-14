@@ -17052,13 +17052,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "mention",
    "text": "te mencionó en “Casa Ciprés”: @Maca A que te refieres con bajar más?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te mencionó: @Maca A que te refieres con bajar más?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T23:01:46.760Z"
+   "createdAt": "2026-12-14T23:01:46.760Z",
+   "readAt": "2026-12-14T23:02:32.849Z"
   },
   {
    "id": "21f5d637-3b89-4031-967c-9ca6a3d33d80",

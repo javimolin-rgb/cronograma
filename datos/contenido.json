@@ -16748,13 +16748,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: La portada que dejaste NO es!!! Era la otra",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: La portada que dejaste NO es!!! Era la otra",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:26:10.569Z"
+   "createdAt": "2026-12-14T20:26:10.569Z",
+   "readAt": "2026-12-14T20:26:52.244Z"
   },
   {
    "id": "72c2be20-6f5d-4254-87bd-3f13fccdf873",
@@ -16778,13 +16779,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: 🤷‍♀️🤷‍♀️🤷‍♀️ de hombre solo el argentino 😂😂",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: 🤷‍♀️🤷‍♀️🤷‍♀️ de hombre solo el argentino 😂😂",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:24:53.272Z"
+   "createdAt": "2026-12-14T20:24:53.272Z",
+   "readAt": "2026-12-14T20:26:52.244Z"
   },
   {
    "id": "ec981a5f-163f-4821-a44c-e3978693a090",

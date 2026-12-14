@@ -1711,10 +1711,10 @@
   },
   {
    "title": "Del primer mensaje a la obra, en 6 pasos",
-   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda fijo en UF desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
-   "notes": "Reel · cortes rápidos · 30 s · busca alcance\n\nIdea. Quitarle miedo al primer contacto: mostrar el recorrido completo desde \"escribo por WhatsApp\" hasta la entrega, en seis cortes de unos 4 segundos. El feed ya mostró la obra y la entrega por separado, pero nunca el camino comercial completo ni el dato de que atienden los propios dueños.\n\nImagen. Un objeto por paso, en planos cenitales sobre mesa de madera, con un número grande en Fraunces: celular con chat abierto, libreta con dormitorios anotados, plano impreso, lápiz sobre contrato, toma real de obra, llave sobre la palma.\n\nFuente. Preguntas frecuentes: \"¿Cómo es el proceso desde que los contacto?\" y \"¿El precio puede cambiar después de firmar el contrato?\"; atención por los dueños en Quiénes somos (valor \"Servicio al cliente\").",
+   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda definido desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
+   "notes": "Reel · cortes rápidos · 30 s · busca alcance\n\nIdea. Quitarle miedo al primer contacto: mostrar el recorrido completo desde \"escribo por WhatsApp\" hasta la entrega, en seis cortes de unos 4 segundos. El feed ya mostró la obra y la entrega por separado, pero nunca el camino comercial completo ni el dato de que atienden los propios dueños.\n\nImagen. Un objeto por paso, en planos cenitales sobre mesa de madera, con un número grande en Fraunces: celular con chat abierto, libreta con dormitorios anotados, plano impreso, lápiz sobre contrato, toma real de obra, llave sobre la palma.\n\nFuente. Preguntas frecuentes: \"¿Cómo es el proceso desde que los contacto?\" y \"¿El precio puede cambiar después de firmar el contrato?\"; atención por los dueños en Quiénes somos (valor \"Servicio al cliente\").\n\nVersión 5: Música nueva más dinámica (generada en ElevenLabs, instrumental). Dos versiones de voz para elegir: Camila (30,3 s) y Loko Pepe (29,7 s). Los tiempos de la Estructura son aproximados: cada corte se ajusta a la voz elegida.",
    "hashtags": "",
-   "guion": "Cómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.\n\nY un día abres la puerta… y ya estás en casa.",
+   "guion": "—\n\nTe escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY un día abres la puerta… y ya estás en casa.",
    "guionTabla": {
     "cols": [
      "Tiempo",
@@ -1725,43 +1725,43 @@
     "filas": [
      [
       "0–2,6 s",
-      "Dedo que toca \"enviar\" en el celular",
-      "¿Y qué pasa después de escribirnos?",
+      "Casa Teno: terraza, ventanales y árbol",
+      "Tu casa empieza en una conversación.",
+      "—"
+     ],
+     [
+      "2,6–7 s",
+      "Celular con chat sobre mesa de madera",
+      "1 · Primera conversación y evaluación inicial",
       "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas."
      ],
      [
-      "3–7 s",
-      "Celular con chat",
-      "1 · Primera conversación y evaluación inicial",
+      "7–11,3 s",
+      "Libreta con notas",
+      "2 · Definición de necesidades y presupuesto",
       "Cómo viven, qué necesitan, lo que quieren invertir. Todo cuenta."
      ],
      [
-      "7–11 s",
-      "Libreta con notas",
-      "2 · Necesidades y presupuesto",
+      "11,3–14,8 s",
+      "Plano impreso",
+      "3 · Desarrollo de propuesta y diseño",
       "Y lo que nos contaste aparece en un diseño hecho para ustedes."
      ],
      [
-      "11–15 s",
-      "Plano impreso",
-      "3 · Propuesta y diseño",
+      "14,8–18,8 s",
+      "Tarjeta Verde Pino con firma que se dibuja",
+      "4 · Contrato y planificación · tarjeta grande \"Valor definido.\" · desde la firma del contrato",
       "Lo acordado queda claro y firme. Sin sorpresas en el camino."
      ],
      [
-      "15–19 s",
-      "Firma del contrato",
-      "4 · Contrato y planificación (tarjeta grande: \"Valor definido.\" · desde la firma del contrato)",
+      "18,8–23,2 s",
+      "Obra en curso (Itahue, estructura a la vista)",
+      "5 · Construcción y seguimiento",
       "Mientras se construye, seguimos conversando. Nos tienes cerca en cada etapa."
      ],
      [
-      "19–24 s",
-      "Obra en curso",
-      "5 · Construcción y seguimiento",
-      "Y cuando llega el día, recorremos tu casa juntos."
-     ],
-     [
-      "24–30 s",
-      "Llave en la palma + logo",
+      "23,2–30,3 s",
+      "Fotos de la casa Teno terminada al ritmo de la música → cierre Azul Origen con logo",
       "6 · Entrega del proyecto · etiqueta amarilla bajo el título: \"Contigo en todo el proceso\" → cierre \"De la idea a la entrega, contigo.\" · neorigen.cl",
       "Y un día abres la puerta… y ya estás en casa."
      ]
@@ -1777,7 +1777,7 @@
     ],
     "voz": 3
    },
-   "guionNotas": "Música nueva más dinámica (generada en ElevenLabs, instrumental). Dos versiones de voz para elegir: Camila (30,3 s) y Loko Pepe (29,7 s). Los tiempos de la Estructura son aproximados: cada corte se ajusta a la voz elegida.",
+   "guionNotas": [],
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "13:06",
@@ -1968,7 +1968,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:25:40.231Z",
+   "updatedAt": "2026-12-14T16:30:28.066Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null

@@ -1887,7 +1887,8 @@
      "sha": "286980341f073a2cdd19572f591a2f6dc87369de",
      "type": "image/webp",
      "size": 235048,
-     "orden": 1
+     "orden": 1003,
+     "extra": true
     },
     {
      "id": "8d3fda88-f67b-41f4-ab1a-9721c64f2ca8",
@@ -1905,7 +1906,7 @@
      "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
      "type": "video/mp4",
      "size": 13350181,
-     "orden": 1003,
+     "orden": 1004,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -1921,7 +1922,7 @@
      "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
      "type": "image/webp",
      "size": 194026,
-     "orden": 1004
+     "orden": 1005
     },
     {
      "id": "818cd163-b104-4b4c-930e-84e048cd5e44",
@@ -1936,8 +1937,7 @@
      "sha": "317cd1ea747ef1bcc25d46d1a1436dd0511bee0d",
      "type": "image/webp",
      "size": 181318,
-     "orden": 1005,
-     "extra": true
+     "orden": 1
     },
     {
      "id": "7a94ff28-f071-4824-876a-690764115601",
@@ -2066,7 +2066,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:28:23.825Z",
+   "updatedAt": "2026-12-14T20:28:37.758Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
@@ -10750,6 +10750,16 @@
  ],
  "comments": [
   {
+   "id": "877c215c-41bb-4054-972c-a9cf85d1aad1",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Está es la que teníamos aprobada",
+   "fileIds": [
+    "46f73efe-058c-4d5b-af97-22d65bfd12fd"
+   ],
+   "createdAt": "2026-12-14T20:28:37.762Z"
+  },
+  {
    "id": "3806911f-e903-4e76-8339-2504500067ac",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -15150,6 +15160,16 @@
  ],
  "activity": [
   {
+   "id": "82bb21a1-9b36-4464-a4dc-0915649846a5",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:28:37.765Z"
+  },
+  {
    "id": "40eed71e-7365-4e23-8bec-a9d332509337",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16779,6 +16799,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5d044dcb-9361-4c28-accc-afad075a3464",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Está es la que teníamos aprobada",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Está es la que teníamos aprobada",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:28:37.767Z"
+  },
+  {
+   "id": "18520b00-bd68-4de8-bacb-a8cc005e0101",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Está es la que teníamos aprobada",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Está es la que teníamos aprobada",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:28:37.766Z"
+  },
   {
    "id": "7031cd61-cc57-44b6-a308-fdf4475b8591",
    "to": "maca",
@@ -22676,8 +22726,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T20:26:10.568Z",
-   "hasta": "2026-12-14T20:26:10.566Z",
+   "at": "2026-12-14T20:28:37.762Z",
+   "hasta": "2026-12-14T20:28:37.758Z",
    "que": "comentario"
   },
   {

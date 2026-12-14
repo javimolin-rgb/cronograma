@@ -91,7 +91,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:42:25.533Z",
+   "updatedAt": "2026-12-14T19:44:32.746Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "54531bb8-277d-4b44-ac0a-1e08fc82906f",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Se me olvidó agregar que veamos una letra menos Serif para los textos \nGracias",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:44:32.752Z"
+  },
+  {
    "id": "dd5dc12d-4755-48ed-af0b-9da2953790a9",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -14834,6 +14842,16 @@
  ],
  "activity": [
   {
+   "id": "95237018-a9ce-40cb-b2af-6c425082434f",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:44:32.755Z"
+  },
+  {
    "id": "96726511-fde7-41d6-957d-9f75856bd748",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16120,6 +16138,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "27957f28-4688-4add-9a76-9937a47de925",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Se me olvidó agregar que veamos una letra menos Serif para los textos \nGracias",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Se me olvidó agregar que veamos una letra menos Serif para los textos \nGracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:44:32.758Z"
+  },
+  {
+   "id": "cf377034-338d-4d70-afcc-008d60e9ed8f",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Se me olvidó agregar que veamos una letra menos Serif para los textos \nGracias",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Se me olvidó agregar que veamos una letra menos Serif para los textos \nGracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T19:44:32.757Z"
+  },
   {
    "id": "2de68bbc-51a6-4206-baf2-d0af79000aca",
    "to": "javi",
@@ -21123,8 +21171,8 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T19:42:25.534Z",
-   "hasta": "2026-12-14T19:42:25.533Z",
+   "at": "2026-12-14T19:44:32.751Z",
+   "hasta": "2026-12-14T19:44:32.746Z",
    "que": "comentario"
   },
   {

@@ -8783,7 +8783,7 @@
    "date": "2026-12-13",
    "inicio": "2026-11-30",
    "format": "carrusel",
-   "status": "programado",
+   "status": "publicado",
    "priority": "normal",
    "revisions": 2,
    "desarchivada": false,
@@ -9108,10 +9108,10 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:26.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-11T17:04:33.235Z",
+   "updatedAt": "2026-12-14T16:06:38.043Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-11T17:04:33.235Z",
-   "publishedAt": null
+   "statusChangedAt": "2026-12-14T16:06:38.043Z",
+   "publishedAt": "2026-12-14T16:06:38.043Z"
   },
   {
    "title": "Tradicional, prefabricada o prediseñada",
@@ -14575,6 +14575,19 @@
  ],
  "activity": [
   {
+   "id": "ce481ac3-adfe-466c-b8ea-ebd9056cfbd7",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "postTitle": "Tu refugio en la parcela",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-14T16:06:38.044Z"
+  },
+  {
    "id": "07b36658-3fb4-4553-a6a2-e7cebaa3dec0",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15615,6 +15628,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ec550d37-faf4-4f0d-abb7-ced5fa2b69db",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-14T16:06:38.044Z"
+  },
+  {
+   "id": "d778c95f-b828-458f-93b2-29ceaa942632",
+   "to": "maca",
+   "from": "javi",
+   "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "type": "status",
+   "text": "movió “Tu refugio en la parcela” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tu refugio en la parcela",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=637d9c7f-fa66-42cb-b1c2-dc7d52628540",
+   "createdAt": "2026-12-14T16:06:38.044Z"
+  },
   {
    "id": "bcf0e7db-23c9-4c13-9910-2a6a1be8b59b",
    "to": "flavio",

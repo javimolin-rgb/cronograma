@@ -2009,6 +2009,21 @@
      "type": "video/mp4",
      "size": 5438513,
      "orden": 1
+    },
+    {
+     "id": "9673a178-901d-46c0-9c8f-5139e1ecce13",
+     "by": "javi",
+     "at": "2026-12-14T20:13:23.785Z",
+     "base": "captura-de-pantalla-2026-12-14-a-las-17.13.05",
+     "version": 1,
+     "shaOrigen": "ffeae2ac181b291aa57b9156f457b439a12a4fff",
+     "name": "captura-de-pantalla-2026-12-14-a-las-17.13.05-v1.webp",
+     "path": "archivos/3.-videos-lifestyle/captura-de-pantalla-2026-12-14-a-las-17.13.05-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/captura-de-pantalla-2026-12-14-a-las-17.13.05-v1.webp",
+     "sha": "d31680aa8f10d123ee7fb67dd3c4697203bf06d9",
+     "type": "image/webp",
+     "size": 24304,
+     "extra": true
     }
    ],
    "checklist": [],
@@ -2032,8 +2047,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:17:24.893Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T20:17:58.233Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
    "quitados": [
@@ -10701,6 +10716,14 @@
  ],
  "comments": [
   {
+   "id": "f4dd01d8-f3ec-4bbe-b983-b775c6697eca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Javi, esto que me escribiste recién es de la otra publicación. \nParece que estamos hablando cosas distintas. \nCuando te hablo de alternativas estoy hablando sobre este post",
+   "fileIds": [],
+   "createdAt": "2026-12-14T20:17:58.237Z"
+  },
+  {
    "id": "8593ce2a-c0f7-4c9c-993f-994925f47644",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15030,6 +15053,16 @@
  ],
  "activity": [
   {
+   "id": "988b517b-d766-44a5-b0bf-d7402b71540b",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:17:58.238Z"
+  },
+  {
    "id": "433117a4-5f96-43b0-8584-5bda980caf3e",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -16529,6 +16562,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ca417931-410b-4874-9a79-dcb86b96c362",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Javi, esto que me escribiste recién es de la otra publicación. \nParece que estam…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Javi, esto que me escribiste recién es de la otra publicación. \nParece que estam…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:17:58.239Z"
+  },
+  {
+   "id": "edfc6070-1125-411e-b0aa-babec3aaae99",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Javi, esto que me escribiste recién es de la otra publicación. \nParece que estam…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Javi, esto que me escribiste recién es de la otra publicación. \nParece que estam…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:17:58.239Z"
+  },
   {
    "id": "a90972a4-8357-4937-967c-9bc73aef6132",
    "to": "flavio",
@@ -22150,9 +22213,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T20:14:54.488Z",
-   "hasta": "2026-12-14T20:13:46.077Z",
-   "que": "pieza"
+   "at": "2026-12-14T20:17:58.237Z",
+   "hasta": "2026-12-14T20:17:58.233Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

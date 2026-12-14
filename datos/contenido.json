@@ -1932,8 +1932,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:14:58.969Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T16:18:19.130Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10459,6 +10459,14 @@
  ],
  "comments": [
   {
+   "id": "ab15a5bf-1909-442b-9fd5-e217e231c269",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "@Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no había quedado claro (por eso es mejor tener este tipo de comentarios por escritos). sigo pendiente a tu respuesta sobre las otras musicas que tengo subidas en marca que generé.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:18:19.131Z"
+  },
+  {
    "id": "04ed0e8d-de30-4d71-8533-c579742de870",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14609,6 +14617,16 @@
  ],
  "activity": [
   {
+   "id": "57c91855-7861-4639-a2ad-c98f1a736592",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:18:19.132Z"
+  },
+  {
    "id": "d93dc387-88c6-451a-aec9-e12de90450f9",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15702,6 +15720,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "47ff99c8-229e-4127-91ae-1b72eebe36c1",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no ha…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: @Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no ha…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:18:19.132Z"
+  },
+  {
+   "id": "6e2a5a7a-12b2-4b1b-9806-8cabc7d308e6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no ha…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te mencionó: @Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no ha…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:18:19.132Z"
+  },
   {
    "id": "5d3dcea6-6310-4835-8c71-8977820af376",
    "to": "javi",
@@ -20385,9 +20433,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T16:16:24.944Z",
-   "hasta": "2026-12-14T16:14:58.969Z",
-   "que": "pieza"
+   "at": "2026-12-14T16:18:19.130Z",
+   "hasta": "2026-12-14T16:18:19.130Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

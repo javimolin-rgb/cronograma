@@ -1714,7 +1714,7 @@
    "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda fijo en UF desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
    "notes": "Reel · cortes rápidos · 30 s · busca alcance\n\nIdea. Quitarle miedo al primer contacto: mostrar el recorrido completo desde \"escribo por WhatsApp\" hasta la entrega, en seis cortes de unos 4 segundos. El feed ya mostró la obra y la entrega por separado, pero nunca el camino comercial completo ni el dato de que atienden los propios dueños.\n\nImagen. Un objeto por paso, en planos cenitales sobre mesa de madera, con un número grande en Fraunces: celular con chat abierto, libreta con dormitorios anotados, plano impreso, lápiz sobre contrato, toma real de obra, llave sobre la palma.\n\nFuente. Preguntas frecuentes: \"¿Cómo es el proceso desde que los contacto?\" y \"¿El precio puede cambiar después de firmar el contrato?\"; atención por los dueños en Quiénes somos (valor \"Servicio al cliente\").",
    "hashtags": "",
-   "guion": "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.\n\n—",
+   "guion": "Cómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.\n\nY un día abres la puerta… y ya estás en casa.",
    "guionTabla": {
     "cols": [
      "Tiempo",
@@ -1724,7 +1724,7 @@
     ],
     "filas": [
      [
-      "0–3 s",
+      "0–2,6 s",
       "Dedo que toca \"enviar\" en el celular",
       "¿Y qué pasa después de escribirnos?",
       "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas."
@@ -1750,7 +1750,7 @@
      [
       "15–19 s",
       "Firma del contrato",
-      "4 · Contrato y planificación · valor fijo en UF",
+      "4 · Contrato y planificación (tarjeta grande: \"Valor definido.\" · desde la firma del contrato)",
       "Mientras se construye, seguimos conversando. Nos tienes cerca en cada etapa."
      ],
      [
@@ -1762,8 +1762,8 @@
      [
       "24–30 s",
       "Llave en la palma + logo",
-      "6 · Entrega · atendido por los dueños de Neorigen",
-      ""
+      "6 · Entrega del proyecto · etiqueta amarilla bajo el título: \"Contigo en todo el proceso\" → cierre \"De la idea a la entrega, contigo.\" · neorigen.cl",
+      "Y un día abres la puerta… y ya estás en casa."
      ]
     ],
     "ids": [
@@ -1777,7 +1777,7 @@
     ],
     "voz": 3
    },
-   "guionNotas": [],
+   "guionNotas": "Música nueva más dinámica (generada en ElevenLabs, instrumental). Dos versiones de voz para elegir: Camila (30,3 s) y Loko Pepe (29,7 s). Los tiempos de la Estructura son aproximados: cada corte se ajusta a la voz elegida.",
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "13:06",
@@ -1823,7 +1823,7 @@
      "sha": "286980341f073a2cdd19572f591a2f6dc87369de",
      "type": "image/webp",
      "size": 235048,
-     "orden": 1
+     "orden": 2
     },
     {
      "id": "8d3fda88-f67b-41f4-ab1a-9721c64f2ca8",
@@ -1841,7 +1841,7 @@
      "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
      "type": "video/mp4",
      "size": 13350181,
-     "orden": 0,
+     "orden": 1001,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -1857,7 +1857,7 @@
      "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
      "type": "image/webp",
      "size": 194026,
-     "orden": 1001
+     "orden": 1002
     },
     {
      "id": "818cd163-b104-4b4c-930e-84e048cd5e44",
@@ -1872,7 +1872,7 @@
      "sha": "317cd1ea747ef1bcc25d46d1a1436dd0511bee0d",
      "type": "image/webp",
      "size": 181318,
-     "orden": 2
+     "orden": 1003
     },
     {
      "id": "7a94ff28-f071-4824-876a-690764115601",
@@ -1890,7 +1890,7 @@
      "sha": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
      "type": "video/mp4",
      "size": 6516146,
-     "orden": 3
+     "orden": 1004
     },
     {
      "id": "413a0dff-8ce3-4965-8429-ab27e8104749",
@@ -1908,7 +1908,43 @@
      "sha": "ac58af1169a0de2fa4fc8657179d7fd312d0bd98",
      "type": "video/mp4",
      "size": 5107299,
+     "orden": 1005
+    },
+    {
+     "id": "407a9a19-2386-43c4-82dc-89633a95cab1",
+     "by": "javi",
+     "at": "2026-12-14T16:25:40.231Z",
+     "base": "del-primer-mensaje-a-la-obra-reel-voz-camila",
+     "version": 5,
+     "shaOrigen": "2fa3af1e886ec4bbc330d45e21310a3f5cbb639c",
+     "dur": 30.34,
+     "w": 1080,
+     "h": 1920,
+     "name": "del-primer-mensaje-a-la-obra-reel-v5-camila.mp4",
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v5-camila.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v5-camila.mp4",
+     "sha": "2fa3af1e886ec4bbc330d45e21310a3f5cbb639c",
+     "type": "video/mp4",
+     "size": 5486994,
      "orden": 0
+    },
+    {
+     "id": "8d5c5e69-78d8-49d2-982f-4338c00064a9",
+     "by": "javi",
+     "at": "2026-12-14T16:25:40.231Z",
+     "base": "del-primer-mensaje-a-la-obra-reel-voz-loko-pepe",
+     "version": 5,
+     "shaOrigen": "f22a5246738f99011f087155406ecc9ec846f4c0",
+     "dur": 29.67,
+     "w": 1080,
+     "h": 1920,
+     "name": "del-primer-mensaje-a-la-obra-reel-v5-pepe.mp4",
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v5-pepe.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v5-pepe.mp4",
+     "sha": "f22a5246738f99011f087155406ecc9ec846f4c0",
+     "type": "video/mp4",
+     "size": 5438513,
+     "orden": 1
     }
    ],
    "checklist": [],
@@ -1932,7 +1968,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:18:19.130Z",
+   "updatedAt": "2026-12-14T16:25:40.231Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -14701,6 +14737,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "7d509e0b-3888-47db-8caa-aecab934fcfa",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-14T16:25:40.231Z"
+  },
   {
    "id": "8f414b89-e9f0-4962-97fc-f81abc8ab8ce",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",

@@ -1968,7 +1968,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T19:22:49.825Z",
+   "updatedAt": "2026-12-14T19:26:30.143Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "ca1134f7-d86a-4363-8b6e-405a6421b2c2",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Elegí la con voz en off de mujer. La de hombre NO ( habla en argentino)",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:26:30.147Z"
+  },
+  {
    "id": "96adefd4-039e-48e6-8582-edf6b69c5a2b",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14786,6 +14794,16 @@
  ],
  "activity": [
   {
+   "id": "a5508293-d68a-4ae5-94db-74b9f879822e",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:26:30.147Z"
+  },
+  {
    "id": "b00935d8-5010-41e5-a83e-df39b58040e4",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16012,6 +16030,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "87fc4355-d981-4a5c-9fe1-2df7f035a016",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Elegí la con voz en off de mujer. La de hombre NO ( habla en argentino)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Elegí la con voz en off de mujer. La de hombre NO ( habla en argentino)",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:26:30.148Z"
+  },
+  {
+   "id": "cd2e6793-9092-418c-8320-03ca4a7202e2",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Elegí la con voz en off de mujer. La de hombre NO ( habla en argentino)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Elegí la con voz en off de mujer. La de hombre NO ( habla en argentino)",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:26:30.148Z"
+  },
   {
    "id": "8821a03f-2b22-490c-96e4-8e79a77f5175",
    "to": "javi",
@@ -20978,8 +21026,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T19:22:49.828Z",
-   "hasta": "2026-12-14T19:22:49.825Z",
+   "at": "2026-12-14T19:26:30.147Z",
+   "hasta": "2026-12-14T19:26:30.143Z",
    "que": "comentario"
   },
   {

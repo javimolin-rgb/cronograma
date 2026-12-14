@@ -15488,13 +15488,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:31:28.327Z"
+   "createdAt": "2026-12-14T15:31:28.327Z",
+   "readAt": "2026-12-14T15:32:08.464Z"
   },
   {
    "id": "7c08e400-d907-4688-9155-40e42de0c9f3",
@@ -15518,13 +15519,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Super la portada nueva . Ok",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Super la portada nueva . Ok",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:29:42.580Z"
+   "createdAt": "2026-12-14T15:29:42.580Z",
+   "readAt": "2026-12-14T15:32:08.464Z"
   },
   {
    "id": "2956d4ed-c538-4fb1-abe4-82c13d6d5ec3",

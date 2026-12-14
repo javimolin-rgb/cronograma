@@ -3675,7 +3675,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:50:51.249Z",
+   "updatedAt": "2026-12-14T19:54:57.992Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "fa27a8b8-6a45-4661-9262-b9d4aa5245f6",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atrás tiene que tener un ante jardín y desde ahí hacia la playa.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:54:57.995Z"
+  },
+  {
    "id": "cb359b8c-e859-4005-8792-3f5bca16b5c8",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -14866,6 +14874,16 @@
  ],
  "activity": [
   {
+   "id": "231f04e9-b605-4ad0-bbdf-3a758f6247ad",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:54:57.995Z"
+  },
+  {
    "id": "abc1fa48-4ddd-4104-98bf-e75e813d5876",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16192,6 +16210,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "1ce04e9e-8d26-4434-bdeb-b82caa55192c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atr…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atr…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:54:57.996Z"
+  },
+  {
+   "id": "b6ebd101-7f4b-4b07-acda-6aed02db68fa",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atr…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atr…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T19:54:57.996Z"
+  },
   {
    "id": "6370f5fb-5637-46b9-9edf-47534b68db26",
    "to": "javi",
@@ -21312,8 +21360,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T19:50:51.251Z",
-   "hasta": "2026-12-14T19:50:51.249Z",
+   "at": "2026-12-14T19:54:57.994Z",
+   "hasta": "2026-12-14T19:54:57.992Z",
    "que": "comentario"
   },
   {

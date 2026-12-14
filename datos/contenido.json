@@ -16472,13 +16472,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T20:10:36.192Z"
+   "createdAt": "2026-12-14T20:10:36.192Z",
+   "readAt": "2026-12-14T20:12:18.669Z"
   },
   {
    "id": "03a3c496-4eb6-42a2-a064-b275982a2446",

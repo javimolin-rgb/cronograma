@@ -16318,13 +16318,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "comment",
    "text": "comentó en “CARTEL HORZINOTAL”: Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi comentó: Transcripción audio Maca:\nHola Javi cómo estás? Espero que todo bien. Te comento…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T19:06:17.247Z"
+   "createdAt": "2026-12-14T19:06:17.247Z",
+   "readAt": "2026-12-14T19:36:48.496Z"
   },
   {
    "id": "3237e3ce-adc6-4188-b11c-0f4a80cf52a9",
@@ -21026,8 +21027,8 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T16:05:07.737Z",
-   "hasta": "2026-12-14T16:03:42.264Z",
+   "at": "2026-12-14T19:36:48.500Z",
+   "hasta": "2026-12-14T19:06:17.244Z",
    "que": "pieza"
   },
   {

@@ -1914,7 +1914,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T15:29:42.569Z",
+   "updatedAt": "2026-12-14T15:31:28.319Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -10408,6 +10408,14 @@
  ],
  "comments": [
   {
+   "id": "5d7f6aa5-f60c-429e-9ac0-e5c970720087",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de la letra y en lo que aparece en amarillo.",
+   "fileIds": [],
+   "createdAt": "2026-12-14T15:31:28.325Z"
+  },
+  {
    "id": "a590ce3a-0bdd-4254-a275-50986e2b0eed",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14453,6 +14461,16 @@
  ],
  "activity": [
   {
+   "id": "1ab31676-97a8-4a69-8409-6ecbb8198644",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T15:31:28.326Z"
+  },
+  {
    "id": "b0eee931-1346-4ce6-bd16-3edc1860268f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15373,6 +15391,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "131b6dac-f1ed-4b87-9902-35c3560e40e9",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:31:28.327Z"
+  },
+  {
+   "id": "7c08e400-d907-4688-9155-40e42de0c9f3",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T15:31:28.326Z"
+  },
   {
    "id": "62143ab8-8adc-476e-bbb5-abf317fd6c30",
    "to": "javi",
@@ -19572,8 +19620,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T15:29:42.573Z",
-   "hasta": "2026-12-14T15:29:42.569Z",
+   "at": "2026-12-14T15:31:28.324Z",
+   "hasta": "2026-12-14T15:31:28.319Z",
    "que": "comentario"
   },
   {

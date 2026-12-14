@@ -15985,13 +15985,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Texto ( copy) tb ok . Gracias",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Texto ( copy) tb ok . Gracias",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T17:47:41.915Z"
+   "createdAt": "2026-12-14T17:47:41.915Z",
+   "readAt": "2026-12-14T19:06:56.235Z"
   },
   {
    "id": "7503752b-0577-4792-9867-8a31aa3f4a47",
@@ -16030,13 +16031,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY co…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca te mencionó: @Javi  estamos ok con el video que subiste ahora. Ese creo funciona mejor. \nY co…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T17:46:05.722Z"
+   "createdAt": "2026-12-14T17:46:05.722Z",
+   "readAt": "2026-12-14T19:06:56.235Z"
   },
   {
    "id": "a5117946-5106-4e02-82d8-af27c0f89c03",

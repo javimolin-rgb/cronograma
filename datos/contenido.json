@@ -15491,13 +15491,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definid…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definid…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:32:41.242Z"
+   "createdAt": "2026-12-14T15:32:41.242Z",
+   "readAt": "2026-12-14T15:49:31.185Z"
   },
   {
    "id": "ff6f41c6-426e-442d-b0a1-3fffe36ab855",
@@ -15506,13 +15507,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "review",
    "text": "subió 2 archivos en “Casa Coihue” para revisar: Subo portada con ajustes y reel con musica alternativa",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Javi te pide revisar: Subo portada con ajustes y reel con musica alternativa",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-14T15:31:59.189Z"
+   "createdAt": "2026-12-14T15:31:59.189Z",
+   "readAt": "2026-12-14T15:49:31.187Z"
   },
   {
    "id": "007f3b04-8760-418b-9e3c-8330ba255ce7",

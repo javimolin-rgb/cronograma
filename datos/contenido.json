@@ -3900,8 +3900,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T22:39:19.585Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T22:58:40.106Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-14T16:24:09.801Z",
@@ -10829,6 +10829,16 @@
  ],
  "comments": [
   {
+   "id": "ca83c784-4cb4-4c93-ad07-562dc5ff4730",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que se vea una vegetación más real con el entorno.",
+   "fileIds": [
+    "58c14f30-7fbb-4048-93d8-888b49c88699"
+   ],
+   "createdAt": "2026-12-14T22:58:40.110Z"
+  },
+  {
    "id": "6aab6de2-4855-46c5-ac2c-d4f4e486665b",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -15253,6 +15263,16 @@
  ],
  "activity": [
   {
+   "id": "930ef887-f6d1-4cd6-b325-fbc6c35d7de2",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T22:58:40.113Z"
+  },
+  {
    "id": "f8167af1-c2fa-4060-bbc0-cca893888d72",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16942,6 +16962,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "21f5d637-3b89-4031-967c-9ca6a3d33d80",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T22:58:40.114Z"
+  },
+  {
+   "id": "c7412e63-0636-46a4-af1e-d46f05787095",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T22:58:40.114Z"
+  },
   {
    "id": "d0184643-7496-48a2-bc6b-e020c25eee0e",
    "to": "maca",
@@ -22828,9 +22878,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T22:50:52.879Z",
-   "hasta": "2026-12-14T22:39:19.585Z",
-   "que": "pieza"
+   "at": "2026-12-14T22:58:40.108Z",
+   "hasta": "2026-12-14T22:58:40.106Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

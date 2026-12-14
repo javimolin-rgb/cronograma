@@ -10757,7 +10757,10 @@
    "fileIds": [
     "46f73efe-058c-4d5b-af97-22d65bfd12fd"
    ],
-   "createdAt": "2026-12-14T20:28:37.762Z"
+   "createdAt": "2026-12-14T20:28:37.762Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "3806911f-e903-4e76-8339-2504500067ac",
@@ -16800,6 +16803,21 @@
  ],
  "notifications": [
   {
+   "id": "c9b7d396-cacd-41fb-bc15-cf7d687c58ab",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Del primer mensaje a la obra, en 6 pasos”: Está es la que teníamos aprobada",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi le puso 👍 a tu comentario: Está es la que teníamos aprobada",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:30:38.803Z"
+  },
+  {
    "id": "5d044dcb-9361-4c28-accc-afad075a3464",
    "to": "javi",
    "from": "maca",
@@ -22735,8 +22753,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T20:28:15.801Z",
-   "hasta": "2026-12-14T20:27:08.048Z",
+   "at": "2026-12-14T20:30:34.691Z",
+   "hasta": "2026-12-14T20:28:37.758Z",
    "que": "pieza"
   },
   {

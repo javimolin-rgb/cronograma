@@ -10708,14 +10708,6 @@
    "createdAt": "2026-12-14T20:13:46.079Z"
   },
   {
-   "id": "682d42f2-c4d3-4b58-be78-26dcef70a064",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "author": "javi",
-   "text": "@Maca la idea es que sean de la categoría de video lifestyle para que continuemos con el orden que establecimos de publicacion más emotiva de video (el de tijeral viene después como carrusel de imagenes). en la vista del calendario en carta gantt se pueden apreciar mejor cuales son las propuestas en esa categoría",
-   "fileIds": [],
-   "createdAt": "2026-12-14T20:12:14.443Z"
-  },
-  {
    "id": "8593ce2a-c0f7-4c9c-993f-994925f47644",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15044,6 +15036,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "0314cf42-609a-4f1d-ab57-3dd6d30a572f",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "borró un comentario de Javi",
+   "meta": null,
+   "createdAt": "2026-12-14T20:17:15.456Z"
+  },
   {
    "id": "4f18d0c2-aeca-4157-b36b-c88c3482d947",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",

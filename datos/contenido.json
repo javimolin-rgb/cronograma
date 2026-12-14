@@ -1887,8 +1887,7 @@
      "sha": "286980341f073a2cdd19572f591a2f6dc87369de",
      "type": "image/webp",
      "size": 235048,
-     "orden": 1003,
-     "extra": true
+     "orden": 1
     },
     {
      "id": "8d3fda88-f67b-41f4-ab1a-9721c64f2ca8",
@@ -1906,7 +1905,7 @@
      "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
      "type": "video/mp4",
      "size": 13350181,
-     "orden": 1004,
+     "orden": 1003,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -1922,7 +1921,7 @@
      "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
      "type": "image/webp",
      "size": 194026,
-     "orden": 1005
+     "orden": 1004
     },
     {
      "id": "818cd163-b104-4b4c-930e-84e048cd5e44",
@@ -1937,7 +1936,8 @@
      "sha": "317cd1ea747ef1bcc25d46d1a1436dd0511bee0d",
      "type": "image/webp",
      "size": 181318,
-     "orden": 1
+     "orden": 1005,
+     "extra": true
     },
     {
      "id": "7a94ff28-f071-4824-876a-690764115601",
@@ -2042,7 +2042,8 @@
      "sha": "9329c95c0e9c472907a4c08bc9fc9b814574fad0",
      "type": "image/jpeg",
      "size": 294215,
-     "extra": true
+     "extra": true,
+     "orden": 1010
     }
    ],
    "checklist": [],
@@ -2066,8 +2067,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:28:37.758Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T20:30:48.780Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
    "quitados": [
@@ -15153,6 +15154,16 @@
  ],
  "activity": [
   {
+   "id": "ade7ccc5-0847-468b-8010-438accd311cc",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-14T20:30:48.782Z"
+  },
+  {
    "id": "67f23e69-140b-4e16-8280-9423fbe4ff7c",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -16802,6 +16813,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "276cb48b-29f5-4d53-9be6-8f0f1127c8d5",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:30:48.782Z"
+  },
   {
    "id": "c9b7d396-cacd-41fb-bc15-cf7d687c58ab",
    "to": "maca",

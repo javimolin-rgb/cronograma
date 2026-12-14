@@ -3784,7 +3784,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T20:08:50.751Z",
+   "updatedAt": "2026-12-14T20:10:36.183Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10682,6 +10682,17 @@
  ],
  "comments": [
   {
+   "id": "8593ce2a-c0f7-4c9c-993f-994925f47644",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas a lo que me refiero de no literalmente en la arena",
+   "fileIds": [
+    "1363aa07-df5e-4faf-bae4-ed4365b072df",
+    "f6490ca9-49f0-4316-b9d1-a0ddd50290f3"
+   ],
+   "createdAt": "2026-12-14T20:10:36.185Z"
+  },
+  {
    "id": "9191dc3e-a190-43a1-923d-16ee501c6e4c",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "javi",
@@ -15000,6 +15011,16 @@
  ],
  "activity": [
   {
+   "id": "605f6029-9678-4dd8-a4b1-247411ec7a44",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:10:36.188Z"
+  },
+  {
    "id": "15d9fd60-3b59-4990-b255-d81787da9d83",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16396,6 +16417,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "44fceb8d-7af3-4c3c-b8e4-07a910b1c44a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T20:10:36.192Z"
+  },
+  {
+   "id": "03a3c496-4eb6-42a2-a064-b275982a2446",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Mira Javi, como algo así , puede ser con arena en vez de vegetación . Son ideas …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T20:10:36.190Z"
+  },
   {
    "id": "9c133609-f3be-4679-a543-1310bf0b1986",
    "to": "maca",
@@ -21668,8 +21719,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T19:58:30.826Z",
-   "hasta": "2026-12-14T19:58:30.822Z",
+   "at": "2026-12-14T20:10:36.185Z",
+   "hasta": "2026-12-14T20:10:36.183Z",
    "que": "comentario"
   },
   {

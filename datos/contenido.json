@@ -3788,7 +3788,8 @@
      "sha": "91a66428ce0765e6d8ad5b4aea70355f5927b508",
      "type": "image/jpeg",
      "size": 251610,
-     "extra": true
+     "extra": true,
+     "orden": 5
     },
     {
      "id": "1363aa07-df5e-4faf-bae4-ed4365b072df",
@@ -3803,7 +3804,8 @@
      "sha": "7cc4c360ca57bfb035c46eec0299556845a9c01a",
      "type": "image/jpeg",
      "size": 254776,
-     "extra": true
+     "extra": true,
+     "orden": 6
     },
     {
      "id": "f6490ca9-49f0-4316-b9d1-a0ddd50290f3",
@@ -3818,12 +3820,88 @@
      "sha": "88cdef1c99b30d826757b03ef669a41ecf782d45",
      "type": "image/jpeg",
      "size": 358702,
-     "extra": true
+     "extra": true,
+     "orden": 7
+    },
+    {
+     "id": "9cd5a2a1-7f64-4a70-a957-d1af4d745007",
+     "by": "javi",
+     "at": "2026-12-14T22:35:21.824Z",
+     "base": "detalle",
+     "version": 2,
+     "shaOrigen": "85aae797e8314f2d1c6555c88a5696caf3255fc1",
+     "name": "detalle-v2.webp",
+     "path": "archivos/1.-modelos-3d/detalle-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/detalle-v2.webp",
+     "sha": "75f3f514c0087b7553f1f93a26ca083282668251",
+     "type": "image/webp",
+     "size": 79078,
+     "orden": 8
+    },
+    {
+     "id": "7dfcf756-36fc-46c0-b40b-703d6abe3ab0",
+     "by": "javi",
+     "at": "2026-12-14T22:35:24.823Z",
+     "base": "izq_atras",
+     "version": 2,
+     "shaOrigen": "dcf7018815f6af1a2b0f85ca97a635600d07371e",
+     "name": "izq_atras-v2.webp",
+     "path": "archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v2.webp",
+     "sha": "68ec6dfe480e3464bcf6845a6ce3027116b3693a",
+     "type": "image/webp",
+     "size": 87426,
+     "orden": 9
+    },
+    {
+     "id": "58c14f30-7fbb-4048-93d8-888b49c88699",
+     "by": "javi",
+     "at": "2026-12-14T22:35:27.325Z",
+     "base": "der_atras",
+     "version": 2,
+     "shaOrigen": "7d52dd7ab4daf9232a3f5128706dfa37f4127b2a",
+     "name": "der_atras-v2.webp",
+     "path": "archivos/1.-modelos-3d/der_atras-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v2.webp",
+     "sha": "7d8d12cfd365238763425426ca13bc9386a81d57",
+     "type": "image/webp",
+     "size": 91986,
+     "orden": 10
+    },
+    {
+     "id": "0e4bf9c0-f341-4f7c-bd2e-c95ab9837bca",
+     "by": "javi",
+     "at": "2026-12-14T22:35:29.837Z",
+     "base": "izq",
+     "version": 2,
+     "shaOrigen": "ea9cd626176fa897302b8c9be94d96e590665ed8",
+     "name": "izq-v2.webp",
+     "path": "archivos/1.-modelos-3d/izq-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v2.webp",
+     "sha": "b8e55f707c0e39c884ab485ab7c469be2f256e05",
+     "type": "image/webp",
+     "size": 117268,
+     "orden": 11
+    },
+    {
+     "id": "47ad74db-f8b0-4571-bf5b-072671e8f69a",
+     "by": "javi",
+     "at": "2026-12-14T22:35:32.707Z",
+     "base": "der",
+     "version": 2,
+     "shaOrigen": "5a5bbce7ac724304a641fd3f9bd6ccb87d1adb7e",
+     "name": "der-v2.webp",
+     "path": "archivos/1.-modelos-3d/der-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v2.webp",
+     "sha": "94fa334d8a9bbfffba1addf6ed3bc4d4b63297ef",
+     "type": "image/webp",
+     "size": 112914,
+     "orden": 12
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T20:10:36.183Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T22:39:19.585Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-14T16:24:09.801Z",
@@ -10751,6 +10829,13 @@
  ],
  "comments": [
   {
+   "id": "6aab6de2-4855-46c5-ac2c-d4f4e486665b",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "Imagenes con vistas actualizadas subidas",
+   "createdAt": "2026-12-14T22:39:19.590Z"
+  },
+  {
    "id": "f14ba0fb-4f27-4855-9587-436595e8acca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -15168,6 +15253,26 @@
  ],
  "activity": [
   {
+   "id": "f8167af1-c2fa-4060-bbc0-cca893888d72",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-14T22:39:19.589Z"
+  },
+  {
+   "id": "920ddfea-4931-4eb9-8af0-2562719314e7",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-14T22:39:19.588Z"
+  },
+  {
    "id": "ade95f33-b07c-459f-8c89-e464797dfd7e",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -16837,6 +16942,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d0184643-7496-48a2-bc6b-e020c25eee0e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 5 archivos en “Casa Ciprés” para revisar: Imagenes con vistas actualizadas subidas",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: Imagenes con vistas actualizadas subidas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T22:39:19.588Z"
+  },
+  {
+   "id": "02ec0281-d264-4463-aa8a-20ec562731f6",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 5 archivos en “Casa Ciprés” para revisar: Imagenes con vistas actualizadas subidas",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: Imagenes con vistas actualizadas subidas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T22:39:19.588Z"
+  },
+  {
+   "id": "cd09d9ff-3e8e-440e-9e19-3c29ece60075",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "update",
+   "text": "editó “Casa Ciprés” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T22:39:19.588Z"
+  },
+  {
+   "id": "68ce75e0-ea9e-43ba-8b9c-8ba375d55c4d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "update",
+   "text": "editó “Casa Ciprés” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T22:39:19.588Z"
+  },
   {
    "id": "28753761-1509-4c37-b226-b96801a8c845",
    "to": "maca",

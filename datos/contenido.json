@@ -15595,13 +15595,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "comment",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: este que es el que está subido con los ajustes",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi comentó: este que es el que está subido con los ajustes",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:56:19.058Z"
+   "createdAt": "2026-12-14T15:56:19.058Z",
+   "readAt": "2026-12-14T16:01:20.796Z"
   },
   {
    "id": "0941131c-bdba-416a-845a-29bd19539e22",

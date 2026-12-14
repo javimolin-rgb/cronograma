@@ -91,8 +91,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T15:16:18.092Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T15:50:44.328Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -10441,6 +10441,14 @@
  ],
  "comments": [
   {
+   "id": "658d2372-9a04-4d1f-8e34-4dd46a53897e",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "@Javi Te mando audio para pulir idea .",
+   "fileIds": [],
+   "createdAt": "2026-12-14T15:50:44.331Z"
+  },
+  {
    "id": "cc9d8a4f-e234-40c4-b5d7-7795ca16b619",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "javi",
@@ -14509,6 +14517,16 @@
  ],
  "activity": [
   {
+   "id": "96ac06ec-3802-4f92-9be8-280b74d5955b",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T15:50:44.333Z"
+  },
+  {
    "id": "37ae4f66-1b2f-4dfa-960d-e8c29fad507f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15469,6 +15487,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0b48956a-f927-4797-85c5-3937023b6af7",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Javi Te mando audio para pulir idea .",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: @Javi Te mando audio para pulir idea .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T15:50:44.334Z"
+  },
+  {
+   "id": "66cbc171-835a-4722-9d44-72ab00977771",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Javi Te mando audio para pulir idea .",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca te mencionó: @Javi Te mando audio para pulir idea .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T15:50:44.334Z"
+  },
   {
    "id": "d5e7bc30-2363-4bfe-9756-695b4998933b",
    "to": "flavio",
@@ -19610,9 +19658,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T15:31:41.456Z",
-   "hasta": "2026-12-14T15:16:18.092Z",
-   "que": "pieza"
+   "at": "2026-12-14T15:50:44.329Z",
+   "hasta": "2026-12-14T15:50:44.328Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

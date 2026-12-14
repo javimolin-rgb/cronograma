@@ -16493,13 +16493,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Como así, en la playa pero no en arena desertica",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Como así, en la playa pero no en arena desertica",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T19:58:30.833Z"
+   "createdAt": "2026-12-14T19:58:30.833Z",
+   "readAt": "2026-12-14T20:10:42.931Z"
   },
   {
    "id": "43e2cc9b-6038-4dc0-b07a-efba93f0fb55",
@@ -16523,13 +16524,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atr…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Super lindo que se caché q es playa , mar , arena ; pero la casa debe ir más atr…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T19:54:57.996Z"
+   "createdAt": "2026-12-14T19:54:57.996Z",
+   "readAt": "2026-12-14T20:10:42.931Z"
   },
   {
    "id": "b6ebd101-7f4b-4b07-acda-6aed02db68fa",

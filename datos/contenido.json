@@ -16806,13 +16806,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Está es la que teníamos aprobada",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Está es la que teníamos aprobada",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T20:28:37.767Z"
+   "createdAt": "2026-12-14T20:28:37.767Z",
+   "readAt": "2026-12-14T20:30:33.990Z"
   },
   {
    "id": "18520b00-bd68-4de8-bacb-a8cc005e0101",

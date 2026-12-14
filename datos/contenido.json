@@ -10759,7 +10759,10 @@
     "1027bd87-756d-49aa-91a8-0be553f83b7f",
     "8c89db3c-41ae-4933-bf3d-f2d5763e58ff"
    ],
-   "createdAt": "2026-12-14T20:44:29.866Z"
+   "createdAt": "2026-12-14T20:44:29.866Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "877c215c-41bb-4054-972c-a9cf85d1aad1",
@@ -16834,6 +16837,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "28753761-1509-4c37-b226-b96801a8c845",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “CARTEL HORZINOTAL”: Voy a darle una vuelta para proponerte ideas. Pero estos tex",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi le puso 👍 a tu comentario: Voy a darle una vuelta para proponerte ideas. Pero estos tex",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T21:19:35.476Z"
+  },
   {
    "id": "8a7e51de-b3d3-4446-9781-acad09a3b003",
    "to": "javi",

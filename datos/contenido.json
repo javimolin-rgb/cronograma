@@ -3672,10 +3672,25 @@
      "type": "image/webp",
      "size": 78396,
      "orden": 4
+    },
+    {
+     "id": "0a5db96a-3c09-4650-81eb-fc2abe92b166",
+     "by": "maca",
+     "at": "2026-12-14T19:57:55.654Z",
+     "base": "casa-cipres-1",
+     "version": 1,
+     "shaOrigen": "91a66428ce0765e6d8ad5b4aea70355f5927b508",
+     "name": "casa-cipres-1-v1.jpeg",
+     "path": "archivos/1.-modelos-3d/casa-cipres-1-v1.jpeg",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/casa-cipres-1-v1.jpeg",
+     "sha": "91a66428ce0765e6d8ad5b4aea70355f5927b508",
+     "type": "image/jpeg",
+     "size": 251610,
+     "extra": true
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T19:54:57.992Z",
+   "updatedAt": "2026-12-14T19:57:55.654Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -14873,6 +14888,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "939df1b5-6730-4a30-8bac-ea18d5101378",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-14T19:57:55.658Z"
+  },
   {
    "id": "231f04e9-b605-4ad0-bbdf-3a758f6247ad",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",

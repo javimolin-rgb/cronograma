@@ -15742,13 +15742,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no ha…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca El final ya está cambiado a algo más dinamico, lo de que no diga eso no ha…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T16:18:19.132Z"
+   "createdAt": "2026-12-14T16:18:19.132Z",
+   "readAt": "2026-12-14T16:19:24.840Z"
   },
   {
    "id": "5d3dcea6-6310-4835-8c71-8977820af376",
@@ -20425,9 +20426,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T16:14:58.975Z",
-   "hasta": "2026-12-14T16:14:58.969Z",
-   "que": "comentario"
+   "at": "2026-12-14T16:19:24.842Z",
+   "hasta": "2026-12-14T16:18:19.130Z",
+   "que": "pieza"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

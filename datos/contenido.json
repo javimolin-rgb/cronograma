@@ -1968,8 +1968,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T19:07:29.739Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T19:22:49.825Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "96adefd4-039e-48e6-8582-edf6b69c5a2b",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Me aparecen 2 nuevas? Esas?  La misma musica las dos pero voz en off de mujer y otra de hombre. Hay más????? Porque esas dos vi",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:22:49.829Z"
+  },
+  {
    "id": "eace9714-9405-49ae-ab88-81a0128a948a",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "author": "maca",
@@ -14778,6 +14786,16 @@
  ],
  "activity": [
   {
+   "id": "b00935d8-5010-41e5-a83e-df39b58040e4",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:22:49.830Z"
+  },
+  {
    "id": "f2c11f0a-e31d-4037-9b5f-3bcbaf7a0fbd",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -15994,6 +16012,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8821a03f-2b22-490c-96e4-8e79a77f5175",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Me aparecen 2 nuevas? Esas?  La misma musica las dos pero voz en off de mujer y …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Me aparecen 2 nuevas? Esas?  La misma musica las dos pero voz en off de mujer y …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:22:49.831Z"
+  },
+  {
+   "id": "7113e70f-34d2-41ca-b521-4cbdf6b7d984",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Me aparecen 2 nuevas? Esas?  La misma musica las dos pero voz en off de mujer y …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Me aparecen 2 nuevas? Esas?  La misma musica las dos pero voz en off de mujer y …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:22:49.831Z"
+  },
   {
    "id": "0e946761-1901-4ce0-9946-97a72dde016f",
    "to": "javi",
@@ -20930,9 +20978,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T19:19:56.720Z",
-   "hasta": "2026-12-14T19:07:29.739Z",
-   "que": "pieza"
+   "at": "2026-12-14T19:22:49.828Z",
+   "hasta": "2026-12-14T19:22:49.825Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

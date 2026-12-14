@@ -15362,13 +15362,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca ya está subida la portada con la bajada \"De la idea a la entrega, contigo.\"",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Javi te mencionó: @Maca ya está subida la portada con la bajada \"De la idea a la entrega, contigo.\"",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:16:57.000Z"
+   "createdAt": "2026-12-14T15:16:57.000Z",
+   "readAt": "2026-12-14T15:25:59.698Z"
   },
   {
    "id": "b185392f-5d8d-452a-881a-5b5cc6118d8c",
@@ -15377,14 +15378,15 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "zumbido",
    "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi está esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T15:16:17.261Z"
+   "createdAt": "2026-12-14T15:16:17.261Z",
+   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "e8efdacf-0fa5-4f97-a504-79ea7ace181d",
@@ -15424,13 +15426,14 @@
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "type": "mention",
    "text": "te mencionó en “¿Cuánto demora construir tu casa?”: @Maca me avisas si continuamos con este enfoque para este",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "¿Cuánto demora construir tu casa?",
    "body": "Javi te mencionó: @Maca me avisas si continuamos con este enfoque para este",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-14T15:16:07.814Z"
+   "createdAt": "2026-12-14T15:16:07.814Z",
+   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "7d18fe40-a8b2-47c1-a729-b05daef5e59c",
@@ -15532,13 +15535,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "update",
    "text": "editó “CARTEL HORZINOTAL” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-11T19:04:38.447Z"
+   "createdAt": "2026-12-11T19:04:38.447Z",
+   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "7a89f8ef-61e1-4f87-84d5-b8fd444a2774",
@@ -15562,13 +15566,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "reschedule",
    "text": "cambió la fecha de “CARTEL HORZINOTAL” a 6 feb",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi cambió la fecha a 6 feb",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-11T19:04:38.447Z"
+   "createdAt": "2026-12-11T19:04:38.447Z",
+   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "be9b45f7-e4d8-4c64-8eef-1d2174c791bc",
@@ -15592,13 +15597,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "review",
    "text": "subió 4 archivos en “CARTEL HORZINOTAL” para revisar: @Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi te pide revisar: @Maca te dejo 4 alternativas para el cartel del que hablamos ayer",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-11T19:04:19.246Z"
+   "createdAt": "2026-12-11T19:04:19.246Z",
+   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "afd7bc94-9a17-4c53-90f7-f32db4be9387",
@@ -15622,13 +15628,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "tagged",
    "text": "te etiquetó en “CARTEL HORZINOTAL”",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi te etiquetó como responsable",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-11T19:04:19.246Z"
+   "createdAt": "2026-12-11T19:04:19.246Z",
+   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "0ddd1754-f4fa-4c35-a80b-44c1b610fb5d",

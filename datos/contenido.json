@@ -3900,7 +3900,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T23:06:37.623Z",
+   "updatedAt": "2026-12-14T23:08:23.949Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10829,6 +10829,14 @@
  ],
  "comments": [
   {
+   "id": "3ca7b7e4-4aaa-428a-8ec8-490cbe708ca8",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Tal vez en el render , cuando se mueva se alcanza a apreciar bien eso y basta con achicar la vegetación",
+   "fileIds": [],
+   "createdAt": "2026-12-14T23:08:23.951Z"
+  },
+  {
    "id": "b8576de5-fe57-4c6b-8c82-c3718e24189a",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15289,6 +15297,16 @@
  ],
  "activity": [
   {
+   "id": "d1a997fe-7a56-43b5-8689-c9b7da795e06",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T23:08:23.952Z"
+  },
+  {
    "id": "0578bb01-5785-4afd-8d5a-35f95d9d0fb0",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17018,6 +17036,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6e484b91-b164-42f0-9f36-599f3f547f9d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Tal vez en el render , cuando se mueva se alcanza a apreciar bien eso y basta co…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Tal vez en el render , cuando se mueva se alcanza a apreciar bien eso y basta co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:08:23.952Z"
+  },
+  {
+   "id": "d7339e56-b922-442c-8a50-f0c48df516c4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Tal vez en el render , cuando se mueva se alcanza a apreciar bien eso y basta co…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Tal vez en el render , cuando se mueva se alcanza a apreciar bien eso y basta co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:08:23.952Z"
+  },
   {
    "id": "14393f8e-536a-4fb6-b6c7-acb344da2212",
    "to": "javi",
@@ -23026,8 +23074,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T23:06:37.625Z",
-   "hasta": "2026-12-14T23:06:37.623Z",
+   "at": "2026-12-14T23:08:23.951Z",
+   "hasta": "2026-12-14T23:08:23.949Z",
    "que": "comentario"
   },
   {

@@ -1914,8 +1914,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T15:57:01.093Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T16:04:09.044Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10441,6 +10441,14 @@
  ],
  "comments": [
   {
+   "id": "345c2ede-8853-4332-abb9-7ecedc1ffaf2",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letras chicas en amarillo 🤷‍♀️ .",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:04:09.045Z"
+  },
+  {
    "id": "5288f650-e047-452f-bf64-7524ac8d498b",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "javi",
@@ -14559,6 +14567,16 @@
  ],
  "activity": [
   {
+   "id": "6f4bd595-cf65-494f-a021-5ee31f4e4bac",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:04:09.045Z"
+  },
+  {
    "id": "ab48008d-e715-4ddd-887d-6025e2c50cf2",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -15579,6 +15597,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2bbf640f-e93f-46c1-b2b5-91bf1a5252d1",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letra…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letra…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:04:09.045Z"
+  },
+  {
+   "id": "c3750347-7be5-4f97-9bb3-b4dec3080539",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letra…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Javi Me aparece la misma música y voz del tipo. El mismo texto final y las letra…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:04:09.045Z"
+  },
   {
    "id": "01267634-3fc8-4485-aeec-9fb0cceb9474",
    "to": "flavio",
@@ -20064,9 +20112,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T16:01:41.311Z",
-   "hasta": "2026-12-14T15:57:01.093Z",
-   "que": "pieza"
+   "at": "2026-12-14T16:04:09.045Z",
+   "hasta": "2026-12-14T16:04:09.044Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

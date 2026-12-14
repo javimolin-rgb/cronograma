@@ -2047,8 +2047,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:17:58.233Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T20:18:47.289Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
    "quitados": [
@@ -10716,6 +10716,14 @@
  ],
  "comments": [
   {
+   "id": "30bbbcfb-08f8-45e7-b7db-fd322800df63",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "@Maca Sii me equivoqué yo, ahi lo copié en el otro",
+   "fileIds": [],
+   "createdAt": "2026-12-14T20:18:47.291Z"
+  },
+  {
    "id": "f11a6d85-ab89-482c-bf3f-fe2f05148e2c",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "author": "javi",
@@ -15063,6 +15071,16 @@
  ],
  "activity": [
   {
+   "id": "9895ead3-a254-4af3-bcce-67fc5fe052f4",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:18:47.292Z"
+  },
+  {
    "id": "8b0fef64-1c98-4e50-b5a6-51e5a5cf9c55",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -16582,6 +16600,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ae2ad3c6-b1fc-4136-a49e-bf3ff9850952",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Sii me equivoqué yo, ahi lo copié en el otro",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: @Maca Sii me equivoqué yo, ahi lo copié en el otro",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:18:47.292Z"
+  },
+  {
+   "id": "e701d38b-b490-49fa-90e8-7892f84f970f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Sii me equivoqué yo, ahi lo copié en el otro",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te mencionó: @Maca Sii me equivoqué yo, ahi lo copié en el otro",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:18:47.292Z"
+  },
   {
    "id": "c0a8d6b6-72d0-4fe5-861d-339257623578",
    "to": "flavio",
@@ -22272,9 +22320,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T20:18:25.091Z",
-   "hasta": "2026-12-14T20:17:58.233Z",
-   "que": "pieza"
+   "at": "2026-12-14T20:18:47.290Z",
+   "hasta": "2026-12-14T20:18:47.289Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

@@ -1711,10 +1711,10 @@
   },
   {
    "title": "Del primer mensaje a la obra, en 6 pasos",
-   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda definido desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
+   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda fijo en UF desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
    "notes": "Reel · cortes rápidos · 30 s · busca alcance\n\nIdea. Quitarle miedo al primer contacto: mostrar el recorrido completo desde \"escribo por WhatsApp\" hasta la entrega, en seis cortes de unos 4 segundos. El feed ya mostró la obra y la entrega por separado, pero nunca el camino comercial completo ni el dato de que atienden los propios dueños.\n\nImagen. Un objeto por paso, en planos cenitales sobre mesa de madera, con un número grande en Fraunces: celular con chat abierto, libreta con dormitorios anotados, plano impreso, lápiz sobre contrato, toma real de obra, llave sobre la palma.\n\nFuente. Preguntas frecuentes: \"¿Cómo es el proceso desde que los contacto?\" y \"¿El precio puede cambiar después de firmar el contrato?\"; atención por los dueños en Quiénes somos (valor \"Servicio al cliente\").",
    "hashtags": "",
-   "guion": "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.",
+   "guion": "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.\n\n—",
    "guionTabla": {
     "cols": [
      "Tiempo",
@@ -1724,46 +1724,46 @@
     ],
     "filas": [
      [
-      "0–2,6 s",
-      "Casa Teno: terraza, ventanales y árbol",
-      "Tu casa empieza en una conversación.",
-      "—"
-     ],
-     [
-      "2,6–6,5 s",
-      "Celular con chat sobre mesa de madera",
-      "1 · Primera conversación y evaluación inicial",
+      "0–3 s",
+      "Dedo que toca \"enviar\" en el celular",
+      "¿Y qué pasa después de escribirnos?",
       "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas."
      ],
      [
-      "6,5–10,4 s",
-      "Libreta con notas",
-      "2 · Definición de necesidades y presupuesto",
+      "3–7 s",
+      "Celular con chat",
+      "1 · Primera conversación y evaluación inicial",
       "Cómo viven, qué necesitan, lo que quieren invertir. Todo cuenta."
      ],
      [
-      "10,4–13,65 s",
-      "Plano impreso",
-      "3 · Desarrollo de propuesta y diseño",
+      "7–11 s",
+      "Libreta con notas",
+      "2 · Necesidades y presupuesto",
       "Y lo que nos contaste aparece en un diseño hecho para ustedes."
      ],
      [
-      "13,65–16,9 s",
-      "Tarjeta Verde Pino \"Valor definido.\" con firma que se dibuja",
-      "4 · Contrato y planificación · Valor definido",
+      "11–15 s",
+      "Plano impreso",
+      "3 · Propuesta y diseño",
       "Lo acordado queda claro y firme. Sin sorpresas en el camino."
      ],
      [
-      "16,9–20,8 s",
-      "Obra en curso (Itahue, estructura a la vista)",
-      "5 · Construcción y seguimiento",
+      "15–19 s",
+      "Firma del contrato",
+      "4 · Contrato y planificación · valor fijo en UF",
       "Mientras se construye, seguimos conversando. Nos tienes cerca en cada etapa."
      ],
      [
-      "20,8–27,3 s",
-      "Fotos de la casa Teno terminada al ritmo de la música → cierre Azul Origen con logo",
-      "6 · Entrega del proyecto · Contigo en todo el proceso → \"De la idea a la entrega, contigo.\" · neorigen.cl",
+      "19–24 s",
+      "Obra en curso",
+      "5 · Construcción y seguimiento",
       "Y cuando llega el día, recorremos tu casa juntos."
+     ],
+     [
+      "24–30 s",
+      "Llave en la palma + logo",
+      "6 · Entrega · atendido por los dueños de Neorigen",
+      ""
      ]
     ],
     "ids": [
@@ -1780,7 +1780,7 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "3. Videos lifestyle",
-   "time": "",
+   "time": "13:06",
    "date": "2026-12-20",
    "inicio": "2026-12-07",
    "format": "reel",
@@ -1841,7 +1841,7 @@
      "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
      "type": "video/mp4",
      "size": 13350181,
-     "orden": 1001,
+     "orden": 0,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -1857,7 +1857,7 @@
      "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
      "type": "image/webp",
      "size": 194026,
-     "orden": 1002
+     "orden": 1001
     },
     {
      "id": "818cd163-b104-4b4c-930e-84e048cd5e44",
@@ -1872,7 +1872,7 @@
      "sha": "317cd1ea747ef1bcc25d46d1a1436dd0511bee0d",
      "type": "image/webp",
      "size": 181318,
-     "orden": 1003
+     "orden": 2
     },
     {
      "id": "7a94ff28-f071-4824-876a-690764115601",
@@ -1890,7 +1890,7 @@
      "sha": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
      "type": "video/mp4",
      "size": 6516146,
-     "orden": 1004
+     "orden": 3
     },
     {
      "id": "413a0dff-8ce3-4965-8429-ab27e8104749",
@@ -1932,8 +1932,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:09:52.793Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T16:13:01.575Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10459,6 +10459,14 @@
  ],
  "comments": [
   {
+   "id": "707a5105-8724-4c8d-819c-9df88ff8d01e",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q agrandarlas para facilitar lectura. \nSi, por favor cambiar voz y música. Tiene que ser dinámico… entretenido, la idea es que si tú o alguno de nosotros lo está escuchando no lo salte 🤪🙏",
+   "fileIds": [],
+   "createdAt": "2026-12-14T16:13:01.582Z"
+  },
+  {
    "id": "3e0743d0-b574-46a1-89d2-fd850b91886f",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "javi",
@@ -14593,6 +14601,26 @@
  ],
  "activity": [
   {
+   "id": "282ecafd-7a6a-4c19-92d2-f36104e6c730",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T16:13:01.586Z"
+  },
+  {
+   "id": "00cce1f0-4cbd-4a66-8495-7c75626c7a34",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-14T16:13:01.579Z"
+  },
+  {
    "id": "892846e4-b8d2-4201-8f1a-c0a52a6ff70b",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -15656,6 +15684,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "4d977cc9-b89a-4e14-8383-20fa7ee1b6c5",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:13:01.587Z"
+  },
+  {
+   "id": "53b4ed88-08b3-4c93-9a8f-45b118738d22",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:13:01.587Z"
+  },
+  {
+   "id": "27de7265-a4a1-448b-8c3e-12a418951289",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "en “Del primer mensaje a la obra, en 6 pasos”: editó hora",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:13:01.581Z"
+  },
+  {
+   "id": "8ffd3a00-6ba4-4b0e-8d67-ac622ead5730",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T16:13:01.580Z"
+  },
   {
    "id": "ec550d37-faf4-4f0d-abb7-ced5fa2b69db",
    "to": "flavio",
@@ -20237,9 +20325,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T16:06:53.098Z",
-   "hasta": "2026-12-14T16:06:10.040Z",
-   "que": "pieza"
+   "at": "2026-12-14T16:13:01.582Z",
+   "hasta": "2026-12-14T16:13:01.575Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",

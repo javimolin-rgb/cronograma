@@ -3900,7 +3900,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T22:58:40.106Z",
+   "updatedAt": "2026-12-14T23:02:31.254Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10829,6 +10829,16 @@
  ],
  "comments": [
   {
+   "id": "39cf46ae-d79c-42ba-99dc-d41c952462b9",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Ojalá se pudiera bajar los árboles, que dan hacia la playa, dejar como máximo arbustos chicos  y que se alcanzara a ver la playa adelante… la idea es que la casa esté en la playa mirando el mar .",
+   "fileIds": [
+    "47ad74db-f8b0-4571-bf5b-072671e8f69a"
+   ],
+   "createdAt": "2026-12-14T23:02:31.256Z"
+  },
+  {
    "id": "95312bc1-410f-4e1a-8b85-7202975a7068",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -15271,6 +15281,16 @@
  ],
  "activity": [
   {
+   "id": "cdc78f3f-c28d-4e6a-94bf-16cc129f2f8b",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T23:02:31.260Z"
+  },
+  {
    "id": "0a9c31cc-e999-4d08-906d-25cf7aceebf1",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16980,6 +17000,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7bf98903-847f-462b-98dc-b4ccd25235d0",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Ojalá se pudiera bajar los árboles, que dan hacia la playa, dejar como máximo ar…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Ojalá se pudiera bajar los árboles, que dan hacia la playa, dejar como máximo ar…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:02:31.260Z"
+  },
+  {
+   "id": "17247d32-e603-4c59-b1d4-9d8b021d6e30",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Ojalá se pudiera bajar los árboles, que dan hacia la playa, dejar como máximo ar…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Ojalá se pudiera bajar los árboles, que dan hacia la playa, dejar como máximo ar…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-14T23:02:31.260Z"
+  },
   {
    "id": "bbb3cded-9f68-4c0b-a9c2-b196a81474bb",
    "to": "flavio",
@@ -22927,8 +22977,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-14T22:58:40.108Z",
-   "hasta": "2026-12-14T22:58:40.106Z",
+   "at": "2026-12-14T23:02:31.255Z",
+   "hasta": "2026-12-14T23:02:31.254Z",
    "que": "comentario"
   },
   {

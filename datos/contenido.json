@@ -16454,13 +16454,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "update",
    "text": "editó “CARTEL HORZINOTAL” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T20:10:40.121Z"
+   "createdAt": "2026-12-14T20:10:40.121Z",
+   "readAt": "2026-12-14T20:11:58.827Z"
   },
   {
    "id": "6c1ef5ab-6e59-4e5f-986d-462fc4fe5da4",
@@ -16484,13 +16485,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "review",
    "text": "subió 4 archivos en “CARTEL HORZINOTAL” para revisar: alternativas del cartel subidas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi te pide revisar: alternativas del cartel subidas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T20:10:33.039Z"
+   "createdAt": "2026-12-14T20:10:33.039Z",
+   "readAt": "2026-12-14T20:11:58.827Z"
   },
   {
    "id": "4b107956-f962-4e0e-b0e2-85d95302a0fa",
@@ -16514,13 +16516,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "update",
    "text": "editó “CARTEL HORZINOTAL” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T20:10:33.038Z"
+   "createdAt": "2026-12-14T20:10:33.038Z",
+   "readAt": "2026-12-14T20:11:58.827Z"
   },
   {
    "id": "0fa6b993-9e69-413e-a3b3-e4f16e108291",
@@ -21743,9 +21746,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-14T19:46:32.536Z",
-   "hasta": "2026-12-14T19:46:32.535Z",
-   "que": "comentario"
+   "at": "2026-12-14T20:11:58.828Z",
+   "hasta": "2026-12-14T20:10:40.120Z",
+   "que": "pieza"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

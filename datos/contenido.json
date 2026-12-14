@@ -16969,13 +16969,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Porfa , en estas y las que siguen se puede bajar un poco los árboles , Para que …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-14T22:58:40.114Z"
+   "createdAt": "2026-12-14T22:58:40.114Z",
+   "readAt": "2026-12-14T23:01:17.314Z"
   },
   {
    "id": "c7412e63-0636-46a4-af1e-d46f05787095",

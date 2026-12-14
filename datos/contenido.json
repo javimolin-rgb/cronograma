@@ -15709,13 +15709,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Y tb hablamos de cambiar el cierre. Algo que no diga que la recorremos juntos .",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T16:14:58.978Z"
+   "createdAt": "2026-12-14T16:14:58.978Z",
+   "readAt": "2026-12-14T16:16:24.091Z"
   },
   {
    "id": "87354d25-7296-4e21-97d1-b3726ff31dd0",
@@ -15739,13 +15740,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca comentó: Las letras en amarillo casi no se alcanzan a leer, porque hay más textos. Hay q …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T16:13:01.587Z"
+   "createdAt": "2026-12-14T16:13:01.587Z",
+   "readAt": "2026-12-14T16:16:24.091Z"
   },
   {
    "id": "53b4ed88-08b3-4c93-9a8f-45b118738d22",
@@ -15769,13 +15771,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "supervision",
    "text": "en “Del primer mensaje a la obra, en 6 pasos”: editó hora",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca editó hora",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T16:13:01.581Z"
+   "createdAt": "2026-12-14T16:13:01.581Z",
+   "readAt": "2026-12-14T16:16:24.091Z"
   },
   {
    "id": "8ffd3a00-6ba4-4b0e-8d67-ac622ead5730",

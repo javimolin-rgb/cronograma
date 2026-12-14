@@ -16841,13 +16841,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "supervision",
    "text": "comentó en “CARTEL HORZINOTAL”: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Maca comentó: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T20:44:29.872Z"
+   "createdAt": "2026-12-14T20:44:29.872Z",
+   "readAt": "2026-12-14T21:19:21.370Z"
   },
   {
    "id": "3bc731c0-6d32-41d5-8c65-d18c6f592b43",

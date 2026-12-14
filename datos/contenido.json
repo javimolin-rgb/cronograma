@@ -1711,10 +1711,10 @@
   },
   {
    "title": "Del primer mensaje a la obra, en 6 pasos",
-   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda fijo en UF desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
+   "caption": "Así es el camino de una casa Neorigen: seis etapas, conversadas contigo de principio a fin. El valor queda definido desde la firma del contrato, y te acompañamos directamente durante todo el proceso. El primer paso es simple: escríbenos por DM o WhatsApp.\n\n#Neorigen #CasasPrediseñadas #ConstruirTuCasa #CasaSustentable #TuCasaPropia",
    "notes": "Reel · cortes rápidos · 30 s · busca alcance\n\nIdea. Quitarle miedo al primer contacto: mostrar el recorrido completo desde \"escribo por WhatsApp\" hasta la entrega, en seis cortes de unos 4 segundos. El feed ya mostró la obra y la entrega por separado, pero nunca el camino comercial completo ni el dato de que atienden los propios dueños.\n\nImagen. Un objeto por paso, en planos cenitales sobre mesa de madera, con un número grande en Fraunces: celular con chat abierto, libreta con dormitorios anotados, plano impreso, lápiz sobre contrato, toma real de obra, llave sobre la palma.\n\nFuente. Preguntas frecuentes: \"¿Cómo es el proceso desde que los contacto?\" y \"¿El precio puede cambiar después de firmar el contrato?\"; atención por los dueños en Quiénes somos (valor \"Servicio al cliente\").",
    "hashtags": "",
-   "guion": "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.\n\n—",
+   "guion": "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas.\n\nCómo viven, qué necesitan, lo que quieren invertir. Todo cuenta.\n\nY lo que nos contaste aparece en un diseño hecho para ustedes.\n\nLo acordado queda claro y firme. Sin sorpresas en el camino.\n\nMientras se construye, seguimos conversando. Nos tienes cerca en cada etapa.\n\nY cuando llega el día, recorremos tu casa juntos.",
    "guionTabla": {
     "cols": [
      "Tiempo",
@@ -1724,46 +1724,46 @@
     ],
     "filas": [
      [
-      "0–3 s",
-      "Dedo que toca \"enviar\" en el celular",
-      "¿Y qué pasa después de escribirnos?",
+      "0–2,6 s",
+      "Casa Teno: terraza, ventanales y árbol",
+      "Tu casa empieza en una conversación.",
+      "—"
+     ],
+     [
+      "2,6–6,5 s",
+      "Celular con chat sobre mesa de madera",
+      "1 · Primera conversación y evaluación inicial",
       "Te escuchamos con calma: tu terreno, tus tiempos, tus ganas."
      ],
      [
-      "3–7 s",
-      "Celular con chat",
-      "1 · Primera conversación y evaluación inicial",
+      "6,5–10,4 s",
+      "Libreta con notas",
+      "2 · Definición de necesidades y presupuesto",
       "Cómo viven, qué necesitan, lo que quieren invertir. Todo cuenta."
      ],
      [
-      "7–11 s",
-      "Libreta con notas",
-      "2 · Necesidades y presupuesto",
+      "10,4–13,65 s",
+      "Plano impreso",
+      "3 · Desarrollo de propuesta y diseño",
       "Y lo que nos contaste aparece en un diseño hecho para ustedes."
      ],
      [
-      "11–15 s",
-      "Plano impreso",
-      "3 · Propuesta y diseño",
+      "13,65–16,9 s",
+      "Tarjeta Verde Pino \"Valor definido.\" con firma que se dibuja",
+      "4 · Contrato y planificación · Valor definido",
       "Lo acordado queda claro y firme. Sin sorpresas en el camino."
      ],
      [
-      "15–19 s",
-      "Firma del contrato",
-      "4 · Contrato y planificación · valor fijo en UF",
+      "16,9–20,8 s",
+      "Obra en curso (Itahue, estructura a la vista)",
+      "5 · Construcción y seguimiento",
       "Mientras se construye, seguimos conversando. Nos tienes cerca en cada etapa."
      ],
      [
-      "19–24 s",
-      "Obra en curso",
-      "5 · Construcción y seguimiento",
+      "20,8–27,3 s",
+      "Fotos de la casa Teno terminada al ritmo de la música → cierre Azul Origen con logo",
+      "6 · Entrega del proyecto · Contigo en todo el proceso → \"De la idea a la entrega, contigo.\" · neorigen.cl",
       "Y cuando llega el día, recorremos tu casa juntos."
-     ],
-     [
-      "24–30 s",
-      "Llave en la palma + logo",
-      "6 · Entrega · atendido por los dueños de Neorigen",
-      ""
      ]
     ],
     "ids": [
@@ -1841,7 +1841,7 @@
      "sha": "f4c2a4619e6062ae49677ae47dce145ab1053e72",
      "type": "video/mp4",
      "size": 13350181,
-     "orden": 0,
+     "orden": 1001,
      "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
@@ -1857,7 +1857,7 @@
      "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
      "type": "image/webp",
      "size": 194026,
-     "orden": 1001
+     "orden": 1002
     },
     {
      "id": "818cd163-b104-4b4c-930e-84e048cd5e44",
@@ -1872,7 +1872,7 @@
      "sha": "317cd1ea747ef1bcc25d46d1a1436dd0511bee0d",
      "type": "image/webp",
      "size": 181318,
-     "orden": 2
+     "orden": 1003
     },
     {
      "id": "7a94ff28-f071-4824-876a-690764115601",
@@ -1890,7 +1890,25 @@
      "sha": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
      "type": "video/mp4",
      "size": 6516146,
-     "orden": 3
+     "orden": 1004
+    },
+    {
+     "id": "413a0dff-8ce3-4965-8429-ab27e8104749",
+     "by": "javi",
+     "at": "2026-12-14T16:09:52.793Z",
+     "base": "del-primer-mensaje-a-la-obra-reel",
+     "version": 4,
+     "shaOrigen": "ac58af1169a0de2fa4fc8657179d7fd312d0bd98",
+     "dur": 27.3,
+     "w": 1080,
+     "h": 1920,
+     "name": "del-primer-mensaje-a-la-obra-reel-v4.mp4",
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v4.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v4.mp4",
+     "sha": "ac58af1169a0de2fa4fc8657179d7fd312d0bd98",
+     "type": "video/mp4",
+     "size": 5107299,
+     "orden": 0
     }
    ],
    "checklist": [],
@@ -1914,7 +1932,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T16:06:10.040Z",
+   "updatedAt": "2026-12-14T16:09:52.793Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -14574,6 +14592,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "892846e4-b8d2-4201-8f1a-c0a52a6ff70b",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-14T16:09:52.793Z"
+  },
   {
    "id": "ce481ac3-adfe-466c-b8ea-ebd9056cfbd7",
    "postId": "637d9c7f-fa66-42cb-b1c2-dc7d52628540",

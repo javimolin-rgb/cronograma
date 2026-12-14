@@ -1968,7 +1968,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T19:26:30.143Z",
+   "updatedAt": "2026-12-14T19:28:00.676Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
@@ -10573,6 +10573,14 @@
  ],
  "comments": [
   {
+   "id": "b5c28ffb-f920-4aac-977e-9417fc086125",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "Intento seleccionarla pero parpadea y no lo permite. Pero es la música nueva con voz de mujer. \nSi mandaste otras alternativas avísame porque no me llegaron",
+   "fileIds": [],
+   "createdAt": "2026-12-14T19:28:00.680Z"
+  },
+  {
    "id": "ca1134f7-d86a-4363-8b6e-405a6421b2c2",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "maca",
@@ -14794,6 +14802,16 @@
  ],
  "activity": [
   {
+   "id": "5dfdcd20-7a36-45d6-bcbb-536a84c7f3c2",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T19:28:00.680Z"
+  },
+  {
    "id": "a5508293-d68a-4ae5-94db-74b9f879822e",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16030,6 +16048,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "1658bd62-a8fb-4c34-9a2d-6b54b4309252",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Intento seleccionarla pero parpadea y no lo permite. Pero es la música nueva con…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Intento seleccionarla pero parpadea y no lo permite. Pero es la música nueva con…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:28:00.682Z"
+  },
+  {
+   "id": "130ac023-74b6-480f-b5cd-631e8fba399d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Intento seleccionarla pero parpadea y no lo permite. Pero es la música nueva con…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: Intento seleccionarla pero parpadea y no lo permite. Pero es la música nueva con…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T19:28:00.681Z"
+  },
   {
    "id": "87fc4355-d981-4a5c-9fe1-2df7f035a016",
    "to": "javi",
@@ -21026,8 +21074,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T19:26:30.147Z",
-   "hasta": "2026-12-14T19:26:30.143Z",
+   "at": "2026-12-14T19:28:00.680Z",
+   "hasta": "2026-12-14T19:28:00.676Z",
    "que": "comentario"
   },
   {

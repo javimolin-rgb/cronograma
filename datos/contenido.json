@@ -2047,8 +2047,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:18:47.289Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-14T20:18:51.110Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null,
    "quitados": [
@@ -10716,6 +10716,14 @@
  ],
  "comments": [
   {
+   "id": "dba91c0b-0ac7-42a0-ab9f-bc1738a36b9e",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "maca",
+   "text": "No sé dónde mandar audio aquí , lo mando a tu chat",
+   "fileIds": [],
+   "createdAt": "2026-12-14T20:18:51.112Z"
+  },
+  {
    "id": "30bbbcfb-08f8-45e7-b7db-fd322800df63",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "author": "javi",
@@ -15071,6 +15079,16 @@
  ],
  "activity": [
   {
+   "id": "5f1d5b3a-1cb8-48a7-a927-b67197c092c1",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:18:51.113Z"
+  },
+  {
    "id": "9895ead3-a254-4af3-bcce-67fc5fe052f4",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -16600,6 +16618,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a1c74f37-28d2-44f4-96d8-524c06991952",
+   "to": "javi",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "supervision",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: No sé dónde mandar audio aquí , lo mando a tu chat",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: No sé dónde mandar audio aquí , lo mando a tu chat",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:18:51.113Z"
+  },
+  {
+   "id": "5299aa5d-2d23-40be-bc93-7794145b92d4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: No sé dónde mandar audio aquí , lo mando a tu chat",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Maca comentó: No sé dónde mandar audio aquí , lo mando a tu chat",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:18:51.113Z"
+  },
   {
    "id": "ae2ad3c6-b1fc-4136-a49e-bf3ff9850952",
    "to": "flavio",
@@ -22312,8 +22360,8 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "maca",
-   "at": "2026-12-14T20:17:58.237Z",
-   "hasta": "2026-12-14T20:17:58.233Z",
+   "at": "2026-12-14T20:18:51.112Z",
+   "hasta": "2026-12-14T20:18:51.110Z",
    "que": "comentario"
   },
   {

@@ -2032,8 +2032,8 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T19:28:00.676Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-14T20:12:14.442Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-11T17:44:58.129Z",
    "publishedAt": null
   },
@@ -10682,6 +10682,14 @@
  ],
  "comments": [
   {
+   "id": "682d42f2-c4d3-4b58-be78-26dcef70a064",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "author": "javi",
+   "text": "@Maca la idea es que sean de la categoría de video lifestyle para que continuemos con el orden que establecimos de publicacion más emotiva de video (el de tijeral viene después como carrusel de imagenes). en la vista del calendario en carta gantt se pueden apreciar mejor cuales son las propuestas en esa categoría",
+   "fileIds": [],
+   "createdAt": "2026-12-14T20:12:14.443Z"
+  },
+  {
    "id": "8593ce2a-c0f7-4c9c-993f-994925f47644",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15011,6 +15019,16 @@
  ],
  "activity": [
   {
+   "id": "7265d5aa-d2ef-4c9b-884e-9be029360fa3",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-14T20:12:14.447Z"
+  },
+  {
    "id": "605f6029-9678-4dd8-a4b1-247411ec7a44",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -16417,6 +16435,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e5c4598c-84c4-488a-a888-223a3c3b4304",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "comment",
+   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi comentó: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:12:14.447Z"
+  },
+  {
+   "id": "5dbd43b1-471f-44c7-b797-fa8cb7091f9a",
+   "to": "maca",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "mention",
+   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi te mencionó: @Maca la idea es que sean de la categoría de video lifestyle para que continuemo…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-14T20:12:14.447Z"
+  },
   {
    "id": "44fceb8d-7af3-4c3c-b8e4-07a910b1c44a",
    "to": "javi",
@@ -21914,9 +21962,9 @@
    "id": "549a3272-d695-4f76-9011-a252831ac96c|javi",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "person": "javi",
-   "at": "2026-12-14T20:11:12.792Z",
-   "hasta": "2026-12-14T19:28:00.676Z",
-   "que": "pieza"
+   "at": "2026-12-14T20:12:14.443Z",
+   "hasta": "2026-12-14T20:12:14.442Z",
+   "que": "comentario"
   },
   {
    "id": "e2e69c7f-c96f-41d1-9f29-6f57e2be4125|flavio",

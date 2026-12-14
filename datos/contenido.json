@@ -15289,13 +15289,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el res…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: Porfa probar otra música , ojalá algo más fluido . \nCambiaria la música y el res…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-11T19:25:16.066Z"
+   "createdAt": "2026-12-11T19:25:16.066Z",
+   "readAt": "2026-12-14T15:13:49.433Z"
   },
   {
    "id": "8ca9b50a-e70a-4442-ac36-f29223a642e1",
@@ -15319,13 +15320,14 @@
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "type": "supervision",
    "text": "comentó en “Casa Coihue”: En portada cambiar plazo estimado por plazo de obra",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Coihue",
    "body": "Maca comentó: En portada cambiar plazo estimado por plazo de obra",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-11T19:23:05.211Z"
+   "createdAt": "2026-12-11T19:23:05.211Z",
+   "readAt": "2026-12-14T15:13:49.433Z"
   },
   {
    "id": "d8fa2089-b1f7-4304-9f65-803ae93e32a4",
@@ -15364,13 +15366,14 @@
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "type": "mention",
    "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( m…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Del primer mensaje a la obra, en 6 pasos",
    "body": "Maca te mencionó: @Javi  está portada pero agrégale la bajada: de la idea a la entrega contigo ( m…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-11T19:11:07.871Z"
+   "createdAt": "2026-12-11T19:11:07.871Z",
+   "readAt": "2026-12-14T15:13:49.433Z"
   },
   {
    "id": "5e6de614-5177-48d4-9e74-3f95d7f254b2",

@@ -4096,7 +4096,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T13:04:19.132Z",
+   "updatedAt": "2026-12-15T13:10:59.104Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11025,6 +11025,14 @@
  ],
  "comments": [
   {
+   "id": "205da9a4-6115-4ef6-8c6a-32b57b94ae22",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo en la principal) estamos ok para renderizar .",
+   "fileIds": [],
+   "createdAt": "2026-12-15T13:10:59.109Z"
+  },
+  {
    "id": "8a0d8d9d-10e8-453a-aeb3-bc1d352c111e",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15585,6 +15593,16 @@
  ],
  "activity": [
   {
+   "id": "ea0fa020-e618-40bc-8272-480e8d771706",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T13:10:59.113Z"
+  },
+  {
    "id": "28c2c36a-13aa-4233-90d6-9b000341bf75",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17301,6 +17319,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8bab587d-5830-4779-b700-d89a9cf584f5",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T13:10:59.115Z"
+  },
+  {
+   "id": "99973962-ae67-4fa0-8bcd-eb8a64f0307f",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T13:10:59.114Z"
+  },
   {
    "id": "64c8998c-b159-4749-a1d1-c324d8e087b7",
    "to": "javi",
@@ -23440,8 +23488,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-15T13:04:19.134Z",
-   "hasta": "2026-12-15T13:04:19.132Z",
+   "at": "2026-12-15T13:10:59.108Z",
+   "hasta": "2026-12-15T13:10:59.104Z",
    "que": "comentario"
   },
   {

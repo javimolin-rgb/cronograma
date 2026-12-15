@@ -17183,13 +17183,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "review",
    "text": "subió 5 archivos en “Casa Ciprés” para revisar: ahí te subí vistas con los ajustes de plantas, me avisas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te pide revisar: ahí te subí vistas con los ajustes de plantas, me avisas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T00:42:28.543Z"
+   "createdAt": "2026-12-15T00:42:28.543Z",
+   "readAt": "2026-12-15T00:43:25.337Z"
   },
   {
    "id": "e17dc855-f4f7-4612-bc8d-7933bec52e8e",
@@ -23310,8 +23311,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-15T00:23:15.782Z",
-   "hasta": "2026-12-14T23:11:15.562Z",
+   "at": "2026-12-15T00:43:25.339Z",
+   "hasta": "2026-12-15T00:42:28.541Z",
    "que": "pieza"
   },
   {

@@ -155,8 +155,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T21:19:36.526Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-15T13:33:40.116Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -11025,6 +11025,14 @@
  ],
  "comments": [
   {
+   "id": "528d2988-6cc9-49f4-9ef6-45a5165f8fd3",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "@Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar colores y tipografía . La casa probemos con la Coihue",
+   "fileIds": [],
+   "createdAt": "2026-12-15T13:33:40.122Z"
+  },
+  {
    "id": "205da9a4-6115-4ef6-8c6a-32b57b94ae22",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15593,6 +15601,16 @@
  ],
  "activity": [
   {
+   "id": "4cea14f8-d099-4b19-bfce-61dd5ac6cc62",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T13:33:40.126Z"
+  },
+  {
    "id": "ea0fa020-e618-40bc-8272-480e8d771706",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17319,6 +17337,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b4f1b9e9-582a-462b-98ba-216edbeaa196",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-15T13:33:40.129Z"
+  },
+  {
+   "id": "e7d47f25-5c0e-4523-9d44-84f50745609f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca te mencionó: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-15T13:33:40.129Z"
+  },
   {
    "id": "8bab587d-5830-4779-b700-d89a9cf584f5",
    "to": "javi",
@@ -23512,9 +23560,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-15T13:26:28.316Z",
-   "hasta": "2026-12-14T21:19:36.526Z",
-   "que": "pieza"
+   "at": "2026-12-15T13:33:40.122Z",
+   "hasta": "2026-12-15T13:33:40.116Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

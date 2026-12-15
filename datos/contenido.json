@@ -152,10 +152,25 @@
      "type": "image/webp",
      "size": 151122,
      "orden": 3
+    },
+    {
+     "id": "199c1ddc-9c29-4e03-83bb-5d34a13f4e50",
+     "by": "maca",
+     "at": "2026-12-15T13:33:55.812Z",
+     "base": "cartel-horzinotal-1",
+     "version": 1,
+     "shaOrigen": "a3a175589afe1bc058b9ecd2d2adbcc66ebdaf9c",
+     "name": "cartel-horzinotal-1-v1.jpeg",
+     "path": "archivos/sin-proyecto/cartel-horzinotal-1-v1.jpeg",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/cartel-horzinotal-1-v1.jpeg",
+     "sha": "a3a175589afe1bc058b9ecd2d2adbcc66ebdaf9c",
+     "type": "image/jpeg",
+     "size": 99267,
+     "extra": true
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T13:33:40.116Z",
+   "updatedAt": "2026-12-15T13:33:55.812Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -15600,6 +15615,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "6918015e-0fac-43a2-91eb-0484ee35f975",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-15T13:33:55.813Z"
+  },
   {
    "id": "4cea14f8-d099-4b19-bfce-61dd5ac6cc62",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",

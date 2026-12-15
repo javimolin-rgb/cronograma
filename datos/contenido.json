@@ -3713,7 +3713,7 @@
      "sha": "1f52be7f8a9abb07ea53eedc70997590b63a4741",
      "type": "image/webp",
      "size": 60004,
-     "orden": 1014
+     "orden": 1015
     },
     {
      "id": "bac20516-0b7b-46b4-8557-bd3a127a0272",
@@ -3728,7 +3728,7 @@
      "sha": "15adb0c507a924dc1ae8a3bfc8182d6a86042eaf",
      "type": "image/webp",
      "size": 63778,
-     "orden": 1015
+     "orden": 1016
     },
     {
      "id": "eaa652a9-afb2-4579-ba0b-2ab95c85a603",
@@ -3743,7 +3743,7 @@
      "sha": "88e78caa7bdc25bd926c94bb936f32f2e3e9be63",
      "type": "image/webp",
      "size": 73760,
-     "orden": 1016
+     "orden": 1017
     },
     {
      "id": "36faf8c0-6916-491f-9b18-140780cf4b7e",
@@ -3758,7 +3758,7 @@
      "sha": "a79141ec1c24648019563c5ce40eb07e571af986",
      "type": "image/webp",
      "size": 85080,
-     "orden": 1017
+     "orden": 1018
     },
     {
      "id": "56438813-db6e-4850-8e0a-4456ca6a44e2",
@@ -3773,7 +3773,7 @@
      "sha": "8abf556593aa87f59bfc09f3ff3d2cdb3710fb75",
      "type": "image/webp",
      "size": 78396,
-     "orden": 1018
+     "orden": 1019
     },
     {
      "id": "0a5db96a-3c09-4650-81eb-fc2abe92b166",
@@ -3836,7 +3836,7 @@
      "sha": "75f3f514c0087b7553f1f93a26ca083282668251",
      "type": "image/webp",
      "size": 79078,
-     "orden": 3
+     "orden": 1020
     },
     {
      "id": "7dfcf756-36fc-46c0-b40b-703d6abe3ab0",
@@ -3851,7 +3851,7 @@
      "sha": "68ec6dfe480e3464bcf6845a6ce3027116b3693a",
      "type": "image/webp",
      "size": 87426,
-     "orden": 4
+     "orden": 1021
     },
     {
      "id": "58c14f30-7fbb-4048-93d8-888b49c88699",
@@ -3866,7 +3866,7 @@
      "sha": "7d8d12cfd365238763425426ca13bc9386a81d57",
      "type": "image/webp",
      "size": 91986,
-     "orden": 5
+     "orden": 1022
     },
     {
      "id": "0e4bf9c0-f341-4f7c-bd2e-c95ab9837bca",
@@ -3881,7 +3881,7 @@
      "sha": "b8e55f707c0e39c884ab485ab7c469be2f256e05",
      "type": "image/webp",
      "size": 117268,
-     "orden": 6
+     "orden": 1023
     },
     {
      "id": "47ad74db-f8b0-4571-bf5b-072671e8f69a",
@@ -3896,7 +3896,7 @@
      "sha": "94fa334d8a9bbfffba1addf6ed3bc4d4b63297ef",
      "type": "image/webp",
      "size": 112914,
-     "orden": 7
+     "orden": 1024
     },
     {
      "id": "2d3313af-510e-44f1-a827-218efc070f6b",
@@ -3911,7 +3911,7 @@
      "sha": "1189e584724611235e2d4cf5c7dcde65876c01d5",
      "type": "image/webp",
      "size": 89050,
-     "orden": 8
+     "orden": 3
     },
     {
      "id": "f267fcc1-64d4-4fc7-aa4e-fe1bdfd56f6f",
@@ -3926,7 +3926,7 @@
      "sha": "aa1389aa94c83f64e4f8d628c10b3ff2242e5e74",
      "type": "image/webp",
      "size": 75530,
-     "orden": 9
+     "orden": 4
     },
     {
      "id": "f33b232e-1dc8-4cd7-a5ce-673cee2209a7",
@@ -3941,7 +3941,7 @@
      "sha": "49f8a4caaea14e1f38f10fc5f598a7d9bea6936f",
      "type": "image/webp",
      "size": 102312,
-     "orden": 10
+     "orden": 5
     },
     {
      "id": "d46c6b28-3684-4257-9cf4-99b0fcb12ab8",
@@ -3956,7 +3956,7 @@
      "sha": "b7e42c9146b2ef3b242406af7c5413e6ff320f88",
      "type": "image/webp",
      "size": 94694,
-     "orden": 11
+     "orden": 6
     },
     {
      "id": "8b94d2cd-54bc-4f97-bcdd-e2963d7c63a0",
@@ -3971,12 +3971,102 @@
      "sha": "43c7056fd83ea19a13c4a7c83b509cfdc27b5d6b",
      "type": "image/webp",
      "size": 87102,
+     "orden": 7
+    },
+    {
+     "id": "02eacb03-08dd-4893-b7d1-5390f88a6dc4",
+     "by": "javi",
+     "at": "2026-12-15T02:52:04.554Z",
+     "base": "detalle",
+     "version": 4,
+     "shaOrigen": "64b4c8bdc642e83276c6911a794aafc576222fec",
+     "name": "detalle-v4.webp",
+     "path": "archivos/1.-modelos-3d/detalle-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/detalle-v4.webp",
+     "sha": "84f566a0d6f23e48f6c8a5147d6ffe4159bc7333",
+     "type": "image/webp",
+     "size": 125936,
+     "orden": 8
+    },
+    {
+     "id": "ad2c3c63-1111-4448-887d-e30797ef3552",
+     "by": "javi",
+     "at": "2026-12-15T02:52:07.100Z",
+     "base": "izq_atras",
+     "version": 4,
+     "shaOrigen": "48de54314fff78f30b363f80697ba3272a3bbc5f",
+     "name": "izq_atras-v4.webp",
+     "path": "archivos/1.-modelos-3d/izq_atras-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq_atras-v4.webp",
+     "sha": "8fa545bfc0a952300634a255fa77182de9cc93e3",
+     "type": "image/webp",
+     "size": 81640,
+     "orden": 9
+    },
+    {
+     "id": "ed2423a4-274f-404c-a136-cb6abb3b4d86",
+     "by": "javi",
+     "at": "2026-12-15T02:52:09.721Z",
+     "base": "der_atras",
+     "version": 4,
+     "shaOrigen": "b6d847303aa9350a5e6f6c8c4adb66395b687826",
+     "name": "der_atras-v4.webp",
+     "path": "archivos/1.-modelos-3d/der_atras-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der_atras-v4.webp",
+     "sha": "01e0c75cf10edb88e9a5a5ce5453617c4caf6653",
+     "type": "image/webp",
+     "size": 101768,
+     "orden": 10
+    },
+    {
+     "id": "0adc79f9-7c9f-4db2-87c4-f6cda3e229a0",
+     "by": "javi",
+     "at": "2026-12-15T02:52:12.460Z",
+     "base": "der",
+     "version": 4,
+     "shaOrigen": "33c31917814804cb51478dde4ca1d237f78845d6",
+     "name": "der-v4.webp",
+     "path": "archivos/1.-modelos-3d/der-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/der-v4.webp",
+     "sha": "63682620d3241b5928366bac74ed25fa2cc40d8f",
+     "type": "image/webp",
+     "size": 118476,
+     "orden": 11
+    },
+    {
+     "id": "dfea70c0-5d5b-4393-a874-b0e169ac9c80",
+     "by": "javi",
+     "at": "2026-12-15T02:52:15.048Z",
+     "base": "izq",
+     "version": 4,
+     "shaOrigen": "17622c94e07a9cb2228ae483c3b486201745e991",
+     "name": "izq-v4.webp",
+     "path": "archivos/1.-modelos-3d/izq-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/izq-v4.webp",
+     "sha": "732dd70c7f528832e9ed24a152d55a8edae3e78d",
+     "type": "image/webp",
+     "size": 107730,
      "orden": 12
+    },
+    {
+     "id": "7b8f559c-573b-410c-b83d-4bb796ff0abb",
+     "by": "javi",
+     "at": "2026-12-15T02:52:17.578Z",
+     "base": "mar",
+     "version": 1,
+     "shaOrigen": "894e0fcda73fd808181832c90bcbc643233eeffc",
+     "name": "mar-v1.webp",
+     "path": "archivos/1.-modelos-3d/mar-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/mar-v1.webp",
+     "sha": "0b75d00264ae4fe2fdf7d7586618bc1ff34afcb5",
+     "type": "image/webp",
+     "size": 67182,
+     "orden": 13
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T00:53:20.186Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-15T02:54:37.906Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-14T16:24:09.801Z",
@@ -10904,6 +10994,13 @@
  ],
  "comments": [
   {
+   "id": "1e951be2-694c-437d-837e-207fffeee1ad",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
+   "createdAt": "2026-12-15T02:54:37.908Z"
+  },
+  {
    "id": "0d41f1bb-cb93-40ab-a66d-b3867175915f",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15435,6 +15532,26 @@
  ],
  "activity": [
   {
+   "id": "a3edc69b-0599-41fc-9c05-6918f31858e0",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-15T02:54:37.908Z"
+  },
+  {
+   "id": "108cec74-5849-42a3-861b-d3419898cf80",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-15T02:54:37.907Z"
+  },
+  {
    "id": "55dae37f-ae27-4c4d-a67d-a8f65607a0b6",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17254,6 +17371,51 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b8e82475-f812-467e-a3f2-975593613564",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 6 archivos en “Casa Ciprés” para revisar: Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T02:54:37.908Z"
+  },
+  {
+   "id": "1e0460b7-4331-4872-b9e9-2b43dc03fae0",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 6 archivos en “Casa Ciprés” para revisar: Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T02:54:37.908Z"
+  },
+  {
+   "id": "fc7f35e4-4ae8-477f-a2f3-d4f50db6d0a4",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "update",
+   "text": "editó “Casa Ciprés” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T02:54:37.907Z"
+  },
   {
    "id": "b71a9034-e122-4f9f-91d0-518574896640",
    "to": "javi",

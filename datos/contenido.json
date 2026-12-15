@@ -17209,13 +17209,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "review",
    "text": "subió 6 archivos en “Casa Ciprés” para revisar: Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te pide revisar: Te subo alternativa con los colores sobre saturados como en tu referencia. los colores se ven mas vivos pero se ve mas falso",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T02:54:37.908Z"
+   "createdAt": "2026-12-15T02:54:37.908Z",
+   "readAt": "2026-12-15T12:33:29.461Z"
   },
   {
    "id": "1e0460b7-4331-4872-b9e9-2b43dc03fae0",

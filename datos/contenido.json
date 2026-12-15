@@ -170,7 +170,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T13:33:55.812Z",
+   "updatedAt": "2026-12-15T13:36:55.252Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -11040,6 +11040,16 @@
  ],
  "comments": [
   {
+   "id": "c01292b7-419e-4033-866e-343629fb24c8",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Sobre esto trabajemos",
+   "fileIds": [
+    "199c1ddc-9c29-4e03-83bb-5d34a13f4e50"
+   ],
+   "createdAt": "2026-12-15T13:36:55.257Z"
+  },
+  {
    "id": "528d2988-6cc9-49f4-9ef6-45a5165f8fd3",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -15616,6 +15626,16 @@
  ],
  "activity": [
   {
+   "id": "563ef6ae-9b9c-4432-ab57-6c001080c54f",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T13:36:55.257Z"
+  },
+  {
    "id": "6918015e-0fac-43a2-91eb-0484ee35f975",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -17362,6 +17382,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "edc01356-a26a-485f-b5c1-a3d2958edb76",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Sobre esto trabajemos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Sobre esto trabajemos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-15T13:36:55.259Z"
+  },
+  {
+   "id": "c9c84e83-5cdb-4984-865e-cdedd5dff490",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Sobre esto trabajemos",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Sobre esto trabajemos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-15T13:36:55.258Z"
+  },
   {
    "id": "b4f1b9e9-582a-462b-98ba-216edbeaa196",
    "to": "flavio",
@@ -23585,8 +23635,8 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-15T13:33:40.122Z",
-   "hasta": "2026-12-15T13:33:40.116Z",
+   "at": "2026-12-15T13:36:55.255Z",
+   "hasta": "2026-12-15T13:36:55.252Z",
    "que": "comentario"
   },
   {

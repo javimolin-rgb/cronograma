@@ -4096,7 +4096,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T13:03:06.968Z",
+   "updatedAt": "2026-12-15T13:04:19.132Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11025,6 +11025,17 @@
  ],
  "comments": [
   {
+   "id": "8a0d8d9d-10e8-453a-aeb3-bc1d352c111e",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
+   "fileIds": [
+    "0dd7390a-c7c7-4ae8-85b4-4c4321d8cceb",
+    "338cd467-c8c6-494b-b750-900e2db7efed"
+   ],
+   "createdAt": "2026-12-15T13:04:19.134Z"
+  },
+  {
    "id": "1379227e-2707-4c52-bda4-5620dfb55b37",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15574,6 +15585,16 @@
  ],
  "activity": [
   {
+   "id": "28c2c36a-13aa-4233-90d6-9b000341bf75",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T13:04:19.136Z"
+  },
+  {
    "id": "b23b04d4-6272-4191-93d9-998a3ce75a0e",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17280,6 +17301,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "64c8998c-b159-4749-a1d1-c324d8e087b7",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T13:04:19.137Z"
+  },
+  {
+   "id": "a248b4f4-820e-41c0-b9ea-5264c6707cf5",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T13:04:19.137Z"
+  },
   {
    "id": "da3ccc9a-e7c0-485f-9dde-f89447fe21fd",
    "to": "javi",
@@ -23389,8 +23440,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-15T13:02:01.200Z",
-   "hasta": "2026-12-15T13:02:01.198Z",
+   "at": "2026-12-15T13:04:19.134Z",
+   "hasta": "2026-12-15T13:04:19.132Z",
    "que": "comentario"
   },
   {

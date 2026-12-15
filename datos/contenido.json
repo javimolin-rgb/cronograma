@@ -9077,8 +9077,8 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "",
-   "date": "2027-01-02",
-   "inicio": "2026-12-20",
+   "date": "2027-01-03",
+   "inicio": "2026-12-21",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -9298,7 +9298,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-15T15:16:09.545Z",
+   "updatedAt": "2026-12-15T15:16:20.943Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -15626,6 +15626,29 @@
  ],
  "activity": [
   {
+   "id": "3dcf2562-7930-4e84-b5fb-d839a4238283",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-15T15:16:20.956Z"
+  },
+  {
+   "id": "d25fb242-e4aa-4e5b-b55a-ae7e81535921",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 2 ene a 3 ene",
+   "meta": {
+    "from": "2027-01-02",
+    "to": "2027-01-03"
+   },
+   "createdAt": "2026-12-15T15:16:20.956Z"
+  },
+  {
    "id": "28564c76-4c9b-4c79-9e4b-a9216aefe985",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -17451,6 +17474,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "36de63e1-5f95-4f5a-a3ef-1aa4c6a56b21",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "update",
+   "text": "editó “¿Cuánto demora construir tu casa?” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-15T15:16:20.956Z"
+  },
+  {
+   "id": "cf1ef4c4-b484-4104-aa73-425d06e65139",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "type": "reschedule",
+   "text": "cambió la fecha de “¿Cuánto demora construir tu casa?” a 3 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "¿Cuánto demora construir tu casa?",
+   "body": "Javi cambió la fecha a 3 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "createdAt": "2026-12-15T15:16:20.956Z"
+  },
   {
    "id": "65bc9c20-9728-4ab5-89a7-48cc9f485629",
    "to": "flavio",

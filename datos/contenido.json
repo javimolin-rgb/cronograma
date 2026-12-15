@@ -1917,11 +1917,12 @@
      "shaOrigen": "738ccefa65be0a0810761373471cafae9cf60298",
      "name": "del-primer-mensaje-a-la-obra-portada-v2.webp",
      "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-portada-v2.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-portada-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-portada-v2.webp",
      "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
      "type": "image/webp",
      "size": 194026,
-     "orden": 1004
+     "orden": 1004,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "818cd163-b104-4b4c-930e-84e048cd5e44",

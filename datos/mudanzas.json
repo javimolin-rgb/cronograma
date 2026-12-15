@@ -1239,11 +1239,25 @@
      "pieza": "549a3272-d695-4f76-9011-a252831ac96c"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-15T05:38:35.094Z",
+   "commit": "eaa9ce1ea6563ac23ee877c83e18737573968ed6",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-portada-v2.webp",
+     "sha": "0f1bf93ac241ec62645018bc02403020751dd808",
+     "size": 194026,
+     "de": "versiones",
+     "pieza": "549a3272-d695-4f76-9011-a252831ac96c"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-12T01:53:08.022Z",
+ "actualizado": "2026-12-15T05:38:35.094Z",
  "total": {
-  "archivos": 170,
-  "bytes": 376452359
+  "archivos": 171,
+  "bytes": 376646385
  }
 }

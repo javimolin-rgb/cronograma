@@ -3975,7 +3975,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T00:50:54.515Z",
+   "updatedAt": "2026-12-15T00:53:20.186Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10904,6 +10904,16 @@
  ],
  "comments": [
   {
+   "id": "0d41f1bb-cb93-40ab-a66d-b3867175915f",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los contrastes de colores? Para q no se vean tan planas las imágenes en tonalidades???",
+   "fileIds": [
+    "0a5db96a-3c09-4650-81eb-fc2abe92b166"
+   ],
+   "createdAt": "2026-12-15T00:53:20.188Z"
+  },
+  {
    "id": "5ed15804-7f95-4cc4-b45e-34c0a7d43915",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15425,6 +15435,16 @@
  ],
  "activity": [
   {
+   "id": "55dae37f-ae27-4c4d-a67d-a8f65607a0b6",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T00:53:20.188Z"
+  },
+  {
    "id": "ea5a7691-578d-48ab-b036-93e43eab3ba4",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17234,6 +17254,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b71a9034-e122-4f9f-91d0-518574896640",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T00:53:20.189Z"
+  },
+  {
+   "id": "012dc35e-d74d-45c1-9b67-72078dc189de",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T00:53:20.189Z"
+  },
   {
    "id": "d223ee0c-c9ca-4359-bdf5-e2506699e061",
    "to": "javi",
@@ -23459,8 +23509,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-15T00:50:54.516Z",
-   "hasta": "2026-12-15T00:50:54.515Z",
+   "at": "2026-12-15T00:53:20.188Z",
+   "hasta": "2026-12-15T00:53:20.186Z",
    "que": "comentario"
   },
   {

@@ -3975,7 +3975,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T00:45:50.335Z",
+   "updatedAt": "2026-12-15T00:47:07.765Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -10904,6 +10904,16 @@
  ],
  "comments": [
   {
+   "id": "ea86000f-1f6a-4cf4-ac99-ff42c7eb818c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Y estás en el render darán la sensación de mirar a la playa? Como te comentaba que es la idea?",
+   "fileIds": [
+    "d46c6b28-3684-4257-9cf4-99b0fcb12ab8"
+   ],
+   "createdAt": "2026-12-15T00:47:07.767Z"
+  },
+  {
    "id": "9254c8ae-be23-4904-9ca0-556d40cc2615",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15405,6 +15415,16 @@
  ],
  "activity": [
   {
+   "id": "c20c7b13-d789-4d28-b540-e811d81b1f27",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T00:47:07.767Z"
+  },
+  {
    "id": "729eee1a-0424-496e-8e9c-213e87ef819e",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17194,6 +17214,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "aced4410-a705-4688-ab9f-8272916034d2",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Y estás en el render darán la sensación de mirar a la playa? Como te comentaba q…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Y estás en el render darán la sensación de mirar a la playa? Como te comentaba q…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T00:47:07.768Z"
+  },
+  {
+   "id": "799d30e1-4c20-427f-ae5e-5500b86e3929",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Y estás en el render darán la sensación de mirar a la playa? Como te comentaba q…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Y estás en el render darán la sensación de mirar a la playa? Como te comentaba q…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T00:47:07.768Z"
+  },
   {
    "id": "18e646bb-f389-4757-8280-ecef8ce131fa",
    "to": "flavio",
@@ -23359,8 +23409,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-15T00:45:50.339Z",
-   "hasta": "2026-12-15T00:45:50.335Z",
+   "at": "2026-12-15T00:47:07.767Z",
+   "hasta": "2026-12-15T00:47:07.765Z",
    "que": "comentario"
   },
   {

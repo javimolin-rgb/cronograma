@@ -9794,8 +9794,8 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2026-12-29",
-   "inicio": "2026-12-16",
+   "date": "2026-12-28",
+   "inicio": "2026-12-15",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -9985,7 +9985,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-15T15:16:37.815Z",
+   "updatedAt": "2026-12-15T15:17:14.522Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
@@ -15626,6 +15626,29 @@
  ],
  "activity": [
   {
+   "id": "04139cb7-5188-4a0e-a7a5-ba4a4028b70a",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-15T15:17:14.523Z"
+  },
+  {
+   "id": "f24ee0db-4107-4ce0-b6fe-6216f27b4471",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 29 dic a 28 dic",
+   "meta": {
+    "from": "2026-12-29",
+    "to": "2026-12-28"
+   },
+   "createdAt": "2026-12-15T15:17:14.522Z"
+  },
+  {
    "id": "3dcf2562-7930-4e84-b5fb-d839a4238283",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -17474,6 +17497,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8883d513-851b-4679-b416-fdf24039e24a",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-15T15:17:14.527Z"
+  },
+  {
+   "id": "97102bce-d168-4909-aa52-8f356b29dad6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-15T15:17:14.523Z"
+  },
+  {
+   "id": "ce89b922-9218-4bad-af16-7d350351459a",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 28 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi cambió la fecha a 28 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-15T15:17:14.523Z"
+  },
+  {
+   "id": "38bc8e4f-7611-43eb-a85e-8f1d399fb8f5",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 28 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi cambió la fecha a 28 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-15T15:17:14.523Z"
+  },
   {
    "id": "36de63e1-5f95-4f5a-a3ef-1aa4c6a56b21",
    "to": "flavio",

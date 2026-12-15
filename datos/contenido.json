@@ -17389,13 +17389,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "supervision",
    "text": "comentó en “CARTEL HORZINOTAL”: Sobre esto trabajemos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Maca comentó: Sobre esto trabajemos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-15T13:36:55.259Z"
+   "createdAt": "2026-12-15T13:36:55.259Z",
+   "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
    "id": "c9c84e83-5cdb-4984-865e-cdedd5dff490",
@@ -17434,13 +17435,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "mention",
    "text": "te mencionó en “CARTEL HORZINOTAL”: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Maca te mencionó: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-15T13:33:40.129Z"
+   "createdAt": "2026-12-15T13:33:40.129Z",
+   "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
    "id": "8bab587d-5830-4779-b700-d89a9cf584f5",
@@ -17449,13 +17451,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Modificando el tono cemento que rodea la casa ( ahí ve tú si es en todas o solo …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T13:10:59.115Z"
+   "createdAt": "2026-12-15T13:10:59.115Z",
+   "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
    "id": "99973962-ae67-4fa0-8bcd-eb8a64f0307f",
@@ -17479,13 +17482,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Mira, con estos renders nos fue súper bien y tenían tonos más iluminados",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T13:04:19.137Z"
+   "createdAt": "2026-12-15T13:04:19.137Z",
+   "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
    "id": "a248b4f4-820e-41c0-b9ea-5264c6707cf5",
@@ -17509,13 +17513,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Ésta es la única que encuentro que se vé mucho más falsa… puede ser por ese “ ce…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Ésta es la única que encuentro que se vé mucho más falsa… puede ser por ese “ ce…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T13:02:01.205Z"
+   "createdAt": "2026-12-15T13:02:01.205Z",
+   "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
    "id": "25597a05-50e4-4636-8298-c8560d13e944",
@@ -17554,13 +17559,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "mention",
    "text": "te mencionó en “Casa Ciprés”: @Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca te mencionó: @Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T12:58:13.608Z"
+   "createdAt": "2026-12-15T12:58:13.608Z",
+   "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
    "id": "b8e82475-f812-467e-a3f2-975593613564",

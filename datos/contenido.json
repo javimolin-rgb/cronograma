@@ -4066,8 +4066,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T02:54:37.906Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-15T12:58:13.596Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-14T16:24:09.801Z",
@@ -10995,6 +10995,14 @@
  ],
  "comments": [
   {
+   "id": "5c90ca96-df1e-4ad1-9ac5-758cbaeeb766",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "@Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos tonos porque le da más vida.",
+   "fileIds": [],
+   "createdAt": "2026-12-15T12:58:13.603Z"
+  },
+  {
    "id": "1e951be2-694c-437d-837e-207fffeee1ad",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -15526,6 +15534,16 @@
  ],
  "activity": [
   {
+   "id": "d075e3b2-1519-42f4-b74c-deadd8b33f4a",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-15T12:58:13.606Z"
+  },
+  {
    "id": "a3edc69b-0599-41fc-9c05-6918f31858e0",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17202,6 +17220,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a46791c8-6d8c-42aa-81eb-f3757305994d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: @Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: @Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T12:58:13.608Z"
+  },
+  {
+   "id": "87a1f90f-d837-4950-a83b-5a28cac1aa47",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "mention",
+   "text": "te mencionó en “Casa Ciprés”: @Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca te mencionó: @Javi gracias! Se ve un poco más falso como dices, pero igual probaría con estos…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-15T12:58:13.608Z"
+  },
   {
    "id": "b8e82475-f812-467e-a3f2-975593613564",
    "to": "maca",
@@ -23251,9 +23299,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-15T12:33:49.739Z",
-   "hasta": "2026-12-15T02:54:37.906Z",
-   "que": "pieza"
+   "at": "2026-12-15T12:58:13.601Z",
+   "hasta": "2026-12-15T12:58:13.596Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

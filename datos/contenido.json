@@ -17261,13 +17261,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Solo a modo de pregunta porque puede ser difícil… como no… puedes jugar con los …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T00:53:20.189Z"
+   "createdAt": "2026-12-15T00:53:20.189Z",
+   "readAt": "2026-12-15T01:11:17.485Z"
   },
   {
    "id": "012dc35e-d74d-45c1-9b67-72078dc189de",
@@ -17291,13 +17292,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Como onda esta vista que dé la sensación?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Como onda esta vista que dé la sensación?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T00:50:54.528Z"
+   "createdAt": "2026-12-15T00:50:54.528Z",
+   "readAt": "2026-12-15T01:11:17.485Z"
   },
   {
    "id": "c82626fc-deb8-439b-93d0-8e2b5ff9ebdb",
@@ -17321,13 +17323,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Y estás en el render darán la sensación de mirar a la playa? Como te comentaba q…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Y estás en el render darán la sensación de mirar a la playa? Como te comentaba q…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T00:47:07.768Z"
+   "createdAt": "2026-12-15T00:47:07.768Z",
+   "readAt": "2026-12-15T01:11:17.485Z"
   },
   {
    "id": "799d30e1-4c20-427f-ae5e-5500b86e3929",
@@ -17366,13 +17369,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "mention",
    "text": "te mencionó en “Casa Ciprés”: @Javi gracias!!",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca te mencionó: @Javi gracias!!",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-15T00:45:50.345Z"
+   "createdAt": "2026-12-15T00:45:50.345Z",
+   "readAt": "2026-12-15T01:11:17.485Z"
   },
   {
    "id": "88a110b2-1727-4d84-b8d9-3d2bb54b86e1",

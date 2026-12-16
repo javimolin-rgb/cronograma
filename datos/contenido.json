@@ -201,8 +201,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T00:58:32.728Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-16T14:52:13.004Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -11071,6 +11071,14 @@
  ],
  "comments": [
   {
+   "id": "c78a1ed1-441a-45e5-b935-565c6ee2ee82",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "fileIds": [],
+   "createdAt": "2026-12-16T14:52:13.012Z"
+  },
+  {
    "id": "7abe0fae-3f10-4442-8992-ab58de249f4a",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "javi",
@@ -15656,6 +15664,16 @@
  ],
  "activity": [
   {
+   "id": "0fb99f35-2b46-4f44-8273-153c3d0b5c66",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T14:52:13.016Z"
+  },
+  {
    "id": "d96880fd-16e2-4151-b326-d60d143be2ca",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -17596,6 +17614,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "66eab319-278f-4c3a-bf40-b12b4d2b6621",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T14:52:13.019Z"
+  },
+  {
+   "id": "5048c54d-f19b-41bd-af00-7d4581ad8d3c",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T14:52:13.018Z"
+  },
   {
    "id": "b0ec4caf-b74b-4788-9ab0-4b30115e04c5",
    "to": "flavio",
@@ -24255,9 +24303,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-16T14:45:47.915Z",
-   "hasta": "2026-12-16T00:58:32.728Z",
-   "que": "pieza"
+   "at": "2026-12-16T14:52:13.010Z",
+   "hasta": "2026-12-16T14:52:13.004Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

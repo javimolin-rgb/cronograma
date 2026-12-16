@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T05:16:53.646Z",
+ "actualizado": "2026-12-16T03:46:52.083Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,7 +8,7 @@
   "2026-12"
  ],
  "total": {
-  "comments": 37,
+  "comments": 38,
   "activity": 929,
   "notifications": 1193
  },
@@ -99,7 +99,7 @@
    "notifications": 0
   },
   "e-web-portada": {
-   "comments": 1,
+   "comments": 2,
    "activity": 2,
    "notifications": 0
   },

@@ -131,6 +131,14 @@
    "author": "flavio",
    "text": "La foto de portada se ve pixelada y con un corte de tonalidad a la derecha: evaluar reemplazarla por una de proyecto real.",
    "createdAt": "2026-10-15T19:40:00.000Z"
+  },
+  {
+   "id": "e-web-portada-i1",
+   "postId": "e-web-portada",
+   "author": "flavio",
+   "text": "Usar una foto de proyecto real en la portada.",
+   "createdAt": "2026-10-16T14:00:00.000Z",
+   "via": "imp"
   }
  ],
  "activity": [

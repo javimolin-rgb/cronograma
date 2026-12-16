@@ -1890,7 +1890,7 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "3. Videos lifestyle",
-   "time": "13:06",
+   "time": "21:00",
    "date": "2026-12-20",
    "inicio": "2026-12-07",
    "format": "reel",
@@ -2114,7 +2114,7 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T00:58:53.207Z",
+   "updatedAt": "2026-12-16T15:56:44.273Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-16T00:58:53.207Z",
    "publishedAt": null,
@@ -15683,6 +15683,16 @@
  ],
  "activity": [
   {
+   "id": "3bfc4032-10d0-40ce-8830-e0c7d47eb21a",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-16T15:56:44.275Z"
+  },
+  {
    "id": "cb73303a-0db7-4d45-a0ae-eab4c5c19932",
    "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "postTitle": "Casa Coihue",
@@ -17676,6 +17686,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e5b8c43b-d6ac-46a9-9e61-df577c5ea071",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "update",
+   "text": "editó “Del primer mensaje a la obra, en 6 pasos” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-16T15:56:44.276Z"
+  },
   {
    "id": "25605136-2d0d-40b9-aa14-91a3e828f0a4",
    "to": "flavio",

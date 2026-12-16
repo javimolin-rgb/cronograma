@@ -17639,13 +17639,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "supervision",
    "text": "comentó en “Tradicional, prefabricada o prediseñada”: Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la inf…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Maca comentó: Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la inf…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T15:01:22.773Z"
+   "createdAt": "2026-12-16T15:01:22.773Z",
+   "readAt": "2026-12-16T15:50:27.770Z"
   },
   {
    "id": "e4da74d5-4236-4b4e-8308-399ac894fee4",
@@ -17669,13 +17670,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "supervision",
    "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Maca comentó: Gracias Javi. Los revisamos con Flavio y te cuento.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-16T14:52:13.019Z"
+   "createdAt": "2026-12-16T14:52:13.019Z",
+   "readAt": "2026-12-16T15:50:27.771Z"
   },
   {
    "id": "5048c54d-f19b-41bd-af00-7d4581ad8d3c",

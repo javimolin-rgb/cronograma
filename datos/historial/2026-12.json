@@ -1455,6 +1455,29 @@
    "text": "comentó",
    "meta": null,
    "createdAt": "2026-12-04T15:33:21.504Z"
+  },
+  {
+   "id": "a31b24da-2626-4c6b-8b87-28f5b56ed258",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Esperando aprobación a Programado",
+   "meta": {
+    "from": "espera",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-06T16:27:41.920Z"
+  },
+  {
+   "id": "91f13b84-31fc-4d34-9563-0dfa760b8b74",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-06T16:27:41.923Z"
   }
  ],
  "notifications": [
@@ -1715,6 +1738,22 @@
    "readAt": "2026-12-01T17:09:25.328Z"
   },
   {
+   "id": "1ad7d3e6-0ff1-4966-ae17-3ba41c2e9f59",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-01T16:01:24.798Z",
+   "readAt": "2026-12-16T16:07:34.420Z"
+  },
+  {
    "id": "1fa4bf38-81d3-487d-97bc-c387ca66249e",
    "to": "maca",
    "from": "javi",
@@ -1729,6 +1768,22 @@
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
    "createdAt": "2026-12-01T16:01:36.495Z",
    "readAt": "2026-12-01T17:09:25.328Z"
+  },
+  {
+   "id": "f51d7af6-2bef-43a7-9e6d-ee6945a66b12",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-01T16:01:36.495Z",
+   "readAt": "2026-12-16T16:07:34.419Z"
   },
   {
    "id": "110f22ce-bd65-4b18-8cbd-de7d848f914c",
@@ -3602,6 +3657,38 @@
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "createdAt": "2026-12-04T15:33:21.505Z",
    "readAt": "2026-12-06T16:21:57.132Z"
+  },
+  {
+   "id": "ce84894d-f2e7-4c16-bbc4-a4c0dbfd3d32",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "status",
+   "text": "movió “Detalles Neorigen” a Programado",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-06T16:27:41.922Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
+  },
+  {
+   "id": "2ae53b60-86b5-4457-8665-81d8c64c368c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "update",
+   "text": "editó “Detalles Neorigen” (hora)",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-06T16:27:41.923Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
   }
  ]
 }

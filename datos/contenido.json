@@ -1894,7 +1894,7 @@
    "date": "2026-12-20",
    "inicio": "2026-12-07",
    "format": "reel",
-   "status": "aprobado",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -2114,9 +2114,9 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T15:56:44.273Z",
+   "updatedAt": "2026-12-16T15:57:02.580Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-16T00:58:53.207Z",
+   "statusChangedAt": "2026-12-16T15:57:02.580Z",
    "publishedAt": null,
    "quitados": [
     "9673a178-901d-46c0-9c8f-5139e1ecce13"
@@ -15683,6 +15683,19 @@
  ],
  "activity": [
   {
+   "id": "7a57c34c-42f6-4a26-8d34-cc9f3967c6a8",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Programado",
+   "meta": {
+    "from": "aprobado",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-16T15:57:02.581Z"
+  },
+  {
    "id": "3bfc4032-10d0-40ce-8830-e0c7d47eb21a",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -17686,6 +17699,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "87555bb2-7f3e-41ba-850c-9f4bf2fb92b7",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "status",
+   "text": "movió “Del primer mensaje a la obra, en 6 pasos” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-16T15:57:02.581Z"
+  },
   {
    "id": "e5b8c43b-d6ac-46a9-9e61-df577c5ea071",
    "to": "flavio",

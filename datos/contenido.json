@@ -9825,7 +9825,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "inicio": "2026-12-11",
    "format": "carrusel",
    "status": "revision",
@@ -10016,8 +10016,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T16:20:25.082Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-16T16:20:22.466Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
   },
@@ -11070,6 +11070,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "ac068ee5-106a-4ca7-99fc-52203a2b3413",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "author": "maca",
+   "text": "Te voy a mandar un audio porque casi no sirve la info 🥴",
+   "fileIds": [],
+   "createdAt": "2026-12-16T16:20:22.468Z"
+  },
   {
    "id": "f97d969f-57e4-4ae8-b49c-61845931e0a8",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
@@ -15691,6 +15699,16 @@
  ],
  "activity": [
   {
+   "id": "0294a37f-4ee2-4c93-8726-6fc5d54e1c05",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T16:20:22.472Z"
+  },
+  {
    "id": "f4e0cb96-771e-47cb-9499-5393295e8460",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -17730,6 +17748,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ae6bc49d-497c-4d4d-9ab8-cf596df7b711",
+   "to": "javi",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "supervision",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: Te voy a mandar un audio porque casi no sirve la info 🥴",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca comentó: Te voy a mandar un audio porque casi no sirve la info 🥴",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:20:22.473Z"
+  },
+  {
+   "id": "2770b830-de6b-4904-80bb-0cdc824e86ce",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "comment",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: Te voy a mandar un audio porque casi no sirve la info 🥴",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca comentó: Te voy a mandar un audio porque casi no sirve la info 🥴",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:20:22.473Z"
+  },
   {
    "id": "073db4ac-0619-4df5-b2ff-d01126d5e54a",
    "to": "flavio",
@@ -24630,8 +24678,8 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "maca",
-   "at": "2026-12-16T16:19:08.281Z",
-   "hasta": "2026-12-16T16:19:08.279Z",
+   "at": "2026-12-16T16:20:22.468Z",
+   "hasta": "2026-12-16T16:20:22.466Z",
    "que": "comentario"
   },
   {

@@ -17,12 +17,12 @@
    "assignees": [
     "javi"
    ],
-   "inicio": "",
+   "inicio": "2026-12-16",
    "priority": "normal",
    "links": [],
    "files": [],
    "checklist": [],
-   "updatedAt": "2026-12-16T19:15:30.459Z",
+   "updatedAt": "2026-12-16T19:15:37.876Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -15755,6 +15755,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "c740fc31-1e89-4bf0-80fc-978d6c44e8f5",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Fotos robleria",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-16T19:15:37.877Z"
+  },
   {
    "id": "43f1d629-1882-4564-a591-14612d4029df",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",

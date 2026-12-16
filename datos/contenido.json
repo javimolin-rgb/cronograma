@@ -17633,13 +17633,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "review",
    "text": "subió 2 archivos en “CARTEL HORZINOTAL” para revisar: subidas dos alternativas con los ultimos cambios",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi te pide revisar: subidas dos alternativas con los ultimos cambios",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-16T00:58:32.730Z"
+   "createdAt": "2026-12-16T00:58:32.730Z",
+   "readAt": "2026-12-16T14:45:30.002Z"
   },
   {
    "id": "76276343-2810-4d09-8885-a4db98528f97",
@@ -17663,13 +17664,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "update",
    "text": "editó “CARTEL HORZINOTAL” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-16T00:58:32.730Z"
+   "createdAt": "2026-12-16T00:58:32.730Z",
+   "readAt": "2026-12-16T14:45:30.000Z"
   },
   {
    "id": "c01afaaa-0563-4873-95b2-acd7f97d5f24",

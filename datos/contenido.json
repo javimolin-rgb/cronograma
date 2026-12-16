@@ -10016,8 +10016,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T15:01:22.762Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-16T15:51:10.990Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
   },
@@ -11070,6 +11070,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0f27e379-7751-45d4-b501-372e7f84069b",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "author": "javi",
+   "text": "@Maca desde hoy, ya deberia estar en proceso de hecho",
+   "fileIds": [],
+   "createdAt": "2026-12-16T15:51:10.993Z"
+  },
   {
    "id": "ab126f98-b126-42de-b1d7-1e9f8c2ac2ed",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
@@ -15675,6 +15683,16 @@
  ],
  "activity": [
   {
+   "id": "3ee89fe9-c512-41f1-b92f-2c448186e3e6",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T15:51:10.995Z"
+  },
+  {
    "id": "585b15c0-05ce-4445-8881-d7c2af3b0873",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -17635,6 +17653,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ecade626-f5f9-4743-aaea-bf55bc95bd50",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "comment",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: @Maca desde hoy, ya deberia estar en proceso de hecho",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi comentó: @Maca desde hoy, ya deberia estar en proceso de hecho",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T15:51:10.995Z"
+  },
+  {
+   "id": "9f445666-26f9-4312-934b-79b3da3f06f6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "mention",
+   "text": "te mencionó en “Tradicional, prefabricada o prediseñada”: @Maca desde hoy, ya deberia estar en proceso de hecho",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi te mencionó: @Maca desde hoy, ya deberia estar en proceso de hecho",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T15:51:10.995Z"
+  },
   {
    "id": "d8297f2f-5c51-47cc-bdc2-f3bdda76f4ea",
    "to": "maca",
@@ -24443,9 +24491,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|javi",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "javi",
-   "at": "2026-12-16T15:50:36.445Z",
-   "hasta": "2026-12-16T15:01:22.762Z",
-   "que": "pieza"
+   "at": "2026-12-16T15:51:10.993Z",
+   "hasta": "2026-12-16T15:51:10.990Z",
+   "que": "comentario"
   },
   {
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",

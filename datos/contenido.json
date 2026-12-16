@@ -17880,13 +17880,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "mention",
    "text": "te mencionó en “Tradicional, prefabricada o prediseñada”: @Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi te mencionó: @Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T16:29:29.601Z"
+   "createdAt": "2026-12-16T16:29:29.601Z",
+   "readAt": "2026-12-16T16:38:14.030Z"
   },
   {
    "id": "90e41e41-e755-4bc1-ad62-5af35cc8ff07",
@@ -24882,9 +24883,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "maca",
-   "at": "2026-12-16T16:27:48.614Z",
-   "hasta": "2026-12-16T16:27:48.609Z",
-   "que": "comentario"
+   "at": "2026-12-16T16:38:14.035Z",
+   "hasta": "2026-12-16T16:29:29.599Z",
+   "que": "pieza"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",

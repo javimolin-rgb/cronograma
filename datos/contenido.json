@@ -1894,7 +1894,7 @@
    "date": "2026-12-20",
    "inicio": "2026-12-07",
    "format": "reel",
-   "status": "espera",
+   "status": "aprobado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -2114,9 +2114,9 @@
    "marca": [],
    "createdAt": "2026-11-03T15:07:28.689Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-14T20:30:48.780Z",
+   "updatedAt": "2026-12-16T00:58:53.207Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-11T17:44:58.129Z",
+   "statusChangedAt": "2026-12-16T00:58:53.207Z",
    "publishedAt": null,
    "quitados": [
     "9673a178-901d-46c0-9c8f-5139e1ecce13"
@@ -15664,6 +15664,19 @@
  ],
  "activity": [
   {
+   "id": "d96880fd-16e2-4151-b326-d60d143be2ca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Esperando aprobación a Aprobado",
+   "meta": {
+    "from": "espera",
+    "to": "aprobado"
+   },
+   "createdAt": "2026-12-16T00:58:53.207Z"
+  },
+  {
    "id": "d8f56f7d-2965-4d9d-b7e5-a498eea3b597",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17591,6 +17604,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b0ec4caf-b74b-4788-9ab0-4b30115e04c5",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "type": "status",
+   "text": "movió “Del primer mensaje a la obra, en 6 pasos” a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Del primer mensaje a la obra, en 6 pasos",
+   "body": "Javi la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
+   "createdAt": "2026-12-16T00:58:53.207Z"
+  },
   {
    "id": "dc437f1d-0f74-4a87-b8db-9f5394469a68",
    "to": "flavio",

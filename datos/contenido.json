@@ -3731,7 +3731,7 @@
    "spotify": "",
    "campaign": "1. Modelos 3D",
    "time": "",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "inicio": "2026-12-09",
    "format": "story",
    "status": "diseno",
@@ -4142,7 +4142,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T16:31:04.404Z",
+   "updatedAt": "2026-12-16T16:31:11.524Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -15723,6 +15723,19 @@
  ],
  "activity": [
   {
+   "id": "f70ccbb7-8ca2-4f69-b97d-cb3cbe5420b5",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 21 dic a 22 dic",
+   "meta": {
+    "from": "2026-12-21",
+    "to": "2026-12-22"
+   },
+   "createdAt": "2026-12-16T16:31:11.528Z"
+  },
+  {
    "id": "7213cf37-b30b-4f12-ad1a-37d15c6de69d",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -17815,6 +17828,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8967e340-b85d-4d4b-8c99-4a50f39e7e9b",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Casa Ciprés” a 22 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi cambió la fecha a 22 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-16T16:31:11.528Z"
+  },
   {
    "id": "9e215690-0082-430a-bd15-665e25bf65ea",
    "to": "flavio",

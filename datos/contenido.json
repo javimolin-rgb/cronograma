@@ -10016,8 +10016,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-15T15:17:18.260Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-16T15:01:22.762Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
   },
@@ -11070,6 +11070,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "ab126f98-b126-42de-b1d7-1e9f8c2ac2ed",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "author": "maca",
+   "text": "Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la info no está tan correcta. \nCuando empezarías a trabajar en este post?",
+   "fileIds": [],
+   "createdAt": "2026-12-16T15:01:22.770Z"
+  },
   {
    "id": "c78a1ed1-441a-45e5-b935-565c6ee2ee82",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
@@ -15664,6 +15672,16 @@
  ],
  "activity": [
   {
+   "id": "585b15c0-05ce-4445-8881-d7c2af3b0873",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T15:01:22.771Z"
+  },
+  {
    "id": "0fb99f35-2b46-4f44-8273-153c3d0b5c66",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -17614,6 +17632,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "004c43af-eae7-4bfa-bb38-08c5807f0f9a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "supervision",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la inf…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca comentó: Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la inf…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T15:01:22.773Z"
+  },
+  {
+   "id": "e4da74d5-4236-4b4e-8308-399ac894fee4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "comment",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la inf…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca comentó: Hola Javi! Revisé los textos. Tenemos que hacerles varios ajustes, porque la inf…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T15:01:22.772Z"
+  },
   {
    "id": "66eab319-278f-4c3a-bf40-b12b4d2b6621",
    "to": "javi",
@@ -24295,9 +24343,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "maca",
-   "at": "2026-12-16T14:52:20.984Z",
-   "hasta": "2026-12-15T15:17:18.260Z",
-   "que": "pieza"
+   "at": "2026-12-16T15:01:22.768Z",
+   "hasta": "2026-12-16T15:01:22.762Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",

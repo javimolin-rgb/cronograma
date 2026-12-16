@@ -10016,8 +10016,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T15:51:10.990Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-16T16:19:08.279Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
   },
@@ -11070,6 +11070,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "f97d969f-57e4-4ae8-b49c-61845931e0a8",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "author": "maca",
+   "text": "Para cuando es la publicación?",
+   "fileIds": [],
+   "createdAt": "2026-12-16T16:19:08.282Z"
+  },
   {
    "id": "0f27e379-7751-45d4-b501-372e7f84069b",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
@@ -15683,6 +15691,16 @@
  ],
  "activity": [
   {
+   "id": "0e63cc8e-17f2-4082-b509-41878bf34fe4",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T16:19:08.285Z"
+  },
+  {
    "id": "7a57c34c-42f6-4a26-8d34-cc9f3967c6a8",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -17699,6 +17717,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "047637e6-15dc-40ad-b6f8-9950e75d964e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "supervision",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: Para cuando es la publicación?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca comentó: Para cuando es la publicación?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:19:08.287Z"
+  },
+  {
+   "id": "2d83bb07-1b5f-45bf-831b-1d3432dd4622",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "comment",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: Para cuando es la publicación?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca comentó: Para cuando es la publicación?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:19:08.286Z"
+  },
   {
    "id": "87555bb2-7f3e-41ba-850c-9f4bf2fb92b7",
    "to": "flavio",
@@ -24538,9 +24586,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "maca",
-   "at": "2026-12-16T16:18:45.006Z",
-   "hasta": "2026-12-16T15:51:10.990Z",
-   "que": "pieza"
+   "at": "2026-12-16T16:19:08.281Z",
+   "hasta": "2026-12-16T16:19:08.279Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",

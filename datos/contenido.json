@@ -17791,13 +17791,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "supervision",
    "text": "comentó en “Tradicional, prefabricada o prediseñada”: Sii, lo vi. Pensé q habías pensado para antes dado q dijiste q debería estar en …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Maca comentó: Sii, lo vi. Pensé q habías pensado para antes dado q dijiste q debería estar en …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T16:27:48.622Z"
+   "createdAt": "2026-12-16T16:27:48.622Z",
+   "readAt": "2026-12-16T16:28:42.736Z"
   },
   {
    "id": "881c4c40-8dfd-409a-8c03-ba4e2ac88b24",
@@ -24857,9 +24858,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|javi",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "javi",
-   "at": "2026-12-16T16:21:13.671Z",
-   "hasta": "2026-12-16T16:21:13.669Z",
-   "que": "comentario"
+   "at": "2026-12-16T16:28:42.737Z",
+   "hasta": "2026-12-16T16:27:48.609Z",
+   "que": "pieza"
   },
   {
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",

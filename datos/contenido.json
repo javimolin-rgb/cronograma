@@ -1,7 +1,6 @@
 {
  "posts": [
   {
-   "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "title": "Una casa entre los árboles (fotos Roblería)",
    "caption": "Una casa entre los árboles 🌳\n\nUn alero largo, una terraza de madera que convive con el bosque y grandes ventanales en doble altura. Así se ve una casa Neorigen cuando el entorno es parte del proyecto.\n\nDesliza y recórrela con nosotros ➡️\n\n¿Tienes un terreno con árboles? Cuéntanos cómo te imaginas tu casa: escríbenos por WhatsApp o en neorigen.cl.\n\nVive lo natural, a tu manera.\n\n#Neorigen #CasasPrediseñadas #CasaEnElBosque #ConstrucciónSustentable #ViveLoNatural",
    "notes": "Carrusel de fotos de la obra en Roblería (Drive: Roblerias 2026-10-20 > Nueva carpeta con ítems). Flavio mandó DSC_0304 y DSC_0312, que van sí o sí (portada y lámina 2). Las láminas 3 a 5 usan las otras tres fotos de la misma carpeta (DSC_0325, DSC_0324, DSC_0326) como propuesta: se pueden sacar y el carrusel queda en 3 láminas (portada, alero y cierre). Textos solo de lo que se ve en las fotos, sin modelo ni m² porque no hay ficha asociada; si es un modelo del catálogo, se puede sumar el nombre. Confirmar si se puede nombrar el lugar en la publicación. Si prefieren la línea de Detalles Neorigen, se pasan a videos con paneo y sin texto.",
@@ -52,21 +51,28 @@
      "cd6d0ae7-06b3-4fa2-af77-cb37048ba552",
      "51bc4236-06ee-4320-915d-545fe2c382f8",
      "55f22e3b-5ccd-44ed-a90b-1979ec53e907"
-    ]
+    ],
+    "voz": -1
    },
+   "guionNotas": [],
+   "spotify": "",
    "campaign": "4. Imágenes",
-   "date": "2026-12-22",
    "time": "",
+   "date": "2026-12-22",
+   "inicio": "2026-12-16",
+   "format": "carrusel",
+   "status": "revision",
+   "priority": "normal",
+   "revisions": 0,
+   "desarchivada": false,
+   "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "platforms": [
     "instagram"
    ],
-   "format": "carrusel",
-   "status": "revision",
    "assignees": [
-    "javi"
+    "javi",
+    "maca"
    ],
-   "inicio": "2026-12-16",
-   "priority": "normal",
    "links": [],
    "files": [
     {
@@ -206,13 +212,15 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T19:30:35.000Z",
+   "updatedAt": "2026-12-16T19:33:03.971Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-16T19:22:16.000Z",
-   "revisions": 0,
-   "publishedAt": null
+   "publishedAt": null,
+   "artefactos": [],
+   "versionesTexto": [],
+   "marca": []
   },
   {
    "title": "CARTEL HORZINOTAL",
@@ -11285,6 +11293,13 @@
  ],
  "comments": [
   {
+   "id": "43fe3a3b-b92b-481c-882f-e99f6371904d",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "javi",
+   "text": "Te dejo esta propuesta, me avisas",
+   "createdAt": "2026-12-16T19:33:03.973Z"
+  },
+  {
    "id": "0bee4835-a8d4-4437-bc0b-96d74f667c91",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "author": "javi",
@@ -15940,6 +15955,36 @@
  ],
  "activity": [
   {
+   "id": "f8d3fd7b-bc28-4cc6-928e-256b103b4e1d",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Maca",
+   "meta": null,
+   "createdAt": "2026-12-16T19:33:03.973Z"
+  },
+  {
+   "id": "14871bf0-4796-4e57-97df-da95a426ca26",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó la estructura",
+   "meta": null,
+   "createdAt": "2026-12-16T19:33:03.972Z"
+  },
+  {
+   "id": "157a7e57-92a3-46ce-bbaf-ccb09d0b1f29",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "tag",
+   "text": "etiquetó a Maca",
+   "meta": null,
+   "createdAt": "2026-12-16T19:33:03.972Z"
+  },
+  {
    "id": "ce8aef11-34bc-4a67-b92b-5fc53e3eb425",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18141,6 +18186,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0f3d455e-001e-4b18-9cd7-687608b32609",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "review",
+   "text": "te pidió revisar “Una casa entre los árboles (fotos Roblería)”: Te dejo esta propuesta, me avisas",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi te pide revisar: Te dejo esta propuesta, me avisas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-16T19:33:03.973Z"
+  },
+  {
+   "id": "108dfa0a-d5a8-4592-b721-0900eb5fd52c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "tagged",
+   "text": "te etiquetó en “Una casa entre los árboles (fotos Roblería)”",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi te etiquetó como responsable",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-16T19:33:03.972Z"
+  },
   {
    "id": "3d1d0872-522e-4359-810b-f683cdc60f5e",
    "to": "flavio",

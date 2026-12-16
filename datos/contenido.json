@@ -201,8 +201,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T14:52:13.004Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-16T15:50:34.256Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -11084,7 +11084,10 @@
    "author": "maca",
    "text": "Gracias Javi. Los revisamos con Flavio y te cuento.",
    "fileIds": [],
-   "createdAt": "2026-12-16T14:52:13.012Z"
+   "createdAt": "2026-12-16T14:52:13.012Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "7abe0fae-3f10-4442-8992-ab58de249f4a",
@@ -17632,6 +17635,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d8297f2f-5c51-47cc-bdc2-f3bdda76f4ea",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi le puso 👍 a tu comentario: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T15:50:32.773Z"
+  },
   {
    "id": "004c43af-eae7-4bfa-bb38-08c5807f0f9a",
    "to": "javi",

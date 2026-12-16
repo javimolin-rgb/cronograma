@@ -4245,11 +4245,11 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "1. Modelos 3D",
-   "time": "",
+   "time": "18:52",
    "date": "2026-12-16",
    "inicio": "2026-12-03",
    "format": "story",
-   "status": "aprobado",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -4619,11 +4619,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-14T20:16:24.808Z",
+   "updatedAt": "2026-12-16T15:53:43.718Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:44.081Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-14T20:16:24.808Z",
+   "statusChangedAt": "2026-12-16T15:53:43.718Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -15683,6 +15683,29 @@
  ],
  "activity": [
   {
+   "id": "cb73303a-0db7-4d45-a0ae-eab4c5c19932",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-16T15:53:43.720Z"
+  },
+  {
+   "id": "9bf713af-d3ff-45b9-bdfa-73f45c19658a",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Programado",
+   "meta": {
+    "from": "aprobado",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-16T15:53:43.719Z"
+  },
+  {
    "id": "3ee89fe9-c512-41f1-b92f-2c448186e3e6",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -17653,6 +17676,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "25605136-2d0d-40b9-aa14-91a3e828f0a4",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Coihue",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-16T15:53:43.720Z"
+  },
+  {
+   "id": "60165b25-68a9-4d92-a1b6-62e3dcdd82c8",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "status",
+   "text": "movió “Casa Coihue” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-16T15:53:43.719Z"
+  },
   {
    "id": "ecade626-f5f9-4743-aaea-bf55bc95bd50",
    "to": "flavio",

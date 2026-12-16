@@ -17838,13 +17838,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Tradicional, prefabricada o prediseñada”: @Maca sii, todas las cosas las tengo que partir con tiempo d",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Maca le puso 👍 a tu comentario: @Maca sii, todas las cosas las tengo que partir con tiempo d",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T16:38:28.966Z"
+   "createdAt": "2026-12-16T16:38:28.966Z",
+   "readAt": "2026-12-16T16:49:09.982Z"
   },
   {
    "id": "8967e340-b85d-4d4b-8c99-4a50f39e7e9b",

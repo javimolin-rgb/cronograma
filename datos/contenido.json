@@ -41,7 +41,7 @@
      ],
      [
       "06 · Cierre",
-      "Fondo Azul Origen, foto del bosque (DSC_0304) en arco + logo",
+      "Fondo Azul Origen, solo tipografía (sin foto) + logo",
       "¿Dónde imaginas la tuya? · Cuéntanos de tu terreno y te ayudamos a elegir el modelo. · neorigen.cl · WhatsApp"
      ]
     ],
@@ -82,7 +82,7 @@
      "sha": "74cbb6aefa0121b6500aadfe615fade50b374ffa",
      "type": "image/webp",
      "size": 272686,
-     "orden": 0
+     "orden": 1006
     },
     {
      "id": "583b9925-f1ff-4a9a-9405-106b767703c7",
@@ -157,11 +157,41 @@
      "sha": "c42e3d1373c95c1c3ad16f23d636f9a91870a908",
      "type": "image/webp",
      "size": 158238,
+     "orden": 1007
+    },
+    {
+     "id": "01f21ed9-e569-4b9a-a3d2-108472f32ce2",
+     "by": "javi",
+     "at": "2026-12-16T19:25:26.000Z",
+     "base": "robleria-01-portada",
+     "version": 2,
+     "shaOrigen": "96ba9eb72154a0d548c64f9f79a8e27f9a5c1ed1",
+     "name": "robleria-01-portada-v2.webp",
+     "path": "archivos/4.-imagenes/robleria-01-portada-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-01-portada-v2.webp",
+     "sha": "96ba9eb72154a0d548c64f9f79a8e27f9a5c1ed1",
+     "type": "image/webp",
+     "size": 273044,
+     "orden": 0
+    },
+    {
+     "id": "8da20cec-9dc9-480b-be5f-f981cae81e69",
+     "by": "javi",
+     "at": "2026-12-16T19:25:26.000Z",
+     "base": "robleria-06-cierre",
+     "version": 2,
+     "shaOrigen": "80db903839ffd526406b1530d678b22b26b2fb69",
+     "name": "robleria-06-cierre-v2.webp",
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-06-cierre-v2.webp",
+     "sha": "80db903839ffd526406b1530d678b22b26b2fb69",
+     "type": "image/webp",
+     "size": 53496,
      "orden": 5
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T19:22:16.000Z",
+   "updatedAt": "2026-12-16T19:25:26.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -15894,6 +15924,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "36406fbb-280d-4d89-8805-7d09a6fafc0e",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos: cierre sin foto y pie alineado",
+   "meta": null,
+   "createdAt": "2026-12-16T19:25:26.000Z"
+  },
   {
    "id": "c14dd444-acb6-41f2-8668-7b99f2b23f53",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",

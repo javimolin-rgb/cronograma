@@ -3734,7 +3734,7 @@
    "date": "2026-12-22",
    "inicio": "2026-12-09",
    "format": "story",
-   "status": "revision",
+   "status": "diseno",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -4142,11 +4142,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-15T13:10:59.104Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-16T00:58:38.793Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-14T16:24:09.801Z",
+   "statusChangedAt": "2026-12-16T00:58:38.793Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -15664,6 +15664,19 @@
  ],
  "activity": [
   {
+   "id": "d8f56f7d-2965-4d9d-b7e5-a498eea3b597",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a En diseño",
+   "meta": {
+    "from": "revision",
+    "to": "diseno"
+   },
+   "createdAt": "2026-12-16T00:58:38.794Z"
+  },
+  {
    "id": "cb4d62ef-e8a6-4d5f-8369-60bded62cfb5",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -17578,6 +17591,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "dc437f1d-0f74-4a87-b8db-9f5394469a68",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "status",
+   "text": "movió “Casa Ciprés” a En diseño",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi la movió a En diseño",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-16T00:58:38.794Z"
+  },
   {
    "id": "cfce112f-ec96-4236-9601-a5e17e2b1236",
    "to": "maca",

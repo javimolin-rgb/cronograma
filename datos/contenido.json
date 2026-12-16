@@ -10016,8 +10016,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T16:27:48.609Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-16T16:29:29.599Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
   },
@@ -11070,6 +11070,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0bee4835-a8d4-4437-bc0b-96d74f667c91",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "author": "javi",
+   "text": "@Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para no andar corriendo al final, en todas aparecen marcadas las fechas desde cuando se trabajan",
+   "fileIds": [],
+   "createdAt": "2026-12-16T16:29:29.599Z"
+  },
   {
    "id": "f88a1edc-f33d-43e5-88e6-5584a27aabd0",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
@@ -15715,6 +15723,16 @@
  ],
  "activity": [
   {
+   "id": "eef1e639-4f09-40ac-ad7d-11d4ae3ec38a",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T16:29:29.601Z"
+  },
+  {
    "id": "c00e8463-1f44-41b2-a526-234b51ad84ac",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "postTitle": "Tradicional, prefabricada o prediseñada",
@@ -17784,6 +17802,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "67b6969a-ceaf-495d-9c5a-0a0042152c1b",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "comment",
+   "text": "comentó en “Tradicional, prefabricada o prediseñada”: @Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi comentó: @Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:29:29.601Z"
+  },
+  {
+   "id": "42f50707-af2f-4fb8-862e-111699a0e055",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "mention",
+   "text": "te mencionó en “Tradicional, prefabricada o prediseñada”: @Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi te mencionó: @Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:29:29.601Z"
+  },
   {
    "id": "90e41e41-e755-4bc1-ad62-5af35cc8ff07",
    "to": "javi",
@@ -24858,9 +24906,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|javi",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "javi",
-   "at": "2026-12-16T16:28:47.853Z",
-   "hasta": "2026-12-16T16:27:48.609Z",
-   "que": "pieza"
+   "at": "2026-12-16T16:29:29.599Z",
+   "hasta": "2026-12-16T16:29:29.599Z",
+   "que": "comentario"
   },
   {
    "id": "637d9c7f-fa66-42cb-b1c2-dc7d52628540|maca",

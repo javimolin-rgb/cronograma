@@ -41,8 +41,8 @@
      ],
      [
       "06 · Cierre",
-      "Fondo Azul Origen, solo tipografía (sin foto) + logo",
-      "¿Dónde imaginas la tuya? · Cuéntanos de tu terreno y te ayudamos a elegir el modelo. · neorigen.cl · WhatsApp"
+      "Foto DSC_0324 (fachada) de fondo, bajo un velo Azul Origen semitransparente + logo",
+      "¿Dónde imaginas la tuya? · Cuéntanos de tu terreno y te ayudamos a elegir el modelo. · neorigen.cl"
      ]
     ],
     "ids": [
@@ -187,11 +187,26 @@
      "sha": "80db903839ffd526406b1530d678b22b26b2fb69",
      "type": "image/webp",
      "size": 53496,
+     "orden": 1008
+    },
+    {
+     "id": "548be81e-82c0-47fb-9e08-f644381529bf",
+     "by": "javi",
+     "at": "2026-12-16T19:30:35.000Z",
+     "base": "robleria-06-cierre",
+     "version": 3,
+     "shaOrigen": "33c2e266c8dd0c30342dd3cd9c5139811644e74c",
+     "name": "robleria-06-cierre-v3.webp",
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-06-cierre-v3.webp",
+     "sha": "33c2e266c8dd0c30342dd3cd9c5139811644e74c",
+     "type": "image/webp",
+     "size": 120904,
      "orden": 5
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T19:25:26.000Z",
+   "updatedAt": "2026-12-16T19:30:35.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -15924,6 +15939,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "ce8aef11-34bc-4a67-b92b-5fc53e3eb425",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos: cierre con foto de fondo y sin WhatsApp",
+   "meta": null,
+   "createdAt": "2026-12-16T19:30:35.000Z"
+  },
   {
    "id": "36406fbb-280d-4d89-8805-7d09a6fafc0e",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",

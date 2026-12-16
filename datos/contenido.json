@@ -17803,13 +17803,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "supervision",
    "text": "comentó en “Tradicional, prefabricada o prediseñada”: Te voy a mandar un audio porque casi no sirve la info 🥴",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Maca comentó: Te voy a mandar un audio porque casi no sirve la info 🥴",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T16:20:22.473Z"
+   "createdAt": "2026-12-16T16:20:22.473Z",
+   "readAt": "2026-12-16T16:21:15.352Z"
   },
   {
    "id": "2770b830-de6b-4904-80bb-0cdc824e86ce",

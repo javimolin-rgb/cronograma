@@ -9855,8 +9855,8 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2026-12-23",
-   "inicio": "2026-12-11",
+   "date": "2027-01-27",
+   "inicio": "2027-01-15",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -10046,7 +10046,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:27.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-16T16:29:29.599Z",
+   "updatedAt": "2026-12-16T19:15:47.620Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:27.052Z",
    "publishedAt": null
@@ -15756,6 +15756,29 @@
  ],
  "activity": [
   {
+   "id": "07c97b8a-07fc-44e8-8351-9a142d2b2e9b",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-16T19:15:47.626Z"
+  },
+  {
+   "id": "3b312b03-8214-4fe7-acdb-b1b88b35822e",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "postTitle": "Tradicional, prefabricada o prediseñada",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 23 dic a 27 ene",
+   "meta": {
+    "from": "2026-12-23",
+    "to": "2027-01-27"
+   },
+   "createdAt": "2026-12-16T19:15:47.626Z"
+  },
+  {
    "id": "c740fc31-1e89-4bf0-80fc-978d6c44e8f5",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Fotos robleria",
@@ -17858,6 +17881,66 @@
   }
  ],
  "notifications": [
+  {
+   "id": "75c684ef-0f04-48d0-994c-454b806576eb",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T19:15:47.627Z"
+  },
+  {
+   "id": "4da7f0ce-a5f5-4dad-9833-1cd430a47472",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "update",
+   "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi editó cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T19:15:47.626Z"
+  },
+  {
+   "id": "179a6e44-ccd6-4294-be65-49da51008083",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 27 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi cambió la fecha a 27 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T19:15:47.626Z"
+  },
+  {
+   "id": "51dd68a3-823d-435e-96b2-f7e6a86998e6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 27 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Javi cambió la fecha a 27 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T19:15:47.626Z"
+  },
   {
    "id": "a5bba232-63e4-455a-b92c-00401415b22b",
    "to": "javi",

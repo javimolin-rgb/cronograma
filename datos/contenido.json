@@ -17788,13 +17788,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "mention",
    "text": "te mencionó en “Tradicional, prefabricada o prediseñada”: @Maca Para el 23, en todas las piezas aparece la fecha de publicación más arriba…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi te mencionó: @Maca Para el 23, en todas las piezas aparece la fecha de publicación más arriba…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T16:21:13.672Z"
+   "createdAt": "2026-12-16T16:21:13.672Z",
+   "readAt": "2026-12-16T16:22:53.943Z"
   },
   {
    "id": "ae6bc49d-497c-4d4d-9ab8-cf596df7b711",
@@ -17849,13 +17850,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "reschedule",
    "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 23 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi cambió la fecha a 23 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T16:20:15.757Z"
+   "createdAt": "2026-12-16T16:20:15.757Z",
+   "readAt": "2026-12-16T16:22:53.943Z"
   },
   {
    "id": "047637e6-15dc-40ad-b6f8-9950e75d964e",
@@ -24727,9 +24729,9 @@
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "person": "maca",
-   "at": "2026-12-16T16:20:22.468Z",
-   "hasta": "2026-12-16T16:20:22.466Z",
-   "que": "comentario"
+   "at": "2026-12-16T16:22:53.944Z",
+   "hasta": "2026-12-16T16:21:13.669Z",
+   "que": "pieza"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",

@@ -11076,7 +11076,10 @@
    "author": "javi",
    "text": "@Maca sii, todas las cosas las tengo que partir con tiempo de anticipación para no andar corriendo al final, en todas aparecen marcadas las fechas desde cuando se trabajan",
    "fileIds": [],
-   "createdAt": "2026-12-16T16:29:29.599Z"
+   "createdAt": "2026-12-16T16:29:29.599Z",
+   "reacciones": {
+    "maca": "up"
+   }
   },
   {
    "id": "f88a1edc-f33d-43e5-88e6-5584a27aabd0",
@@ -17828,6 +17831,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a5bba232-63e4-455a-b92c-00401415b22b",
+   "to": "javi",
+   "from": "maca",
+   "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Tradicional, prefabricada o prediseñada”: @Maca sii, todas las cosas las tengo que partir con tiempo d",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Tradicional, prefabricada o prediseñada",
+   "body": "Maca le puso 👍 a tu comentario: @Maca sii, todas las cosas las tengo que partir con tiempo d",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
+   "createdAt": "2026-12-16T16:38:28.966Z"
+  },
   {
    "id": "8967e340-b85d-4d4b-8c99-4a50f39e7e9b",
    "to": "flavio",

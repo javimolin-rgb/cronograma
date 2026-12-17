@@ -4364,7 +4364,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-17T19:02:36.967Z",
+   "updatedAt": "2026-12-17T19:03:15.436Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11293,6 +11293,14 @@
  ],
  "comments": [
   {
+   "id": "68374c9b-b8bc-41e1-a0ec-4805fd14bf4d",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Texto en pantalla y voz",
+   "fileIds": [],
+   "createdAt": "2026-12-17T19:03:15.438Z"
+  },
+  {
    "id": "3175511a-5d72-4a86-87d5-7252e85d8d61",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15971,6 +15979,16 @@
  ],
  "activity": [
   {
+   "id": "9e46f754-9ebe-4033-82c3-3d9907620613",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-17T19:03:15.439Z"
+  },
+  {
    "id": "f47c6efe-c1d4-4914-bd3f-9aeac627aa3f",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18212,6 +18230,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cfe02cd8-93bb-4ab1-8fbe-44a4eb0c1535",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Texto en pantalla y voz",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Texto en pantalla y voz",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:03:15.440Z"
+  },
+  {
+   "id": "ebdbe3a8-fd44-4b71-8daf-bb6bcf352644",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Texto en pantalla y voz",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Texto en pantalla y voz",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:03:15.439Z"
+  },
   {
    "id": "627dd904-27cd-43a1-a835-815cfd17f30a",
    "to": "javi",
@@ -25497,8 +25545,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-17T19:02:36.976Z",
-   "hasta": "2026-12-17T19:02:36.967Z",
+   "at": "2026-12-17T19:03:15.438Z",
+   "hasta": "2026-12-17T19:03:15.436Z",
    "que": "comentario"
   },
   {

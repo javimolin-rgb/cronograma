@@ -4364,8 +4364,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-17T17:14:18.454Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-17T19:02:36.967Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -11293,6 +11293,14 @@
  ],
  "comments": [
   {
+   "id": "3175511a-5d72-4a86-87d5-7252e85d8d61",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad.\n\nVOZ\n\nHay lugares que invitan a quedarse. Casa Ciprés nace para disfrutar de la conexión con el entorno y vivir cada espacio a tu manera.\n\n2. SUPERFICIE\n\nEN PANTALLA\n\nSUPERFICIE ÚTIL\n95 m² · 2 dormitorios · 2 baños\n\nVOZ\n\n95 metros cuadrados donde compartir, descansar y disfrutar a tu propio ritmo.\n\n3. TECHO\n\nEN PANTALLA\n\nTECHO A UN AGUA\nUna línea ascendente que define su arquitectura.\n\nVOZ\n\nSu techo ascendente le da carácter a la casa y crea espacios que se sienten amplios y luminosos.\n\n4. PILOTES\n\nEN PANTALLA\n\nFUNDACIÓN SOBRE PILOTES\nVentilación bajo la casa · Menor intervención del terreno.\n\nVOZ\n\nSu construcción sobre pilotes favorece la ventilación bajo la casa y mantiene la estructura separada de la humedad del terreno.\n\n5. INTERIOR\n\nEN PANTALLA\n\nLUZ NATURAL\nMateriales y detalles que dan carácter a sus espacios.\n\nVOZ\n\nLa luz natural, los materiales y cada detalle se combinan para dar carácter y comodidad a sus espacios.\n\n6. DORMITORIOS\n\nEN PANTALLA\n\nDISTRIBUCIÓN\n2 dormitorios · 2 baños\n\nVOZ\n\nDos dormitorios que combinan privacidad y comodidad, con espacio para recibir y compartir.\n\n7. PLANTA\n\nEN PANTALLA\n\nPLANTA DE ARQUITECTURA\nPlantas y ficha técnica en neorigen.cl.\n\nVOZ\n\nUna terraza para disfrutar de las tardes, compartir y dejar que el tiempo pase sin apuro.\n\n8. CIERRE\n\nEN PANTALLA\n\nLLAVE EN MANO\nPlazo estimado: 7 meses.\n\nVOZ\n\nCasa Ciprés. Diseño que invita a quedarse.\n\n9. LLAMADO\n\nEN PANTALLA\n\nDESCUBRE MÁS EN NEORIGEN.CL\n\nVOZ\n\nDescúbrela en neorigen.cl.",
+   "fileIds": [],
+   "createdAt": "2026-12-17T19:02:36.977Z"
+  },
+  {
    "id": "04404b44-57d4-4b45-9cea-37f0a973f859",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -15963,6 +15971,16 @@
  ],
  "activity": [
   {
+   "id": "f47c6efe-c1d4-4914-bd3f-9aeac627aa3f",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-17T19:02:36.980Z"
+  },
+  {
    "id": "b87fe599-32e7-4181-ad73-cd808c6361c8",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18194,6 +18212,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "627dd904-27cd-43a1-a835-815cfd17f30a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: 1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: 1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:02:36.981Z"
+  },
+  {
+   "id": "7c4d7eb5-0336-4af1-b660-d9a9ecbd7899",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: 1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: 1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:02:36.981Z"
+  },
   {
    "id": "5c046cb6-37e9-4dbe-9fe0-c55ff4a34b6d",
    "to": "maca",
@@ -25449,9 +25497,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-17T18:37:15.698Z",
-   "hasta": "2026-12-17T17:14:18.454Z",
-   "que": "pieza"
+   "at": "2026-12-17T19:02:36.976Z",
+   "hasta": "2026-12-17T19:02:36.967Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

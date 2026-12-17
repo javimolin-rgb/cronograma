@@ -18291,13 +18291,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "supervision",
    "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Javi, va bien la idea… porfa menos texto en las fotos, para sacarle rigidez y qu…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Maca comentó: Javi, va bien la idea… porfa menos texto en las fotos, para sacarle rigidez y qu…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-17T19:16:21.613Z"
+   "createdAt": "2026-12-17T19:16:21.613Z",
+   "readAt": "2026-12-17T21:31:10.619Z"
   },
   {
    "id": "9fe741d8-3f90-49b0-aea6-5cc434cf2612",

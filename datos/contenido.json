@@ -212,8 +212,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T19:33:03.971Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-17T19:16:21.609Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-16T19:22:16.000Z",
@@ -11293,6 +11293,14 @@
  ],
  "comments": [
   {
+   "id": "d186dc36-4bca-4302-8473-f14907896dfd",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "maca",
+   "text": "Javi, va bien la idea… porfa menos texto en las fotos, para sacarle rigidez y que sean todos tan parecidos los post. \nDeja que las fotos hablen por sí solas . \nUn texto potente al principio y otro de cierre. \nEl CTA parecido al que propuse para el copy en render Ciprés. Estamos apuntando a quienes tienen el terreno . No hablemos de modelos . Si hay otra foto para agregar genial para q ese fogón no sea la última",
+   "fileIds": [],
+   "createdAt": "2026-12-17T19:16:21.613Z"
+  },
+  {
    "id": "3c766d01-5b30-445f-9731-741f3dd9eb33",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15995,6 +16003,16 @@
  ],
  "activity": [
   {
+   "id": "425ea758-16a5-4eb0-911f-fa2e504e1c3f",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-17T19:16:21.613Z"
+  },
+  {
    "id": "8d982dc6-6547-4598-ad37-983438c8484d",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18266,6 +18284,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "81004ddf-66fa-40a8-9f86-29c98fd0385d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "supervision",
+   "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Javi, va bien la idea… porfa menos texto en las fotos, para sacarle rigidez y qu…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Maca comentó: Javi, va bien la idea… porfa menos texto en las fotos, para sacarle rigidez y qu…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-17T19:16:21.613Z"
+  },
   {
    "id": "9fe741d8-3f90-49b0-aea6-5cc434cf2612",
    "to": "javi",
@@ -25609,9 +25642,9 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "maca",
-   "at": "2026-12-17T19:09:48.405Z",
-   "hasta": "2026-12-16T19:33:03.971Z",
-   "que": "pieza"
+   "at": "2026-12-17T19:16:21.611Z",
+   "hasta": "2026-12-17T19:16:21.609Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|javi",

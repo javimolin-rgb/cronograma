@@ -2,8 +2,8 @@
  "posts": [
   {
    "title": "Una casa entre los árboles (fotos Roblería)",
-   "caption": "Una casa entre los árboles 🌳\n\nUn alero largo, una terraza de madera que convive con el bosque y grandes ventanales en doble altura. Así se ve una casa Neorigen cuando el entorno es parte del proyecto.\n\nDesliza y recórrela con nosotros ➡️\n\n¿Tienes un terreno con árboles? Cuéntanos cómo te imaginas tu casa: escríbenos por WhatsApp o en neorigen.cl.\n\nVive lo natural, a tu manera.\n\n#Neorigen #CasasPrediseñadas #CasaEnElBosque #ConstrucciónSustentable #ViveLoNatural",
-   "notes": "Carrusel de fotos de la obra en Roblería (Drive: Roblerias 2026-10-20 > Nueva carpeta con ítems). Flavio mandó DSC_0304 y DSC_0312, que van sí o sí (portada y lámina 2). Las láminas 3 a 5 usan las otras tres fotos de la misma carpeta (DSC_0325, DSC_0324, DSC_0326) como propuesta: se pueden sacar y el carrusel queda en 3 láminas (portada, alero y cierre). Textos solo de lo que se ve en las fotos, sin modelo ni m² porque no hay ficha asociada; si es un modelo del catálogo, se puede sumar el nombre. Confirmar si se puede nombrar el lugar en la publicación. Si prefieren la línea de Detalles Neorigen, se pasan a videos con paneo y sin texto.",
+   "caption": "Una casa entre los árboles 🌳\n\nMadera, luz y bosque alrededor. Hay terrenos que piden una casa que se acomode a ellos, y no al revés.\n\n¿Te imaginas una casa así en tu terreno? Conversemos.\n\nEscríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #CasasPrediseñadas #CasaEnElBosque #CasasSustentables",
+   "notes": "Carrusel de fotos de la obra en Roblería (Drive: Roblerias 2026-10-20 > Nueva carpeta con ítems). Ajustes de Maca (17-12): texto solo en la portada y el cierre, las fotos van limpias; CTA como el de Casa Ciprés y dirigido a quien tiene terreno, sin hablar de modelos; el fogón ya no es la última foto (se sumaron DSC_0296 fachada con escalera y DSC_0308 balcón con vista). Las fotos DSC_0350 en adelante de esa carpeta son de otra casa en obra gruesa: no se usaron. Confirmar si se nombra el lugar.",
    "hashtags": "",
    "guion": "",
    "guionTabla": {
@@ -15,42 +15,48 @@
     "filas": [
      [
       "01 · Portada",
-      "Foto DSC_0312: fachada negra con la puerta de madera entre los árboles. A sangre, degradado Azul Origen abajo",
-      "PROYECTO NEORIGEN · Una casa entre los árboles · Desliza y recórrela →"
+      "DSC_0312: puerta de madera entre los árboles. A sangre, degradado Azul Origen abajo",
+      "Una casa entre los árboles · Desliza →"
      ],
      [
-      "02 · Alero y terraza",
-      "Foto DSC_0304: alero y terraza a lo largo del costado. Foto arriba, texto en Niebla",
-      "01 — Alero y terraza · Un alero largo y una terraza que acompaña todo el costado."
+      "02",
+      "DSC_0304: alero y terraza. Solo foto",
+      "—"
      ],
      [
-      "03 · La terraza",
-      "Foto DSC_0325 (misma carpeta del Drive, opcional): terraza con árboles al frente. A sangre, caja Azul Origen",
-      "02 — La terraza · La terraza convive con los árboles."
+      "03",
+      "DSC_0296: fachada con la escalera de madera. Solo foto",
+      "—"
      ],
      [
-      "04 · La fachada",
-      "Foto DSC_0324 (misma carpeta, opcional): ventanales en doble altura. Foto arriba, banda Verde Pino",
-      "03 — La fachada · Ventanales en doble altura, mirando al bosque."
+      "04",
+      "DSC_0325: terraza con árboles. Solo foto",
+      "—"
      ],
      [
-      "05 · Afuera",
-      "Foto DSC_0326 (misma carpeta, opcional): fogón de hormigón junto a la terraza. Texto arriba en Niebla, foto abajo",
-      "04 — Afuera · Un fogón de hormigón a pasos de la terraza."
+      "05",
+      "DSC_0326: fogón de hormigón. Solo foto",
+      "—"
      ],
      [
-      "06 · Cierre",
-      "Foto DSC_0324 (fachada) de fondo, bajo un velo Azul Origen semitransparente + logo",
-      "¿Dónde imaginas la tuya? · Cuéntanos de tu terreno y te ayudamos a elegir el modelo. · neorigen.cl"
+      "06",
+      "DSC_0308: balcón con vista al bosque y los cerros. Solo foto",
+      "—"
+     ],
+     [
+      "07 · Cierre",
+      "DSC_0324 (fachada) de fondo bajo velo Azul Origen + logo",
+      "¿Te imaginas una casa así en tu terreno? · Conversemos. · neorigen.cl"
      ]
     ],
     "ids": [
-     "03814aa2-9635-4d22-afe5-7aded0c94ed6",
-     "962b0d5a-ab04-49a9-b1ef-f74ee10a0726",
-     "6e39844d-e7cd-4379-9392-cc0f9a92a2fc",
-     "cd6d0ae7-06b3-4fa2-af77-cb37048ba552",
-     "51bc4236-06ee-4320-915d-545fe2c382f8",
-     "55f22e3b-5ccd-44ed-a90b-1979ec53e907"
+     "524ea780-0b4f-4cb1-a744-51bbc90d70fb",
+     "c34fe8ca-9eb7-454e-bcdd-74f1fb52eba0",
+     "cd5e6067-a89b-4f63-a872-31212d59b806",
+     "a7404b4a-35c6-4beb-baa8-584b214a3234",
+     "9da82732-7788-4abd-bbe1-ff978a2c8bcd",
+     "8609fa20-5306-408e-a272-a88bfd468f28",
+     "1a8cd1ba-ba78-4dc3-a8ea-0b259c72e03d"
     ],
     "voz": -1
    },
@@ -103,7 +109,7 @@
      "sha": "15ff919e4d53dbec9cbdd8dfd95fd291f747ac29",
      "type": "image/webp",
      "size": 275702,
-     "orden": 1
+     "orden": 1009
     },
     {
      "id": "375b5042-4ce4-476e-9708-c88e84a38f6e",
@@ -118,7 +124,7 @@
      "sha": "b61e6845fe75c2d182963eb7ac87ae17686b2378",
      "type": "image/webp",
      "size": 288744,
-     "orden": 2
+     "orden": 1010
     },
     {
      "id": "29515ecf-6a21-4556-bd65-e9adacda13dd",
@@ -133,7 +139,7 @@
      "sha": "1d26547001d66e169ffb7139351d94b02c5e743f",
      "type": "image/webp",
      "size": 257944,
-     "orden": 3
+     "orden": 1011
     },
     {
      "id": "2c633aab-c92b-42dc-94d0-2e4351f5c863",
@@ -148,7 +154,7 @@
      "sha": "6433329547936f614172b46881d6e3488287cc49",
      "type": "image/webp",
      "size": 234798,
-     "orden": 4
+     "orden": 1012
     },
     {
      "id": "a5b4d739-6618-4e2e-ae0a-697afd4c652e",
@@ -178,7 +184,7 @@
      "sha": "96ba9eb72154a0d548c64f9f79a8e27f9a5c1ed1",
      "type": "image/webp",
      "size": 273044,
-     "orden": 0
+     "orden": 1013
     },
     {
      "id": "8da20cec-9dc9-480b-be5f-f981cae81e69",
@@ -208,12 +214,117 @@
      "sha": "33c2e266c8dd0c30342dd3cd9c5139811644e74c",
      "type": "image/webp",
      "size": 120904,
+     "orden": 1014
+    },
+    {
+     "id": "851e0e80-cc57-40f0-bf08-327b7b8b2f41",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-01-portada",
+     "version": 3,
+     "shaOrigen": "d7aaf5eaccc1fad2678b4b84c4a733b9651d4b16",
+     "name": "robleria-01-portada-v3.webp",
+     "path": "archivos/4.-imagenes/robleria-01-portada-v3.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-01-portada-v3.webp",
+     "sha": "d7aaf5eaccc1fad2678b4b84c4a733b9651d4b16",
+     "type": "image/webp",
+     "size": 288288,
+     "orden": 0
+    },
+    {
+     "id": "06a608e4-6d5c-4842-ab7c-c4b6bc038251",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-02-alero-y-terraza",
+     "version": 2,
+     "shaOrigen": "75f83835a9a038f4b1051ec1fdc3dc44b39cc5bb",
+     "name": "robleria-02-alero-y-terraza-v2.webp",
+     "path": "archivos/4.-imagenes/robleria-02-alero-y-terraza-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-02-alero-y-terraza-v2.webp",
+     "sha": "75f83835a9a038f4b1051ec1fdc3dc44b39cc5bb",
+     "type": "image/webp",
+     "size": 330978,
+     "orden": 1
+    },
+    {
+     "id": "6b385228-6804-4f66-95c7-37ab97ab3a7d",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-03-fachada-escalera",
+     "version": 1,
+     "shaOrigen": "4654d917ad1a7b28c5313f3b4c95a2c0a7c5aa03",
+     "name": "robleria-03-fachada-escalera-v1.webp",
+     "path": "archivos/4.-imagenes/robleria-03-fachada-escalera-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-03-fachada-escalera-v1.webp",
+     "sha": "4654d917ad1a7b28c5313f3b4c95a2c0a7c5aa03",
+     "type": "image/webp",
+     "size": 266974,
+     "orden": 2
+    },
+    {
+     "id": "a302da35-4c29-4942-b8d1-d50779e3f5be",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-03-terraza-y-arboles",
+     "version": 2,
+     "shaOrigen": "06ef8407dadce6ce789ed80ab557516d026a2ea6",
+     "name": "robleria-03-terraza-y-arboles-v2.webp",
+     "path": "archivos/4.-imagenes/robleria-03-terraza-y-arboles-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-03-terraza-y-arboles-v2.webp",
+     "sha": "06ef8407dadce6ce789ed80ab557516d026a2ea6",
+     "type": "image/webp",
+     "size": 306326,
+     "orden": 3
+    },
+    {
+     "id": "96ab099f-3795-42d8-94a8-4e523ceef71a",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-05-fogon",
+     "version": 2,
+     "shaOrigen": "5da9313518f03a5393329161dae4849e5bf32fa9",
+     "name": "robleria-05-fogon-v2.webp",
+     "path": "archivos/4.-imagenes/robleria-05-fogon-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-05-fogon-v2.webp",
+     "sha": "5da9313518f03a5393329161dae4849e5bf32fa9",
+     "type": "image/webp",
+     "size": 345298,
+     "orden": 4
+    },
+    {
+     "id": "cc945346-1280-45e1-a387-c3f8a29a4a8c",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-06-balcon-vista",
+     "version": 1,
+     "shaOrigen": "3fef3c747c11b01a763436f5ac41da234f6716a8",
+     "name": "robleria-06-balcon-vista-v1.webp",
+     "path": "archivos/4.-imagenes/robleria-06-balcon-vista-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-06-balcon-vista-v1.webp",
+     "sha": "3fef3c747c11b01a763436f5ac41da234f6716a8",
+     "type": "image/webp",
+     "size": 321012,
      "orden": 5
+    },
+    {
+     "id": "18825a5c-4c78-4cf9-96cc-08eb8161aa19",
+     "by": "javi",
+     "at": "2026-12-17T21:33:34.000Z",
+     "base": "robleria-06-cierre",
+     "version": 4,
+     "shaOrigen": "e313bd519e925489f4ec19d708fce10c33b9228c",
+     "name": "robleria-06-cierre-v4.webp",
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-06-cierre-v4.webp",
+     "sha": "e313bd519e925489f4ec19d708fce10c33b9228c",
+     "type": "image/webp",
+     "size": 114920,
+     "orden": 6
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-17T19:16:21.609Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-17T21:33:34.000Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-16T19:22:16.000Z",
@@ -16002,6 +16113,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "0f39cc50-5ebc-43df-a852-0553a9459468",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos, copy y estructura: menos texto, fotos nuevas y CTA hacia quien tiene terreno",
+   "meta": null,
+   "createdAt": "2026-12-17T21:33:34.000Z"
+  },
   {
    "id": "425ea758-16a5-4eb0-911f-fa2e504e1c3f",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",

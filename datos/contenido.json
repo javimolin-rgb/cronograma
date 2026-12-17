@@ -18306,13 +18306,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-17T19:09:32.579Z"
+   "createdAt": "2026-12-17T19:09:32.579Z",
+   "readAt": "2026-12-17T21:30:18.583Z"
   },
   {
    "id": "fd8abf3f-125c-446f-a6ce-965b6c2234ce",
@@ -18336,13 +18337,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-17T19:08:46.028Z"
+   "createdAt": "2026-12-17T19:08:46.028Z",
+   "readAt": "2026-12-17T21:30:18.583Z"
   },
   {
    "id": "b9431629-fa3c-4f6a-9101-2cdca8efe752",
@@ -18366,13 +18368,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Texto en pantalla y voz",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Texto en pantalla y voz",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-17T19:03:15.440Z"
+   "createdAt": "2026-12-17T19:03:15.440Z",
+   "readAt": "2026-12-17T21:30:18.583Z"
   },
   {
    "id": "ebdbe3a8-fd44-4b71-8daf-bb6bcf352644",
@@ -18396,13 +18399,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: 1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: 1. APERTURA\n\nEN PANTALLA\n\nCasa Ciprés\nArquitectura abierta, diseño con identidad…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-17T19:02:36.981Z"
+   "createdAt": "2026-12-17T19:02:36.981Z",
+   "readAt": "2026-12-17T21:30:18.583Z"
   },
   {
    "id": "7c4d7eb5-0336-4af1-b660-d9a9ecbd7899",
@@ -25469,7 +25473,7 @@
    "version": "2026.12.04-1",
    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
    "firstSeen": "2026-10-24T20:56:25.891Z",
-   "lastSeen": "2026-12-16T19:29:00.645Z"
+   "lastSeen": "2026-12-17T21:30:19.151Z"
   }
  ],
  "recursos": [
@@ -25938,8 +25942,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|javi",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "javi",
-   "at": "2026-12-17T17:14:04.958Z",
-   "hasta": "2026-12-17T01:26:39.905Z",
+   "at": "2026-12-17T21:30:18.584Z",
+   "hasta": "2026-12-17T19:09:32.576Z",
    "que": "pieza"
   },
   {

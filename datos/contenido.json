@@ -4364,7 +4364,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-17T19:08:46.014Z",
+   "updatedAt": "2026-12-17T19:09:32.576Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11293,6 +11293,14 @@
  ],
  "comments": [
   {
+   "id": "3c766d01-5b30-445f-9731-741f3dd9eb33",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
+   "fileIds": [],
+   "createdAt": "2026-12-17T19:09:32.578Z"
+  },
+  {
    "id": "4518272d-f5b1-472a-a53d-1f7fbe459126",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15987,6 +15995,16 @@
  ],
  "activity": [
   {
+   "id": "8d982dc6-6547-4598-ad37-983438c8484d",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-17T19:09:32.578Z"
+  },
+  {
    "id": "47c1e5bb-eed0-4b71-aab9-e390004dafa3",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18248,6 +18266,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "9fe741d8-3f90-49b0-aea6-5cc434cf2612",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:09:32.579Z"
+  },
+  {
+   "id": "fd8abf3f-125c-446f-a6ce-965b6c2234ce",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Y el copy. \nEspero calcen bien los tiempos en la voz en off.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:09:32.579Z"
+  },
   {
    "id": "188ff6b9-300f-4e88-b6c5-1974e0ceabfe",
    "to": "javi",
@@ -25593,8 +25641,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-17T19:08:46.020Z",
-   "hasta": "2026-12-17T19:08:46.014Z",
+   "at": "2026-12-17T19:09:32.578Z",
+   "hasta": "2026-12-17T19:09:32.576Z",
    "que": "comentario"
   },
   {

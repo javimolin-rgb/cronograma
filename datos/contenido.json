@@ -3956,7 +3956,7 @@
    "date": "2026-12-22",
    "inicio": "2026-12-09",
    "format": "story",
-   "status": "diseno",
+   "status": "revision",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -4364,11 +4364,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-17T01:26:32.072Z",
+   "updatedAt": "2026-12-17T01:26:39.905Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-16T00:58:38.793Z",
+   "statusChangedAt": "2026-12-17T01:26:39.905Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -15963,6 +15963,19 @@
  ],
  "activity": [
   {
+   "id": "85f7d112-0f18-4ed8-ad1f-755735d2fb34",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En diseño a En revisión",
+   "meta": {
+    "from": "diseno",
+    "to": "revision"
+   },
+   "createdAt": "2026-12-17T01:26:39.906Z"
+  },
+  {
    "id": "747e75d4-3c2d-40d6-9485-78b2de0f0eb7",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18204,6 +18217,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "57293eb9-aa44-4fcd-9501-896e76c3cb0d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "status",
+   "text": "movió “Casa Ciprés” a En revisión",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi la movió a En revisión",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T01:26:39.906Z"
+  },
   {
    "id": "ce8623ec-3f35-4ab2-be66-76e0579ade3d",
    "to": "flavio",

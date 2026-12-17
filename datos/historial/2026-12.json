@@ -1478,6 +1478,39 @@
    "text": "editó hora",
    "meta": null,
    "createdAt": "2026-12-06T16:27:41.923Z"
+  },
+  {
+   "id": "0d6eeaef-8fe3-41a2-ad66-76821003d144",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: te está esperando para poder seguir",
+   "meta": null,
+   "createdAt": "2026-12-07T13:11:50.663Z"
+  },
+  {
+   "id": "067a714e-4d34-4150-ab7e-9abb7865f4c6",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-07T13:11:51.564Z"
+  },
+  {
+   "id": "7b89c941-46c5-4e53-8ae7-27e5aeebff12",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "postTitle": "Detalles Neorigen",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-07T13:12:07.912Z"
   }
  ],
  "notifications": [
@@ -3688,6 +3721,55 @@
    "body": "Javi editó hora",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
    "createdAt": "2026-12-06T16:27:41.923Z",
+   "readAt": "2026-12-08T03:36:09.643Z"
+  },
+  {
+   "id": "7af8410d-6f4d-41e6-bf3f-4b07dcfd9c08",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “Casa Coihue”: te está esperando para poder seguir",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "Casa Coihue",
+   "body": "Javi te está esperando para poder seguir",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-07T13:11:50.663Z",
+   "readAt": "2026-12-07T14:10:57.234Z"
+  },
+  {
+   "id": "0c2d7572-fa4f-48b7-9048-b2786f5d1620",
+   "to": "maca",
+   "from": "javi",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "type": "update",
+   "text": "editó “Casa Coihue” (archivos)",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Coihue",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "createdAt": "2026-12-07T13:11:51.565Z",
+   "readAt": "2026-12-07T14:10:57.234Z"
+  },
+  {
+   "id": "9f94e886-4d7f-40b8-8be5-edadf6985bd7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "type": "status",
+   "text": "movió “Detalles Neorigen” a Publicado",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "Detalles Neorigen",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=a9c0cdf6-b1db-4020-bcc5-09a31a05743a",
+   "createdAt": "2026-12-07T13:12:07.913Z",
    "readAt": "2026-12-08T03:36:09.643Z"
   }
  ]

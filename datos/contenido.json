@@ -18201,14 +18201,15 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Casa Ciprés”: te está esperando para poder seguir",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "Casa Ciprés",
    "body": "Javi te está esperando para poder seguir",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-17T17:14:16.150Z"
+   "createdAt": "2026-12-17T17:14:16.150Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "57293eb9-aa44-4fcd-9501-896e76c3cb0d",
@@ -18247,13 +18248,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "mention",
    "text": "te mencionó en “Casa Ciprés”: @Maca el texto ya está okay?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te mencionó: @Maca el texto ya está okay?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-17T01:26:32.074Z"
+   "createdAt": "2026-12-17T01:26:32.074Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "0f3d455e-001e-4b18-9cd7-687608b32609",
@@ -18262,13 +18264,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "review",
    "text": "te pidió revisar “Una casa entre los árboles (fotos Roblería)”: Te dejo esta propuesta, me avisas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi te pide revisar: Te dejo esta propuesta, me avisas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-16T19:33:03.973Z"
+   "createdAt": "2026-12-16T19:33:03.973Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "108dfa0a-d5a8-4592-b721-0900eb5fd52c",
@@ -18277,13 +18280,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "tagged",
    "text": "te etiquetó en “Una casa entre los árboles (fotos Roblería)”",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi te etiquetó como responsable",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-16T19:33:03.972Z"
+   "createdAt": "2026-12-16T19:33:03.972Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "3d1d0872-522e-4359-810b-f683cdc60f5e",
@@ -18307,13 +18311,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "update",
    "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T19:15:58.923Z"
+   "createdAt": "2026-12-16T19:15:58.923Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "3218d100-ec40-48da-912e-9e2477564c06",
@@ -18337,13 +18342,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "reschedule",
    "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 16 mar",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi cambió la fecha a 16 mar",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T19:15:58.922Z"
+   "createdAt": "2026-12-16T19:15:58.922Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "205edd75-db5c-41d1-90e2-a02d5e91e2de",
@@ -18367,13 +18373,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "update",
    "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T19:15:55.677Z"
+   "createdAt": "2026-12-16T19:15:55.677Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "03ad8b73-f912-409a-9377-2a33860a4a79",
@@ -18397,13 +18404,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "reschedule",
    "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 18 feb",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi cambió la fecha a 18 feb",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T19:15:55.676Z"
+   "createdAt": "2026-12-16T19:15:55.676Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "75c684ef-0f04-48d0-994c-454b806576eb",
@@ -18427,13 +18435,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "update",
    "text": "editó “Tradicional, prefabricada o prediseñada” (cuándo empieza)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi editó cuándo empieza",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T19:15:47.626Z"
+   "createdAt": "2026-12-16T19:15:47.626Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "179a6e44-ccd6-4294-be65-49da51008083",
@@ -18457,13 +18466,14 @@
    "postId": "09ab3948-b5bb-47ba-971a-812561698e9b",
    "type": "reschedule",
    "text": "cambió la fecha de “Tradicional, prefabricada o prediseñada” a 27 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Tradicional, prefabricada o prediseñada",
    "body": "Javi cambió la fecha a 27 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
-   "createdAt": "2026-12-16T19:15:47.626Z"
+   "createdAt": "2026-12-16T19:15:47.626Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "a5bba232-63e4-455a-b92c-00401415b22b",
@@ -18796,13 +18806,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi le puso 👍 a tu comentario: Gracias Javi. Los revisamos con Flavio y te cuento.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-16T15:50:32.773Z"
+   "createdAt": "2026-12-16T15:50:32.773Z",
+   "readAt": "2026-12-17T17:39:42.206Z"
   },
   {
    "id": "004c43af-eae7-4bfa-bb38-08c5807f0f9a",
@@ -25155,7 +25166,7 @@
    "version": "2026.12.04-1",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-11-03T18:21:22.854Z",
-   "lastSeen": "2026-12-16T14:41:36.628Z"
+   "lastSeen": "2026-12-17T17:39:43.772Z"
   },
   {
    "id": "d_b27bedff18f84af3",

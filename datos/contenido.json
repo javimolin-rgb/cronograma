@@ -4364,7 +4364,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-16T16:31:11.524Z",
+   "updatedAt": "2026-12-17T01:26:32.072Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11293,6 +11293,14 @@
  ],
  "comments": [
   {
+   "id": "04404b44-57d4-4b45-9cea-37f0a973f859",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "@Maca el texto ya está okay?",
+   "fileIds": [],
+   "createdAt": "2026-12-17T01:26:32.073Z"
+  },
+  {
    "id": "43fe3a3b-b92b-481c-882f-e99f6371904d",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "javi",
@@ -15955,6 +15963,16 @@
  ],
  "activity": [
   {
+   "id": "747e75d4-3c2d-40d6-9485-78b2de0f0eb7",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-17T01:26:32.074Z"
+  },
+  {
    "id": "f8d3fd7b-bc28-4cc6-928e-256b103b4e1d",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18186,6 +18204,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ce8623ec-3f35-4ab2-be66-76e0579ade3d",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: @Maca el texto ya está okay?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi comentó: @Maca el texto ya está okay?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T01:26:32.074Z"
+  },
+  {
+   "id": "756fc2da-9a7e-4e91-b7a1-0ceafa161d5f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "mention",
+   "text": "te mencionó en “Casa Ciprés”: @Maca el texto ya está okay?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te mencionó: @Maca el texto ya está okay?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T01:26:32.074Z"
+  },
   {
    "id": "0f3d455e-001e-4b18-9cd7-687608b32609",
    "to": "maca",
@@ -25659,9 +25707,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|javi",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "javi",
-   "at": "2026-12-17T01:26:16.896Z",
-   "hasta": "2026-12-16T16:31:11.524Z",
-   "que": "pieza"
+   "at": "2026-12-17T01:26:32.073Z",
+   "hasta": "2026-12-17T01:26:32.072Z",
+   "que": "comentario"
   },
   {
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",

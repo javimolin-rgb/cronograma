@@ -15963,6 +15963,16 @@
  ],
  "activity": [
   {
+   "id": "b87fe599-32e7-4181-ad73-cd808c6361c8",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: te está esperando para poder seguir",
+   "meta": null,
+   "createdAt": "2026-12-17T17:14:16.152Z"
+  },
+  {
    "id": "85f7d112-0f18-4ed8-ad1f-755735d2fb34",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18184,6 +18194,22 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5c046cb6-37e9-4dbe-9fe0-c55ff4a34b6d",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “Casa Ciprés”: te está esperando para poder seguir",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te está esperando para poder seguir",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T17:14:16.150Z"
+  },
   {
    "id": "57293eb9-aa44-4fcd-9501-896e76c3cb0d",
    "to": "flavio",

@@ -4364,7 +4364,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-17T19:03:15.436Z",
+   "updatedAt": "2026-12-17T19:08:46.014Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11293,6 +11293,14 @@
  ],
  "comments": [
   {
+   "id": "4518272d-f5b1-472a-a53d-1f7fbe459126",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde el techo a un agua define su carácter, los ventanales llenan de luz los espacios y cada detalle contribuye a crear una casa pensada para disfrutar.\n\nSu construcción sobre pilotes favorece la ventilación bajo la casa y reduce la intervención del terreno, integrándose de manera natural a distintos entornos.\n\n95 m² útiles, 2 dormitorios y 2 baños. Terminada, equipada y lista para disfrutar, con entrega llave en mano.\n\n¿Te imaginas esta casa en tu terreno? Conversemos.\n\nDescubre todos sus detalles en neorigen.cl\n\n#Neorigen #CasaCipres #ViveLoNatural #CasasPrediseñadas #CasasSustentables #LlaveEnMano",
+   "fileIds": [],
+   "createdAt": "2026-12-17T19:08:46.021Z"
+  },
+  {
    "id": "68374c9b-b8bc-41e1-a0ec-4805fd14bf4d",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -15979,6 +15987,16 @@
  ],
  "activity": [
   {
+   "id": "47c1e5bb-eed0-4b71-aab9-e390004dafa3",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-17T19:08:46.026Z"
+  },
+  {
    "id": "9e46f754-9ebe-4033-82c3-3d9907620613",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18230,6 +18248,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "188ff6b9-300f-4e88-b6c5-1974e0ceabfe",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:08:46.028Z"
+  },
+  {
+   "id": "b9431629-fa3c-4f6a-9101-2cdca8efe752",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Casa Ciprés 🌿\n\nArquitectura abierta y diseño con identidad. Una propuesta donde…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-17T19:08:46.028Z"
+  },
   {
    "id": "cfe02cd8-93bb-4ab1-8fbe-44a4eb0c1535",
    "to": "javi",
@@ -25545,8 +25593,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-17T19:03:15.438Z",
-   "hasta": "2026-12-17T19:03:15.436Z",
+   "at": "2026-12-17T19:08:46.020Z",
+   "hasta": "2026-12-17T19:08:46.014Z",
    "que": "comentario"
   },
   {

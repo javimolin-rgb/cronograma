@@ -18505,13 +18505,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "review",
    "text": "subió 2 archivos en “Casa Ciprés” para revisar: video y portada subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te pide revisar: video y portada subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-18T00:22:41.145Z"
+   "createdAt": "2026-12-18T00:22:41.145Z",
+   "readAt": "2026-12-18T00:33:01.806Z"
   },
   {
    "id": "78c1309e-a8a9-4bbb-bace-f8a7a9dd5711",

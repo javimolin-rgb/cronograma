@@ -4516,8 +4516,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-18T00:22:49.469Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-18T00:43:00.064Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -11445,6 +11445,14 @@
  ],
  "comments": [
   {
+   "id": "85acc189-183f-46e9-9270-cd5e6b728788",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a la imagen de planta de arquitectura .  Porfa puedes corregir ese texto para que tenga coherencia? \nY probar otra voz, dice Neorrrigen y la pusimos una vez pero no me gusta mucho. \nGracias",
+   "fileIds": [],
+   "createdAt": "2026-12-18T00:43:00.068Z"
+  },
+  {
    "id": "96492668-0323-41a9-a3c1-293065cc98fb",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -16162,6 +16170,16 @@
  ],
  "activity": [
   {
+   "id": "a558ccbb-6e07-400d-be19-06ca9d77b941",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-18T00:43:00.071Z"
+  },
+  {
    "id": "4565843c-0d6d-42de-ab7c-5b8d8bd4fe2c",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18483,6 +18501,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a92c2653-3a4c-4b8f-b4d5-74436876646a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a l…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-18T00:43:00.073Z"
+  },
+  {
+   "id": "af030892-47c8-4a19-9778-27cdfa884de5",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a l…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-18T00:43:00.073Z"
+  },
   {
    "id": "ddf58527-37f2-434a-8a47-bf280b6588ed",
    "to": "flavio",
@@ -25947,9 +25995,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-18T00:33:05.773Z",
-   "hasta": "2026-12-18T00:22:49.469Z",
-   "que": "pieza"
+   "at": "2026-12-18T00:43:00.067Z",
+   "hasta": "2026-12-18T00:43:00.064Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

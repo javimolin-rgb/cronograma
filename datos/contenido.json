@@ -4516,7 +4516,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-18T00:43:00.064Z",
+   "updatedAt": "2026-12-18T00:47:06.502Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11445,6 +11445,14 @@
  ],
  "comments": [
   {
+   "id": "6a8beeaa-5a01-4c76-922e-d065be43136c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ nebuloso” y se vea más el mar y luminoso playero",
+   "fileIds": [],
+   "createdAt": "2026-12-18T00:47:06.504Z"
+  },
+  {
    "id": "85acc189-183f-46e9-9270-cd5e6b728788",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -16170,6 +16178,16 @@
  ],
  "activity": [
   {
+   "id": "c3f4c2ae-7e3a-4c19-a892-6b7283e5566c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-18T00:47:06.508Z"
+  },
+  {
    "id": "a558ccbb-6e07-400d-be19-06ca9d77b941",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18501,6 +18519,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3c42a4d7-8c5d-40d5-8f1e-0625867fcfa0",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-18T00:47:06.509Z"
+  },
+  {
+   "id": "3d1ffd8a-c575-4100-a78b-1434697f6be9",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-18T00:47:06.509Z"
+  },
   {
    "id": "a92c2653-3a4c-4b8f-b4d5-74436876646a",
    "to": "javi",
@@ -25995,8 +26043,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-18T00:43:00.067Z",
-   "hasta": "2026-12-18T00:43:00.064Z",
+   "at": "2026-12-18T00:47:06.504Z",
+   "hasta": "2026-12-18T00:47:06.502Z",
    "que": "comentario"
   },
   {

@@ -4093,7 +4093,7 @@
      "sha": "1f52be7f8a9abb07ea53eedc70997590b63a4741",
      "type": "image/webp",
      "size": 60004,
-     "orden": 1014
+     "orden": 1003
     },
     {
      "id": "bac20516-0b7b-46b4-8557-bd3a127a0272",
@@ -4108,7 +4108,7 @@
      "sha": "15adb0c507a924dc1ae8a3bfc8182d6a86042eaf",
      "type": "image/webp",
      "size": 63778,
-     "orden": 1015
+     "orden": 1004
     },
     {
      "id": "eaa652a9-afb2-4579-ba0b-2ab95c85a603",
@@ -4123,7 +4123,7 @@
      "sha": "88e78caa7bdc25bd926c94bb936f32f2e3e9be63",
      "type": "image/webp",
      "size": 73760,
-     "orden": 1016
+     "orden": 1005
     },
     {
      "id": "36faf8c0-6916-491f-9b18-140780cf4b7e",
@@ -4138,7 +4138,7 @@
      "sha": "a79141ec1c24648019563c5ce40eb07e571af986",
      "type": "image/webp",
      "size": 85080,
-     "orden": 1017
+     "orden": 1006
     },
     {
      "id": "56438813-db6e-4850-8e0a-4456ca6a44e2",
@@ -4153,7 +4153,7 @@
      "sha": "8abf556593aa87f59bfc09f3ff3d2cdb3710fb75",
      "type": "image/webp",
      "size": 78396,
-     "orden": 1018
+     "orden": 1007
     },
     {
      "id": "0a5db96a-3c09-4650-81eb-fc2abe92b166",
@@ -4169,7 +4169,7 @@
      "type": "image/jpeg",
      "size": 251610,
      "extra": true,
-     "orden": 0
+     "orden": 1008
     },
     {
      "id": "1363aa07-df5e-4faf-bae4-ed4365b072df",
@@ -4185,7 +4185,7 @@
      "type": "image/jpeg",
      "size": 254776,
      "extra": true,
-     "orden": 1
+     "orden": 1009
     },
     {
      "id": "f6490ca9-49f0-4316-b9d1-a0ddd50290f3",
@@ -4201,7 +4201,7 @@
      "type": "image/jpeg",
      "size": 358702,
      "extra": true,
-     "orden": 2
+     "orden": 1010
     },
     {
      "id": "9cd5a2a1-7f64-4a70-a957-d1af4d745007",
@@ -4216,7 +4216,7 @@
      "sha": "75f3f514c0087b7553f1f93a26ca083282668251",
      "type": "image/webp",
      "size": 79078,
-     "orden": 1019
+     "orden": 1011
     },
     {
      "id": "7dfcf756-36fc-46c0-b40b-703d6abe3ab0",
@@ -4231,7 +4231,7 @@
      "sha": "68ec6dfe480e3464bcf6845a6ce3027116b3693a",
      "type": "image/webp",
      "size": 87426,
-     "orden": 1020
+     "orden": 1012
     },
     {
      "id": "58c14f30-7fbb-4048-93d8-888b49c88699",
@@ -4246,7 +4246,7 @@
      "sha": "7d8d12cfd365238763425426ca13bc9386a81d57",
      "type": "image/webp",
      "size": 91986,
-     "orden": 1021
+     "orden": 1013
     },
     {
      "id": "0e4bf9c0-f341-4f7c-bd2e-c95ab9837bca",
@@ -4261,7 +4261,7 @@
      "sha": "b8e55f707c0e39c884ab485ab7c469be2f256e05",
      "type": "image/webp",
      "size": 117268,
-     "orden": 1022
+     "orden": 1014
     },
     {
      "id": "47ad74db-f8b0-4571-bf5b-072671e8f69a",
@@ -4276,7 +4276,7 @@
      "sha": "94fa334d8a9bbfffba1addf6ed3bc4d4b63297ef",
      "type": "image/webp",
      "size": 112914,
-     "orden": 1023
+     "orden": 1015
     },
     {
      "id": "2d3313af-510e-44f1-a827-218efc070f6b",
@@ -4291,7 +4291,7 @@
      "sha": "1189e584724611235e2d4cf5c7dcde65876c01d5",
      "type": "image/webp",
      "size": 89050,
-     "orden": 1024
+     "orden": 1016
     },
     {
      "id": "f267fcc1-64d4-4fc7-aa4e-fe1bdfd56f6f",
@@ -4306,7 +4306,7 @@
      "sha": "aa1389aa94c83f64e4f8d628c10b3ff2242e5e74",
      "type": "image/webp",
      "size": 75530,
-     "orden": 1025
+     "orden": 1017
     },
     {
      "id": "f33b232e-1dc8-4cd7-a5ce-673cee2209a7",
@@ -4321,7 +4321,7 @@
      "sha": "49f8a4caaea14e1f38f10fc5f598a7d9bea6936f",
      "type": "image/webp",
      "size": 102312,
-     "orden": 1026
+     "orden": 1018
     },
     {
      "id": "d46c6b28-3684-4257-9cf4-99b0fcb12ab8",
@@ -4336,7 +4336,7 @@
      "sha": "b7e42c9146b2ef3b242406af7c5413e6ff320f88",
      "type": "image/webp",
      "size": 94694,
-     "orden": 1027
+     "orden": 1019
     },
     {
      "id": "8b94d2cd-54bc-4f97-bcdd-e2963d7c63a0",
@@ -4351,7 +4351,7 @@
      "sha": "43c7056fd83ea19a13c4a7c83b509cfdc27b5d6b",
      "type": "image/webp",
      "size": 87102,
-     "orden": 1028
+     "orden": 1020
     },
     {
      "id": "02eacb03-08dd-4893-b7d1-5390f88a6dc4",
@@ -4366,7 +4366,8 @@
      "sha": "84f566a0d6f23e48f6c8a5147d6ffe4159bc7333",
      "type": "image/webp",
      "size": 125936,
-     "orden": 3
+     "orden": 1021,
+     "extra": true
     },
     {
      "id": "ad2c3c63-1111-4448-887d-e30797ef3552",
@@ -4381,7 +4382,8 @@
      "sha": "8fa545bfc0a952300634a255fa77182de9cc93e3",
      "type": "image/webp",
      "size": 81640,
-     "orden": 4
+     "orden": 1022,
+     "extra": true
     },
     {
      "id": "ed2423a4-274f-404c-a136-cb6abb3b4d86",
@@ -4396,7 +4398,8 @@
      "sha": "01e0c75cf10edb88e9a5a5ce5453617c4caf6653",
      "type": "image/webp",
      "size": 101768,
-     "orden": 5
+     "orden": 1023,
+     "extra": true
     },
     {
      "id": "0adc79f9-7c9f-4db2-87c4-f6cda3e229a0",
@@ -4411,7 +4414,8 @@
      "sha": "63682620d3241b5928366bac74ed25fa2cc40d8f",
      "type": "image/webp",
      "size": 118476,
-     "orden": 6
+     "orden": 1024,
+     "extra": true
     },
     {
      "id": "dfea70c0-5d5b-4393-a874-b0e169ac9c80",
@@ -4426,7 +4430,8 @@
      "sha": "732dd70c7f528832e9ed24a152d55a8edae3e78d",
      "type": "image/webp",
      "size": 107730,
-     "orden": 7
+     "orden": 1025,
+     "extra": true
     },
     {
      "id": "7b8f559c-573b-410c-b83d-4bb796ff0abb",
@@ -4441,7 +4446,8 @@
      "sha": "0b75d00264ae4fe2fdf7d7586618bc1ff34afcb5",
      "type": "image/webp",
      "size": 67182,
-     "orden": 8
+     "orden": 1026,
+     "extra": true
     },
     {
      "id": "0dd7390a-c7c7-4ae8-85b4-4c4321d8cceb",
@@ -4457,7 +4463,7 @@
      "type": "image/jpeg",
      "size": 268136,
      "extra": true,
-     "orden": 9
+     "orden": 1027
     },
     {
      "id": "338cd467-c8c6-494b-b750-900e2db7efed",
@@ -4473,7 +4479,7 @@
      "type": "image/jpeg",
      "size": 331729,
      "extra": true,
-     "orden": 10
+     "orden": 1028
     },
     {
      "id": "33623425-11f0-469c-929e-45de89bb330b",
@@ -4491,7 +4497,7 @@
      "sha": "709ce74d8616f04c76d8fe8c6618964297ea54fb",
      "type": "video/mp4",
      "size": 13497575,
-     "orden": 11
+     "orden": 0
     },
     {
      "id": "e28178bb-10bd-43b0-bef6-94db31711ba0",
@@ -4506,11 +4512,11 @@
      "sha": "3604eac13aa41334705c489a3736c7ca1caf43e9",
      "type": "image/webp",
      "size": 109046,
-     "orden": 12
+     "orden": 1
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-18T00:22:41.143Z",
+   "updatedAt": "2026-12-18T00:22:49.469Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -16156,6 +16162,16 @@
  ],
  "activity": [
   {
+   "id": "4565843c-0d6d-42de-ab7c-5b8d8bd4fe2c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-18T00:22:49.469Z"
+  },
+  {
    "id": "0d494567-8cad-4eda-af78-0c7ba4bfebd0",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18467,6 +18483,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ddf58527-37f2-434a-8a47-bf280b6588ed",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "update",
+   "text": "editó “Casa Ciprés” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-18T00:22:49.470Z"
+  },
   {
    "id": "cf621c35-ec50-4b5f-a29d-63d812c6495b",
    "to": "maca",

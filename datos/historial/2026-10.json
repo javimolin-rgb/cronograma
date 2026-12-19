@@ -146,6 +146,21 @@
    "author": "flavio",
    "text": "Cambiar “Huingán Familiar” por “Mañío” también dentro del cotizador.",
    "createdAt": "2026-10-19T11:24:00.000Z"
+  },
+  {
+   "id": "e-iconos-ig-i1",
+   "postId": "e-iconos-ig",
+   "author": "maca",
+   "text": "Revisar los íconos de «proyectos» y «procesos». Sacar «entregas» y sumar «modelos».",
+   "createdAt": "2026-10-19T15:20:00.000Z",
+   "via": "imp"
+  },
+  {
+   "id": "e-carpeta-imprenta-d1",
+   "postId": "e-carpeta-imprenta",
+   "author": "maca",
+   "text": "Confirmado que el archivo lleva la línea gris inferior.",
+   "createdAt": "2026-10-20T10:44:00.000Z"
   }
  ],
  "activity": [

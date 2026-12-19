@@ -2331,11 +2331,12 @@
      "h": 1920,
      "name": "del-primer-mensaje-a-la-obra-reel-v3.mp4",
      "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v3.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v3.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v3.mp4",
      "sha": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
      "type": "video/mp4",
      "size": 6516146,
-     "orden": 1006
+     "orden": 1006,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "413a0dff-8ce3-4965-8429-ab27e8104749",
@@ -4933,11 +4934,12 @@
      "shaOrigen": "c3672dcad559c6f2952782ca1dd518b64e95bbee",
      "name": "portada_casa_coihue-v1.webp",
      "path": "archivos/1.-modelos-3d/portada_casa_coihue-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/portada_casa_coihue-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/portada_casa_coihue-v1.webp",
      "sha": "1ae73720ddca6a77caaa2b03e3871f32a625ddcd",
      "type": "image/webp",
      "size": 88520,
-     "orden": 1021
+     "orden": 1021,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "4ff4c6f3-d7b4-4747-a285-481096bfb5f9",

@@ -1253,11 +1253,32 @@
      "pieza": "549a3272-d695-4f76-9011-a252831ac96c"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-19T14:36:37.364Z",
+   "commit": "1c331b4ff7f538004855bda782810f2f4ef05866",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/3.-videos-lifestyle/del-primer-mensaje-a-la-obra-reel-v3.mp4",
+     "sha": "16426a3b7270e17b5ac76ba223e11cddba9fe221",
+     "size": 6516146,
+     "de": "versiones",
+     "pieza": "549a3272-d695-4f76-9011-a252831ac96c"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/portada_casa_coihue-v1.webp",
+     "sha": "1ae73720ddca6a77caaa2b03e3871f32a625ddcd",
+     "size": 88520,
+     "de": "versiones",
+     "pieza": "bb42e33d-36ab-4a0d-a913-b8b5185b775f"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-15T05:38:35.094Z",
+ "actualizado": "2026-12-19T14:36:37.364Z",
  "total": {
-  "archivos": 171,
-  "bytes": 376646385
+  "archivos": 173,
+  "bytes": 383251051
  }
 }

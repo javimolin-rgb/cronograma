@@ -4094,7 +4094,7 @@
      "sha": "1f52be7f8a9abb07ea53eedc70997590b63a4741",
      "type": "image/webp",
      "size": 60004,
-     "orden": 1003
+     "orden": 1015
     },
     {
      "id": "bac20516-0b7b-46b4-8557-bd3a127a0272",
@@ -4109,7 +4109,7 @@
      "sha": "15adb0c507a924dc1ae8a3bfc8182d6a86042eaf",
      "type": "image/webp",
      "size": 63778,
-     "orden": 1004
+     "orden": 1016
     },
     {
      "id": "eaa652a9-afb2-4579-ba0b-2ab95c85a603",
@@ -4124,7 +4124,7 @@
      "sha": "88e78caa7bdc25bd926c94bb936f32f2e3e9be63",
      "type": "image/webp",
      "size": 73760,
-     "orden": 1005
+     "orden": 1017
     },
     {
      "id": "36faf8c0-6916-491f-9b18-140780cf4b7e",
@@ -4139,7 +4139,7 @@
      "sha": "a79141ec1c24648019563c5ce40eb07e571af986",
      "type": "image/webp",
      "size": 85080,
-     "orden": 1006
+     "orden": 1018
     },
     {
      "id": "56438813-db6e-4850-8e0a-4456ca6a44e2",
@@ -4154,7 +4154,7 @@
      "sha": "8abf556593aa87f59bfc09f3ff3d2cdb3710fb75",
      "type": "image/webp",
      "size": 78396,
-     "orden": 1007
+     "orden": 1019
     },
     {
      "id": "0a5db96a-3c09-4650-81eb-fc2abe92b166",
@@ -4170,7 +4170,7 @@
      "type": "image/jpeg",
      "size": 251610,
      "extra": true,
-     "orden": 1008
+     "orden": 2
     },
     {
      "id": "1363aa07-df5e-4faf-bae4-ed4365b072df",
@@ -4186,7 +4186,7 @@
      "type": "image/jpeg",
      "size": 254776,
      "extra": true,
-     "orden": 1009
+     "orden": 3
     },
     {
      "id": "f6490ca9-49f0-4316-b9d1-a0ddd50290f3",
@@ -4202,7 +4202,7 @@
      "type": "image/jpeg",
      "size": 358702,
      "extra": true,
-     "orden": 1010
+     "orden": 4
     },
     {
      "id": "9cd5a2a1-7f64-4a70-a957-d1af4d745007",
@@ -4217,7 +4217,7 @@
      "sha": "75f3f514c0087b7553f1f93a26ca083282668251",
      "type": "image/webp",
      "size": 79078,
-     "orden": 1011
+     "orden": 1020
     },
     {
      "id": "7dfcf756-36fc-46c0-b40b-703d6abe3ab0",
@@ -4232,7 +4232,7 @@
      "sha": "68ec6dfe480e3464bcf6845a6ce3027116b3693a",
      "type": "image/webp",
      "size": 87426,
-     "orden": 1012
+     "orden": 1021
     },
     {
      "id": "58c14f30-7fbb-4048-93d8-888b49c88699",
@@ -4247,7 +4247,7 @@
      "sha": "7d8d12cfd365238763425426ca13bc9386a81d57",
      "type": "image/webp",
      "size": 91986,
-     "orden": 1013
+     "orden": 1022
     },
     {
      "id": "0e4bf9c0-f341-4f7c-bd2e-c95ab9837bca",
@@ -4262,7 +4262,7 @@
      "sha": "b8e55f707c0e39c884ab485ab7c469be2f256e05",
      "type": "image/webp",
      "size": 117268,
-     "orden": 1014
+     "orden": 1023
     },
     {
      "id": "47ad74db-f8b0-4571-bf5b-072671e8f69a",
@@ -4277,7 +4277,7 @@
      "sha": "94fa334d8a9bbfffba1addf6ed3bc4d4b63297ef",
      "type": "image/webp",
      "size": 112914,
-     "orden": 1015
+     "orden": 1024
     },
     {
      "id": "2d3313af-510e-44f1-a827-218efc070f6b",
@@ -4292,7 +4292,7 @@
      "sha": "1189e584724611235e2d4cf5c7dcde65876c01d5",
      "type": "image/webp",
      "size": 89050,
-     "orden": 1016
+     "orden": 1025
     },
     {
      "id": "f267fcc1-64d4-4fc7-aa4e-fe1bdfd56f6f",
@@ -4307,7 +4307,7 @@
      "sha": "aa1389aa94c83f64e4f8d628c10b3ff2242e5e74",
      "type": "image/webp",
      "size": 75530,
-     "orden": 1017
+     "orden": 1026
     },
     {
      "id": "f33b232e-1dc8-4cd7-a5ce-673cee2209a7",
@@ -4322,7 +4322,7 @@
      "sha": "49f8a4caaea14e1f38f10fc5f598a7d9bea6936f",
      "type": "image/webp",
      "size": 102312,
-     "orden": 1018
+     "orden": 1027
     },
     {
      "id": "d46c6b28-3684-4257-9cf4-99b0fcb12ab8",
@@ -4337,7 +4337,7 @@
      "sha": "b7e42c9146b2ef3b242406af7c5413e6ff320f88",
      "type": "image/webp",
      "size": 94694,
-     "orden": 1019
+     "orden": 1028
     },
     {
      "id": "8b94d2cd-54bc-4f97-bcdd-e2963d7c63a0",
@@ -4352,7 +4352,7 @@
      "sha": "43c7056fd83ea19a13c4a7c83b509cfdc27b5d6b",
      "type": "image/webp",
      "size": 87102,
-     "orden": 1020
+     "orden": 1029
     },
     {
      "id": "02eacb03-08dd-4893-b7d1-5390f88a6dc4",
@@ -4367,7 +4367,7 @@
      "sha": "84f566a0d6f23e48f6c8a5147d6ffe4159bc7333",
      "type": "image/webp",
      "size": 125936,
-     "orden": 1021,
+     "orden": 5,
      "extra": true
     },
     {
@@ -4383,7 +4383,7 @@
      "sha": "8fa545bfc0a952300634a255fa77182de9cc93e3",
      "type": "image/webp",
      "size": 81640,
-     "orden": 1022,
+     "orden": 6,
      "extra": true
     },
     {
@@ -4399,7 +4399,7 @@
      "sha": "01e0c75cf10edb88e9a5a5ce5453617c4caf6653",
      "type": "image/webp",
      "size": 101768,
-     "orden": 1023,
+     "orden": 7,
      "extra": true
     },
     {
@@ -4415,7 +4415,7 @@
      "sha": "63682620d3241b5928366bac74ed25fa2cc40d8f",
      "type": "image/webp",
      "size": 118476,
-     "orden": 1024,
+     "orden": 8,
      "extra": true
     },
     {
@@ -4431,7 +4431,7 @@
      "sha": "732dd70c7f528832e9ed24a152d55a8edae3e78d",
      "type": "image/webp",
      "size": 107730,
-     "orden": 1025,
+     "orden": 9,
      "extra": true
     },
     {
@@ -4447,7 +4447,7 @@
      "sha": "0b75d00264ae4fe2fdf7d7586618bc1ff34afcb5",
      "type": "image/webp",
      "size": 67182,
-     "orden": 1026,
+     "orden": 10,
      "extra": true
     },
     {
@@ -4464,7 +4464,7 @@
      "type": "image/jpeg",
      "size": 268136,
      "extra": true,
-     "orden": 1027
+     "orden": 11
     },
     {
      "id": "338cd467-c8c6-494b-b750-900e2db7efed",
@@ -4480,7 +4480,7 @@
      "type": "image/jpeg",
      "size": 331729,
      "extra": true,
-     "orden": 1028
+     "orden": 12
     },
     {
      "id": "33623425-11f0-469c-929e-45de89bb330b",
@@ -4514,11 +4514,29 @@
      "type": "image/webp",
      "size": 109046,
      "orden": 1
+    },
+    {
+     "id": "8d2ee23d-64dd-4736-89eb-125d7d3542cb",
+     "by": "javi",
+     "at": "2026-12-20T15:33:06.537Z",
+     "base": "reel_casa_cipres",
+     "version": 2,
+     "shaOrigen": "bfcc926d369ed1fb37d8d8592507bd56804c723f",
+     "dur": 55.6,
+     "w": 1080,
+     "h": 1920,
+     "name": "reel_casa_cipres-v2.mp4",
+     "path": "archivos/1.-modelos-3d/reel_casa_cipres-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_cipres-v2.mp4",
+     "sha": "bfcc926d369ed1fb37d8d8592507bd56804c723f",
+     "type": "video/mp4",
+     "size": 13944607,
+     "orden": 13
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-18T00:47:06.502Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-20T15:34:20.571Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -11447,6 +11465,13 @@
  ],
  "comments": [
   {
+   "id": "923a7a9a-8caa-4aee-b284-8ef6f06a99bf",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "video con actualización subida",
+   "createdAt": "2026-12-20T15:34:20.577Z"
+  },
+  {
    "id": "3dd7ae03-ab01-4faf-a2d2-62855cc0794f",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "javi",
@@ -16158,6 +16183,26 @@
  ],
  "activity": [
   {
+   "id": "55992b0a-b10c-4a0c-98ce-83f5d05241b6",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-20T15:34:20.577Z"
+  },
+  {
+   "id": "eb1f96af-3e41-4eee-8224-f21830546fa0",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-20T15:34:20.574Z"
+  },
+  {
    "id": "fc23c9a0-b389-467d-88ce-db57aa0f6310",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18150,6 +18195,51 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7b643ae8-075c-4704-ab21-233babb95aef",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 1 archivo en “Casa Ciprés” para revisar: video con actualización subida",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: video con actualización subida",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-20T15:34:20.575Z"
+  },
+  {
+   "id": "2a33c415-834a-4ce0-90df-65b7c25b056e",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 1 archivo en “Casa Ciprés” para revisar: video con actualización subida",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: video con actualización subida",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-20T15:34:20.575Z"
+  },
+  {
+   "id": "2d348d9b-060b-4745-819d-59c9dafe4abb",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "update",
+   "text": "editó “Casa Ciprés” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-20T15:34:20.575Z"
+  },
   {
    "id": "3cd447bf-643b-4596-a425-74b271ab6a88",
    "to": "maca",

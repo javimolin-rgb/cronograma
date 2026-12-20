@@ -18154,13 +18154,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Y se puede sacar un poco el azul superior del render? Osea que no se vea como “ …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-18T00:47:06.509Z"
+   "createdAt": "2026-12-18T00:47:06.509Z",
+   "readAt": "2026-12-20T15:08:02.565Z"
   },
   {
    "id": "3d1ffd8a-c575-4100-a78b-1434697f6be9",
@@ -18184,13 +18185,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a l…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Hola!!! La voz en off en el punto 7, que habla de la terraza creo no le pega a l…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-18T00:43:00.073Z"
+   "createdAt": "2026-12-18T00:43:00.073Z",
+   "readAt": "2026-12-20T15:08:02.565Z"
   },
   {
    "id": "af030892-47c8-4a19-9778-27cdfa884de5",

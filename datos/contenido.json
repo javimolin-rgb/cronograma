@@ -4535,7 +4535,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T14:57:01.652Z",
+   "updatedAt": "2026-12-21T14:59:28.000Z",
    "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
@@ -11465,6 +11465,14 @@
  ],
  "comments": [
   {
+   "id": "89e48f66-07ab-4ede-9966-9fea7076658c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Esa es una imagen q no irá renderizara. La idea es darle ambiente playero como lo conversamos, se puede?",
+   "fileIds": [],
+   "createdAt": "2026-12-21T14:59:28.015Z"
+  },
+  {
    "id": "5d300a21-68ef-4023-95d4-c68162fbc796",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -16249,6 +16257,16 @@
  ],
  "activity": [
   {
+   "id": "c26c4004-5e1f-4a8a-a6a1-8e63a7c12171",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:59:28.025Z"
+  },
+  {
    "id": "9d763248-8589-45cf-846b-d91afc077ed4",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18331,6 +18349,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "02557ade-a293-4990-aaa4-c9092c19f086",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Esa es una imagen q no irá renderizara. La idea es darle ambiente playero como l…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Esa es una imagen q no irá renderizara. La idea es darle ambiente playero como l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:59:28.033Z"
+  },
+  {
+   "id": "6e80fd9c-80a3-427e-954e-d170438237de",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Esa es una imagen q no irá renderizara. La idea es darle ambiente playero como l…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Esa es una imagen q no irá renderizara. La idea es darle ambiente playero como l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:59:28.032Z"
+  },
   {
    "id": "808c28c5-d517-4b04-876f-3b71f6096af3",
    "to": "javi",
@@ -25292,8 +25340,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-21T14:57:01.664Z",
-   "hasta": "2026-12-21T14:57:01.652Z",
+   "at": "2026-12-21T14:59:28.010Z",
+   "hasta": "2026-12-21T14:59:28.000Z",
    "que": "comentario"
   },
   {

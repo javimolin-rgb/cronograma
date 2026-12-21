@@ -4535,8 +4535,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T14:54:07.551Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-21T14:57:01.652Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -11465,6 +11465,14 @@
  ],
  "comments": [
   {
+   "id": "5d300a21-68ef-4023-95d4-c68162fbc796",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Si, sé que va en el render al inicio. Mi pregunta es si puedes esa modificarle el entorno?  Se ve Clmo en el desierto y será la q aparezca en el feed",
+   "fileIds": [],
+   "createdAt": "2026-12-21T14:57:01.664Z"
+  },
+  {
    "id": "b3e0dd1c-50b4-4b7c-b4ed-a6c26d937c03",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -16241,6 +16249,16 @@
  ],
  "activity": [
   {
+   "id": "9d763248-8589-45cf-846b-d91afc077ed4",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:57:01.668Z"
+  },
+  {
    "id": "670dcd0b-9758-4b48-ae76-8b955fda4d72",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18313,6 +18331,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "808c28c5-d517-4b04-876f-3b71f6096af3",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Si, sé que va en el render al inicio. Mi pregunta es si puedes esa modificarle e…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Si, sé que va en el render al inicio. Mi pregunta es si puedes esa modificarle e…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:57:01.670Z"
+  },
+  {
+   "id": "1ed5be55-493d-4745-a7e0-1c29f9a429eb",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Si, sé que va en el render al inicio. Mi pregunta es si puedes esa modificarle e…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Si, sé que va en el render al inicio. Mi pregunta es si puedes esa modificarle e…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:57:01.669Z"
+  },
   {
    "id": "474d487f-c0ee-4f0e-b0fc-214e2e9759e7",
    "to": "flavio",
@@ -25244,9 +25292,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-21T14:55:37.142Z",
-   "hasta": "2026-12-21T14:54:07.551Z",
-   "que": "pieza"
+   "at": "2026-12-21T14:57:01.664Z",
+   "hasta": "2026-12-21T14:57:01.652Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

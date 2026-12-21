@@ -323,8 +323,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-20T15:17:50.404Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-21T14:29:25.291Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-16T19:22:16.000Z",
@@ -11465,6 +11465,16 @@
  ],
  "comments": [
   {
+   "id": "841d364d-29fc-4083-b40d-0965928a0dee",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "maca",
+   "text": "Dejarla como foto 2 y sacarle número 3 y palabra fachada.",
+   "fileIds": [
+    "29515ecf-6a21-4556-bd65-e9adacda13dd"
+   ],
+   "createdAt": "2026-12-21T14:29:25.298Z"
+  },
+  {
    "id": "923a7a9a-8caa-4aee-b284-8ef6f06a99bf",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -16183,6 +16193,16 @@
  ],
  "activity": [
   {
+   "id": "c2a8670a-0cb5-49c0-9158-0f1793cc3b21",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:29:25.301Z"
+  },
+  {
    "id": "55992b0a-b10c-4a0c-98ce-83f5d05241b6",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18195,6 +18215,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "141b904b-0ae1-4f00-b8b7-9d48aac97918",
+   "to": "javi",
+   "from": "maca",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "supervision",
+   "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Dejarla como foto 2 y sacarle número 3 y palabra fachada.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Maca comentó: Dejarla como foto 2 y sacarle número 3 y palabra fachada.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-21T14:29:25.302Z"
+  },
   {
    "id": "7b643ae8-075c-4704-ab21-233babb95aef",
    "to": "maca",
@@ -24964,9 +24999,9 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "maca",
-   "at": "2026-12-21T14:25:00.728Z",
-   "hasta": "2026-12-20T15:17:50.404Z",
-   "que": "pieza"
+   "at": "2026-12-21T14:29:25.297Z",
+   "hasta": "2026-12-21T14:29:25.291Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|javi",

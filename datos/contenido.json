@@ -11377,7 +11377,7 @@
    "date": "2026-12-30",
    "inicio": "2026-12-17",
    "format": "carrusel",
-   "status": "idea",
+   "status": "revision",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11618,11 +11618,11 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-21T16:05:52.225Z",
+   "updatedAt": "2026-12-21T19:23:47.615Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-01T18:19:53.000Z",
+   "statusChangedAt": "2026-12-21T19:23:47.615Z",
    "publishedAt": null
   },
   {
@@ -16587,6 +16587,19 @@
   }
  ],
  "activity": [
+  {
+   "id": "bb6e9c0f-f40b-418a-af0c-2f5564ae0c2a",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Idea a En revisión",
+   "meta": {
+    "from": "idea",
+    "to": "revision"
+   },
+   "createdAt": "2026-12-21T19:23:47.616Z"
+  },
   {
    "id": "a889c908-369f-4e1d-b179-f42cd7669eb0",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",

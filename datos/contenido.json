@@ -4535,8 +4535,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T14:52:10.250Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-21T14:54:07.551Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -11465,6 +11465,14 @@
  ],
  "comments": [
   {
+   "id": "b3e0dd1c-50b4-4b7c-b4ed-a6c26d937c03",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "@Maca no entendí? La portada si es del render",
+   "fileIds": [],
+   "createdAt": "2026-12-21T14:54:07.554Z"
+  },
+  {
    "id": "fca2d55d-c208-4776-a1b4-a6bf8e3f092e",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "maca",
@@ -16233,6 +16241,16 @@
  ],
  "activity": [
   {
+   "id": "670dcd0b-9758-4b48-ae76-8b955fda4d72",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:54:07.557Z"
+  },
+  {
    "id": "7809d095-96c3-4c78-85e7-5678a3de3cde",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18295,6 +18313,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "474d487f-c0ee-4f0e-b0fc-214e2e9759e7",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: @Maca no entendí? La portada si es del render",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi comentó: @Maca no entendí? La portada si es del render",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:54:07.558Z"
+  },
+  {
+   "id": "c7cb80d2-29d7-4efd-871f-f5fa7013bcfc",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "mention",
+   "text": "te mencionó en “Casa Ciprés”: @Maca no entendí? La portada si es del render",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te mencionó: @Maca no entendí? La portada si es del render",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:54:07.558Z"
+  },
   {
    "id": "fb6efbe3-22bc-4e04-a56c-7859dd42e51e",
    "to": "javi",
@@ -25451,9 +25499,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|javi",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "javi",
-   "at": "2026-12-21T14:53:35.665Z",
-   "hasta": "2026-12-21T14:52:10.250Z",
-   "que": "pieza"
+   "at": "2026-12-21T14:54:07.553Z",
+   "hasta": "2026-12-21T14:54:07.551Z",
+   "que": "comentario"
   },
   {
    "id": "bb42e33d-36ab-4a0d-a913-b8b5185b775f|javi",

@@ -4535,8 +4535,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-20T15:34:20.571Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-21T14:52:10.250Z",
+   "updatedBy": "maca",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -11465,6 +11465,16 @@
  ],
  "comments": [
   {
+   "id": "fca2d55d-c208-4776-a1b4-a6bf8e3f092e",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "maca",
+   "text": "Javi está imagen , portada que no es del render, darle ambiente de playa  no de dunas . Que no se vea como casa en el desierto",
+   "fileIds": [
+    "e28178bb-10bd-43b0-bef6-94db31711ba0"
+   ],
+   "createdAt": "2026-12-21T14:52:10.262Z"
+  },
+  {
    "id": "ee5e401b-dbb9-4e17-b3a2-e18ceb792ecf",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "maca",
@@ -16223,6 +16233,16 @@
  ],
  "activity": [
   {
+   "id": "7809d095-96c3-4c78-85e7-5678a3de3cde",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:52:10.268Z"
+  },
+  {
    "id": "d8ebb8f5-c894-414e-83db-ab25bcc07f99",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18275,6 +18295,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fb6efbe3-22bc-4e04-a56c-7859dd42e51e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "supervision",
+   "text": "comentó en “Casa Ciprés”: Javi está imagen , portada que no es del render, darle ambiente de playa  no de …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Javi está imagen , portada que no es del render, darle ambiente de playa  no de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:52:10.270Z"
+  },
+  {
+   "id": "afffcd26-a158-40b4-bcc5-afc0a1a9e4ed",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "comment",
+   "text": "comentó en “Casa Ciprés”: Javi está imagen , portada que no es del render, darle ambiente de playa  no de …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Maca comentó: Javi está imagen , portada que no es del render, darle ambiente de playa  no de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T14:52:10.269Z"
+  },
   {
    "id": "78dca5f9-7b0c-4d93-a193-78533c78d653",
    "to": "javi",
@@ -25144,9 +25194,9 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|maca",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "maca",
-   "at": "2026-12-21T14:32:14.354Z",
-   "hasta": "2026-12-20T15:34:20.571Z",
-   "que": "pieza"
+   "at": "2026-12-21T14:52:10.261Z",
+   "hasta": "2026-12-21T14:52:10.250Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",

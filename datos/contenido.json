@@ -18335,13 +18335,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "mention",
    "text": "te mencionó en “Casa Ciprés”: @Maca no entendí? La portada si es del render",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te mencionó: @Maca no entendí? La portada si es del render",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-21T14:54:07.558Z"
+   "createdAt": "2026-12-21T14:54:07.558Z",
+   "readAt": "2026-12-21T14:55:34.009Z"
   },
   {
    "id": "fb6efbe3-22bc-4e04-a56c-7859dd42e51e",

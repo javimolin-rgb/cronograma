@@ -323,7 +323,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T14:29:25.291Z",
+   "updatedAt": "2026-12-21T14:30:36.231Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -11465,6 +11465,16 @@
  ],
  "comments": [
   {
+   "id": "a557a064-1903-4a3e-81a0-3b1bc8883d12",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "maca",
+   "text": "Dejarla pero dejarla más limpia en zona de escalones abajo",
+   "fileIds": [
+    "6b385228-6804-4f66-95c7-37ab97ab3a7d"
+   ],
+   "createdAt": "2026-12-21T14:30:36.241Z"
+  },
+  {
    "id": "841d364d-29fc-4083-b40d-0965928a0dee",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "maca",
@@ -16193,6 +16203,16 @@
  ],
  "activity": [
   {
+   "id": "4ee7d296-adbc-4701-91ec-9920244d362e",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:30:36.242Z"
+  },
+  {
    "id": "c2a8670a-0cb5-49c0-9158-0f1793cc3b21",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18215,6 +18235,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a28e0c69-7267-4ea7-99e7-2206d6ad6139",
+   "to": "javi",
+   "from": "maca",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "supervision",
+   "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Dejarla pero dejarla más limpia en zona de escalones abajo",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Maca comentó: Dejarla pero dejarla más limpia en zona de escalones abajo",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-21T14:30:36.244Z"
+  },
   {
    "id": "141b904b-0ae1-4f00-b8b7-9d48aac97918",
    "to": "javi",
@@ -24999,8 +25034,8 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "maca",
-   "at": "2026-12-21T14:29:25.297Z",
-   "hasta": "2026-12-21T14:29:25.291Z",
+   "at": "2026-12-21T14:30:36.240Z",
+   "hasta": "2026-12-21T14:30:36.231Z",
    "que": "comentario"
   },
   {

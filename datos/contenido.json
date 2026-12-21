@@ -18302,13 +18302,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "supervision",
    "text": "comentó en “Casa Ciprés”: Javi está imagen , portada que no es del render, darle ambiente de playa  no de …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Maca comentó: Javi está imagen , portada que no es del render, darle ambiente de playa  no de …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-21T14:52:10.270Z"
+   "createdAt": "2026-12-21T14:52:10.270Z",
+   "readAt": "2026-12-21T14:53:35.665Z"
   },
   {
    "id": "afffcd26-a158-40b4-bcc5-afc0a1a9e4ed",
@@ -25450,8 +25451,8 @@
    "id": "323a4823-a2d6-4dcf-ba09-8d0f60536507|javi",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "person": "javi",
-   "at": "2026-12-20T15:08:05.955Z",
-   "hasta": "2026-12-18T00:47:06.502Z",
+   "at": "2026-12-21T14:53:35.665Z",
+   "hasta": "2026-12-21T14:52:10.250Z",
    "que": "pieza"
   },
   {

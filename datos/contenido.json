@@ -4026,7 +4026,7 @@
   },
   {
    "title": "Casa Ciprés",
-   "caption": "Casa Ciprés, nuestro modelo más nuevo 🌅\n\nUna casa que mira en una sola dirección: hacia el horizonte. Su techo a un agua arranca bajo y se levanta hacia la vista, y todo el espacio crece en la dirección en que miras.\n\nSobre pilotes, se posa en la arena sin cambiarle la forma al lugar. Un refugio frente al mar, o esa segunda casa para desconectarse.\n\n2 dormitorios, 2 baños y 95 m² útiles, con entrega llave en mano.\n\n¿Te imaginas viviendo aquí? Conversemos.\nDescubre todos sus detalles en neorigen.cl\n\n#Neorigen #CasaCipres #ViveLoNatural #CasasPrediseñadas #CasasSustentables #LlaveEnMano",
+   "caption": "Casa Ciprés, nuestro modelo más nuevo 🌅\n\nUna casa que mira en una sola dirección: hacia el horizonte. Su techo a un agua arranca bajo y se levanta hacia la vista, y todo el espacio crece en la dirección en que miras.\n\nSobre pilotes, se posa en la arena sin cambiarle la forma al lugar. Un refugio frente al mar, o esa segunda casa para desconectarse.\n\n2 dormitorios, 2 baños y 95 m² útiles, con entrega llave en mano.\n\n¿Te imaginas viviendo aquí? Conversemos.\nDescubre todos sus detalles en neorigen.cl\n\n#Neorigen #CasaCipres #ViveLoNatural #CasasPrediseñadas #CasasSustentables ",
    "notes": "",
    "hashtags": "",
    "guion": "Nuestra casa más nueva mira en una sola dirección: hacia el horizonte.\n\nEspacio para dos, o para recibir a quienes quieras.\n\nSu techo arranca bajo y se levanta, abriéndose hacia el paisaje.\n\nSe posa en la arena sin cambiarle la forma al lugar.\n\nAdentro, todo crece en la misma dirección en que miras.\n\nUn refugio frente al mar, o esa segunda casa para desconectarse.\n\nAtardeceres largos, la terraza, y nada más que el sonido del mar.\n\nCasa Ciprés. Abierta al horizonte.\n\nDescúbrela en neorigen.cl",
@@ -4220,7 +4220,7 @@
      "type": "image/jpeg",
      "size": 251610,
      "extra": true,
-     "orden": 2
+     "orden": 1
     },
     {
      "id": "1363aa07-df5e-4faf-bae4-ed4365b072df",
@@ -4236,7 +4236,7 @@
      "type": "image/jpeg",
      "size": 254776,
      "extra": true,
-     "orden": 3
+     "orden": 2
     },
     {
      "id": "f6490ca9-49f0-4316-b9d1-a0ddd50290f3",
@@ -4252,7 +4252,7 @@
      "type": "image/jpeg",
      "size": 358702,
      "extra": true,
-     "orden": 4
+     "orden": 3
     },
     {
      "id": "9cd5a2a1-7f64-4a70-a957-d1af4d745007",
@@ -4417,7 +4417,7 @@
      "sha": "84f566a0d6f23e48f6c8a5147d6ffe4159bc7333",
      "type": "image/webp",
      "size": 125936,
-     "orden": 5,
+     "orden": 4,
      "extra": true
     },
     {
@@ -4433,7 +4433,7 @@
      "sha": "8fa545bfc0a952300634a255fa77182de9cc93e3",
      "type": "image/webp",
      "size": 81640,
-     "orden": 6,
+     "orden": 5,
      "extra": true
     },
     {
@@ -4449,7 +4449,7 @@
      "sha": "01e0c75cf10edb88e9a5a5ce5453617c4caf6653",
      "type": "image/webp",
      "size": 101768,
-     "orden": 7,
+     "orden": 6,
      "extra": true
     },
     {
@@ -4465,7 +4465,7 @@
      "sha": "63682620d3241b5928366bac74ed25fa2cc40d8f",
      "type": "image/webp",
      "size": 118476,
-     "orden": 8,
+     "orden": 7,
      "extra": true
     },
     {
@@ -4481,7 +4481,7 @@
      "sha": "732dd70c7f528832e9ed24a152d55a8edae3e78d",
      "type": "image/webp",
      "size": 107730,
-     "orden": 9,
+     "orden": 8,
      "extra": true
     },
     {
@@ -4497,7 +4497,7 @@
      "sha": "0b75d00264ae4fe2fdf7d7586618bc1ff34afcb5",
      "type": "image/webp",
      "size": 67182,
-     "orden": 10,
+     "orden": 9,
      "extra": true
     },
     {
@@ -4514,7 +4514,7 @@
      "type": "image/jpeg",
      "size": 268136,
      "extra": true,
-     "orden": 11
+     "orden": 10
     },
     {
      "id": "338cd467-c8c6-494b-b750-900e2db7efed",
@@ -4530,7 +4530,7 @@
      "type": "image/jpeg",
      "size": 331729,
      "extra": true,
-     "orden": 12
+     "orden": 11
     },
     {
      "id": "33623425-11f0-469c-929e-45de89bb330b",
@@ -4548,7 +4548,7 @@
      "sha": "709ce74d8616f04c76d8fe8c6618964297ea54fb",
      "type": "video/mp4",
      "size": 13497575,
-     "orden": 0
+     "orden": 1030
     },
     {
      "id": "e28178bb-10bd-43b0-bef6-94db31711ba0",
@@ -4563,7 +4563,7 @@
      "sha": "3604eac13aa41334705c489a3736c7ca1caf43e9",
      "type": "image/webp",
      "size": 109046,
-     "orden": 1
+     "orden": 0
     },
     {
      "id": "8d2ee23d-64dd-4736-89eb-125d7d3542cb",
@@ -4581,12 +4581,27 @@
      "sha": "bfcc926d369ed1fb37d8d8592507bd56804c723f",
      "type": "video/mp4",
      "size": 13944607,
+     "orden": 12
+    },
+    {
+     "id": "2e443566-55b6-44b2-851d-5765790f07ee",
+     "by": "javi",
+     "at": "2026-12-21T19:29:37.239Z",
+     "base": "portada_casa_cipres",
+     "version": 2,
+     "shaOrigen": "729f7658e1a2d8a89ddc48a8984fa37013d47b17",
+     "name": "portada_casa_cipres-v2.webp",
+     "path": "archivos/1.-modelos-3d/portada_casa_cipres-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/portada_casa_cipres-v2.webp",
+     "sha": "d10bb7a93c2c99642f0823c10e6a3d5c8195621c",
+     "type": "image/webp",
+     "size": 152948,
      "orden": 13
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T15:00:11.988Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-21T19:29:50.583Z",
+   "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-17T01:26:39.905Z",
@@ -4598,6 +4613,13 @@
      "campo": "caption",
      "text": "",
      "hasta": "2026-11-03T14:39:12.143Z",
+     "by": "javi"
+    },
+    {
+     "id": "05159677-a741-49b2-acf7-545979006bb2",
+     "campo": "caption",
+     "text": "Casa Ciprés, nuestro modelo más nuevo 🌅\n\nUna casa que mira en una sola dirección: hacia el horizonte. Su techo a un agua arranca bajo y se levanta hacia la vista, y todo el espacio crece en la dirección en que miras.\n\nSobre pilotes, se posa en la arena sin cambiarle la forma al lugar. Un refugio frente al mar, o esa segunda casa para desconectarse.\n\n2 dormitorios, 2 baños y 95 m² útiles, con entrega llave en mano.\n\n¿Te imaginas viviendo aquí? Conversemos.\nDescubre todos sus detalles en neorigen.cl\n\n#Neorigen #CasaCipres #ViveLoNatural #CasasPrediseñadas #CasasSustentables #LlaveEnMano",
+     "hasta": "2026-12-21T19:29:50.583Z",
      "by": "javi"
     }
    ],
@@ -11780,6 +11802,13 @@
  ],
  "comments": [
   {
+   "id": "60d14fa3-05a2-421b-bfde-510ed10ad9f7",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "author": "javi",
+   "text": "Ajustes y portada nueva subida",
+   "createdAt": "2026-12-21T19:29:50.587Z"
+  },
+  {
    "id": "b0e3053e-77de-484c-946d-df6c040e85c0",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "author": "javi",
@@ -16588,6 +16617,26 @@
  ],
  "activity": [
   {
+   "id": "53e781a8-26ae-41d2-81c2-71b48e33a1cb",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-21T19:29:50.587Z"
+  },
+  {
+   "id": "0ea6029c-2dfb-455c-8c09-277da5edf416",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy, archivos",
+   "meta": null,
+   "createdAt": "2026-12-21T19:29:50.585Z"
+  },
+  {
    "id": "bb6e9c0f-f40b-418a-af0c-2f5564ae0c2a",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -18551,6 +18600,51 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cc60be56-e4c1-46db-9bc9-1fc789cf11b2",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 1 archivo y cambió el copy en “Casa Ciprés” para revisar: Ajustes y portada nueva subida",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: Ajustes y portada nueva subida",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T19:29:50.587Z"
+  },
+  {
+   "id": "f5bb8ca0-491e-47a7-a07a-dcc67f21a019",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 1 archivo y cambió el copy en “Casa Ciprés” para revisar: Ajustes y portada nueva subida",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: Ajustes y portada nueva subida",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T19:29:50.586Z"
+  },
+  {
+   "id": "1a225521-a44d-4ee9-b16e-3fef243afb76",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "update",
+   "text": "editó “Casa Ciprés” (copy, archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi editó copy, archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-21T19:29:50.586Z"
+  },
   {
    "id": "ae02f66c-f0f1-4ceb-a522-9ad61b989832",
    "to": "javi",

@@ -323,7 +323,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T14:30:57.815Z",
+   "updatedAt": "2026-12-21T14:31:28.724Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -11465,6 +11465,16 @@
  ],
  "comments": [
   {
+   "id": "ee5e401b-dbb9-4e17-b3a2-e18ceb792ecf",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "maca",
+   "text": "Cambiarle el fondo tan azul",
+   "fileIds": [
+    "18825a5c-4c78-4cf9-96cc-08eb8161aa19"
+   ],
+   "createdAt": "2026-12-21T14:31:28.734Z"
+  },
+  {
    "id": "ca867713-dea5-4514-9f2a-da56d051baf4",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "maca",
@@ -16213,6 +16223,16 @@
  ],
  "activity": [
   {
+   "id": "d8ebb8f5-c894-414e-83db-ab25bcc07f99",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:31:28.735Z"
+  },
+  {
    "id": "57e0e5ad-83e3-406e-adcc-3332b63cac11",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18255,6 +18275,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "78dca5f9-7b0c-4d93-a193-78533c78d653",
+   "to": "javi",
+   "from": "maca",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "supervision",
+   "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Cambiarle el fondo tan azul",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Maca comentó: Cambiarle el fondo tan azul",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-21T14:31:28.736Z"
+  },
   {
    "id": "cf9d90db-94b3-4546-9bd4-e7f5f5d1e5ee",
    "to": "javi",
@@ -25069,8 +25104,8 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "maca",
-   "at": "2026-12-21T14:30:57.819Z",
-   "hasta": "2026-12-21T14:30:57.815Z",
+   "at": "2026-12-21T14:31:28.732Z",
+   "hasta": "2026-12-21T14:31:28.724Z",
    "que": "comentario"
   },
   {

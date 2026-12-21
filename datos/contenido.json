@@ -368,7 +368,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T16:08:37.000Z",
+   "updatedAt": "2026-12-21T19:31:47.738Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -11802,6 +11802,14 @@
  ],
  "comments": [
   {
+   "id": "be919bbd-2bc4-4f95-8459-969155eb1164",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "javi",
+   "text": "@Maca Ajustes subidos",
+   "fileIds": [],
+   "createdAt": "2026-12-21T19:31:47.739Z"
+  },
+  {
    "id": "60d14fa3-05a2-421b-bfde-510ed10ad9f7",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "author": "javi",
@@ -16617,6 +16625,16 @@
  ],
  "activity": [
   {
+   "id": "9f40fb22-f04a-4785-9e6c-0aaecc425e90",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T19:31:47.742Z"
+  },
+  {
    "id": "3aa56932-a389-4c71-b76a-ea2358b80337",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -18610,6 +18628,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "48005506-8e54-404e-b034-da8ef3dc3bd6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "mention",
+   "text": "te mencionó en “Una casa entre los árboles (fotos Roblería)”: @Maca Ajustes subidos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi te mencionó: @Maca Ajustes subidos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-21T19:31:47.742Z"
+  },
   {
    "id": "24214872-1a9e-47b1-82a4-f43d3841deb1",
    "to": "maca",
@@ -25475,9 +25508,9 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|javi",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "javi",
-   "at": "2026-12-21T19:30:23.741Z",
-   "hasta": "2026-12-21T16:08:37.000Z",
-   "que": "pieza"
+   "at": "2026-12-21T19:31:47.739Z",
+   "hasta": "2026-12-21T19:31:47.738Z",
+   "que": "comentario"
   },
   {
    "id": "f2ba27d2-a4c8-475a-8fc1-32b6e15d7661|javi",

@@ -18202,13 +18202,14 @@
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "type": "review",
    "text": "subió 1 archivo en “Casa Ciprés” para revisar: video con actualización subida",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Casa Ciprés",
    "body": "Javi te pide revisar: video con actualización subida",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
-   "createdAt": "2026-12-20T15:34:20.575Z"
+   "createdAt": "2026-12-20T15:34:20.575Z",
+   "readAt": "2026-12-21T14:24:47.770Z"
   },
   {
    "id": "2a33c415-834a-4ce0-90df-65b7c25b056e",
@@ -18247,13 +18248,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "mention",
    "text": "te mencionó en “Una casa entre los árboles (fotos Roblería)”: @Maca Ajustes subidos",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi te mencionó: @Maca Ajustes subidos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-20T15:17:50.410Z"
+   "createdAt": "2026-12-20T15:17:50.410Z",
+   "readAt": "2026-12-21T14:24:47.770Z"
   },
   {
    "id": "219cc5e8-a5d4-4065-a332-e43e14d521a6",

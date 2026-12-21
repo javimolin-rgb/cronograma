@@ -16617,6 +16617,16 @@
  ],
  "activity": [
   {
+   "id": "3aa56932-a389-4c71-b76a-ea2358b80337",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: está esperando tu respuesta",
+   "meta": null,
+   "createdAt": "2026-12-21T19:30:17.841Z"
+  },
+  {
    "id": "53e781a8-26ae-41d2-81c2-71b48e33a1cb",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18600,6 +18610,22 @@
   }
  ],
  "notifications": [
+  {
+   "id": "24214872-1a9e-47b1-82a4-f43d3841deb1",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-21T19:30:17.841Z"
+  },
   {
    "id": "cc60be56-e4c1-46db-9bc9-1fc789cf11b2",
    "to": "maca",

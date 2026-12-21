@@ -323,7 +323,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-21T14:30:36.231Z",
+   "updatedAt": "2026-12-21T14:30:57.815Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -11465,6 +11465,16 @@
  ],
  "comments": [
   {
+   "id": "ca867713-dea5-4514-9f2a-da56d051baf4",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "maca",
+   "text": "Eliminar esta foto",
+   "fileIds": [
+    "96ab099f-3795-42d8-94a8-4e523ceef71a"
+   ],
+   "createdAt": "2026-12-21T14:30:57.820Z"
+  },
+  {
    "id": "a557a064-1903-4a3e-81a0-3b1bc8883d12",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "maca",
@@ -16203,6 +16213,16 @@
  ],
  "activity": [
   {
+   "id": "57e0e5ad-83e3-406e-adcc-3332b63cac11",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-21T14:30:57.821Z"
+  },
+  {
    "id": "4ee7d296-adbc-4701-91ec-9920244d362e",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18235,6 +18255,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "cf9d90db-94b3-4546-9bd4-e7f5f5d1e5ee",
+   "to": "javi",
+   "from": "maca",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "supervision",
+   "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Eliminar esta foto",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Maca comentó: Eliminar esta foto",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-21T14:30:57.822Z"
+  },
   {
    "id": "a28e0c69-7267-4ea7-99e7-2206d6ad6139",
    "to": "javi",
@@ -25034,8 +25069,8 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "maca",
-   "at": "2026-12-21T14:30:36.240Z",
-   "hasta": "2026-12-21T14:30:36.231Z",
+   "at": "2026-12-21T14:30:57.819Z",
+   "hasta": "2026-12-21T14:30:57.815Z",
    "que": "comentario"
   },
   {

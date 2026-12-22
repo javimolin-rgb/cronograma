@@ -11802,6 +11802,14 @@
  ],
  "comments": [
   {
+   "id": "45da6b55-7705-4595-8f87-3b9365c916b2",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "author": "maca",
+   "text": "Gracias Javi, aprobado",
+   "fileIds": [],
+   "createdAt": "2026-12-22T04:28:57.210Z"
+  },
+  {
    "id": "be919bbd-2bc4-4f95-8459-969155eb1164",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "author": "javi",
@@ -16625,6 +16633,16 @@
  ],
  "activity": [
   {
+   "id": "bac78ede-9129-4332-964c-5156e4e8d04a",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-22T04:28:57.212Z"
+  },
+  {
    "id": "9f40fb22-f04a-4785-9e6c-0aaecc425e90",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18628,6 +18646,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7f164262-cb32-4a29-a407-292e1fc0c2b7",
+   "to": "javi",
+   "from": "maca",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "supervision",
+   "text": "comentó en “Una casa entre los árboles (fotos Roblería)”: Gracias Javi, aprobado",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Maca comentó: Gracias Javi, aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-22T04:28:57.213Z"
+  },
   {
    "id": "48005506-8e54-404e-b034-da8ef3dc3bd6",
    "to": "maca",
@@ -25488,8 +25521,8 @@
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "person": "maca",
-   "at": "2026-12-21T14:31:28.732Z",
-   "hasta": "2026-12-21T14:31:28.724Z",
+   "at": "2026-12-22T04:28:57.208Z",
+   "hasta": "2026-12-21T19:31:47.738Z",
    "que": "comentario"
   },
   {

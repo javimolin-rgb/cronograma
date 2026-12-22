@@ -16641,6 +16641,16 @@
  ],
  "activity": [
   {
+   "id": "62514fd6-a5d8-4d60-acf1-f9a6bd76ed29",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Flavio y Maca: está esperando tu respuesta",
+   "meta": null,
+   "createdAt": "2026-12-22T13:43:25.201Z"
+  },
+  {
    "id": "1099fecc-07b6-4542-83cb-10767ad17ab7",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18703,6 +18713,38 @@
   }
  ],
  "notifications": [
+  {
+   "id": "70cf52bb-65e1-482c-8625-01290693d11e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-22T13:43:25.201Z"
+  },
+  {
+   "id": "1d02208d-3bda-4838-bded-0b00d4a73941",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-22T13:43:25.200Z"
+  },
   {
    "id": "2cd42a23-e4c4-45dc-83bb-1aa468a66f2b",
    "to": "maca",

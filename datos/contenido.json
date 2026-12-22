@@ -4113,7 +4113,7 @@
    "date": "2026-12-22",
    "inicio": "2026-12-09",
    "format": "story",
-   "status": "aprobado",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -4600,11 +4600,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-22T13:43:58.308Z",
+   "updatedAt": "2026-12-22T13:47:28.058Z",
    "updatedBy": "javi",
    "createdAt": "2026-11-02T23:06:55.027Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-22T13:42:21.001Z",
+   "statusChangedAt": "2026-12-22T13:47:28.058Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -16641,6 +16641,19 @@
  ],
  "activity": [
   {
+   "id": "70ff1903-0747-4a79-a4f9-4b750b32c98c",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Programado",
+   "meta": {
+    "from": "aprobado",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-22T13:47:28.058Z"
+  },
+  {
    "id": "c6e0fe67-544e-44c4-b2cf-8f31991a340b",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18733,6 +18746,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7ddf7959-824e-47f7-9505-d36aedc59f4c",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "status",
+   "text": "movió “Casa Ciprés” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Casa Ciprés",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-22T13:47:28.059Z"
+  },
   {
    "id": "96b8e0d9-adf1-42e2-a274-e108b0b0c553",
    "to": "maca",

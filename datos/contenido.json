@@ -11519,7 +11519,7 @@
      "sha": "c44b14423416863d8c9061c4dbafb00393f65252",
      "type": "video/mp4",
      "size": 3901375,
-     "orden": 5
+     "orden": 6
     },
     {
      "id": "f0439a9e-ea79-46ff-a266-9afd33ea944f",
@@ -11642,14 +11642,14 @@
      "sha": "1382b45210e21541a28d1d66b2c88dc4802c9281",
      "type": "image/webp",
      "size": 45428,
-     "orden": 6
+     "orden": 5
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-22T14:16:40.598Z",
+   "updatedAt": "2026-12-22T14:17:25.114Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -16691,6 +16691,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "5a9af4c4-d7ef-4cc5-adde-73dd4730d8a0",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-22T14:17:25.115Z"
+  },
   {
    "id": "19d3ab12-2651-4253-9282-99d96d7a4fb4",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",

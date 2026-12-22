@@ -67,7 +67,7 @@
    "date": "2026-12-23",
    "inicio": "2026-12-16",
    "format": "carrusel",
-   "status": "aprobado",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -94,7 +94,7 @@
      "sha": "74cbb6aefa0121b6500aadfe615fade50b374ffa",
      "type": "image/webp",
      "size": 272686,
-     "orden": 1006
+     "orden": 1008
     },
     {
      "id": "583b9925-f1ff-4a9a-9405-106b767703c7",
@@ -169,7 +169,7 @@
      "sha": "c42e3d1373c95c1c3ad16f23d636f9a91870a908",
      "type": "image/webp",
      "size": 158238,
-     "orden": 1007
+     "orden": 1013
     },
     {
      "id": "01f21ed9-e569-4b9a-a3d2-108472f32ce2",
@@ -184,7 +184,7 @@
      "sha": "96ba9eb72154a0d548c64f9f79a8e27f9a5c1ed1",
      "type": "image/webp",
      "size": 273044,
-     "orden": 1013
+     "orden": 1014
     },
     {
      "id": "8da20cec-9dc9-480b-be5f-f981cae81e69",
@@ -199,7 +199,7 @@
      "sha": "80db903839ffd526406b1530d678b22b26b2fb69",
      "type": "image/webp",
      "size": 53496,
-     "orden": 1008
+     "orden": 1015
     },
     {
      "id": "548be81e-82c0-47fb-9e08-f644381529bf",
@@ -214,7 +214,7 @@
      "sha": "33c2e266c8dd0c30342dd3cd9c5139811644e74c",
      "type": "image/webp",
      "size": 120904,
-     "orden": 1014
+     "orden": 1016
     },
     {
      "id": "851e0e80-cc57-40f0-bf08-327b7b8b2f41",
@@ -289,7 +289,8 @@
      "sha": "5da9313518f03a5393329161dae4849e5bf32fa9",
      "type": "image/webp",
      "size": 345298,
-     "orden": 1019
+     "orden": 1018,
+     "extra": true
     },
     {
      "id": "cc945346-1280-45e1-a387-c3f8a29a4a8c",
@@ -319,7 +320,7 @@
      "sha": "e313bd519e925489f4ec19d708fce10c33b9228c",
      "type": "image/webp",
      "size": 114920,
-     "orden": 1021
+     "orden": 1019
     },
     {
      "id": "3b13cb8f-3ac9-4852-86f3-3862035a43b6",
@@ -368,11 +369,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-22T13:44:10.205Z",
+   "updatedAt": "2026-12-22T13:50:11.999Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-22T13:42:35.234Z",
+   "statusChangedAt": "2026-12-22T13:50:11.999Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [],
@@ -16641,6 +16642,29 @@
  ],
  "activity": [
   {
+   "id": "8b242315-3ff6-483e-978e-fddbf53342e6",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-22T13:50:12.001Z"
+  },
+  {
+   "id": "1cb91251-804d-4917-8628-c3a29a0445cc",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Programado",
+   "meta": {
+    "from": "aprobado",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-22T13:50:11.999Z"
+  },
+  {
    "id": "3b18f3f0-6ec7-4660-bcdb-232c859252f8",
    "postId": "549a3272-d695-4f76-9011-a252831ac96c",
    "postTitle": "Del primer mensaje a la obra, en 6 pasos",
@@ -18759,6 +18783,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f573fb8c-ee15-44a3-ad96-c3b4c2282506",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "update",
+   "text": "editó “Una casa entre los árboles (fotos Roblería)” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-22T13:50:12.001Z"
+  },
+  {
+   "id": "34dabed2-0209-4608-9548-4c03f1bc4268",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "status",
+   "text": "movió “Una casa entre los árboles (fotos Roblería)” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-22T13:50:12.000Z"
+  },
   {
    "id": "d015a588-ea02-447c-a200-f301200166a2",
    "to": "flavio",

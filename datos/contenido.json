@@ -11519,8 +11519,7 @@
      "sha": "c44b14423416863d8c9061c4dbafb00393f65252",
      "type": "video/mp4",
      "size": 3901375,
-     "orden": 5,
-     "extra": true
+     "orden": 5
     },
     {
      "id": "f0439a9e-ea79-46ff-a266-9afd33ea944f",
@@ -11538,8 +11537,7 @@
      "sha": "d18f90ccd8f12643d3fe942d5e2c655c5128f0dc",
      "type": "video/mp4",
      "size": 7472976,
-     "orden": 6,
-     "extra": true
+     "orden": 7
     },
     {
      "id": "6638de13-ea2e-4a02-b9fe-1122ba8c18db",
@@ -11557,8 +11555,7 @@
      "sha": "d546f8c9883c45075ea343f209d04fbc4349a361",
      "type": "video/mp4",
      "size": 5910487,
-     "orden": 7,
-     "extra": true
+     "orden": 8
     },
     {
      "id": "d7d0bec0-4e95-48db-aea7-b2e31ba85206",
@@ -11576,8 +11573,7 @@
      "sha": "e1abe12e6845146a16d6b75e6bee908c06575523",
      "type": "video/mp4",
      "size": 3384048,
-     "orden": 8,
-     "extra": true
+     "orden": 9
     },
     {
      "id": "cac96b79-674a-4152-a29a-84922f1ef719",
@@ -11595,8 +11591,7 @@
      "sha": "b455613af9f8e8b1591b54052943843e9e59d17a",
      "type": "video/mp4",
      "size": 4314022,
-     "orden": 9,
-     "extra": true
+     "orden": 10
     },
     {
      "id": "1bf05b69-c4c4-479e-a890-0604f3b87ee1",
@@ -11614,8 +11609,7 @@
      "sha": "1381c85c1d2757bb2c22f0da1af571a028406586",
      "type": "video/mp4",
      "size": 4598133,
-     "orden": 10,
-     "extra": true
+     "orden": 11
     },
     {
      "id": "9a79a2ca-cbd6-4b1e-a79f-7bcd37078358",
@@ -11633,8 +11627,7 @@
      "sha": "1fcc9f358f22288185fa0efc741e8680aa7abb1b",
      "type": "video/mp4",
      "size": 4308633,
-     "orden": 11,
-     "extra": true
+     "orden": 12
     },
     {
      "id": "75cfc880-c83f-4378-a9db-694ba1a90b1d",
@@ -11649,14 +11642,14 @@
      "sha": "1382b45210e21541a28d1d66b2c88dc4802c9281",
      "type": "image/webp",
      "size": 45428,
-     "orden": 12
+     "orden": 6
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-22T14:15:30.269Z",
+   "updatedAt": "2026-12-22T14:16:40.598Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -11817,6 +11810,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "3dc74d1f-97b1-4f95-ba5f-6869d2cc1df6",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "ahí te las volví a poner como carrusel (separadas por la captura)",
+   "fileIds": [],
+   "createdAt": "2026-12-22T14:16:40.602Z"
+  },
   {
    "id": "85834bce-b5e7-43a4-ae84-0a6d154f306e",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -16690,6 +16691,26 @@
   }
  ],
  "activity": [
+  {
+   "id": "19d3ab12-2651-4253-9282-99d96d7a4fb4",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-22T14:16:40.604Z"
+  },
+  {
+   "id": "a5d44d75-e1c9-44bd-a96d-4068ff207f51",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-22T14:16:40.601Z"
+  },
   {
    "id": "5f30b4d1-0178-4ddd-ae00-8a3935a71364",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -26040,8 +26061,8 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-22T14:15:30.269Z",
-   "hasta": "2026-12-22T14:15:30.269Z",
+   "at": "2026-12-22T14:16:40.601Z",
+   "hasta": "2026-12-22T14:16:40.598Z",
    "que": "comentario"
   },
   {

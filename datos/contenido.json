@@ -11656,8 +11656,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-22T14:13:52.132Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-22T14:15:30.269Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -11817,6 +11817,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "85834bce-b5e7-43a4-ae84-0a6d154f306e",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "@Maca sale justo abajo de las otras fotos como te mostré en la captura",
+   "fileIds": [],
+   "createdAt": "2026-12-22T14:15:30.271Z"
+  },
   {
    "id": "578883ee-9219-43e0-94f1-31ef5fe1634e",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -16683,6 +16691,16 @@
  ],
  "activity": [
   {
+   "id": "5f30b4d1-0178-4ddd-ae00-8a3935a71364",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-22T14:15:30.272Z"
+  },
+  {
    "id": "fd44266e-9e26-47e5-aacf-2ed5c1c24083",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -18864,6 +18882,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "44b77d73-1223-474a-88ab-e133e31863f0",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca sale justo abajo de las otras fotos como te mostré en la captura",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca sale justo abajo de las otras fotos como te mostré en la captura",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-22T14:15:30.273Z"
+  },
   {
    "id": "a467aa68-d664-43b8-9ba5-acee3b1640cc",
    "to": "javi",
@@ -25984,9 +26017,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-22T14:15:05.344Z",
-   "hasta": "2026-12-22T14:13:52.132Z",
-   "que": "pieza"
+   "at": "2026-12-22T14:15:30.269Z",
+   "hasta": "2026-12-22T14:15:30.269Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",

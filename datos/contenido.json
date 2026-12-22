@@ -25837,7 +25837,7 @@
   },
   {
    "id": "d_2b2f195d9860411a",
-   "person": "javi",
+   "person": "flavio",
    "equipo": "iPhone",
    "navegador": "Safari",
    "tipo": "cel",
@@ -25846,7 +25846,7 @@
    "version": "2026.12.04-1",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-10-24T21:01:24.671Z",
-   "lastSeen": "2026-12-22T14:15:07.993Z"
+   "lastSeen": "2026-12-22T14:15:56.575Z"
   },
   {
    "id": "d_005f1d53f0f34e1a",
@@ -26028,6 +26028,14 @@
  ],
  "carpetas": [],
  "vistas": [
+  {
+   "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "person": "flavio",
+   "at": "2026-12-22T14:15:55.576Z",
+   "hasta": "2026-12-22T14:15:30.269Z",
+   "que": "pieza"
+  },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",

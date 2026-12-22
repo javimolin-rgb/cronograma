@@ -25634,6 +25634,21 @@
  ],
  "push_subs": [
   {
+   "id": "ps_990b17f15d8d32cfaebd7f104f4d9ca7",
+   "person": "javi",
+   "device": "d_2b2f195d9860411a",
+   "sub": {
+    "endpoint": "https://web.push.apple.com/QLXhVj4q_rTedw77JJeaRk9UYenmGZpc7A5nAMhKJlhO7k9mLs4Af8H3IjDRewLuy-zzKf8u7hCvqgKDXHjfrI1qc060JerEcswgbjCW7niPvXkAVHMgW82-MVNDRgbXNsC26U4OgsvWpC_95gb-pfWF17Yyj3jnuxwK2znvmks",
+    "expirationTime": null,
+    "keys": {
+     "p256dh": "BPS3Ba3wYNncAGv0SgtSO-qqkqjD0o_W7e-3nuuiXeWlg49vclVyvprWYrRdaZz9p_35737yEpI8YeF7vvG-OHw",
+     "auth": "I6Xo_wQLnVr69eVb0v4ulA"
+    }
+   },
+   "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E1",
+   "createdAt": "2026-12-22T14:17:05.033Z"
+  },
+  {
    "id": "ps_9f64d124d985c637c832766f7afb72f5",
    "person": "flavio",
    "device": "d_2b2f195d9860411a",

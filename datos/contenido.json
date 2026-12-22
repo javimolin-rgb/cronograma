@@ -18740,13 +18740,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "update",
    "text": "editó “Una casa entre los árboles (fotos Roblería)” (hora)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi editó hora",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-22T13:44:10.206Z"
+   "createdAt": "2026-12-22T13:44:10.206Z",
+   "readAt": "2026-12-22T13:46:59.648Z"
   },
   {
    "id": "0f59882e-c796-42e6-a374-0a4debf5e097",
@@ -18770,14 +18771,15 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "zumbido",
    "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi está esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-22T13:43:25.201Z"
+   "createdAt": "2026-12-22T13:43:25.201Z",
+   "readAt": "2026-12-22T13:46:59.649Z"
   },
   {
    "id": "1d02208d-3bda-4838-bded-0b00d4a73941",
@@ -18802,13 +18804,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "reschedule",
    "text": "cambió la fecha de “Una casa entre los árboles (fotos Roblería)” a 23 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi cambió la fecha a 23 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-22T13:42:45.169Z"
+   "createdAt": "2026-12-22T13:42:45.169Z",
+   "readAt": "2026-12-22T13:46:59.649Z"
   },
   {
    "id": "bc875c05-fa0e-4926-8a0f-17ca21e05d90",
@@ -18817,13 +18820,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "status",
    "text": "movió “Una casa entre los árboles (fotos Roblería)” a Aprobado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi la movió a Aprobado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-22T13:42:35.235Z"
+   "createdAt": "2026-12-22T13:42:35.235Z",
+   "readAt": "2026-12-22T13:46:59.649Z"
   },
   {
    "id": "e1c558c8-c1e5-4f21-bc89-6286e70e3bb5",

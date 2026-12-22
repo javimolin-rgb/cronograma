@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:57:43.138Z",
+ "actualizado": "2026-12-22T15:55:59.466Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,9 +8,9 @@
   "2026-12"
  ],
  "total": {
-  "comments": 42,
-  "activity": 987,
-  "notifications": 1262
+  "comments": 68,
+  "activity": 996,
+  "notifications": 1273
  },
  "piezas": {
   "e-c1": {
@@ -123,6 +123,16 @@
    "activity": 2,
    "notifications": 0
   },
+  "e-fotos-itahue": {
+   "comments": 25,
+   "activity": 10,
+   "notifications": 8
+  },
+  "e-web-formulario": {
+   "comments": 1,
+   "activity": 4,
+   "notifications": 3
+  },
   "e-c-cipres": {
    "comments": 0,
    "activity": 2,
@@ -133,11 +143,6 @@
    "activity": 2,
    "notifications": 0
   },
-  "e-fotos-itahue": {
-   "comments": 0,
-   "activity": 10,
-   "notifications": 8
-  },
   "p-reel-obra": {
    "comments": 0,
    "activity": 2,
@@ -147,11 +152,6 @@
    "comments": 0,
    "activity": 2,
    "notifications": 0
-  },
-  "e-web-formulario": {
-   "comments": 0,
-   "activity": 4,
-   "notifications": 3
   },
   "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181": {
    "comments": 0,
@@ -200,8 +200,8 @@
   },
   "bb42e33d-36ab-4a0d-a913-b8b5185b775f": {
    "comments": 0,
-   "activity": 47,
-   "notifications": 40
+   "activity": 49,
+   "notifications": 42
   },
   "323a4823-a2d6-4dcf-ba09-8d0f60536507": {
    "comments": 0,
@@ -220,8 +220,8 @@
   },
   "549a3272-d695-4f76-9011-a252831ac96c": {
    "comments": 0,
-   "activity": 35,
-   "notifications": 36
+   "activity": 36,
+   "notifications": 37
   },
   "2fa98f13-69ae-40b5-9cea-3d63c396c517": {
    "comments": 0,
@@ -350,8 +350,8 @@
   },
   "1b8ca941-b7ca-42af-a6b7-00e2da1feee5": {
    "comments": 0,
-   "activity": 2,
-   "notifications": 0
+   "activity": 8,
+   "notifications": 8
   }
  }
 }

@@ -11635,14 +11635,29 @@
      "size": 4308633,
      "orden": 11,
      "extra": true
+    },
+    {
+     "id": "75cfc880-c83f-4378-a9db-694ba1a90b1d",
+     "by": "javi",
+     "at": "2026-12-22T14:01:30.053Z",
+     "base": "captura-de-pantalla-2026-12-22-a-las-11.01.18",
+     "version": 1,
+     "shaOrigen": "2bf803841ac48262aa307eaf89949623c3d6a439",
+     "name": "captura-de-pantalla-2026-12-22-a-las-11.01.18-v1.webp",
+     "path": "archivos/4.-imagenes/captura-de-pantalla-2026-12-22-a-las-11.01.18-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/captura-de-pantalla-2026-12-22-a-las-11.01.18-v1.webp",
+     "sha": "1382b45210e21541a28d1d66b2c88dc4802c9281",
+     "type": "image/webp",
+     "size": 45428,
+     "orden": 12
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-22T13:56:36.044Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-22T14:01:56.572Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -11802,6 +11817,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "9f66db28-4548-4557-b7c9-6d47e52950d1",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "@Maca dejé uno como contenido y el otro como material de apoyo para que puedas diferenciarlos.",
+   "fileIds": [
+    "75cfc880-c83f-4378-a9db-694ba1a90b1d"
+   ],
+   "createdAt": "2026-12-22T14:01:56.574Z"
+  },
   {
    "id": "e559eed8-0575-426c-974b-e2d2bd090dfc",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -16650,6 +16675,26 @@
  ],
  "activity": [
   {
+   "id": "f3f63ff7-48e6-4210-9938-8876978dc00b",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-22T14:01:56.578Z"
+  },
+  {
+   "id": "84b39317-d0e7-4c73-95fe-260460913ed7",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-22T14:01:56.573Z"
+  },
+  {
    "id": "4ad553d6-963f-41ee-9202-5fed28fd0bf7",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -18801,6 +18846,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "025f7f25-2547-48ed-97f3-2bf40f0cec51",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca dejé uno como contenido y el otro como material de apoyo para que puedas d…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca dejé uno como contenido y el otro como material de apoyo para que puedas d…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-22T14:01:56.578Z"
+  },
   {
    "id": "73a1e60e-5a7b-4419-8bb7-6f8cbec7dae5",
    "to": "javi",
@@ -25889,9 +25949,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-22T14:00:56.291Z",
-   "hasta": "2026-12-22T13:56:36.044Z",
-   "que": "pieza"
+   "at": "2026-12-22T14:01:56.574Z",
+   "hasta": "2026-12-22T14:01:56.572Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",

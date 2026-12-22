@@ -18853,13 +18853,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "mention",
    "text": "te mencionó en “Imágenes Tejeral”: @Maca dejé uno como contenido y el otro como material de apoyo para que puedas d…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Javi te mencionó: @Maca dejé uno como contenido y el otro como material de apoyo para que puedas d…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-22T14:01:56.578Z"
+   "createdAt": "2026-12-22T14:01:56.578Z",
+   "readAt": "2026-12-22T14:04:00.743Z"
   },
   {
    "id": "73a1e60e-5a7b-4419-8bb7-6f8cbec7dae5",
@@ -26005,9 +26006,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-22T13:56:36.054Z",
-   "hasta": "2026-12-22T13:56:36.044Z",
-   "que": "comentario"
+   "at": "2026-12-22T14:04:00.744Z",
+   "hasta": "2026-12-22T14:01:56.572Z",
+   "que": "pieza"
   },
   {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",

@@ -63,7 +63,7 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
-   "time": "",
+   "time": "20:00",
    "date": "2026-12-23",
    "inicio": "2026-12-16",
    "format": "carrusel",
@@ -368,7 +368,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-22T13:42:45.164Z",
+   "updatedAt": "2026-12-22T13:44:10.205Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -16641,6 +16641,16 @@
  ],
  "activity": [
   {
+   "id": "c6e0fe67-544e-44c4-b2cf-8f31991a340b",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-22T13:44:10.206Z"
+  },
+  {
    "id": "f2c53bd8-9a6f-4cf5-8c22-259817b1b855",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18723,6 +18733,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "96b8e0d9-adf1-42e2-a274-e108b0b0c553",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "update",
+   "text": "editó “Una casa entre los árboles (fotos Roblería)” (hora)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi editó hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-22T13:44:10.206Z"
+  },
   {
    "id": "0f59882e-c796-42e6-a374-0a4debf5e097",
    "to": "flavio",

@@ -64,7 +64,7 @@
    "spotify": "",
    "campaign": "4. Imágenes",
    "time": "",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "inicio": "2026-12-16",
    "format": "carrusel",
    "status": "aprobado",
@@ -368,7 +368,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-22T13:42:35.234Z",
+   "updatedAt": "2026-12-22T13:42:45.164Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
@@ -16641,6 +16641,19 @@
  ],
  "activity": [
   {
+   "id": "1099fecc-07b6-4542-83cb-10767ad17ab7",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 22 dic a 23 dic",
+   "meta": {
+    "from": "2026-12-22",
+    "to": "2026-12-23"
+   },
+   "createdAt": "2026-12-22T13:42:45.169Z"
+  },
+  {
    "id": "00d36aee-1134-40a7-9e82-0cc3d7f38371",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "postTitle": "Una casa entre los árboles (fotos Roblería)",
@@ -18690,6 +18703,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2cd42a23-e4c4-45dc-83bb-1aa468a66f2b",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Una casa entre los árboles (fotos Roblería)” a 23 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi cambió la fecha a 23 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-22T13:42:45.169Z"
+  },
   {
    "id": "bc875c05-fa0e-4926-8a0f-17ca21e05d90",
    "to": "maca",

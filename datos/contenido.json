@@ -18808,13 +18808,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "mention",
    "text": "te mencionó en “Imágenes Tejeral”: Gracias @Javi.  Solo me aparece 1   Puedes subirlas denuevo porfa?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Maca te mencionó: Gracias @Javi.  Solo me aparece 1   Puedes subirlas denuevo porfa?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-22T13:56:36.059Z"
+   "createdAt": "2026-12-22T13:56:36.059Z",
+   "readAt": "2026-12-22T14:00:52.148Z"
   },
   {
    "id": "f573fb8c-ee15-44a3-ad96-c3b4c2282506",

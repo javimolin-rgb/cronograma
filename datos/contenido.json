@@ -11828,9 +11828,9 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
-   "time": "10:00",
-   "date": "2026-12-24",
-   "inicio": "2026-12-23",
+   "time": "",
+   "date": "",
+   "inicio": "",
    "format": "post",
    "status": "revision",
    "priority": "alta",
@@ -11946,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T17:27:18.607Z",
+   "updatedAt": "2026-12-23T17:29:37.554Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -11995,6 +11995,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "78299046-7dbc-4f9b-9264-92a7ad85ed12",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "Ahhh! Y parece suena mejor la casa se ilumina cuando llegan los tuyos.",
+   "fileIds": [],
+   "createdAt": "2026-12-23T17:29:37.569Z"
+  },
   {
    "id": "43ddd94c-d9c1-40ad-aaf9-2c408a91cf26",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16440,6 +16448,39 @@
  ],
  "activity": [
   {
+   "id": "2d7126d4-a134-4724-ab74-f244076dc23d",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T17:29:37.571Z"
+  },
+  {
+   "id": "5b2dee0a-8eb5-457b-acf5-ae9a2efb587b",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "edit",
+   "text": "editó hora, cuándo empieza",
+   "meta": null,
+   "createdAt": "2026-12-23T17:29:37.566Z"
+  },
+  {
+   "id": "cf2e6b0e-984f-4607-9a17-a4bc14d7bed8",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "reschedule",
+   "text": "cambió la fecha de 24 dic a sin fecha",
+   "meta": {
+    "from": "2026-12-24",
+    "to": ""
+   },
+   "createdAt": "2026-12-23T17:29:37.563Z"
+  },
+  {
    "id": "6be1f911-7960-421c-aa5b-5836a3d462a3",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18708,6 +18749,81 @@
   }
  ],
  "notifications": [
+  {
+   "id": "80ca4acc-a9c3-4a2a-bab6-245432972f76",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: Ahhh! Y parece suena mejor la casa se ilumina cuando llegan los tuyos.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Ahhh! Y parece suena mejor la casa se ilumina cuando llegan los tuyos.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:29:37.571Z"
+  },
+  {
+   "id": "3cec6793-ac31-4642-98f4-40eb20ac95c1",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: Ahhh! Y parece suena mejor la casa se ilumina cuando llegan los tuyos.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Ahhh! Y parece suena mejor la casa se ilumina cuando llegan los tuyos.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:29:37.571Z"
+  },
+  {
+   "id": "bf48354a-d0e3-41c0-89ea-9ada98a07c8e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "en “Feliz Navidad”: cambió la fecha a sin fecha; editó hora, cuándo empieza",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca cambió la fecha a sin fecha; editó hora, cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:29:37.567Z"
+  },
+  {
+   "id": "4a4894f5-cdfa-40eb-84e9-f6ef8de3bf99",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "update",
+   "text": "editó “Feliz Navidad” (hora, cuándo empieza)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca editó hora, cuándo empieza",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:29:37.566Z"
+  },
+  {
+   "id": "6312aa28-6e85-45b6-90b9-24ac5f73270c",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Feliz Navidad” a sin fecha",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca cambió la fecha a sin fecha",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:29:37.566Z"
+  },
   {
    "id": "499614ff-3674-4d1b-8e4f-804292784475",
    "to": "javi",
@@ -25941,8 +26057,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T17:27:18.615Z",
-   "hasta": "2026-12-23T17:27:18.607Z",
+   "at": "2026-12-23T17:29:37.569Z",
+   "hasta": "2026-12-23T17:29:37.554Z",
    "que": "comentario"
   },
   {

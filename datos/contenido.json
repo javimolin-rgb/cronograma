@@ -11946,8 +11946,8 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T16:51:50.110Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-23T17:10:14.480Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -11995,6 +11995,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "40d012c7-63b8-4927-9581-c6bce80f8cb1",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "Está quedando buenísimo! \nLa frase perfecta! \nDos acotaciones: \nPuedes probar el logo arriba a mano izquierda o derecha. \nMe molesta justo al medio abajo. \nTal vez ponerlo a un lado",
+   "fileIds": [],
+   "createdAt": "2026-12-23T17:10:14.488Z"
+  },
   {
    "id": "7a1eb6b9-731b-4339-8755-85302c684061",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16398,6 +16406,16 @@
  ],
  "activity": [
   {
+   "id": "fa42b9a2-35a7-4935-983e-70e4129053c4",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T17:10:14.491Z"
+  },
+  {
    "id": "e9700836-88bb-4a28-93ed-0132007f7d74",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18616,6 +18634,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "71de7763-2291-43ad-904a-cac0c5d7f826",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: Está quedando buenísimo! \nLa frase perfecta! \nDos acotaciones: \nPuedes probar el…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Está quedando buenísimo! \nLa frase perfecta! \nDos acotaciones: \nPuedes probar el…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:10:14.493Z"
+  },
+  {
+   "id": "1a81f15a-b978-42f2-a1b7-aa146a439fa3",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: Está quedando buenísimo! \nLa frase perfecta! \nDos acotaciones: \nPuedes probar el…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Está quedando buenísimo! \nLa frase perfecta! \nDos acotaciones: \nPuedes probar el…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:10:14.493Z"
+  },
   {
    "id": "053a8875-6fda-46ee-99d3-04df892a32ff",
    "to": "flavio",
@@ -25699,9 +25747,9 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T16:52:58.741Z",
-   "hasta": "2026-12-23T16:51:50.110Z",
-   "que": "pieza"
+   "at": "2026-12-23T17:10:14.487Z",
+   "hasta": "2026-12-23T17:10:14.480Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|javi",

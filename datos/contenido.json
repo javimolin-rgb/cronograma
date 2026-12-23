@@ -11828,9 +11828,9 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
-   "time": "",
-   "date": "2026-12-23",
-   "inicio": "",
+   "time": "10:00",
+   "date": "2026-12-24",
+   "inicio": "2026-12-23",
    "format": "post",
    "status": "revision",
    "priority": "alta",
@@ -11972,7 +11972,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T20:01:12.000Z",
+   "updatedAt": "2026-12-23T20:04:20.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -16470,6 +16470,16 @@
    "author": "javi",
    "text": "es la primera parte de 5! asi es como comienza",
    "createdAt": "2026-10-27T16:11:53.861Z"
+  },
+  {
+   "id": "c3057728-a14c-45e6-b82a-4cc8024c2646",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "javi",
+   "text": "@Maca subida la versión con tus ajustes, con el logo a la izquierda. Queda para mañana 24 a las 10:00.",
+   "fileIds": [
+    "4c333b4a-c61a-4eb9-8b99-e48c84ed1005"
+   ],
+   "createdAt": "2026-12-23T20:04:20.000Z"
   }
  ],
  "activity": [
@@ -18795,9 +18805,44 @@
    "text": "editó archivos y copy: versión 3 con los ajustes de Maca",
    "meta": null,
    "createdAt": "2026-12-23T20:01:12.000Z"
+  },
+  {
+   "id": "aa085eea-959f-4158-944e-27a217456623",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 23 dic a 24 dic",
+   "meta": null,
+   "createdAt": "2026-12-23T20:04:20.000Z"
+  },
+  {
+   "id": "3d984d12-b3df-4f26-99a4-855c35c281d5",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T20:04:20.000Z"
   }
  ],
  "notifications": [
+  {
+   "id": "b59d4b80-15f6-4225-a7b0-eef36ad20de6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "mention",
+   "text": "te mencionó en “Feliz Navidad”: @Maca subida la versión con tus ajustes, con el logo a la izquierda. Queda para…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Javi te mencionó: @Maca subida la versión con tus ajustes, con el logo a la izquierda. Queda para…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T20:04:20.000Z"
+  },
   {
    "id": "34c141d2-fac5-4137-b75f-bded11569ba2",
    "to": "flavio",

@@ -11946,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T17:14:18.872Z",
+   "updatedAt": "2026-12-23T17:27:18.607Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -11995,6 +11995,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "43ddd94c-d9c1-40ad-aaf9-2c408a91cf26",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "Probar esos detalles para ver cómo se ve  y estamos listas!!!!! 😘😘😘😘😘😘",
+   "fileIds": [],
+   "createdAt": "2026-12-23T17:27:18.617Z"
+  },
   {
    "id": "849e360b-e546-404a-b726-adb82fbc81f5",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16432,6 +16440,16 @@
  ],
  "activity": [
   {
+   "id": "6be1f911-7960-421c-aa5b-5836a3d462a3",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T17:27:18.623Z"
+  },
+  {
    "id": "078ae294-8cad-40d6-a868-dbf682a3639b",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18690,6 +18708,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "499614ff-3674-4d1b-8e4f-804292784475",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: Probar esos detalles para ver cómo se ve  y estamos listas!!!!! 😘😘😘😘😘😘",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Probar esos detalles para ver cómo se ve  y estamos listas!!!!! 😘😘😘😘😘😘",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:27:18.625Z"
+  },
+  {
+   "id": "b03f066f-9fdf-46f1-8e7e-ab3af0dac3cd",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: Probar esos detalles para ver cómo se ve  y estamos listas!!!!! 😘😘😘😘😘😘",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Probar esos detalles para ver cómo se ve  y estamos listas!!!!! 😘😘😘😘😘😘",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:27:18.625Z"
+  },
   {
    "id": "e1b30135-92aa-4977-ad86-320510d8e881",
    "to": "javi",
@@ -25893,8 +25941,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T17:14:18.875Z",
-   "hasta": "2026-12-23T17:14:18.872Z",
+   "at": "2026-12-23T17:27:18.615Z",
+   "hasta": "2026-12-23T17:27:18.607Z",
    "que": "comentario"
   },
   {

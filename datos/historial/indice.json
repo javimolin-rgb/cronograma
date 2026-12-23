@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:55:59.466Z",
+ "actualizado": "2026-12-23T15:50:59.303Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,7 +8,7 @@
   "2026-12"
  ],
  "total": {
-  "comments": 68,
+  "comments": 86,
   "activity": 996,
   "notifications": 1273
  },
@@ -124,7 +124,7 @@
    "notifications": 0
   },
   "e-fotos-itahue": {
-   "comments": 25,
+   "comments": 43,
    "activity": 10,
    "notifications": 8
   },

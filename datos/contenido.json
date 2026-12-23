@@ -11946,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T17:10:14.480Z",
+   "updatedAt": "2026-12-23T17:11:57.266Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -11995,6 +11995,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "076dc480-90b3-4a20-9038-86ec38acb5fa",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "El tronco agregarle otro pilote o correr a la derecha un poco? Y probar otro café",
+   "fileIds": [],
+   "createdAt": "2026-12-23T17:11:57.269Z"
+  },
   {
    "id": "40d012c7-63b8-4927-9581-c6bce80f8cb1",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16406,6 +16414,16 @@
  ],
  "activity": [
   {
+   "id": "3035bf4b-c0a0-4757-81ae-01b848d21a91",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T17:11:57.270Z"
+  },
+  {
    "id": "fa42b9a2-35a7-4935-983e-70e4129053c4",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18634,6 +18652,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "01ef8ae3-def3-494b-bbef-08cd83a2e89c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: El tronco agregarle otro pilote o correr a la derecha un poco? Y probar otro caf…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: El tronco agregarle otro pilote o correr a la derecha un poco? Y probar otro caf…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:11:57.273Z"
+  },
+  {
+   "id": "555f07da-6b45-47e0-98ac-88e45e408252",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: El tronco agregarle otro pilote o correr a la derecha un poco? Y probar otro caf…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: El tronco agregarle otro pilote o correr a la derecha un poco? Y probar otro caf…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:11:57.272Z"
+  },
   {
    "id": "71de7763-2291-43ad-904a-cac0c5d7f826",
    "to": "javi",
@@ -25747,8 +25795,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T17:10:14.487Z",
-   "hasta": "2026-12-23T17:10:14.480Z",
+   "at": "2026-12-23T17:11:57.269Z",
+   "hasta": "2026-12-23T17:11:57.266Z",
    "que": "comentario"
   },
   {

@@ -11946,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T17:12:43.661Z",
+   "updatedAt": "2026-12-23T17:14:18.872Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -11995,6 +11995,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "849e360b-e546-404a-b726-adb82fbc81f5",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "Esa es la q más me gusta",
+   "fileIds": [
+    "1f98d8be-dd77-49cc-9eba-aa8d6bf1fe52"
+   ],
+   "createdAt": "2026-12-23T17:14:18.875Z"
+  },
   {
    "id": "2869b15d-67b5-44cc-a378-44cba32006cc",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16422,6 +16432,16 @@
  ],
  "activity": [
   {
+   "id": "078ae294-8cad-40d6-a868-dbf682a3639b",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T17:14:18.876Z"
+  },
+  {
    "id": "c77a3933-a321-4774-bb6e-69dcaa16087f",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18670,6 +18690,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e1b30135-92aa-4977-ad86-320510d8e881",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: Esa es la q más me gusta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Esa es la q más me gusta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:14:18.877Z"
+  },
+  {
+   "id": "850711ec-38c4-4b2f-ad96-73400b3f6359",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: Esa es la q más me gusta",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Esa es la q más me gusta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:14:18.877Z"
+  },
   {
    "id": "057504f0-6d27-45ce-be23-5163df60169f",
    "to": "javi",
@@ -25843,8 +25893,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T17:12:43.664Z",
-   "hasta": "2026-12-23T17:12:43.661Z",
+   "at": "2026-12-23T17:14:18.875Z",
+   "hasta": "2026-12-23T17:14:18.872Z",
    "que": "comentario"
   },
   {

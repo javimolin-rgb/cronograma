@@ -11887,8 +11887,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-23T15:25:10.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-23T16:00:45.768Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -11936,6 +11936,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "f48752a4-c335-4b0a-aed6-a7c35f08af37",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "@Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitectónicas de las casas.  \nLíneas menos toscas. \nMe gustan las estrellitas de fondo. Sin las palabras en el árbol. \nCómo quedará con fondo blanco? \nEl mensaje me gusta lo que quiere transmitir, tenemos que trabajar la frase . Muchas Gracias!!!!",
+   "fileIds": [],
+   "createdAt": "2026-12-23T16:00:45.776Z"
+  },
   {
    "id": "b614b3e4-a193-4904-a80c-237dc68090f8",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -16323,6 +16331,16 @@
  ],
  "activity": [
   {
+   "id": "20be7ae3-9fd1-4e18-9db5-aee62510febf",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T16:00:45.779Z"
+  },
+  {
    "id": "043f2ccd-de29-4472-9512-d3b4d61e3585",
    "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "postTitle": "Casa Ciprés",
@@ -18501,6 +18519,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2673dc21-d1f8-4fc0-bf9a-08053bb18219",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: @Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitect…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: @Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitect…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T16:00:45.780Z"
+  },
+  {
+   "id": "1135cc86-4651-4269-8c9d-64aa603b67a2",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "mention",
+   "text": "te mencionó en “Feliz Navidad”: @Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitect…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca te mencionó: @Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitect…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T16:00:45.780Z"
+  },
   {
    "id": "03f410c9-bebc-42d2-989d-48eb9592788d",
    "to": "flavio",
@@ -25522,9 +25570,9 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T15:44:39.436Z",
-   "hasta": "2026-12-23T15:25:10.000Z",
-   "que": "pieza"
+   "at": "2026-12-23T16:00:45.774Z",
+   "hasta": "2026-12-23T16:00:45.768Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|javi",

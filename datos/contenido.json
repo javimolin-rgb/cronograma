@@ -18541,13 +18541,14 @@
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "type": "mention",
    "text": "te mencionó en “Feliz Navidad”: @Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitect…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Feliz Navidad",
    "body": "Maca te mencionó: @Javi gracias!!!!! \nCon la misma idea probar el árbol con siluetas más arquitect…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
-   "createdAt": "2026-12-23T16:00:45.780Z"
+   "createdAt": "2026-12-23T16:00:45.780Z",
+   "readAt": "2026-12-23T16:04:59.309Z"
   },
   {
    "id": "03f410c9-bebc-42d2-989d-48eb9592788d",

@@ -11829,7 +11829,7 @@
    "spotify": "",
    "campaign": "4. Imágenes",
    "time": "",
-   "date": "",
+   "date": "2026-12-23",
    "inicio": "",
    "format": "post",
    "status": "revision",
@@ -11946,8 +11946,8 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T17:29:37.554Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-23T20:00:17.399Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -16448,6 +16448,19 @@
  ],
  "activity": [
   {
+   "id": "1c470d5a-9040-4b45-b674-35e9fe65d41c",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha a 23 dic",
+   "meta": {
+    "from": "",
+    "to": "2026-12-23"
+   },
+   "createdAt": "2026-12-23T20:00:17.399Z"
+  },
+  {
    "id": "2d7126d4-a134-4724-ab74-f244076dc23d",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18749,6 +18762,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "34c141d2-fac5-4137-b75f-bded11569ba2",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Feliz Navidad” a 23 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Javi cambió la fecha a 23 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T20:00:17.400Z"
+  },
+  {
+   "id": "d1ee01b2-6f77-4a3c-afa6-4d004354ef96",
+   "to": "maca",
+   "from": "javi",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "reschedule",
+   "text": "cambió la fecha de “Feliz Navidad” a 23 dic",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Javi cambió la fecha a 23 dic",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T20:00:17.400Z"
+  },
   {
    "id": "80ca4acc-a9c3-4a2a-bab6-245432972f76",
    "to": "javi",

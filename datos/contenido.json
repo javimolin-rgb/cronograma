@@ -11897,6 +11897,24 @@
      "type": "image/png",
      "size": 239504,
      "orden": 1
+    },
+    {
+     "id": "803a27a9-4936-41ec-b414-c312b30defe6",
+     "by": "javi",
+     "at": "2026-12-23T15:25:10.000Z",
+     "base": "neorigen-navidad-2026-con-palabras",
+     "version": 1,
+     "shaOrigen": "a2009f754ffdb6ce4ca9d98dbd708d99a46ef759",
+     "w": 1080,
+     "h": 1350,
+     "name": "neorigen-navidad-2026-con-palabras-v1.png",
+     "path": "archivos/4.-imagenes/neorigen-navidad-2026-con-palabras-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-con-palabras-v1.png",
+     "sha": "a2009f754ffdb6ce4ca9d98dbd708d99a46ef759",
+     "type": "image/png",
+     "size": 716421,
+     "orden": 1,
+     "extra": true
     }
    ],
    "checklist": [],

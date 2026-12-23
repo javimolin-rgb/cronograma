@@ -11821,7 +11821,7 @@
   {
    "title": "Feliz Navidad",
    "caption": "La casa se enciende cuando llegan los tuyos ✨\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y todas las luces prendidas.\n\nFeliz Navidad de parte de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
-   "notes": "Saludo de Navidad pedido por Maca (23-12): una sola imagen, para subir el 24 temprano. Ajustes de Maca (23-12, 13:00): casas redibujadas con línea fina a partir de las elevaciones frontales oficiales del Drive (Ciprés, desde el render, porque no hay elevación); sin palabras en el árbol; estrellas de fondo; prueba en fondo blanco; frase nueva. Hay DOS OPCIONES para elegir una: noche y fondo blanco; al aprobar, sacar la otra antes de publicar. De arriba hacia abajo: Lingue, Boldo, Peumo, Roble, Ciprés, Huingán, Maitén, Mañío y Coihue; no están a la misma escala. Otras frases: \"Que la casa se llene de los tuyos.\" / \"Las mejores luces son las de una casa llena.\" / \"Que falten sillas.\"",
+   "notes": "Saludo de Navidad pedido por Maca (23-12): una sola imagen, para subir el 24 temprano. Ajustes de Maca (23-12, 13:00): casas redibujadas con línea fina a partir de las elevaciones frontales oficiales del Drive (Ciprés, desde el render, porque no hay elevación); sin palabras en el árbol; estrellas de fondo; prueba en fondo blanco; frase nueva. Hay TRES OPCIONES para elegir una: noche, fondo blanco y mínima (noche, casas con menos líneas: solo contorno y ventanales); al aprobar, sacar las otras antes de publicar. De arriba hacia abajo: Lingue, Boldo, Peumo, Roble, Ciprés, Huingán, Maitén, Mañío y Coihue; no están a la misma escala. Otras frases: \"Que la casa se llene de los tuyos.\" / \"Las mejores luces son las de una casa llena.\" / \"Que falten sillas.\"",
    "hashtags": "",
    "guion": "",
    "guionTabla": null,
@@ -11915,6 +11915,23 @@
      "size": 716421,
      "orden": 1,
      "extra": true
+    },
+    {
+     "id": "6061bfe4-f7f6-4785-9c66-d6377e33dae7",
+     "by": "javi",
+     "at": "2026-12-23T16:23:24.000Z",
+     "base": "neorigen-navidad-2026-minima-noche",
+     "version": 1,
+     "shaOrigen": "df315e85c76e93861a925a4ba9899efe6c2f060f",
+     "w": 1080,
+     "h": 1350,
+     "name": "neorigen-navidad-2026-minima-noche-v1.png",
+     "path": "archivos/4.-imagenes/neorigen-navidad-2026-minima-noche-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-minima-noche-v1.png",
+     "sha": "df315e85c76e93861a925a4ba9899efe6c2f060f",
+     "type": "image/png",
+     "size": 718540,
+     "orden": 2
     }
    ],
    "checklist": [],
@@ -11929,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T16:08:54.000Z",
+   "updatedAt": "2026-12-23T16:23:24.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -18568,6 +18585,16 @@
    "text": "editó archivos y copy: ajustes de Maca del 23-12",
    "meta": null,
    "createdAt": "2026-12-23T16:08:54.000Z"
+  },
+  {
+   "id": "05f41a6f-848f-45bc-8379-36386dbee7cc",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos: opción con menos líneas",
+   "meta": null,
+   "createdAt": "2026-12-23T16:23:24.000Z"
   }
  ],
  "notifications": [

@@ -13,6 +13,35 @@ Las entregas de agosto a octubre de 2026: diagnóstico y resumen de marca, cotiz
 - **Flavio y Maca** entran a **Entregas** y ven cada pieza terminada como resultado: el carrusel se desliza con el dedo, con su descripción, el guión si lo tiene y los enlaces. Pueden comentar y descargar la versión final. No ven archivos sueltos, ni versiones, ni carpetas.
 - **Javi** ve en esa misma pestaña la carpeta completa: proyectos, piezas, todos los archivos, las versiones anteriores y las descargas en zip.
 
+### Dentro de la pieza, los tres ven lo mismo
+
+Abriendo una pieza, Flavio y Maca ven **los mismos dos bloques que ve Javi**:
+
+- **Lo que se publica**: el carrusel y, debajo, las láminas **numeradas en el orden en que salen** (1, 2, 3…). Es lo que de verdad se va a subir.
+- **Material de apoyo**: las referencias, capturas y renders que **no** van en el carrusel, aparte y marcadas como tales.
+
+La diferencia sigue siendo quién manda: ellos **miran y comentan**; mover el orden, sacar del carrusel, subir y borrar sigue siendo solo de Javi.
+
+## Comentar foto por foto
+
+Cada archivo —lámina o material de apoyo— lleva su propio globo 💬 con **cuántos comentarios hablan de él**. Al tocarlo:
+
+- la lista de abajo muestra **solo lo que se dijo de ese archivo**, con su miniatura arriba y un botón **Ver todos** para volver a la conversación entera;
+- lo que se escriba sale **pegado a esa foto**, así que nadie tiene que explicar «la tercera, la del living»;
+- al mandarlo, el globo de esa foto sube su número y la siguiente línea sigue siendo sobre ella.
+
+También está mirando una foto **a pantalla completa**: abajo aparece **Comentar esta foto** (o «3 comentarios»), que abre la pieza con esa foto ya elegida. Es el camino desde el Feed.
+
+Por dentro no hay tabla nueva: un comentario ya guardaba **qué archivos nombra**, y eso es lo que se usa para juntarlos por foto.
+
+## Con hartos comentarios, los viejos se pliegan
+
+En una pieza muy conversada había que bajar por toda la historia para llegar a lo último. Ahora, **pasando los 8 comentarios**, quedan a la vista **los 5 más nuevos** —que son los que están justo encima de donde se escribe— y arriba aparece **«Ver los N comentarios más antiguos»**.
+
+- Se despliegan con un toque, y con otro vuelven a plegarse («Dejar a la vista solo los últimos 5»).
+- No se borra ni se archiva nada: es solo lo que se muestra.
+- Lo mismo vale cuando se está mirando **una sola foto**: si esa foto junta muchos comentarios, también se pliegan.
+
 ## Feed: revisar rápido, como en Instagram
 
 La pestaña **Feed** muestra cada pieza como una publicación: la foto o el video en grande (se desliza entre archivos) y, al lado en el computador o debajo en el celular, el copy, los comentarios y un campo para comentar. Lo más nuevo (archivo, edición o comentario) aparece primero. Filtros: Todo, Por revisar, Aprobado y Publicado.

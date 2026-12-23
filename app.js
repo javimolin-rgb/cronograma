@@ -1680,6 +1680,9 @@ const miniArchivo = (f) => miniMedia(f) || `<span class="ext">${esc((extOf(f) ||
 const esDeMarca = (f) => !!f && (S.db.recursos || []).some((r) => r.id === f.id);
 const archivoDeComentario = (fid, post) => (post && (post.files || []).find((f) => f.id === fid)) || recursoPorId(fid) || null;
 const archivosDeComentario = (c, post) => ((c && c.fileIds) || []).map((fid) => archivoDeComentario(fid, post)).filter(Boolean);
+/* Los comentarios que hablan de UN archivo. Es lo que hace que se pueda comentar foto por
+   foto sin inventar otra tabla: el comentario ya guarda el id del archivo que nombra. */
+const comentariosDeArchivo = (postId, fid) => (S.db.comments || []).filter((c) => c.postId === postId && ((c.fileIds || []).includes(fid)));
 // Lo que se puede etiquetar: los archivos de la pieza (miniaturas) y lo de Marca (desplegable)
 const etiquetables = (p) => pieceFiles(p, true);
 function marcaEtiquetable(p) {
@@ -1729,6 +1732,7 @@ function abrirGaleria(files, inicio) {
     ${files.length > 1 ? `<span class="galn">${i0 + 1} / ${files.length}</span>
       <button class="galar prev" data-act="gal-mover" data-d="-1" aria-label="Anterior">${ic('left', 26)}</button>
       <button class="galar next" data-act="gal-mover" data-d="1" aria-label="Siguiente">${ic('right', 26)}</button>` : ''}
+    <button class="lbcom" data-act="gal-comentar" hidden>${ic('msg', 17)} <span></span></button>
     <a class="lbdl" target="_blank" rel="noopener"></a>
   </div>`;
   lb.hidden = false;
@@ -1746,6 +1750,18 @@ function galActualizar(i) {
     const libre = esAdmin() || !(S.db.recursos || []).some((x) => x.id === f.id && !x.libre);
     a.hidden = !libre;
     if (libre) { a.href = fileSrc(f); a.setAttribute('download', f.name || 'archivo'); a.innerHTML = `${ic('download', 18)} ${esc(f.name || 'Descargar')}`; }
+  }
+  /* Comentar la foto que se está mirando: solo si es de una pieza (lo de Marca no lleva
+     comentarios propios) y la app se puede escribir. */
+  const cb = lb.querySelector('.lbcom');
+  if (cb) {
+    const hit = f && !esDeMarca(f) ? findFile(f.id) : null;
+    cb.hidden = !hit || !store.canWrite;
+    if (hit) {
+      const n = comentariosDeArchivo(hit.post.id, f.id).length;
+      cb.dataset.f = f.id;
+      cb.querySelector('span').textContent = n ? `${n} comentario${n === 1 ? '' : 's'}` : 'Comentar esta foto';
+    }
   }
   // el que sale de pantalla se pausa; el que queda a la vista se reproduce con sonido
   // (se recorren las láminas, no los videos: entre medio puede haber fotos)
@@ -3836,7 +3852,7 @@ function openEditor(id, preset = {}) {
     }
     d.guion = dela;
   }
-  ED = { old, d, abre: {}, multiPlat: d.platforms.length > 1, comment: '', comFiles: [], guionMano: false, notaFila: null, verTexto: null, newLink: { label: '', url: '' }, newCheck: '', uploading: 0, editando: null, versionesDe: null };
+  ED = { old, d, abre: {}, multiPlat: d.platforms.length > 1, comment: '', comFiles: [], comFoto: null, verComAntiguos: false, guionMano: false, notaFila: null, verTexto: null, newLink: { label: '', url: '' }, newCheck: '', uploading: 0, editando: null, versionesDe: null };
   openSheet('', true);
   renderEditor();
 }
@@ -4146,11 +4162,49 @@ function bloque(k, titulo, lleno, resumen, cuerpo) {
     <button class="bloqueh" data-act="ed-bloque" data-k="${esc(k)}">${ic(abierto ? 'down' : 'right', 15)}<b>${esc(titulo)}</b>${resumen ? `<small>${esc(resumen)}</small>` : ''}${abierto || lleno ? '' : '<i>+</i>'}</button>
     ${abierto ? `<div class="bloquec">${cuerpo()}</div>` : ''}</div>`;
 }
+/* El globo que lleva cada archivo: dice cuántos comentarios hablan de él y, al tocarlo,
+   deja el comentario apuntado a esa foto. Así se comenta foto por foto y no «la pieza». */
+function comentarFotoBtn(d, f, alto) {
+  const n = comentariosDeArchivo(d.id, f.id).length;
+  const t = n ? `${n} comentario${n === 1 ? '' : 's'} de este archivo` : 'Comentar este archivo';
+  return `<button class="cmfile${n ? ' hay' : ''}${alto ? ' alto' : ''}" data-act="ed-comfoto" data-id="${esc(f.id)}" aria-label="${esc(t)}" title="${esc(t)}">${ic('msg', 13)}${n ? `<i>${n}</i>` : ''}</button>`;
+}
+/* Los archivos como los ve quien no administra: igual que los ve Javi —en el orden en que
+   se publican, y el material de apoyo aparte— pero sin mover, sacar ni borrar nada. */
+function fichasSoloVerHtml(d, files, conNumero) {
+  return `<div class="files${conNumero ? '' : ' apoyos'}">${files.map((f, i) => `<div class="file" data-act="ed-view" data-id="${esc(f.id)}" title="${esc(f.name)}">
+    ${esMedia(f) ? miniMedia(f) : `<span class="fileico">${ic(esAudio(f) ? 'music' : 'paperclip', 24)}<span>${esc(splitName(f.name).label || f.name)}</span></span>`}
+    ${conNumero && files.length > 1 ? `<i class="ntag num">${i + 1}</i>` : ''}
+    ${comentarFotoBtn(d, f, false)}</div>`).join('')}</div>`;
+}
+/* Lo que ve del contenido quien no administra: lo que se publica —el carrusel y sus
+   láminas numeradas, en el orden en que salen— y debajo el material de apoyo. */
+function entregaSoloVerHtml(d) {
+  if (!(d.files || []).length) return '';
+  const lam = laminas(d), apo = apoyoDe(d);
+  return `${lam.length ? `<label class="lbl">Lo que se publica <small>${lam.length} ${lam.length === 1 ? 'archivo' : 'archivos'}, en este orden</small></label>
+    ${carruselHtml(lam, 'ed-' + d.id)}
+    ${fichasSoloVerHtml(d, lam, true)}
+    <p class="hint">El número es el orden en que se ven al publicar. Tócala para verla en grande, o el globo para comentar <b>esa</b> foto.</p>` : ''}
+  ${apo.length ? `<label class="lbl apoyolbl">Material de apoyo <small>no va en el carrusel</small></label>
+    ${fichasSoloVerHtml(d, apo, false)}
+    <p class="hint">Referencias para trabajar —una captura, un render, lo que mandó el cliente—: no se publican. También se pueden comentar una por una.</p>` : ''}`;
+}
+/* Cuántos comentarios se ven de entrada y desde cuántos se empiezan a plegar los viejos. */
+const COM_VISIBLES = 5, COM_PLEGAR = 8;
 function renderEditor() {
   if (!ED || !sheetOpen) return;
   const { d, old } = ED, sc = $('#pb') ? $('#pb').scrollTop : 0;
   ED.abre = ED.abre || {};
-  const comments = old ? S.db.comments.filter((c) => c.postId === d.id).sort((a, b) => (a.createdAt < b.createdAt ? -1 : 1)) : [];
+  const todosCom = old ? S.db.comments.filter((c) => c.postId === d.id).sort((a, b) => (a.createdAt < b.createdAt ? -1 : 1)) : [];
+  /* Comentar foto por foto: cuando hay una foto elegida, la lista muestra solo lo que
+     se dijo de ESE archivo, y el comentario que se escriba sale apuntado a ella. */
+  const comFoco = ED.comFoto ? archivoDeComentario(ED.comFoto, d) : null;
+  const deLaFoto = comFoco ? todosCom.filter((c) => (c.fileIds || []).includes(comFoco.id)) : todosCom;
+  /* Con hartos comentarios los más viejos quedan plegados: los nuevos están al final,
+     así que se llega a ellos sin tener que pasar por toda la conversación. */
+  const comOcultos = (!ED.verComAntiguos && deLaFoto.length > COM_PLEGAR) ? deLaFoto.length - COM_VISIBLES : 0;
+  const comments = comOcultos ? deLaFoto.slice(comOcultos) : deLaFoto;
   const acts = old ? S.db.activity.filter((a) => a.postId === d.id).sort(descBy('createdAt')).slice(0, 15) : [];
   const camps = [...new Set(S.db.posts.map((p) => p.campaign).filter(Boolean))];
   const st = statusOf(d.status);
@@ -4200,7 +4254,7 @@ function renderEditor() {
     ${historialTextoHtml(d, 'caption')}
     ${old && esAdmin() && store.canWrite ? `<div class="avisobar" id="aviso-texto"${textosCambiados(old, d).length ? '' : ' hidden'}>${ic('send', 18)}<span>Cambiaste el texto de la pieza. ¿Les avisas para que lo revisen?</span><button class="btn sm" data-act="aviso-abrir">Avisar</button></div>` : ''}
 
-    ${!esAdmin() ? (d.files.length ? `<label class="lbl">La entrega</label>${carruselHtml(laminas(d).length ? laminas(d) : pieceFiles(d, true), 'ed-' + d.id)}` : '') : `
+    ${!esAdmin() ? entregaSoloVerHtml(d) : `
     <label class="lbl">Archivos <small>fotos, videos, audios, PDF… cualquier archivo</small></label>
     ${(ED.fallos || []).length ? `<div class="avisobar mal">${ic('alert', 18)}
       <span><b>${ED.fallos.length} archivo${ED.fallos.length === 1 ? ' no se subió' : 's no se subieron'}</b><br>${ED.fallos.map((x) => `${esc(x.nombre)} · ${esc(x.motivo)}`).join('<br>')}
@@ -4223,6 +4277,7 @@ function renderEditor() {
         : `<span class="fileico">${ic(esAudio(f) ? 'music' : 'paperclip', 24)}<span>${esc(f.name)}</span></span>`}
         ${(f.version || splitName(f.name).version) > 1 ? `<i class="vtag">v${f.version || splitName(f.name).version}</i>` : ''}
         ${puedeOrdenar && !esApoyo(f) ? `<i class="ntag num">${i + 1}</i>` : ''}
+        ${comentarFotoBtn(d, f, store.canWrite)}
         ${store.canWrite ? `<span class="mover">
           ${puedeOrdenar && !esApoyo(f) ? `<button class="mv" data-act="ed-mover" data-id="${esc(f.id)}" data-d="-1"${i === 0 ? ' disabled' : ''} aria-label="Moverlo antes" title="Moverlo antes">${ic('left', 14)}</button>
           <button class="mv" data-act="ed-mover" data-id="${esc(f.id)}" data-d="1"${i === arr.length - 1 ? ' disabled' : ''} aria-label="Moverlo después" title="Moverlo después">${ic('right', 14)}</button>` : ''}
@@ -4313,8 +4368,15 @@ function renderEditor() {
     </div>
     <details class="hist"><summary>Historial de cambios (${acts.length + nArchivadas(d.id, 'activity')})</summary><ul>${acts.map((a) => `<li>${av(a.actor, 'sm')} <b>${esc(person(a.actor).name)}</b> ${esc(a.text)}<br><small>${ago(a.createdAt)}</small></li>`).join('') || '<li><small>Sin movimientos</small></li>'}</ul>${nArchivadas(d.id, 'activity') ? `<div class="verantfila">${botonArchivo(`Ver los ${nArchivadas(d.id, 'activity')} movimientos anteriores`)}</div>` : ''}</details>
 
-    <label class="lbl">Comentarios <small>${comments.length + nArchivadas(d.id, 'comments')}</small></label>
-    ${nArchivadas(d.id, 'comments') ? `<div class="verantfila">${botonArchivo(`Ver los ${nArchivadas(d.id, 'comments')} comentarios anteriores`)}</div>` : ''}
+    ${comFoco ? `<label class="lbl">Comentarios de este archivo <small>${deLaFoto.length}</small></label>
+      <div class="cmfoco">${comFotoHtml(comFoco)}
+        <span><b>Solo lo que se dijo de este archivo</b><small>${esc(splitName(comFoco.name).label || comFoco.name)}</small></span>
+        <button class="btn ghost sm" data-act="ed-comfoto-todos">Ver todos${todosCom.length ? ` (${todosCom.length})` : ''}</button></div>
+      ${deLaFoto.length ? '' : '<p class="hint">Nadie ha comentado este archivo todavía. Escribe abajo: el comentario queda pegado a él.</p>'}`
+      : `<label class="lbl">Comentarios <small>${todosCom.length + nArchivadas(d.id, 'comments')}</small></label>
+      ${nArchivadas(d.id, 'comments') ? `<div class="verantfila">${botonArchivo(`Ver los ${nArchivadas(d.id, 'comments')} comentarios anteriores`)}</div>` : ''}`}
+    ${comOcultos ? `<button class="vermas" data-act="ed-com-antiguos">${ic('right', 14)} Ver los ${comOcultos} comentario${comOcultos === 1 ? '' : 's'} más antiguo${comOcultos === 1 ? '' : 's'}</button>`
+      : (ED.verComAntiguos && deLaFoto.length > COM_PLEGAR ? `<button class="vermas" data-act="ed-com-antiguos">${ic('down', 14)} Dejar a la vista solo los últimos ${COM_VISIBLES}</button>` : '')}
     ${comments.map((c) => {
       const fotos = archivosDeComentario(c, d);
       if (ED.editando === c.id) {
@@ -4335,7 +4397,7 @@ function renderEditor() {
         ${ED.versionesDe === c.id ? `<div class="cmvers">${(c.versiones || []).slice().reverse().map((v) => `<div><small>Hasta ${esc(ago(v.hasta))}${v.by ? ' · lo cambió ' + esc(person(v.by).name) : ''}</small>${mentionHtml(v.text)}</div>`).join('')}</div>` : ''}
       </div></div>`;
     }).join('')}
-    <div class="compose"><textarea class="area" id="e-comment" style="min-height:70px" placeholder="Escribe un comentario…">${esc(ED.comment)}</textarea>
+    <div class="compose"><textarea class="area" id="e-comment" style="min-height:70px" placeholder="${comFoco ? 'Comenta este archivo…' : 'Escribe un comentario…'}">${esc(ED.comment)}</textarea>
       ${(() => {
         const media = etiquetables(d);
         const sel = ED.comFiles || [];
@@ -4574,6 +4636,8 @@ async function addComment() {
   const p = ED.old; if (!p) return;
   await comentar(p, text, fids);
   ED.comment = ''; ED.comFiles = [];
+  // si se está comentando una foto, la siguiente línea sigue siendo sobre ella
+  if (ED.comFoto && archivoDeComentario(ED.comFoto, ED.d)) ED.comFiles = [ED.comFoto];
   renderEditor();
 }
 
@@ -6856,6 +6920,23 @@ const ACTS = {
     const post = (ED && ED.d && ED.d.id === c.postId) ? ED.d : S.db.posts.find((p) => p.id === c.postId);
     abrirGaleria(archivosDeComentario(c, post), +el.dataset.i);
   },
+  /* Desde la galería: lleva a la pieza con esa foto elegida y el comentario apuntado a ella.
+     Es el camino que se usa desde el Feed, donde las fotos se miran a pantalla completa. */
+  'gal-comentar': (el) => {
+    const fid = el.dataset.f, hit = fid && findFile(fid);
+    if (!hit || !requireWrite()) return;
+    const mismo = !!(ED && sheetOpen && ED.d && ED.d.id === hit.post.id);
+    if (mismo) syncDraft();
+    cerrarGaleria();
+    if (!mismo) openEditor(hit.post.id);
+    if (!ED) return;
+    ED.comFoto = fid;
+    ED.verComAntiguos = false;
+    const sel = ED.comFiles || (ED.comFiles = []);
+    if (!sel.includes(fid)) sel.push(fid);
+    renderEditor();
+    setTimeout(() => { const t = $('#e-comment'); if (t) { t.scrollIntoView({ block: 'center' }); t.focus(); } }, 140);
+  },
   'gal-mover': (el) => galMover(+el.dataset.d),
   'gal-cerrar': () => cerrarGaleria(),
   'dl-piece': async (el, e) => { if (e) e.stopPropagation(); const p = S.db.posts.find((x) => x.id === el.dataset.id); if (p) await downloadZip(entriesOfPost(p, S.lastOnly), slugify(p.title, 'pieza')); },
@@ -7167,6 +7248,31 @@ const ACTS = {
   'ed-rmcheck': (el) => { syncDraft(); ED.d.checklist = ED.d.checklist.filter((c) => c.id !== el.dataset.id); renderEditor(); },
   'ed-mention': (el) => { const t = $('#e-comment'); t.value = (t.value + ' @' + el.dataset.v + ' ').trimStart(); t.focus(); },
   'ed-comment': () => addComment(),
+  /* Comentar una foto: deja la lista mostrando solo lo de ese archivo y lo pega al
+     comentario que se escriba, para que se sepa de cuál se está hablando. */
+  'ed-comfoto': (el, e) => {
+    if (e) e.stopPropagation();
+    if (!ED) return;
+    syncDraft();
+    const fid = el.dataset.id;
+    if (!archivoDeComentario(fid, ED.d)) return;
+    ED.comFoto = fid;
+    ED.verComAntiguos = false;
+    const sel = ED.comFiles || (ED.comFiles = []);
+    if (!sel.includes(fid)) sel.push(fid);
+    renderEditor();
+    setTimeout(() => { const t = $('#e-comment'); if (t) { t.scrollIntoView({ block: 'center' }); t.focus(); } }, 80);
+  },
+  'ed-comfoto-todos': () => {
+    if (!ED) return;
+    syncDraft();
+    const fid = ED.comFoto;
+    ED.comFoto = null;
+    // la foto deja de estar elegida: se sale de "esta foto", no se manda pegada sin querer
+    if (fid) ED.comFiles = (ED.comFiles || []).filter((x) => x !== fid);
+    renderEditor();
+  },
+  'ed-com-antiguos': () => { if (!ED) return; syncDraft(); ED.verComAntiguos = !ED.verComAntiguos; renderEditor(); },
   'cm-editar': (el) => { if (!requireWrite()) return; syncDraft(); ED.editando = el.dataset.id; ED.versionesDe = null; renderEditor(); setTimeout(() => { const t = $('#c-edit'); if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length); } }, 60); },
   'cm-cancelar': () => { ED.editando = null; renderEditor(); },
   'ed-sel-copy': () => { const t = $('#e-caption'); if (!t) return; t.focus(); t.setSelectionRange(0, t.value.length); },
@@ -7271,6 +7377,8 @@ const ACTS = {
     const id = el.dataset.f, sel = ED.comFiles || (ED.comFiles = []);
     const i = sel.indexOf(id);
     if (i >= 0) sel.splice(i, 1); else sel.push(id);
+    // si se suelta justo la foto que se estaba comentando, se vuelve a la conversación entera
+    if (i >= 0 && ED.comFoto === id) ED.comFoto = null;
     renderEditor();
   },
   'cm-reac': async (el) => {

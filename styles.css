@@ -691,6 +691,11 @@ html{overscroll-behavior-y:none}
 .file .vtag{left:5px;bottom:5px}
 .file .fileico{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:100%;padding:6px;color:var(--ink);font-size:0.6875rem;text-align:center;overflow:hidden;word-break:break-all}
 .lnk{font:inherit;font-weight:800;color:var(--accent);text-decoration:underline}
+/* Comentar la foto que se está mirando en grande, justo encima del botón de descarga */
+.lbcom{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(74px + var(--safe-b));z-index:3;display:inline-flex;align-items:center;gap:8px;
+  max-width:88%;padding:11px 16px;border-radius:14px;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:0.8125rem;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbcom[hidden]{display:none}
 .lbdl{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + var(--safe-b));display:inline-flex;align-items:center;gap:8px;max-width:88%;padding:11px 16px;border-radius:14px;background:#fff;color:#111;font-weight:700;font-size:0.8125rem;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 @media (max-width:360px){
@@ -1334,7 +1339,7 @@ a.btn{text-decoration:none;align-items:center}
 
 /* ===== Orden a mano de los archivos (el carrusel se publica en este orden) ===== */
 .ordhint{margin:0 0 8px}
-.file.ord .num{position:absolute;top:5px;left:5px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;
+.file .num{position:absolute;top:5px;left:5px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;
   background:var(--accent);color:var(--accent-ink);font-size:0.625rem;font-weight:800;display:grid;place-items:center;z-index:2}
 .file .mover{position:absolute;left:0;right:0;bottom:0;display:flex;gap:2px;justify-content:center;padding:3px;
   background:linear-gradient(to top,rgba(20,16,40,.62),transparent);z-index:2}
@@ -1344,6 +1349,19 @@ a.btn{text-decoration:none;align-items:center}
 .file .mover .mv.apoyo{background:rgba(255,255,255,.92)}
 .file .mover .mv.apoyo.on{background:var(--accent);color:var(--accent-ink)}
 .apoyolbl{margin-top:14px}
+/* Comentar archivo por archivo: el globo va en cada ficha y lleva cuántos hablan de ella */
+.file .cmfile{position:absolute;right:5px;bottom:5px;z-index:3;display:inline-flex;align-items:center;justify-content:center;gap:3px;
+  min-width:26px;height:22px;padding:0 6px;border-radius:999px;background:rgba(255,255,255,.92);color:#141A2B;font-size:0.625rem;font-weight:800;box-shadow:0 1px 3px rgba(20,16,40,.25)}
+.file .cmfile.alto{bottom:33px}
+.file .cmfile i{font-style:normal;line-height:1}
+.file .cmfile.hay{background:var(--accent);color:var(--accent-ink)}
+/* La barra que avisa que se están viendo solo los comentarios de un archivo */
+.cmfoco{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:8px 10px;border-radius:12px;background:var(--surface2)}
+.cmfoco .cmfoto{width:52px;height:52px;flex:none;cursor:default}
+.cmfoco>span{flex:1;min-width:0;font-size:0.8125rem}
+.cmfoco>span b{display:block;font-weight:700}
+.cmfoco>span small{display:block;color:var(--muted);font-size:0.6875rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmfoco .btn{flex:none}
 .files.apoyos .file{opacity:.9}
 .files.apoyos .file::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 2px var(--line);pointer-events:none}
 

@@ -11820,8 +11820,8 @@
   },
   {
    "title": "Feliz Navidad",
-   "caption": "Feliz Navidad 🎄\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y las luces encendidas.\n\nQue la tuya se llene de gente, de sobremesa y de ganas de quedarse.\n\nUn abrazo de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
-   "notes": "Saludo de Navidad pedido por Maca (audio y WhatsApp del 23-12): una sola imagen, para subir el 24 temprano. El árbol está hecho con los nueve modelos, de arriba hacia abajo: Lingue, Boldo, Peumo, Roble, Ciprés, Huingán, Maitén, Mañío y Coihue; el tronco son pilotes. Son dibujos simplificados, no están a la misma escala. En material de apoyo queda la alternativa con las palabras que propuso Maca (familia, encuentro, disfrutar, compartir, naturaleza, bienestar).",
+   "caption": "La casa se enciende cuando llegan los tuyos ✨\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y todas las luces prendidas.\n\nFeliz Navidad de parte de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
+   "notes": "Saludo de Navidad pedido por Maca (23-12): una sola imagen, para subir el 24 temprano. Ajustes de Maca (23-12, 13:00): casas redibujadas con línea fina a partir de las elevaciones frontales oficiales del Drive (Ciprés, desde el render, porque no hay elevación); sin palabras en el árbol; estrellas de fondo; prueba en fondo blanco; frase nueva. Hay DOS OPCIONES para elegir una: noche y fondo blanco; al aprobar, sacar la otra antes de publicar. De arriba hacia abajo: Lingue, Boldo, Peumo, Roble, Ciprés, Huingán, Maitén, Mañío y Coihue; no están a la misma escala. Otras frases: \"Que la casa se llene de los tuyos.\" / \"Las mejores luces son las de una casa llena.\" / \"Que falten sillas.\"",
    "hashtags": "",
    "guion": "",
    "guionTabla": null,
@@ -11865,30 +11865,54 @@
      "orden": 0
     },
     {
-     "id": "803a27a9-4936-41ec-b414-c312b30defe6",
+     "id": "1f98d8be-dd77-49cc-9eba-aa8d6bf1fe52",
      "by": "javi",
-     "at": "2026-12-23T15:25:10.000Z",
-     "base": "neorigen-navidad-2026-con-palabras",
-     "version": 1,
-     "shaOrigen": "a2009f754ffdb6ce4ca9d98dbd708d99a46ef759",
+     "at": "2026-12-23T16:08:54.000Z",
+     "base": "neorigen-navidad-2026",
+     "version": 2,
+     "shaOrigen": "750b8309ad6ffa1d770eac0f460d111f86a3dc56",
      "w": 1080,
      "h": 1350,
-     "name": "neorigen-navidad-2026-con-palabras-v1.png",
-     "path": "archivos/4.-imagenes/neorigen-navidad-2026-con-palabras-v1.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-con-palabras-v1.png",
-     "sha": "a2009f754ffdb6ce4ca9d98dbd708d99a46ef759",
+     "name": "neorigen-navidad-2026-v2.png",
+     "path": "archivos/4.-imagenes/neorigen-navidad-2026-v2.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-v2.png",
+     "sha": "750b8309ad6ffa1d770eac0f460d111f86a3dc56",
      "type": "image/png",
-     "size": 716421,
-     "orden": 1,
-     "extra": true
+     "size": 783279,
+     "orden": 0
+    },
+    {
+     "id": "87096f7c-6975-41c1-bd34-e0ab98b77ed3",
+     "by": "javi",
+     "at": "2026-12-23T16:08:54.000Z",
+     "base": "neorigen-navidad-2026-fondo-blanco",
+     "version": 1,
+     "shaOrigen": "37efd2e18205e5b038cf7e11d7993e733e6c1639",
+     "w": 1080,
+     "h": 1350,
+     "name": "neorigen-navidad-2026-fondo-blanco-v1.png",
+     "path": "archivos/4.-imagenes/neorigen-navidad-2026-fondo-blanco-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-fondo-blanco-v1.png",
+     "sha": "37efd2e18205e5b038cf7e11d7993e733e6c1639",
+     "type": "image/png",
+     "size": 239504,
+     "orden": 1
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
-   "versionesTexto": [],
-   "updatedAt": "2026-12-23T16:00:45.768Z",
-   "updatedBy": "maca",
+   "versionesTexto": [
+    {
+     "id": "ad58aa01-d7e0-484b-aa6e-9fc4855b6528",
+     "campo": "caption",
+     "text": "Feliz Navidad 🎄\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y las luces encendidas.\n\nQue la tuya se llene de gente, de sobremesa y de ganas de quedarse.\n\nUn abrazo de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
+     "hasta": "2026-12-23T16:08:54.000Z",
+     "by": "javi"
+    }
+   ],
+   "updatedAt": "2026-12-23T16:08:54.000Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -18516,6 +18540,16 @@
    "text": "cambió la fecha de 30 dic a 6 ene",
    "meta": null,
    "createdAt": "2026-12-23T15:25:10.000Z"
+  },
+  {
+   "id": "29d1e300-e31e-42c0-a3da-44f483cd1f31",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos y copy: ajustes de Maca del 23-12",
+   "meta": null,
+   "createdAt": "2026-12-23T16:08:54.000Z"
   }
  ],
  "notifications": [

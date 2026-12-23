@@ -11946,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T17:11:57.266Z",
+   "updatedAt": "2026-12-23T17:12:43.661Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -11995,6 +11995,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "2869b15d-67b5-44cc-a378-44cba32006cc",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "Y sin pilotes las casas",
+   "fileIds": [],
+   "createdAt": "2026-12-23T17:12:43.665Z"
+  },
   {
    "id": "076dc480-90b3-4a20-9038-86ec38acb5fa",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16414,6 +16422,16 @@
  ],
  "activity": [
   {
+   "id": "c77a3933-a321-4774-bb6e-69dcaa16087f",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T17:12:43.666Z"
+  },
+  {
    "id": "3035bf4b-c0a0-4757-81ae-01b848d21a91",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18652,6 +18670,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "057504f0-6d27-45ce-be23-5163df60169f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: Y sin pilotes las casas",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Y sin pilotes las casas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:12:43.666Z"
+  },
+  {
+   "id": "21eb0b61-5f5d-46b2-8b8f-dc9485fbdedd",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: Y sin pilotes las casas",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Y sin pilotes las casas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T17:12:43.666Z"
+  },
   {
    "id": "01ef8ae3-def3-494b-bbef-08cd83a2e89c",
    "to": "javi",
@@ -25795,8 +25843,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-23T17:11:57.269Z",
-   "hasta": "2026-12-23T17:11:57.266Z",
+   "at": "2026-12-23T17:12:43.664Z",
+   "hasta": "2026-12-23T17:12:43.661Z",
    "que": "comentario"
   },
   {

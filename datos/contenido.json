@@ -11946,7 +11946,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T16:23:24.000Z",
+   "updatedAt": "2026-12-23T16:51:50.110Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -11995,6 +11995,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "7a1eb6b9-731b-4339-8755-85302c684061",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "javi",
+   "text": "@Maca Alternativa con ajustes subidos",
+   "fileIds": [],
+   "createdAt": "2026-12-23T16:51:50.111Z"
+  },
   {
    "id": "f48752a4-c335-4b0a-aed6-a7c35f08af37",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16390,6 +16398,16 @@
  ],
  "activity": [
   {
+   "id": "e9700836-88bb-4a28-93ed-0132007f7d74",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-23T16:51:50.112Z"
+  },
+  {
    "id": "20be7ae3-9fd1-4e18-9db5-aee62510febf",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18598,6 +18616,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "053a8875-6fda-46ee-99d3-04df892a32ff",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: @Maca Alternativa con ajustes subidos",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Javi comentó: @Maca Alternativa con ajustes subidos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T16:51:50.113Z"
+  },
+  {
+   "id": "4d90baa6-26a3-4fbd-be07-6c615721314f",
+   "to": "maca",
+   "from": "javi",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "mention",
+   "text": "te mencionó en “Feliz Navidad”: @Maca Alternativa con ajustes subidos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Javi te mencionó: @Maca Alternativa con ajustes subidos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-23T16:51:50.113Z"
+  },
   {
    "id": "2673dc21-d1f8-4fc0-bf9a-08053bb18219",
    "to": "flavio",
@@ -25658,9 +25706,9 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|javi",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "javi",
-   "at": "2026-12-23T16:51:34.128Z",
-   "hasta": "2026-12-23T16:23:24.000Z",
-   "que": "pieza"
+   "at": "2026-12-23T16:51:50.111Z",
+   "hasta": "2026-12-23T16:51:50.110Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|flavio",

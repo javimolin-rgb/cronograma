@@ -18835,13 +18835,14 @@
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "type": "mention",
    "text": "te mencionó en “Feliz Navidad”: @Maca subida la versión con tus ajustes, con el logo a la izquierda. Queda para…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Feliz Navidad",
    "body": "Javi te mencionó: @Maca subida la versión con tus ajustes, con el logo a la izquierda. Queda para…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
-   "createdAt": "2026-12-23T20:04:20.000Z"
+   "createdAt": "2026-12-23T20:04:20.000Z",
+   "readAt": "2026-12-24T12:22:48.472Z"
   },
   {
    "id": "34c141d2-fac5-4137-b75f-bded11569ba2",
@@ -18865,13 +18866,14 @@
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "type": "reschedule",
    "text": "cambió la fecha de “Feliz Navidad” a 23 dic",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Feliz Navidad",
    "body": "Javi cambió la fecha a 23 dic",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
-   "createdAt": "2026-12-23T20:00:17.400Z"
+   "createdAt": "2026-12-23T20:00:17.400Z",
+   "readAt": "2026-12-24T12:22:48.474Z"
   },
   {
    "id": "80ca4acc-a9c3-4a2a-bab6-245432972f76",
@@ -25937,7 +25939,7 @@
    "version": "2026.12.04-1",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-11-03T18:21:22.854Z",
-   "lastSeen": "2026-12-23T14:04:06.197Z"
+   "lastSeen": "2026-12-24T12:22:48.503Z"
   },
   {
    "id": "d_b27bedff18f84af3",

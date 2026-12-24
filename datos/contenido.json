@@ -11832,7 +11832,7 @@
    "date": "2026-12-24",
    "inicio": "2026-12-23",
    "format": "post",
-   "status": "revision",
+   "status": "publicado",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -11979,12 +11979,12 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-24T12:54:54.000Z",
+   "updatedAt": "2026-12-24T12:57:29.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-23T15:25:10.000Z",
-   "publishedAt": null
+   "statusChangedAt": "2026-12-24T12:57:29.000Z",
+   "publishedAt": "2026-12-24T12:57:00.000Z"
   },
   {
    "title": "Un año en Neorigen (fin de año)",
@@ -18896,6 +18896,16 @@
    "text": "editó copy: texto final de Maca",
    "meta": null,
    "createdAt": "2026-12-24T12:54:54.000Z"
+  },
+  {
+   "id": "8d15b61e-18cc-4d1f-9dcd-541c7f6704fa",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Publicado",
+   "meta": null,
+   "createdAt": "2026-12-24T12:57:29.000Z"
   }
  ],
  "notifications": [

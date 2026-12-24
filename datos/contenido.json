@@ -11972,7 +11972,7 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-24T12:38:31.530Z",
+   "updatedAt": "2026-12-24T12:39:53.519Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12021,6 +12021,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0029464d-bae5-41f1-8e76-88ac173cef86",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "Gracias @Javi! Super. Ahí el copy para ponerle.",
+   "fileIds": [],
+   "createdAt": "2026-12-24T12:39:53.523Z"
+  },
   {
    "id": "88d2290f-8bdb-40d5-9fa9-fb924c453485",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16492,6 +16500,16 @@
  ],
  "activity": [
   {
+   "id": "e44030d8-cf9d-45d9-b8e6-5160e81ae888",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-24T12:39:53.525Z"
+  },
+  {
    "id": "1c8fbd4d-6b10-43c9-86c7-85369b28e756",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18846,6 +18864,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e8c6c32e-b69b-4188-866f-33bf46d9fce4",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: Gracias @Javi! Super. Ahí el copy para ponerle.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: Gracias @Javi! Super. Ahí el copy para ponerle.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-24T12:39:53.525Z"
+  },
+  {
+   "id": "1e5b8512-c5ee-4307-8c3c-00024263468f",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "mention",
+   "text": "te mencionó en “Feliz Navidad”: Gracias @Javi! Super. Ahí el copy para ponerle.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca te mencionó: Gracias @Javi! Super. Ahí el copy para ponerle.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-24T12:39:53.525Z"
+  },
   {
    "id": "7781f01d-5305-4e49-95e8-9a478c50d863",
    "to": "javi",
@@ -26238,8 +26286,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-24T12:38:31.537Z",
-   "hasta": "2026-12-24T12:38:31.530Z",
+   "at": "2026-12-24T12:39:53.522Z",
+   "hasta": "2026-12-24T12:39:53.519Z",
    "que": "comentario"
   },
   {

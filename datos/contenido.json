@@ -11820,7 +11820,7 @@
   },
   {
    "title": "Feliz Navidad",
-   "caption": "La casa se ilumina cuando llegan los tuyos ✨\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y todas las luces prendidas.\n\nFeliz Navidad de parte de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
+   "caption": "La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos momentos que compartimos con quienes más queremos.\n\n¡Feliz Navidad! Les desea todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
    "notes": "Saludo de Navidad pedido por Maca (23-12): una sola imagen, para subir el 24 temprano. Ajustes de Maca (23-12, 13:00): casas redibujadas con línea fina a partir de las elevaciones frontales oficiales del Drive (Ciprés, desde el render, porque no hay elevación); sin palabras en el árbol; estrellas de fondo; prueba en fondo blanco; frase nueva. Maca eligió la opción noche. Versión 3 con sus ajustes: logo arriba a la izquierda, tronco de cuatro pilotes corrido a la derecha y en un café más oscuro, casas sin pilotes y frase \"La casa se ilumina cuando llegan los tuyos\". Las otras opciones quedan en material de apoyo. De arriba hacia abajo: Lingue, Boldo, Peumo, Roble, Ciprés, Huingán, Maitén, Mañío y Coihue; no están a la misma escala. Otras frases: \"Que la casa se llene de los tuyos.\" / \"Las mejores luces son las de una casa llena.\" / \"Que falten sillas.\"",
    "hashtags": "",
    "guion": "",
@@ -11970,10 +11970,17 @@
      "text": "La casa se enciende cuando llegan los tuyos ✨\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y todas las luces prendidas.\n\nFeliz Navidad de parte de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
      "hasta": "2026-12-23T20:01:12.000Z",
      "by": "javi"
+    },
+    {
+     "id": "ef81818a-5d3a-423e-b04b-c05838505a54",
+     "campo": "caption",
+     "text": "La casa se ilumina cuando llegan los tuyos ✨\n\nEste año armamos el árbol con lo que mejor sabemos hacer: nuestros nueve modelos, uno sobre otro, con pilotes por tronco y todas las luces prendidas.\n\nFeliz Navidad de parte de todo el equipo Neorigen.\n\n#Neorigen #ViveLoNatural #FelizNavidad #CasasPrediseñadas #CasasSustentables",
+     "hasta": "2026-12-24T12:54:54.000Z",
+     "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-24T12:48:36.405Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-24T12:54:54.000Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -18879,6 +18886,16 @@
    "text": "comentó",
    "meta": null,
    "createdAt": "2026-12-23T20:04:20.000Z"
+  },
+  {
+   "id": "32c38e92-a0f0-448f-8eed-9965d6766397",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy: texto final de Maca",
+   "meta": null,
+   "createdAt": "2026-12-24T12:54:54.000Z"
   }
  ],
  "notifications": [

@@ -1393,11 +1393,81 @@
      "pieza": "323a4823-a2d6-4dcf-ba09-8d0f60536507"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-24T15:55:13.030Z",
+   "commit": "c5c2415b3443f3695980e25256606b34b8a4ad2e",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/4.-imagenes/robleria-03-terraza-y-arboles-v1.webp",
+     "sha": "b61e6845fe75c2d182963eb7ac87ae17686b2378",
+     "size": 288744,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-02-alero-y-terraza-v1.webp",
+     "sha": "15ff919e4d53dbec9cbdd8dfd95fd291f747ac29",
+     "size": 275702,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-01-portada-v2.webp",
+     "sha": "96ba9eb72154a0d548c64f9f79a8e27f9a5c1ed1",
+     "size": 273044,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-01-portada-v1.webp",
+     "sha": "74cbb6aefa0121b6500aadfe615fade50b374ffa",
+     "size": 272686,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-04-ventanales-v1.webp",
+     "sha": "1d26547001d66e169ffb7139351d94b02c5e743f",
+     "size": 257944,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-05-fogon-v1.webp",
+     "sha": "6433329547936f614172b46881d6e3488287cc49",
+     "size": 234798,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v1.webp",
+     "sha": "c42e3d1373c95c1c3ad16f23d636f9a91870a908",
+     "size": 158238,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v3.webp",
+     "sha": "33c2e266c8dd0c30342dd3cd9c5139811644e74c",
+     "size": 120904,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v2.webp",
+     "sha": "80db903839ffd526406b1530d678b22b26b2fb69",
+     "size": 53496,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-22T16:08:44.073Z",
+ "actualizado": "2026-12-24T15:55:13.030Z",
  "total": {
-  "archivos": 188,
-  "bytes": 384549429
+  "archivos": 197,
+  "bytes": 386484985
  }
 }

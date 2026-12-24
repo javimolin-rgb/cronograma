@@ -11972,8 +11972,8 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-23T22:11:03.467Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-24T12:38:31.530Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -12021,6 +12021,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "88d2290f-8bdb-40d5-9fa9-fb924c453485",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "author": "maca",
+   "text": "La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos momentos que compartimos con quienes más queremos.\n\n¡Feliz Navidad! Les desea todo el equipo Neorigen.",
+   "fileIds": [],
+   "createdAt": "2026-12-24T12:38:31.538Z"
+  },
   {
    "id": "78299046-7dbc-4f9b-9264-92a7ad85ed12",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
@@ -16484,6 +16492,16 @@
  ],
  "activity": [
   {
+   "id": "1c8fbd4d-6b10-43c9-86c7-85369b28e756",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "postTitle": "Feliz Navidad",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-24T12:38:31.543Z"
+  },
+  {
    "id": "1c470d5a-9040-4b45-b674-35e9fe65d41c",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "postTitle": "Feliz Navidad",
@@ -18828,6 +18846,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7781f01d-5305-4e49-95e8-9a478c50d863",
+   "to": "javi",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "supervision",
+   "text": "comentó en “Feliz Navidad”: La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-24T12:38:31.545Z"
+  },
+  {
+   "id": "de08e9bb-95ea-42ff-8458-fd762d1beccc",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "622f2418-c5be-4732-9543-777542c0bf84",
+   "type": "comment",
+   "text": "comentó en “Feliz Navidad”: La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Feliz Navidad",
+   "body": "Maca comentó: La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
+   "createdAt": "2026-12-24T12:38:31.545Z"
+  },
   {
    "id": "b59d4b80-15f6-4225-a7b0-eef36ad20de6",
    "to": "maca",
@@ -26190,9 +26238,9 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",
-   "at": "2026-12-24T12:23:23.469Z",
-   "hasta": "2026-12-23T22:11:03.467Z",
-   "que": "pieza"
+   "at": "2026-12-24T12:38:31.537Z",
+   "hasta": "2026-12-24T12:38:31.530Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|javi",

@@ -16468,13 +16468,6 @@
    "createdAt": "2026-10-27T18:32:13.989Z"
   },
   {
-   "id": "eb3b184b-3911-420a-9e8e-9bd0961d9d87",
-   "postId": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181",
-   "author": "javi",
-   "text": "Primeras vistas  @Flavio  @Maca",
-   "createdAt": "2026-10-24T23:18:59.674Z"
-  },
-  {
    "id": "a2c3f691-d504-4573-b80a-026deed1dd4b",
    "postId": "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181",
    "author": "javi",
@@ -18716,96 +18709,6 @@
    "text": "comentó",
    "meta": null,
    "createdAt": "2026-12-14T15:50:44.333Z"
-  },
-  {
-   "id": "37ae4f66-1b2f-4dfa-960d-e8c29fad507f",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
-   "actor": "javi",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-12-14T15:32:41.242Z"
-  },
-  {
-   "id": "809c03e4-20bd-4ee0-9ce5-dc828b620387",
-   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "postTitle": "Casa Coihue",
-   "actor": "javi",
-   "type": "review",
-   "text": "pidió revisión a Maca",
-   "meta": null,
-   "createdAt": "2026-12-14T15:31:59.189Z"
-  },
-  {
-   "id": "1e63b35b-5203-43fe-a784-2e52b137f666",
-   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "postTitle": "Casa Coihue",
-   "actor": "javi",
-   "type": "edit",
-   "text": "editó archivos",
-   "meta": null,
-   "createdAt": "2026-12-14T15:31:59.186Z"
-  },
-  {
-   "id": "1ab31676-97a8-4a69-8409-6ecbb8198644",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-12-14T15:31:28.326Z"
-  },
-  {
-   "id": "b0eee931-1346-4ce6-bd16-3edc1860268f",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
-   "actor": "maca",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-12-14T15:29:42.578Z"
-  },
-  {
-   "id": "698a4d47-250a-4c16-8b3d-247955870b66",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
-   "actor": "javi",
-   "type": "edit",
-   "text": "editó archivos",
-   "meta": null,
-   "createdAt": "2026-12-14T15:16:57.000Z"
-  },
-  {
-   "id": "c7f71b80-4b11-4125-80f4-8057e57b42e5",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
-   "actor": "javi",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-12-14T15:16:57.000Z"
-  },
-  {
-   "id": "5b2a081d-d0c4-4484-9490-51ac5ee87f37",
-   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "postTitle": "CARTEL HORZINOTAL",
-   "actor": "javi",
-   "type": "review",
-   "text": "mandó un zumbido a Flavio y Maca: está esperando tu respuesta",
-   "meta": null,
-   "createdAt": "2026-12-14T15:16:17.261Z"
-  },
-  {
-   "id": "6caee6b2-77b2-4954-9328-909c5ec52121",
-   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "postTitle": "¿Cuánto demora construir tu casa?",
-   "actor": "javi",
-   "type": "comment",
-   "text": "comentó",
-   "meta": null,
-   "createdAt": "2026-12-14T15:16:07.810Z"
   },
   {
    "id": "69294344-2350-4430-8187-445b715910ba",
@@ -23738,38 +23641,6 @@
    "createdAt": "2026-12-14T15:32:41.242Z"
   },
   {
-   "id": "78cb5e54-aa6b-4e47-afa3-8a2a67cfad65",
-   "to": "maca",
-   "from": "javi",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "type": "mention",
-   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definid…",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Del primer mensaje a la obra, en 6 pasos",
-   "body": "Javi te mencionó: @Maca Comentarios reu:\nno aparezca UF en 4 (si mantener la idea de valor definid…",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:32:41.242Z",
-   "readAt": "2026-12-14T15:49:31.185Z"
-  },
-  {
-   "id": "ff6f41c6-426e-442d-b0a1-3fffe36ab855",
-   "to": "maca",
-   "from": "javi",
-   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "type": "review",
-   "text": "subió 2 archivos en “Casa Coihue” para revisar: Subo portada con ajustes y reel con musica alternativa",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Casa Coihue",
-   "body": "Javi te pide revisar: Subo portada con ajustes y reel con musica alternativa",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
-   "createdAt": "2026-12-14T15:31:59.189Z",
-   "readAt": "2026-12-14T15:49:31.187Z"
-  },
-  {
    "id": "007f3b04-8760-418b-9e3c-8330ba255ce7",
    "to": "flavio",
    "from": "javi",
@@ -23783,22 +23654,6 @@
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=bb42e33d-36ab-4a0d-a913-b8b5185b775f",
    "createdAt": "2026-12-14T15:31:59.187Z"
-  },
-  {
-   "id": "131b6dac-f1ed-4b87-9902-35c3560e40e9",
-   "to": "javi",
-   "from": "maca",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "type": "supervision",
-   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Del primer mensaje a la obra, en 6 pasos",
-   "body": "Maca comentó: Ahora faltaría los ajustes que conversamos en la reu. Acuérdate tb del porte de …",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:31:28.327Z",
-   "readAt": "2026-12-14T15:32:08.464Z"
   },
   {
    "id": "7c08e400-d907-4688-9155-40e42de0c9f3",
@@ -23816,22 +23671,6 @@
    "createdAt": "2026-12-14T15:31:28.326Z"
   },
   {
-   "id": "62143ab8-8adc-476e-bbb5-abf317fd6c30",
-   "to": "javi",
-   "from": "maca",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "type": "supervision",
-   "text": "comentó en “Del primer mensaje a la obra, en 6 pasos”: Super la portada nueva . Ok",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Del primer mensaje a la obra, en 6 pasos",
-   "body": "Maca comentó: Super la portada nueva . Ok",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:29:42.580Z",
-   "readAt": "2026-12-14T15:32:08.464Z"
-  },
-  {
    "id": "2956d4ed-c538-4fb1-abe4-82c13d6d5ec3",
    "to": "flavio",
    "from": "maca",
@@ -23847,56 +23686,6 @@
    "createdAt": "2026-12-14T15:29:42.579Z"
   },
   {
-   "id": "59ba6108-acac-4bbb-aa3b-8b4931b746eb",
-   "to": "maca",
-   "from": "javi",
-   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
-   "type": "mention",
-   "text": "te mencionó en “Del primer mensaje a la obra, en 6 pasos”: @Maca ya está subida la portada con la bajada \"De la idea a la entrega, contigo.\"",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "Del primer mensaje a la obra, en 6 pasos",
-   "body": "Javi te mencionó: @Maca ya está subida la portada con la bajada \"De la idea a la entrega, contigo.\"",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=549a3272-d695-4f76-9011-a252831ac96c",
-   "createdAt": "2026-12-14T15:16:57.000Z",
-   "readAt": "2026-12-14T15:25:59.698Z"
-  },
-  {
-   "id": "b185392f-5d8d-452a-881a-5b5cc6118d8c",
-   "to": "maca",
-   "from": "javi",
-   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "type": "zumbido",
-   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "urgente": true,
-   "title": "CARTEL HORZINOTAL",
-   "body": "Javi está esperando tu respuesta",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T15:16:17.261Z",
-   "readAt": "2026-12-14T15:25:59.699Z"
-  },
-  {
-   "id": "e8efdacf-0fa5-4f97-a504-79ea7ace181d",
-   "to": "flavio",
-   "from": "javi",
-   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "type": "zumbido",
-   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "urgente": true,
-   "title": "CARTEL HORZINOTAL",
-   "body": "Javi está esperando tu respuesta",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-14T15:16:17.261Z",
-   "readAt": "2026-12-14T20:14:05.915Z"
-  },
-  {
    "id": "e937beb3-673e-4540-99a5-09bb44d04724",
    "to": "flavio",
    "from": "javi",
@@ -23910,22 +23699,6 @@
    "body": "Javi comentó: @Maca me avisas si continuamos con este enfoque para este",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "createdAt": "2026-12-14T15:16:07.815Z"
-  },
-  {
-   "id": "7ca5c8bb-0711-49ad-bd11-a5668e8acde1",
-   "to": "maca",
-   "from": "javi",
-   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "type": "mention",
-   "text": "te mencionó en “¿Cuánto demora construir tu casa?”: @Maca me avisas si continuamos con este enfoque para este",
-   "read": true,
-   "inApp": true,
-   "push": true,
-   "title": "¿Cuánto demora construir tu casa?",
-   "body": "Javi te mencionó: @Maca me avisas si continuamos con este enfoque para este",
-   "url": "https://javimolin-rgb.github.io/cronograma/#post=c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
-   "createdAt": "2026-12-14T15:16:07.814Z",
-   "readAt": "2026-12-14T15:25:59.699Z"
   },
   {
    "id": "8ca9b50a-e70a-4442-ac36-f29223a642e1",

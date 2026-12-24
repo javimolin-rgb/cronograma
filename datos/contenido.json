@@ -18904,13 +18904,14 @@
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "type": "mention",
    "text": "te mencionó en “Feliz Navidad”: @Javi recién me llegaron las alertas!!!! Porfa antes de publicar modifica el cop…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Feliz Navidad",
    "body": "Maca te mencionó: @Javi recién me llegaron las alertas!!!! Porfa antes de publicar modifica el cop…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
-   "createdAt": "2026-12-24T12:48:36.421Z"
+   "createdAt": "2026-12-24T12:48:36.421Z",
+   "readAt": "2026-12-24T12:51:53.266Z"
   },
   {
    "id": "e8c6c32e-b69b-4188-866f-33bf46d9fce4",
@@ -18934,13 +18935,14 @@
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "type": "mention",
    "text": "te mencionó en “Feliz Navidad”: Gracias @Javi! Super. Ahí el copy para ponerle.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Feliz Navidad",
    "body": "Maca te mencionó: Gracias @Javi! Super. Ahí el copy para ponerle.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
-   "createdAt": "2026-12-24T12:39:53.525Z"
+   "createdAt": "2026-12-24T12:39:53.525Z",
+   "readAt": "2026-12-24T12:51:53.266Z"
   },
   {
    "id": "7781f01d-5305-4e49-95e8-9a478c50d863",
@@ -18949,13 +18951,14 @@
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "type": "supervision",
    "text": "comentó en “Feliz Navidad”: La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Feliz Navidad",
    "body": "Maca comentó: La casa se ilumina cuando llegan los tuyos. ✨\n\nPorque la Navidad se vive en esos…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=622f2418-c5be-4732-9543-777542c0bf84",
-   "createdAt": "2026-12-24T12:38:31.545Z"
+   "createdAt": "2026-12-24T12:38:31.545Z",
+   "readAt": "2026-12-24T12:51:53.266Z"
   },
   {
    "id": "de08e9bb-95ea-42ff-8458-fd762d1beccc",
@@ -26342,8 +26345,8 @@
    "id": "622f2418-c5be-4732-9543-777542c0bf84|javi",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "javi",
-   "at": "2026-12-23T22:10:40.672Z",
-   "hasta": "2026-12-23T20:04:20.000Z",
+   "at": "2026-12-24T12:51:53.266Z",
+   "hasta": "2026-12-24T12:48:36.405Z",
    "que": "pieza"
   },
   {

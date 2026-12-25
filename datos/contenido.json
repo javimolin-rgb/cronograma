@@ -264,11 +264,12 @@
      "shaOrigen": "4654d917ad1a7b28c5313f3b4c95a2c0a7c5aa03",
      "name": "robleria-03-fachada-escalera-v1.webp",
      "path": "archivos/4.-imagenes/robleria-03-fachada-escalera-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-03-fachada-escalera-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/4.-imagenes/robleria-03-fachada-escalera-v1.webp",
      "sha": "4654d917ad1a7b28c5313f3b4c95a2c0a7c5aa03",
      "type": "image/webp",
      "size": 266974,
-     "orden": 1017
+     "orden": 1017,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "a302da35-4c29-4942-b8d1-d50779e3f5be",
@@ -325,11 +326,12 @@
      "shaOrigen": "e313bd519e925489f4ec19d708fce10c33b9228c",
      "name": "robleria-06-cierre-v4.webp",
      "path": "archivos/4.-imagenes/robleria-06-cierre-v4.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/robleria-06-cierre-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/4.-imagenes/robleria-06-cierre-v4.webp",
      "sha": "e313bd519e925489f4ec19d708fce10c33b9228c",
      "type": "image/webp",
      "size": 114920,
-     "orden": 1019
+     "orden": 1019,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "3b13cb8f-3ac9-4852-86f3-3862035a43b6",
@@ -4564,11 +4566,12 @@
      "h": 1920,
      "name": "reel_casa_cipres-v1.mp4",
      "path": "archivos/1.-modelos-3d/reel_casa_cipres-v1.mp4",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/reel_casa_cipres-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/reel_casa_cipres-v1.mp4",
      "sha": "709ce74d8616f04c76d8fe8c6618964297ea54fb",
      "type": "video/mp4",
      "size": 13497575,
-     "orden": 1030
+     "orden": 1030,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "e28178bb-10bd-43b0-bef6-94db31711ba0",
@@ -4579,11 +4582,12 @@
      "shaOrigen": "7f3bf55b31a1b29c62d18eb5d6c39c610b12daab",
      "name": "portada_casa_cipres-v1.webp",
      "path": "archivos/1.-modelos-3d/portada_casa_cipres-v1.webp",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/1.-modelos-3d/portada_casa_cipres-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/1.-modelos-3d/portada_casa_cipres-v1.webp",
      "sha": "3604eac13aa41334705c489a3736c7ca1caf43e9",
      "type": "image/webp",
      "size": 109046,
-     "orden": 0
+     "orden": 0,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "8d2ee23d-64dd-4736-89eb-125d7d3542cb",

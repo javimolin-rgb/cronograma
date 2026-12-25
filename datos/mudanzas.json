@@ -1463,11 +1463,46 @@
      "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-25T15:57:44.193Z",
+   "commit": "9fe44807c234d7595b6fd6186024c38530bd78ad",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/1.-modelos-3d/reel_casa_cipres-v1.mp4",
+     "sha": "709ce74d8616f04c76d8fe8c6618964297ea54fb",
+     "size": 13497575,
+     "de": "versiones",
+     "pieza": "323a4823-a2d6-4dcf-ba09-8d0f60536507"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-03-fachada-escalera-v1.webp",
+     "sha": "4654d917ad1a7b28c5313f3b4c95a2c0a7c5aa03",
+     "size": 266974,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/4.-imagenes/robleria-06-cierre-v4.webp",
+     "sha": "e313bd519e925489f4ec19d708fce10c33b9228c",
+     "size": 114920,
+     "de": "versiones",
+     "pieza": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b"
+    },
+    {
+     "path": "archivos/1.-modelos-3d/portada_casa_cipres-v1.webp",
+     "sha": "3604eac13aa41334705c489a3736c7ca1caf43e9",
+     "size": 109046,
+     "de": "versiones",
+     "pieza": "323a4823-a2d6-4dcf-ba09-8d0f60536507"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-24T15:55:13.030Z",
+ "actualizado": "2026-12-25T15:57:44.193Z",
  "total": {
-  "archivos": 197,
-  "bytes": 386484985
+  "archivos": 201,
+  "bytes": 400473500
  }
 }

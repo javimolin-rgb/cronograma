@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T15:46:39.014Z",
+ "actualizado": "2026-12-26T14:56:30.003Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -9,8 +9,8 @@
  ],
  "total": {
   "comments": 90,
-  "activity": 1112,
-  "notifications": 1380
+  "activity": 1117,
+  "notifications": 1383
  },
  "piezas": {
   "e-c1": {
@@ -205,7 +205,7 @@
   },
   "323a4823-a2d6-4dcf-ba09-8d0f60536507": {
    "comments": 0,
-   "activity": 40,
+   "activity": 41,
    "notifications": 27
   },
   "b7258377-7bcd-4a03-b7d4-ed25bf0220e4": {
@@ -220,7 +220,7 @@
   },
   "549a3272-d695-4f76-9011-a252831ac96c": {
    "comments": 0,
-   "activity": 74,
+   "activity": 75,
    "notifications": 66
   },
   "2fa98f13-69ae-40b5-9cea-3d63c396c517": {
@@ -350,8 +350,8 @@
   },
   "1b8ca941-b7ca-42af-a6b7-00e2da1feee5": {
    "comments": 0,
-   "activity": 23,
-   "notifications": 34
+   "activity": 26,
+   "notifications": 37
   }
  }
 }

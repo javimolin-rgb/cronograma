@@ -3348,6 +3348,62 @@
     "to": "2026-12-24"
    },
    "createdAt": "2026-12-15T15:17:18.278Z"
+  },
+  {
+   "id": "23d58b97-5e4c-4e72-9e72-149f02b1de29",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-16T00:58:32.729Z"
+  },
+  {
+   "id": "cb4d62ef-e8a6-4d5f-8369-60bded62cfb5",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-16T00:58:32.730Z"
+  },
+  {
+   "id": "d8f56f7d-2965-4d9d-b7e5-a498eea3b597",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a En diseño",
+   "meta": {
+    "from": "revision",
+    "to": "diseno"
+   },
+   "createdAt": "2026-12-16T00:58:38.794Z"
+  },
+  {
+   "id": "d96880fd-16e2-4151-b326-d60d143be2ca",
+   "postId": "549a3272-d695-4f76-9011-a252831ac96c",
+   "postTitle": "Del primer mensaje a la obra, en 6 pasos",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Esperando aprobación a Aprobado",
+   "meta": {
+    "from": "espera",
+    "to": "aprobado"
+   },
+   "createdAt": "2026-12-16T00:58:53.207Z"
+  },
+  {
+   "id": "0fb99f35-2b46-4f44-8273-153c3d0b5c66",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-16T14:52:13.016Z"
   }
  ],
  "notifications": [
@@ -8493,6 +8549,54 @@
    "url": "https://javimolin-rgb.github.io/cronograma/#post=09ab3948-b5bb-47ba-971a-812561698e9b",
    "createdAt": "2026-12-15T15:17:18.279Z",
    "readAt": "2026-12-15T15:17:39.062Z"
+  },
+  {
+   "id": "cfce112f-ec96-4236-9601-a5e17e2b1236",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "review",
+   "text": "subió 2 archivos en “CARTEL HORZINOTAL” para revisar: subidas dos alternativas con los ultimos cambios",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te pide revisar: subidas dos alternativas con los ultimos cambios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T00:58:32.730Z",
+   "readAt": "2026-12-16T14:45:30.002Z"
+  },
+  {
+   "id": "6c2b2dc5-42b7-4c86-b798-2ed4ce6bace8",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "update",
+   "text": "editó “CARTEL HORZINOTAL” (archivos)",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T00:58:32.730Z",
+   "readAt": "2026-12-16T14:45:30.000Z"
+  },
+  {
+   "id": "66eab319-278f-4c3a-bf40-b12b4d2b6621",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T14:52:13.019Z",
+   "readAt": "2026-12-16T15:50:27.771Z"
   }
  ]
 }

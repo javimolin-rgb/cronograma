@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T14:56:30.003Z",
+ "actualizado": "2026-12-27T15:24:54.502Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,9 +8,9 @@
   "2026-12"
  ],
  "total": {
-  "comments": 90,
-  "activity": 1117,
-  "notifications": 1383
+  "comments": 99,
+  "activity": 1147,
+  "notifications": 1404
  },
  "piezas": {
   "e-c1": {
@@ -134,9 +134,24 @@
    "notifications": 3
   },
   "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181": {
-   "comments": 4,
+   "comments": 7,
    "activity": 35,
    "notifications": 62
+  },
+  "ec3bd573-ce00-4354-8349-7c18087e12ed": {
+   "comments": 1,
+   "activity": 5,
+   "notifications": 8
+  },
+  "309f771f-1276-4384-95ed-3e597aac5756": {
+   "comments": 1,
+   "activity": 15,
+   "notifications": 23
+  },
+  "aa409560-033d-4424-b548-ce59905530cd": {
+   "comments": 4,
+   "activity": 27,
+   "notifications": 42
   },
   "e-c-cipres": {
    "comments": 0,
@@ -157,21 +172,6 @@
    "comments": 0,
    "activity": 2,
    "notifications": 0
-  },
-  "ec3bd573-ce00-4354-8349-7c18087e12ed": {
-   "comments": 0,
-   "activity": 5,
-   "notifications": 8
-  },
-  "aa409560-033d-4424-b548-ce59905530cd": {
-   "comments": 0,
-   "activity": 27,
-   "notifications": 42
-  },
-  "309f771f-1276-4384-95ed-3e597aac5756": {
-   "comments": 0,
-   "activity": 15,
-   "notifications": 23
   },
   "5ebdd461-a506-4c8c-b849-34c2290c0ae1": {
    "comments": 0,
@@ -200,13 +200,13 @@
   },
   "bb42e33d-36ab-4a0d-a913-b8b5185b775f": {
    "comments": 0,
-   "activity": 54,
+   "activity": 56,
    "notifications": 44
   },
   "323a4823-a2d6-4dcf-ba09-8d0f60536507": {
    "comments": 0,
-   "activity": 41,
-   "notifications": 27
+   "activity": 45,
+   "notifications": 28
   },
   "b7258377-7bcd-4a03-b7d4-ed25bf0220e4": {
    "comments": 0,
@@ -220,7 +220,7 @@
   },
   "549a3272-d695-4f76-9011-a252831ac96c": {
    "comments": 0,
-   "activity": 75,
+   "activity": 77,
    "notifications": 66
   },
   "2fa98f13-69ae-40b5-9cea-3d63c396c517": {
@@ -285,8 +285,8 @@
   },
   "09ab3948-b5bb-47ba-971a-812561698e9b": {
    "comments": 0,
-   "activity": 16,
-   "notifications": 20
+   "activity": 30,
+   "notifications": 37
   },
   "176039f8-8a42-41b9-8b21-f01a7cce8d03": {
    "comments": 0,
@@ -351,7 +351,12 @@
   "1b8ca941-b7ca-42af-a6b7-00e2da1feee5": {
    "comments": 0,
    "activity": 26,
-   "notifications": 37
+   "notifications": 38
+  },
+  "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b": {
+   "comments": 0,
+   "activity": 8,
+   "notifications": 2
   }
  }
 }

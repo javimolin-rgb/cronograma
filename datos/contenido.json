@@ -17639,13 +17639,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca subida la propuesta del post de fin de año, para el 30-12: un recorrido d…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca subida la propuesta del post de fin de año, para el 30-12: un recorrido d…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T15:49:05.000Z"
+   "createdAt": "2026-12-28T15:49:05.000Z",
+   "readAt": "2026-12-28T15:50:33.721Z"
   },
   {
    "id": "94d72a32-6374-45e5-9400-8162e7652cab",

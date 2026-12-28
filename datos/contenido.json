@@ -12524,7 +12524,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:47:29.436Z",
+   "updatedAt": "2026-12-28T19:48:39.185Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12533,6 +12533,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "2b3a1107-0445-4664-bf3a-bc2f28917ebf",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "A la cuarta , que tb es de Teno. Revisar si se ve muy igual o no",
+   "fileIds": [
+    "1a5a2a54-fecc-4d9d-98c7-33d4ff174c55"
+   ],
+   "createdAt": "2026-12-28T19:48:39.191Z"
+  },
   {
    "id": "90ee6993-3625-4e71-811a-4441aae2c6b2",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17050,6 +17060,16 @@
  ],
  "activity": [
   {
+   "id": "084e4dd1-613b-4c32-a5d5-bd002b441f17",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:48:39.194Z"
+  },
+  {
    "id": "3e270c58-325e-49b9-af28-f94dbcd84eaf",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18192,6 +18212,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d61fa90a-5c62-46a0-b922-6c58aaf59ac5",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: A la cuarta , que tb es de Teno. Revisar si se ve muy igual o no",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: A la cuarta , que tb es de Teno. Revisar si se ve muy igual o no",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:48:39.196Z"
+  },
+  {
+   "id": "132eab5c-10b9-49cb-8746-c7749c5f8ecb",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: A la cuarta , que tb es de Teno. Revisar si se ve muy igual o no",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: A la cuarta , que tb es de Teno. Revisar si se ve muy igual o no",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:48:39.196Z"
+  },
   {
    "id": "58a43612-04ba-45eb-b1e7-9e4e51a2a827",
    "to": "javi",
@@ -24061,8 +24111,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T19:47:01.585Z",
-   "hasta": "2026-12-28T19:47:01.581Z",
+   "at": "2026-12-28T19:48:39.190Z",
+   "hasta": "2026-12-28T19:48:39.185Z",
    "que": "comentario"
   },
   {

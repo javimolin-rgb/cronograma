@@ -11133,8 +11133,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T19:24:20.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-28T20:04:04.417Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -12533,6 +12533,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "920f1d57-88c0-47eb-b543-c6f9f8e7710d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Cambiar porfa esa imagen,  no tiene relación con el texto .",
+   "fileIds": [
+    "7498d9f9-7b7b-4cc1-a077-d249a5f65fb2"
+   ],
+   "createdAt": "2026-12-28T20:04:04.429Z"
+  },
   {
    "id": "ce3dbc0d-0574-4344-8e43-33359b755996",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17106,6 +17116,16 @@
  ],
  "activity": [
   {
+   "id": "d07965b7-95da-4fe5-8e99-2a7a34259ca0",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:04:04.436Z"
+  },
+  {
    "id": "a3b6da48-a08a-4eeb-9798-4c9857d33bc2",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18308,6 +18328,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "81aa7097-8159-4546-b852-fa4f2cc2c18e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Cambiar porfa esa imagen,  no tiene relación con el texto .",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Cambiar porfa esa imagen,  no tiene relación con el texto .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T20:04:04.438Z"
+  },
   {
    "id": "097248bb-41dc-4b2c-8a0b-cc3acd0d1b63",
    "to": "javi",
@@ -24341,9 +24376,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T19:58:18.757Z",
-   "hasta": "2026-12-28T19:24:20.000Z",
-   "que": "pieza"
+   "at": "2026-12-28T20:04:04.426Z",
+   "hasta": "2026-12-28T20:04:04.417Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",

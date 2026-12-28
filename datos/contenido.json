@@ -11041,7 +11041,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T16:17:00.400Z",
+   "updatedAt": "2026-12-28T16:42:39.952Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12226,6 +12226,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "5701bcb9-926a-4f09-9064-3bde7171db00",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Cambiar por esta frase inicial: Hay casas que siempre tienen espacio para uno más.",
+   "fileIds": [],
+   "createdAt": "2026-12-28T16:42:39.957Z"
+  },
   {
    "id": "acc1adf9-6b2e-47d6-a7b1-fb1e08fedbd5",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -16698,6 +16706,16 @@
  ],
  "activity": [
   {
+   "id": "5925fd49-7bac-4e10-a680-8d56dbf4628c",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T16:42:39.959Z"
+  },
+  {
    "id": "b75e4983-18b8-4189-a82f-bf2307b6b3a7",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -17705,6 +17723,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "77ae1b13-a73c-4124-b6e2-46f3d741f366",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Cambiar por esta frase inicial: Hay casas que siempre tienen espacio para uno má…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Cambiar por esta frase inicial: Hay casas que siempre tienen espacio para uno má…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T16:42:39.960Z"
+  },
   {
    "id": "d2cbcf46-5f9a-4ba1-b944-433f119e874d",
    "to": "javi",
@@ -23338,8 +23371,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T16:17:00.402Z",
-   "hasta": "2026-12-28T16:17:00.400Z",
+   "at": "2026-12-28T16:42:39.956Z",
+   "hasta": "2026-12-28T16:42:39.952Z",
    "que": "comentario"
   },
   {

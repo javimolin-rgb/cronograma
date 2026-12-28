@@ -1,0 +1,50 @@
+# Despierta al agente de Claude cuando Maca o Flavio dejan ajustes.
+# Espera 30 minutos desde su último comentario: si llega otro, la espera parte de nuevo.
+# No cambia nada del cronograma: solo lee.
+name: Agente de ajustes
+
+on:
+  push:
+    branches: [main]
+    paths: ['datos/contenido.json']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agente-ajustes
+  cancel-in-progress: true
+
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Ver si hay ajustes y cuánto falta
+        id: ver
+        run: node .github/scripts/esperar-ajustes.mjs >> "$GITHUB_OUTPUT"
+      - name: Esperar a que terminen de comentar
+        if: steps.ver.outputs.despertar == 'si'
+        run: sleep ${{ steps.ver.outputs.segundos }}
+      - name: Despertar al agente
+        if: steps.ver.outputs.despertar == 'si'
+        env:
+          AGENTE_URL: ${{ secrets.AGENTE_URL }}
+          AGENTE_TOKEN: ${{ secrets.AGENTE_TOKEN }}
+        run: |
+          if [ -z "$AGENTE_URL" ] || [ -z "$AGENTE_TOKEN" ]; then
+            echo "::notice::Faltan las claves AGENTE_URL y AGENTE_TOKEN: el agente no se activó."
+            exit 0
+          fi
+          curl --fail-with-body -sS -X POST "$AGENTE_URL" \
+            -H "Authorization: Bearer $AGENTE_TOKEN" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+            -H "anthropic-version: 2023-06-01" \
+            -H "Content-Type: application/json" \
+            -d '{"text":"Hay ajustes nuevos en el cronograma."}'

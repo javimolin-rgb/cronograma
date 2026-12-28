@@ -18154,13 +18154,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "mention",
    "text": "te mencionó en “La mesa larga”: @Maca subida la versión 2 de \"La mesa larga\", con tus ajustes: frase inicial nue…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Javi te mencionó: @Maca subida la versión 2 de \"La mesa larga\", con tus ajustes: frase inicial nue…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-28T19:24:20.000Z"
+   "createdAt": "2026-12-28T19:24:20.000Z",
+   "readAt": "2026-12-28T19:25:36.127Z"
   },
   {
    "id": "ed339c7b-0110-4510-926e-a558e8fbd6a5",
@@ -18169,13 +18170,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca subí el carrusel de fin de año con los ajustes: 7 láminas, sin meses, con…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca subí el carrusel de fin de año con los ajustes: 7 láminas, sin meses, con…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T19:23:57.000Z"
+   "createdAt": "2026-12-28T19:23:57.000Z",
+   "readAt": "2026-12-28T19:25:36.129Z"
   },
   {
    "id": "fbb2d3c7-9f13-4148-802c-01ff0f27a1ea",

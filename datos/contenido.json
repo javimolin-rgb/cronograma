@@ -11191,8 +11191,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T20:44:15.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-28T20:54:07.589Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -12624,6 +12624,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "644cabb6-02e1-4261-b72c-c95dd7a69d82",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Hola!!! Probemos el indie folk con la voz de Katty?",
+   "fileIds": [],
+   "createdAt": "2026-12-28T20:54:07.597Z"
+  },
   {
    "id": "61e1f25b-52e1-4774-9acb-756bc8e5f77b",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17270,6 +17278,16 @@
  ],
  "activity": [
   {
+   "id": "4bee4444-464e-4dd9-a6ce-366e26d551f0",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:54:07.600Z"
+  },
+  {
    "id": "0b14b8df-9e8d-4ab4-ab45-790bac5013f1",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18572,6 +18590,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "1a067957-7149-4c29-8b9a-ff839d58681c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Hola!!! Probemos el indie folk con la voz de Katty?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Hola!!! Probemos el indie folk con la voz de Katty?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T20:54:07.602Z"
+  },
   {
    "id": "24312b13-4d37-41b5-976a-dd380290f036",
    "to": "maca",
@@ -24748,9 +24781,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T20:47:35.518Z",
-   "hasta": "2026-12-28T20:44:15.000Z",
-   "que": "pieza"
+   "at": "2026-12-28T20:54:07.596Z",
+   "hasta": "2026-12-28T20:54:07.589Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",

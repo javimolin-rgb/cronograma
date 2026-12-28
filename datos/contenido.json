@@ -12524,7 +12524,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:48:39.185Z",
+   "updatedAt": "2026-12-28T19:49:44.615Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12533,6 +12533,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "bc46cb46-d11b-4ced-abde-a4fd93156125",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Te parece agregar después de ésta las imágenes de marzo y mayo que las encontré muy buenas",
+   "fileIds": [
+    "f8f08372-676a-4b6e-9a86-d1b5a916f12c"
+   ],
+   "createdAt": "2026-12-28T19:49:44.617Z"
+  },
   {
    "id": "2b3a1107-0445-4664-bf3a-bc2f28917ebf",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17060,6 +17070,16 @@
  ],
  "activity": [
   {
+   "id": "db590fa8-8e55-4f27-9296-2618ef35bceb",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:49:44.617Z"
+  },
+  {
    "id": "084e4dd1-613b-4c32-a5d5-bd002b441f17",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18212,6 +18232,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b7bd0d19-c062-4d42-9f3e-6927714f227c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Te parece agregar después de ésta las imágenes de marzo y mayo que las encontré …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Te parece agregar después de ésta las imágenes de marzo y mayo que las encontré …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:49:44.618Z"
+  },
+  {
+   "id": "adb5b3f4-577c-4c41-99b6-9b4c7bfe7c15",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Te parece agregar después de ésta las imágenes de marzo y mayo que las encontré …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Te parece agregar después de ésta las imágenes de marzo y mayo que las encontré …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:49:44.618Z"
+  },
   {
    "id": "d61fa90a-5c62-46a0-b922-6c58aaf59ac5",
    "to": "javi",
@@ -24111,8 +24161,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T19:48:39.190Z",
-   "hasta": "2026-12-28T19:48:39.185Z",
+   "at": "2026-12-28T19:49:44.617Z",
+   "hasta": "2026-12-28T19:49:44.615Z",
    "que": "comentario"
   },
   {

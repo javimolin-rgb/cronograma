@@ -12524,7 +12524,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:51:36.894Z",
+   "updatedAt": "2026-12-28T19:54:32.996Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12533,6 +12533,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "689daaac-874a-4ca0-9bb7-f7526ad865b4",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Se puede agregar una de pilotes en esto de detalles que hacen la diferencia.",
+   "fileIds": [],
+   "createdAt": "2026-12-28T19:54:33.000Z"
+  },
   {
    "id": "aea9d2d0-a5d6-4f5b-abe9-811d48f29f67",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17080,6 +17088,16 @@
  ],
  "activity": [
   {
+   "id": "7f0718a6-fe8a-4a7b-aa16-67a64b76ada3",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:54:33.000Z"
+  },
+  {
    "id": "f0f428b3-33da-4f2c-abeb-7d587ebeae62",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18252,6 +18270,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b38377a1-f944-4d54-8b98-a222df47b6e3",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Se puede agregar una de pilotes en esto de detalles que hacen la diferencia.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Se puede agregar una de pilotes en esto de detalles que hacen la diferencia.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:54:33.002Z"
+  },
+  {
+   "id": "494e63dc-d20c-4b90-af62-b05f8ead8b24",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Se puede agregar una de pilotes en esto de detalles que hacen la diferencia.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Se puede agregar una de pilotes en esto de detalles que hacen la diferencia.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:54:33.001Z"
+  },
   {
    "id": "72b2c80c-9bbe-409b-9e19-98761a5ca1b8",
    "to": "javi",
@@ -24211,8 +24259,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T19:51:36.896Z",
-   "hasta": "2026-12-28T19:51:36.894Z",
+   "at": "2026-12-28T19:54:32.998Z",
+   "hasta": "2026-12-28T19:54:32.996Z",
    "que": "comentario"
   },
   {

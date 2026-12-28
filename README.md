@@ -154,6 +154,10 @@ Nunca borra nada: solo repone. Una pieza eliminada se queda eliminada, y un arch
 
 Ahora cada revisión compara con **el último guardado que sí se alcanzó a revisar**, no con el anterior, así que los del medio quedan cubiertos igual. Con dos topes, porque una ventana muy larga se vuelve peligrosa —los movimientos del historial se guardan aparte a los 10 días, y el rescate de textos se apoya en ellos para saber si alguien borró algo a propósito—: no mira más atrás de 24 horas ni de 150 guardados, y si se pasa de ahí vuelve a comparar con el anterior de siempre.
 
+Y además **corre sola cada media hora**, no solo después de cada guardado. Hace falta porque con el equipo trabajando las revisiones por guardado se pisan entre ellas y pueden pasar horas sin que corra ninguna: el 28 de diciembre pasaron tres. La programada no compite con nadie —tiene su propia fila, los guardados no pueden cancelarla— y como compara con lo último revisado, cubre de una vez todo lo que haya quedado atrás.
+
+**No repone en silencio.** Cada vez que repone algo queda anotado en el historial de la pieza (*“repuso copy y la estructura: se había caído al guardar”*) y le llega un aviso a Javi, en la campana y al celular. Si eso empieza a saltar seguido quiere decir que algún teléfono está guardando con una copia vieja y conviene cerrar la app ahí y volver a abrirla. Antes reponía sin decir nada, así que había que ir a mirar los cambios del repositorio a mano para enterarse.
+
 ### Y para que el archivo no vuelva a crecer sin fin
 
 Todo vive en un solo archivo que se sube entero cada vez que alguien guarda, así que mientras más grande, más lento en el celular. Ahora hay una tarea que corre **sola todas las madrugadas** (5:17 de la mañana, cuando no hay nadie escribiendo) y guarda aparte lo que ya nadie mira:

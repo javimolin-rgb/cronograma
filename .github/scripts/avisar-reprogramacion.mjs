@@ -20,6 +20,7 @@
    ============================================================ */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { equipo, prefsDe as prefsDeDb, fmtShort, uid, PUSH_TITULO, PUSH_CUERPO } from './equipo.mjs';
 
 const DATOS = 'datos/contenido.json';
 // Dónde dejar la señal de que se crearon avisos. El flujo la mira para no
@@ -28,47 +29,13 @@ const SENAL = process.env.AVISOS_NUEVOS || '';
 
 const leer = (f, x) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return x; } };
 
-/* La configuración del equipo vive en config.js, que es un archivo del navegador.
-   Se lee sin ejecutarlo como código del repositorio: solo se saca el objeto. */
-function configuracion() {
-  try {
-    const txt = fs.readFileSync('config.js', 'utf8');
-    const i = txt.indexOf('{'), j = txt.lastIndexOf('}');
-    if (i < 0 || j < i) return null;
-    // eslint-disable-next-line no-new-func
-    return new Function('return (' + txt.slice(i, j + 1) + ')')();
-  } catch (e) { return null; }
-}
+const E = equipo();
+if (!E) { console.log('No se pudo leer config.js: no se avisa nada.'); process.exit(0); }
+const { P, esPersona, nombre, enlace } = E;
+const SUPERVISA = E.supervisa;
 
-const CFG = configuracion();
-if (!CFG) { console.log('No se pudo leer config.js: no se avisa nada.'); process.exit(0); }
-
-const P = CFG.PEOPLE || [];
-const esPersona = (id) => P.some((x) => x.id === id);
-const nombre = (id) => (P.find((x) => x.id === id) || {}).name || '';
-const SUPERVISA = (CFG.SUPERVISA || []).filter(esPersona);
-
-/* Los mismos valores por defecto que usa la app (DEFAULT_EV en app.js): si
-   alguien no tiene preferencias guardadas, recibe esto. */
-const DEFAULT_EV = {
-  tagged: { app: 1, push: 1 }, mention: { app: 1, push: 1 }, comment: { app: 1, push: 0 },
-  status: { app: 1, push: 0 }, reschedule: { app: 1, push: 1 }, update: { app: 1, push: 0 }, deadline: { app: 1, push: 0 },
-  reaccion: { app: 1, push: 0 }, supervision: { app: 1, push: 1 }
-};
-const MS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-const fmtShort = (s) => { const [y, m, d] = String(s).split('-').map(Number); return `${d} ${MS[m - 1]}`; };
-const PUSH_TITULO = 64, PUSH_CUERPO = 150;
-
-// La página publicada. Es donde abre la notificación al tocarla.
-const base = CFG.SITE_URL
-  || `https://${(CFG.GITHUB || {}).OWNER}.github.io/${(CFG.GITHUB || {}).REPO}/`;
-const enlace = (id) => `${base}#post=${id}`;
-
-/* Con qué versión se compara. Normalmente es el guardado anterior, pero el flujo
-   puede pedir una más atrás: cuando llegan guardados seguidos, GitHub deja una
-   sola corrida en espera y cancela las demás, así que hay guardados que ninguna
-   corrida alcanza a revisar. El flujo averigua cuál fue el último que SÍ se
-   revisó y lo pasa acá. */
+/* Con qué versión se compara: el último guardado que SÍ se alcanzó a revisar, que
+   no es siempre el anterior. Lo decide base-rescate.mjs y lo pasa el flujo. */
 const BASE = process.env.BASE_REF || 'HEAD~1';
 
 function versionAnterior() {
@@ -82,12 +49,7 @@ const ahora = leer(DATOS, null);
 const antes = versionAnterior();
 if (!ahora || !antes) { console.log('No hay con qué comparar: no se avisa nada.'); process.exit(0); }
 
-const prefsDe = (pid) => {
-  const p = (ahora.prefs || []).find((x) => x.id === pid) || {};
-  const events = {};
-  for (const k of Object.keys(DEFAULT_EV)) events[k] = Object.assign({}, DEFAULT_EV[k], (p.events || {})[k] || {});
-  return { events, silenciadas: p.silenciadas || [], seguidas: p.seguidas || [] };
-};
+const prefsDe = (pid) => prefsDeDb(ahora, pid);
 
 const porId = new Map((ahora.posts || []).map((p) => [p.id, p]));
 // lo que YA estaba antes de este guardado: sirve para distinguir lo que se
@@ -97,8 +59,6 @@ const avisosAntes = new Set((antes.notifications || []).map((x) => x && x.id).fi
 const nuevos = [];
 const detalle = [];
 const ts = new Date().toISOString();
-let n = 0;
-const uid = () => 'av_' + Date.now().toString(36) + '_' + (n++).toString(36) + Math.random().toString(36).slice(2, 8);
 
 for (const viejo of antes.posts || []) {
   const p = porId.get(viejo.id);
@@ -137,7 +97,7 @@ for (const viejo of antes.posts || []) {
   const deEstaPieza = [];
   // el movimiento, para que quede en el historial de la pieza
   if (!yaAnotado) deEstaPieza.push({ tabla: 'activity', fila: {
-    id: uid(), postId: p.id, postTitle: p.title, actor, type: 'reschedule', text: texto,
+    id: uid('av'), postId: p.id, postTitle: p.title, actor, type: 'reschedule', text: texto,
     meta: { from: viejo.date || null, to: p.date || null, fuera: true }, createdAt: ts
   } });
 
@@ -154,10 +114,10 @@ for (const viejo of antes.posts || []) {
     if (!ev || (!ev.app && !ev.push)) continue;
     avisados.push(pid);
     deEstaPieza.push({ tabla: 'notifications', fila: {
-      id: uid(), to: pid, from: actor, postId: p.id, type: 'reschedule',
+      id: uid('av'), to: pid, from: actor, postId: p.id, type: 'reschedule',
       text: `cambió la fecha de “${p.title}” a ${nd}`, read: false,
       inApp: !!ev.app, push: !!ev.push,
-      title: String(p.title || CFG.APP_NAME || 'Cronograma').trim().slice(0, PUSH_TITULO),
+      title: String(p.title || E.appName).trim().slice(0, PUSH_TITULO),
       body: `${quien} cambió la fecha a ${nd}`.slice(0, PUSH_CUERPO),
       url: enlace(p.id), createdAt: ts
     } });
@@ -170,10 +130,10 @@ for (const viejo of antes.posts || []) {
     if (!ev || (!ev.app && !ev.push)) continue;
     avisados.push(pid);
     deEstaPieza.push({ tabla: 'notifications', fila: {
-      id: uid(), to: pid, from: actor, postId: p.id, type: 'supervision',
+      id: uid('av'), to: pid, from: actor, postId: p.id, type: 'supervision',
       text: `en “${p.title}”: ${texto}`, read: false,
       inApp: !!ev.app, push: !!ev.push,
-      title: String(p.title || CFG.APP_NAME || 'Cronograma').trim().slice(0, PUSH_TITULO),
+      title: String(p.title || E.appName).trim().slice(0, PUSH_TITULO),
       body: `${quien} cambió la fecha a ${nd}`.slice(0, PUSH_CUERPO),
       url: enlace(p.id), createdAt: ts
     } });

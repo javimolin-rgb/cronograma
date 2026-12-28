@@ -27,10 +27,17 @@
        “editó copy” y entonces esto no lo toca.
 
    Nunca borra nada: solo repone.
+
+   Y lo deja dicho: cada vez que repone algo, se lo avisa a quien
+   administra (en la campana y al celular) y lo anota en el historial
+   de la pieza. Antes reponía en silencio, así que si un teléfono
+   estaba pisando el trabajo de otro no se enteraba nadie: había que
+   ir a mirar los commits a mano.
    ============================================================ */
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { equipo, prefsDe, uid, PUSH_TITULO, PUSH_CUERPO } from './equipo.mjs';
 
 const RAIZ = process.cwd();
 const DATOS = path.join(RAIZ, 'datos/contenido.json');
@@ -81,6 +88,9 @@ const vacio = (v) => v == null || v === '' || (typeof v === 'string' && !v.trim(
 
 let archivos = 0, filas = 0, textos = 0;
 const detalle = [];
+// qué se repuso en cada pieza, para anotarlo en su historial
+const porPieza = new Map();
+const anotarEn = (p, que) => porPieza.set(p.id, (porPieza.get(p.id) || []).concat([que]));
 
 /* --- archivos que se cayeron de una pieza --- */
 const porId = new Map(ahora.posts.map((p) => [p.id, p]));
@@ -95,6 +105,7 @@ for (const viejo of antes.posts || []) {
   p.files = (p.files || []).concat(faltan);
   archivos += faltan.length;
   detalle.push(`${faltan.length} en “${p.title}”: ${faltan.map((f) => f.name).join(', ')}`);
+  anotarEn(p, `${faltan.length} archivo${faltan.length === 1 ? '' : 's'}`);
 }
 
 /* --- textos de una pieza que quedaron en blanco sin que nadie los editara --- */
@@ -116,6 +127,7 @@ for (const viejo of antes.posts || []) {
   if (!repuestos.length) continue;
   textos += repuestos.length;
   detalle.push(`${repuestos.join(' y ')} en “${p.title}”`);
+  anotarEn(p, repuestos.join(' y '));
 }
 
 /* --- comentarios, movimientos y avisos que se cayeron --- */
@@ -131,5 +143,48 @@ for (const t of TABLAS) {
 }
 
 if (!archivos && !filas && !textos) { console.log('Nada que rescatar.'); process.exit(0); }
+
+/* --- que no quede en silencio --- */
+const ts = new Date().toISOString();
+let avisados = 0;
+const E = equipo(RAIZ);
+if (E) {
+  // en el historial de cada pieza, para que se vea ahí mismo qué volvió
+  for (const [pid, cosas] of porPieza) {
+    const p = porId.get(pid);
+    if (!p) continue;
+    ahora.activity = ahora.activity || [];
+    ahora.activity.unshift({
+      id: uid('rc'), postId: p.id, postTitle: p.title, actor: 'sistema', type: 'rescate',
+      text: `repuso ${cosas.join(' y ')}: se había caído al guardar`,
+      meta: { rescate: true }, createdAt: ts
+    });
+  }
+  /* y un aviso a quien administra, que es quien puede hacer algo al respecto:
+     que esto salte seguido significa que algún teléfono está guardando con una
+     copia vieja y conviene que lo cierre y lo vuelva a abrir. */
+  const resumen = detalle.join(' · ');
+  for (const pid of E.admins) {
+    const ev = prefsDe(ahora, pid).events.supervision;
+    if (!ev || (!ev.app && !ev.push)) continue;
+    const una = porPieza.size === 1 ? porId.get([...porPieza.keys()][0]) : null;
+    ahora.notifications = ahora.notifications || [];
+    ahora.notifications.unshift({
+      id: uid('rc'), to: pid, from: 'sistema', postId: una ? una.id : null, type: 'supervision',
+      text: `se repuso lo que se cayó al guardar: ${resumen}`, read: false,
+      inApp: !!ev.app, push: !!ev.push,
+      title: String((una && una.title) || E.appName).trim().slice(0, PUSH_TITULO),
+      body: `Se repuso ${resumen}`.slice(0, PUSH_CUERPO),
+      url: E.enlace(una ? una.id : null), createdAt: ts
+    });
+    avisados++;
+  }
+}
+
 escribir(DATOS, ahora);
+/* La señal de que hay avisos recién creados. El flujo la mira para no ponerle
+   [skip ci] al commit: si no, el aviso se queda esperando al guardado siguiente. */
+if (avisados && process.env.AVISOS_NUEVOS) {
+  fs.writeFileSync(process.env.AVISOS_NUEVOS, JSON.stringify({ detalle }, null, 1) + '\n');
+}
 console.log('Rescatado: ' + detalle.join(' · '));

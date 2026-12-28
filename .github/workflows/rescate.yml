@@ -15,13 +15,24 @@ on:
   push:
     branches: [main]
     paths: ['datos/contenido.json']
+  # Cada media hora, pase lo que pase. Hace falta porque las revisiones por
+  # guardado se pisan entre ellas: cuando llegan guardados seguidos, GitHub deja
+  # una sola en espera y cancela las demás, y con el equipo trabajando pueden
+  # pasar horas sin que corra ninguna (el 28 de diciembre pasaron tres). Esta no
+  # compite con nadie, y como compara con lo último revisado, cubre de una vez
+  # todo lo que haya quedado atrás. En minutos fuera de la hora en punto y de la
+  # media, que es cuando GitHub va más cargado y retrasa lo programado.
+  schedule:
+    - cron: '13,43 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Una fila por tipo de disparo: así las revisiones por guardado se siguen
+# turnando entre ellas, pero no pueden cancelar a la programada.
 concurrency:
-  group: rescate
+  group: rescate-${{ github.event_name }}
   cancel-in-progress: false
 
 jobs:

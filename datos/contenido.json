@@ -12050,11 +12050,76 @@
   },
   {
    "title": "Un año en Neorigen (fin de año)",
-   "caption": "",
-   "notes": "Pedido de Maca y Flavio (audio del 23-12) para la semana de Año Nuevo; ocupa el lugar de los tijerales. Un recorrido por lo que fue el año de Neorigen, con muchas fotos, dinámico y entretenido, que cierre deseando lo mejor para el año que viene. Más vivencia que un \"Feliz Año Nuevo\" de celebración. Falta definir formato y elegir las fotos.",
+   "caption": "Un año se puede contar en meses. Nosotros lo contamos en casas 🌿\n\nEn enero, los primeros muros entre los árboles. En septiembre, esa misma casa ya abría sus ventanales al bosque. Y entremedio, otras obras, otros paisajes y muchas manos trabajando.\n\nGracias a las familias que nos confiaron su terreno y a cada persona que construyó con nosotros este 2026.\n\n¿Tu casa es parte de los planes para 2027? Conversemos. Escríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #CasasPrediseñadas #CasasSustentables #ConstruirEnChile",
+   "notes": "Pedido de Maca y Flavio (audio del 23-12) para la semana de Año Nuevo; ocupa el lugar de los tijerales. Un recorrido por lo que fue el año de Neorigen, con muchas fotos, dinámico y entretenido, que cierre deseando lo mejor para el año que viene. Más vivencia que un \"Feliz Año Nuevo\" de celebración. Falta definir formato y elegir las fotos. | Propuesta del 28-12: carrusel de 9 láminas con fotos reales de obra; cada mes corresponde a la fecha de la foto. No se nombran lugares ni clientes. Falta definir la hora.",
    "hashtags": "",
    "guion": "",
-   "guionTabla": null,
+   "guionTabla": {
+    "cols": [
+     "Lámina",
+     "Imagen",
+     "Texto en pantalla"
+    ],
+    "filas": [
+     [
+      "01 · Portada",
+      "La misma casa en enero, marzo, mayo y septiembre, en cuatro franjas que suben",
+      "Así se construyó nuestro 2026 · Desliza →"
+     ],
+     [
+      "02 · Enero",
+      "Primeros muros entre los árboles",
+      "Enero"
+     ],
+     [
+      "03 · Marzo",
+      "La misma casa, estructura y techumbre",
+      "Marzo"
+     ],
+     [
+      "04 · Mayo",
+      "La misma casa, con la terraza",
+      "Mayo"
+     ],
+     [
+      "05 · Julio",
+      "Fachada y ventanal con vista al agua",
+      "Julio"
+     ],
+     [
+      "06 · Agosto",
+      "Pilotes y vigas de otra obra",
+      "Agosto"
+     ],
+     [
+      "07 · Septiembre",
+      "La casa de enero, con sus ventanales",
+      "Septiembre"
+     ],
+     [
+      "08 · Octubre y noviembre",
+      "Sierra y revestimiento interior",
+      "Octubre · Noviembre"
+     ],
+     [
+      "09 · Cierre",
+      "Una mano abre la ventana (foto del 23-12) + logo",
+      "Que en 2027 abras la ventana de tu propia casa."
+     ]
+    ],
+    "ids": [
+     "295267f3-3a55-48e3-b0f6-97818df0140a",
+     "89d24cc0-1334-4725-9e66-0bc5eb897ace",
+     "e3a2d382-f8c2-478b-9c03-a0c09bfda630",
+     "1a800335-208e-4c0d-8a87-7ba390eeeab2",
+     "88f544b1-1edc-41cd-8460-02e77f29029e",
+     "6a6bfc35-abe0-4363-bb84-046c20017f9b",
+     "b4c24d84-b4f0-47ab-bf91-4da8b5db6499",
+     "5baa4f80-b8ff-46ba-b584-69ddbe61c83b",
+     "d52de5f0-fca6-468d-a351-ed2354fd9562"
+    ],
+    "voz": -1
+   },
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
@@ -12062,7 +12127,7 @@
    "date": "2026-12-30",
    "inicio": "2026-12-23",
    "format": "carrusel",
-   "status": "idea",
+   "status": "revision",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -12217,11 +12282,11 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T15:50:20.451Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-28T15:51:03.000Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-23T15:25:10.000Z",
+   "statusChangedAt": "2026-12-28T15:49:03.000Z",
    "publishedAt": null
   }
  ],

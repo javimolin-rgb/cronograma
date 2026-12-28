@@ -11133,7 +11133,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T20:09:19.460Z",
+   "updatedAt": "2026-12-28T20:12:27.167Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12533,6 +12533,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "38be78fb-3bd8-49df-a820-f793969e724d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Los textos que modifiqué están ok, eran esos dos",
+   "fileIds": [],
+   "createdAt": "2026-12-28T20:12:27.181Z"
+  },
   {
    "id": "4485f73f-492f-44b9-81f2-659415bdde48",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17140,6 +17148,16 @@
  ],
  "activity": [
   {
+   "id": "ceaa00c1-873c-4a31-a502-e8be0eacba7f",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:12:27.181Z"
+  },
+  {
    "id": "8f3c9789-7086-499a-9015-4b0fd65b8ecd",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18382,6 +18400,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fb5252ff-dd59-4067-a620-a128c79ed6fe",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Los textos que modifiqué están ok, eran esos dos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Los textos que modifiqué están ok, eran esos dos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T20:12:27.184Z"
+  },
   {
    "id": "b50e1fc8-f868-4168-996c-4eab3258cf5c",
    "to": "javi",
@@ -24484,8 +24517,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T20:09:19.469Z",
-   "hasta": "2026-12-28T20:09:19.460Z",
+   "at": "2026-12-28T20:12:27.179Z",
+   "hasta": "2026-12-28T20:12:27.167Z",
    "que": "comentario"
   },
   {

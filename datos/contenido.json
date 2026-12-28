@@ -588,10 +588,25 @@
      "type": "image/webp",
      "size": 300422,
      "orden": 10
+    },
+    {
+     "id": "b41e33a3-1641-4a21-85bc-3691d45e8eba",
+     "by": "javi",
+     "at": "2026-12-28T15:47:01.262Z",
+     "base": "cartel-neorigen-peumo-bosque-270x150",
+     "version": 1,
+     "shaOrigen": "7be4556a4e5d26bd3f726c3925cbf5297bc27a80",
+     "name": "cartel-neorigen-peumo-bosque-270x150-v1.webp",
+     "path": "archivos/sin-proyecto/cartel-neorigen-peumo-bosque-270x150-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/sin-proyecto/cartel-neorigen-peumo-bosque-270x150-v1.webp",
+     "sha": "32aeb1d6bf149d1c33b3264dafcee7d30ff36e8e",
+     "type": "image/webp",
+     "size": 290766,
+     "extra": true
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-22T13:43:26.687Z",
+   "updatedAt": "2026-12-28T15:47:01.262Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -16430,6 +16445,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "fa224662-c8b1-4f37-a125-98274b8162d4",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-28T15:47:01.278Z"
+  },
   {
    "id": "11abee0f-a710-4b5e-b155-083160d977a2",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",

@@ -10974,7 +10974,15 @@
     ],
     "voz": 3
    },
-   "guionNotas": [],
+   "guionNotas": [
+    {
+     "id": "3363e169-91f5-4d0d-a04c-0054af7d5086",
+     "fila": "35b4e1f6-25b3-4442-b924-c7d385636aea",
+     "text": "Hay casas que siempre tienen espacio para uno más",
+     "by": "maca",
+     "at": "2026-12-28T16:46:54.951Z"
+    }
+   ],
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "",
@@ -11041,7 +11049,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T16:42:39.952Z",
+   "updatedAt": "2026-12-28T16:46:56.222Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -16714,6 +16722,16 @@
  ],
  "activity": [
   {
+   "id": "205a6f7f-2faa-4081-8b2e-877f516a07fb",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "edit",
+   "text": "editó los comentarios de la estructura",
+   "meta": null,
+   "createdAt": "2026-12-28T16:46:56.234Z"
+  },
+  {
    "id": "6aa26fd4-6556-45fa-ba4e-fb3f5e301735",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17754,6 +17772,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "94394442-8fc7-4b9b-b3f8-acf3cd18c162",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "en “La mesa larga”: editó los comentarios de la estructura",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca editó los comentarios de la estructura",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T16:46:56.237Z"
+  },
   {
    "id": "d414edc9-2338-49e0-ae87-07a53efe5009",
    "to": "flavio",

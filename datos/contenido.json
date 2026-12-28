@@ -11205,7 +11205,7 @@
    "date": "2027-01-20",
    "inicio": "2026-12-24",
    "format": "reel",
-   "status": "idea",
+   "status": "diseno",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11236,9 +11236,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T18:19:53.000Z",
+   "updatedAt": "2026-12-28T19:13:31.739Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-11-18T20:20:22.500Z",
+   "statusChangedAt": "2026-12-28T19:13:31.739Z",
    "publishedAt": null
   },
   {
@@ -16774,6 +16774,19 @@
  ],
  "activity": [
   {
+   "id": "e86125e1-0c0b-4a05-9ac2-43fb47fe075f",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Idea a En diseño",
+   "meta": {
+    "from": "idea",
+    "to": "diseno"
+   },
+   "createdAt": "2026-12-28T19:13:31.740Z"
+  },
+  {
    "id": "2788dc6d-4783-4c92-8613-55c6455ce4f8",
    "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
    "postTitle": "¿Cuánto demora construir tu casa?",
@@ -17803,6 +17816,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6ca9abe4-f1a4-4b48-a4c0-3f67ea44835d",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "status",
+   "text": "movió “La siesta de enero” a En diseño",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "La siesta de enero",
+   "body": "Javi la movió a En diseño",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-28T19:13:31.740Z"
+  },
   {
    "id": "6afd8932-1345-4cf9-9646-86f761a7478e",
    "to": "maca",

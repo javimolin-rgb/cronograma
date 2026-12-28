@@ -12509,8 +12509,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:23:57.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-28T19:47:01.581Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -12518,6 +12518,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "90ee6993-3625-4e71-811a-4441aae2c6b2",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Ver si se puede poner más azul el cielo y verificar si  se parece mucho a otra portada subida hace poco.",
+   "fileIds": [
+    "c570de9e-0835-4295-b021-3bf528eafd72"
+   ],
+   "createdAt": "2026-12-28T19:47:01.587Z"
+  },
   {
    "id": "8794ac4b-72a0-465d-8c7d-cf9390dd5b23",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17025,6 +17035,16 @@
  ],
  "activity": [
   {
+   "id": "90bcea64-c628-4f09-aeb1-607cd5fa07d5",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:47:01.590Z"
+  },
+  {
    "id": "59085dfe-953a-4ccd-8813-12c53cb43bcb",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18147,6 +18167,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "58a43612-04ba-45eb-b1e7-9e4e51a2a827",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Ver si se puede poner más azul el cielo y verificar si  se parece mucho a otra p…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Ver si se puede poner más azul el cielo y verificar si  se parece mucho a otra p…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:47:01.591Z"
+  },
+  {
+   "id": "84236f12-9041-4ead-b75b-081bd796cc1a",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Ver si se puede poner más azul el cielo y verificar si  se parece mucho a otra p…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Ver si se puede poner más azul el cielo y verificar si  se parece mucho a otra p…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:47:01.591Z"
+  },
   {
    "id": "9dff0979-357b-44bf-82ce-c083da1fdf59",
    "to": "maca",
@@ -23986,9 +24036,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T19:26:59.629Z",
-   "hasta": "2026-12-28T19:23:57.000Z",
-   "que": "pieza"
+   "at": "2026-12-28T19:47:01.585Z",
+   "hasta": "2026-12-28T19:47:01.581Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

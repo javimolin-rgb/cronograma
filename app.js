@@ -665,6 +665,34 @@ function textosCambiados(viejo, nuevo) {
 const listaY = (arr) => arr.length < 2 ? (arr[0] || '') : arr.slice(0, -1).join(', ') + ' y ' + arr[arr.length - 1];
 const sameJ = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
 
+/* Tres copias de la misma pieza: la que abrí (la base), la que estoy guardando (la mía)
+   y la que hay guardada AHORA, que se relee sola cada 45 segundos. Si entremedio otra
+   persona —o yo desde otro teléfono— cambió algo, solo se escriben los campos que YO
+   toqué y el resto queda como está guardado.
+
+   Sin esto se guardaba la pieza entera: una pestaña abierta desde antes volvía a
+   escribir su copia vieja y borraba el copy, la estructura o el estado que había
+   dejado otro. Pasó el 28 de diciembre con “Un año en Neorigen”: el copy y la
+   estructura se perdieron dos veces en tres minutos. Las listas de archivos ya se
+   juntaban (ver `fusionar` en store.js); lo que faltaba era esto, el texto. */
+function rebasarSobreGuardada(base, mia) {
+  const actual = S.db.posts.find((x) => x.id === mia.id);
+  if (!base || !actual || actual === base) return { old: base || actual || null, d: mia };
+  // nadie la tocó desde que la abrí: se guarda tal cual
+  if (String(actual.updatedAt || '') <= String(base.updatedAt || '')) return { old: actual, d: mia };
+  const fuera = new Set(['id', 'updatedAt', 'updatedBy']);
+  const out = clone(actual), mios = [];
+  for (const k of new Set(Object.keys(base).concat(Object.keys(mia)))) {
+    if (fuera.has(k) || sameJ(mia[k], base[k])) continue;   // no lo toqué: manda lo guardado
+    out[k] = mia[k]; mios.push(k);                          // lo cambié yo: manda lo mío
+  }
+  const suyos = CONTENT_FIELDS.filter((k) => !sameJ(actual[k], base[k]) && !mios.includes(k));
+  if (suyos.length) {
+    const quien = person(actual.updatedBy).name;
+    setTimeout(() => toast(`${quien} cambió ${suyos.map((k) => FIELD_LABEL[k] || k).join(', ')} mientras la tenías abierta: se respetó lo suyo`, 6000), 300);
+  }
+  return { old: actual, d: out, rebasada: true };
+}
 async function commitPost(old, p) {
   const me = S.me.id, at = nowISO(), isNew = !old;
   p.updatedAt = at; p.updatedBy = me;
@@ -4472,7 +4500,10 @@ async function saveEditor() {
   const comPendiente = (ED.comment || '').trim();
   const comFiles = (ED.comFiles || []).filter((x) => archivoDeComentario(x, d));
   const hayComentario = !!(ED.old && (comPendiente || comFiles.length));
-  try { await commitPost(ED.old, d); } catch (e) { if (btn) btn.disabled = false; return; }
+  const reb = rebasarSobreGuardada(ED.old, d);
+  try { await commitPost(reb.old, reb.d); } catch (e) { if (btn) btn.disabled = false; return; }
+  // lo recién guardado pasa a ser la base: si se vuelve a guardar, se compara contra esto
+  if (ED) ED.old = S.db.posts.find((x) => x.id === reb.d.id) || ED.old;
   if (hayComentario) {
     try {
       await comentar(S.db.posts.find((p) => p.id === d.id) || d, comPendiente, comFiles);
@@ -5203,7 +5234,9 @@ async function enviarAviso() {
     d.title = d.title.trim();
     if (A.revision && d.status !== A.destino) d.status = A.destino;
     A.para.forEach((x) => { if (!d.assignees.includes(x)) d.assignees.push(x); });
-    await commitPost(ED.old, d);
+    const reb = rebasarSobreGuardada(ED.old, d);
+    await commitPost(reb.old, reb.d);
+    ED.old = S.db.posts.find((x) => x.id === reb.d.id) || ED.old;
     // 2) el aviso directo, al celular y a la campana
     const msg = (A.msg || '').trim();
     const nArch = ED.subidos || 0;

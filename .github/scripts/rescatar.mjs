@@ -18,6 +18,13 @@
        la copia; si la copia está, no fue a propósito.)
      · un COMENTARIO, un MOVIMIENTO o un AVISO que desapareció sin
        que se haya borrado su pieza → vuelve.
+     · un TEXTO de la pieza (el copy, la estructura, el guión, las
+       notas, el título) que TENÍA algo y quedó VACÍO sin que nadie
+       anotara en el historial que lo editó → vuelve. Esto pasó el
+       28 de diciembre con “Un año en Neorigen”: el copy y la
+       estructura se perdieron dos veces en tres minutos. Borrar un
+       texto a propósito sigue funcionando, porque la app anota
+       “editó copy” y entonces esto no lo toca.
 
    Nunca borra nada: solo repone.
    ============================================================ */
@@ -54,7 +61,18 @@ if (fs.existsSync(HIST)) {
   }
 }
 
-let archivos = 0, filas = 0;
+/* Los textos que se vigilan y cómo los nombra el historial cuando alguien los
+   edita a propósito. Si el nombre aparece en un movimiento posterior a la versión
+   anterior, el vaciado fue a propósito y no se repone. */
+const TEXTOS = {
+  title: 'título', caption: 'copy', guion: 'guión', guionTabla: 'la estructura',
+  guionNotas: 'los comentarios de la estructura', notes: 'notas', hashtags: 'hashtags'
+};
+const vacio = (v) => v == null || v === '' || (typeof v === 'string' && !v.trim())
+  || (Array.isArray(v) && !v.length)
+  || (typeof v === 'object' && !Array.isArray(v) && !Object.keys(v).length);
+
+let archivos = 0, filas = 0, textos = 0;
 const detalle = [];
 
 /* --- archivos que se cayeron de una pieza --- */
@@ -72,6 +90,27 @@ for (const viejo of antes.posts || []) {
   detalle.push(`${faltan.length} en “${p.title}”: ${faltan.map((f) => f.name).join(', ')}`);
 }
 
+/* --- textos de una pieza que quedaron en blanco sin que nadie los editara --- */
+for (const viejo of antes.posts || []) {
+  const p = porId.get(viejo.id);
+  if (!p) continue;
+  // lo que se anotó en el historial DESPUÉS de la versión anterior de esta pieza
+  const desde = String(viejo.updatedAt || '');
+  const anotado = (ahora.activity || [])
+    .filter((a) => a && a.postId === p.id && a.type === 'edit' && String(a.createdAt || '') >= desde)
+    .map((a) => String(a.text || '')).join(' · ');
+  const repuestos = [];
+  for (const [campo, nombre] of Object.entries(TEXTOS)) {
+    if (vacio(viejo[campo]) || !vacio(p[campo])) continue;   // no había nada, o sigue habiendo
+    if (anotado.includes(nombre)) continue;                  // lo editó alguien a propósito
+    p[campo] = viejo[campo];
+    repuestos.push(nombre);
+  }
+  if (!repuestos.length) continue;
+  textos += repuestos.length;
+  detalle.push(`${repuestos.join(' y ')} en “${p.title}”`);
+}
+
 /* --- comentarios, movimientos y avisos que se cayeron --- */
 const vivas = new Set(ahora.posts.map((p) => p.id));
 for (const t of TABLAS) {
@@ -84,6 +123,6 @@ for (const t of TABLAS) {
   detalle.push(`${faltan.length} ${t}`);
 }
 
-if (!archivos && !filas) { console.log('Nada que rescatar.'); process.exit(0); }
+if (!archivos && !filas && !textos) { console.log('Nada que rescatar.'); process.exit(0); }
 escribir(DATOS, ahora);
 console.log('Rescatado: ' + detalle.join(' · '));

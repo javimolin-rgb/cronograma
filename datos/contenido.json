@@ -17779,13 +17779,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "supervision",
    "text": "en “La mesa larga”: editó los comentarios de la estructura",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Maca editó los comentarios de la estructura",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-28T16:46:56.237Z"
+   "createdAt": "2026-12-28T16:46:56.237Z",
+   "readAt": "2026-12-28T16:47:38.785Z"
   },
   {
    "id": "d414edc9-2338-49e0-ae87-07a53efe5009",
@@ -17854,13 +17855,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "supervision",
    "text": "comentó en “La mesa larga”: Cambiar por esta frase inicial: Hay casas que siempre tienen espacio para uno má…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Maca comentó: Cambiar por esta frase inicial: Hay casas que siempre tienen espacio para uno má…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-28T16:42:39.960Z"
+   "createdAt": "2026-12-28T16:42:39.960Z",
+   "readAt": "2026-12-28T16:47:38.785Z"
   },
   {
    "id": "d2cbcf46-5f9a-4ba1-b944-433f119e874d",
@@ -17869,13 +17871,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "supervision",
    "text": "comentó en “La mesa larga”: Gracias!!! Ahhh. Claro. Falta la mesa , etc, jaja. \nCambiar : para cuantos es tu…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Maca comentó: Gracias!!! Ahhh. Claro. Falta la mesa , etc, jaja. \nCambiar : para cuantos es tu…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-28T16:17:00.405Z"
+   "createdAt": "2026-12-28T16:17:00.405Z",
+   "readAt": "2026-12-28T16:47:38.785Z"
   },
   {
    "id": "f7250c25-3801-4bef-8950-e1e19d43d554",

@@ -12524,7 +12524,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:49:44.615Z",
+   "updatedAt": "2026-12-28T19:51:36.894Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12533,6 +12533,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "aea9d2d0-a5d6-4f5b-abe9-811d48f29f67",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "La imagen de la ventana cambiarla, es de un “ arreglo” . La de la reja limpiar.",
+   "fileIds": [
+    "8810b5e6-68b3-44e7-bf97-76c586405612"
+   ],
+   "createdAt": "2026-12-28T19:51:36.896Z"
+  },
   {
    "id": "bc46cb46-d11b-4ced-abde-a4fd93156125",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17070,6 +17080,16 @@
  ],
  "activity": [
   {
+   "id": "f0f428b3-33da-4f2c-abeb-7d587ebeae62",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:51:36.901Z"
+  },
+  {
    "id": "db590fa8-8e55-4f27-9296-2618ef35bceb",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18232,6 +18252,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "72b2c80c-9bbe-409b-9e19-98761a5ca1b8",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: La imagen de la ventana cambiarla, es de un “ arreglo” . La de la reja limpiar.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: La imagen de la ventana cambiarla, es de un “ arreglo” . La de la reja limpiar.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:51:36.901Z"
+  },
+  {
+   "id": "f8c79548-cc2c-4a84-b5e0-b2deccbcd94d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: La imagen de la ventana cambiarla, es de un “ arreglo” . La de la reja limpiar.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: La imagen de la ventana cambiarla, es de un “ arreglo” . La de la reja limpiar.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:51:36.901Z"
+  },
   {
    "id": "b7bd0d19-c062-4d42-9f3e-6927714f227c",
    "to": "javi",
@@ -24161,8 +24211,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T19:49:44.617Z",
-   "hasta": "2026-12-28T19:49:44.615Z",
+   "at": "2026-12-28T19:51:36.896Z",
+   "hasta": "2026-12-28T19:51:36.894Z",
    "que": "comentario"
   },
   {

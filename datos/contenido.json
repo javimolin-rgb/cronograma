@@ -12062,7 +12062,7 @@
    "date": "2026-12-30",
    "inicio": "2026-12-23",
    "format": "carrusel",
-   "status": "idea",
+   "status": "revision",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -12217,11 +12217,11 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T16:45:35.396Z",
+   "updatedAt": "2026-12-28T16:45:40.815Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-23T15:25:10.000Z",
+   "statusChangedAt": "2026-12-28T16:45:40.815Z",
    "publishedAt": null
   }
  ],
@@ -16714,6 +16714,19 @@
  ],
  "activity": [
   {
+   "id": "6aa26fd4-6556-45fa-ba4e-fb3f5e301735",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Idea a En revisión",
+   "meta": {
+    "from": "idea",
+    "to": "revision"
+   },
+   "createdAt": "2026-12-28T16:45:40.816Z"
+  },
+  {
    "id": "075cbde7-a59b-4fcd-80d9-518498625aa4",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17741,6 +17754,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d414edc9-2338-49e0-ae87-07a53efe5009",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "status",
+   "text": "movió “Un año en Neorigen (fin de año)” a En revisión",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi la movió a En revisión",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T16:45:40.816Z"
+  },
+  {
+   "id": "08cbf389-73ce-4190-9c0b-4b0a919285f7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "status",
+   "text": "movió “Un año en Neorigen (fin de año)” a En revisión",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi la movió a En revisión",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T16:45:40.816Z"
+  },
   {
    "id": "f7af6dcc-8483-4470-9def-7c8ea4ca86e2",
    "to": "flavio",

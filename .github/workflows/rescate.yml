@@ -88,4 +88,10 @@ jobs:
             sleep 4
             intento=$((intento + 1))
           done
-          echo "no se pudo esta vez"
+          # Tres intentos y no se pudo guardar. Esto TIENE que fallar: si saliera
+          # bien, esta corrida quedaría anotada como buena y la revisión siguiente
+          # daría por revisado todo lo que esta no alcanzó a arreglar. Fallando,
+          # la próxima vuelve a mirar desde el último guardado que sí se revisó,
+          # y además GitHub avisa por correo de que el flujo falló.
+          echo "::error::No se pudo guardar lo que había que reponer, después de 3 intentos. Queda pendiente para la revisión siguiente."
+          exit 1

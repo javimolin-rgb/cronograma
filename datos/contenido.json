@@ -17898,13 +17898,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "mention",
    "text": "te mencionó en “La siesta de enero”: @Maca subida la primera propuesta de \"La siesta de enero\", con voz, y su portada…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi te mencionó: @Maca subida la primera propuesta de \"La siesta de enero\", con voz, y su portada…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-28T19:18:07.000Z"
+   "createdAt": "2026-12-28T19:18:07.000Z",
+   "readAt": "2026-12-28T19:22:04.381Z"
   },
   {
    "id": "6ca9abe4-f1a4-4b48-a4c0-3f67ea44835d",
@@ -17913,13 +17914,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "status",
    "text": "movió “La siesta de enero” a En diseño",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "La siesta de enero",
    "body": "Javi la movió a En diseño",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-28T19:13:31.740Z"
+   "createdAt": "2026-12-28T19:13:31.740Z",
+   "readAt": "2026-12-28T19:22:04.382Z"
   },
   {
    "id": "6afd8932-1345-4cf9-9646-86f761a7478e",
@@ -17928,13 +17930,14 @@
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
    "type": "status",
    "text": "movió “Una casa entre los árboles (fotos Roblería)” a Publicado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Una casa entre los árboles (fotos Roblería)",
    "body": "Javi la movió a Publicado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
-   "createdAt": "2026-12-28T19:08:01.362Z"
+   "createdAt": "2026-12-28T19:08:01.362Z",
+   "readAt": "2026-12-28T19:22:04.382Z"
   },
   {
    "id": "44c6541a-495c-4872-8321-215611d046b6",
@@ -17943,14 +17946,15 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "zumbido",
    "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi está esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-28T19:06:31.007Z"
+   "createdAt": "2026-12-28T19:06:31.007Z",
+   "readAt": "2026-12-28T19:22:04.382Z"
   },
   {
    "id": "b1da39e1-facc-45ef-8155-07c57dbe8e01",
@@ -23135,8 +23139,7 @@
     "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
     "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
     "549a3272-d695-4f76-9011-a252831ac96c",
-    "323a4823-a2d6-4dcf-ba09-8d0f60536507",
-    "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    "323a4823-a2d6-4dcf-ba09-8d0f60536507"
    ],
    "seguidas": []
   },

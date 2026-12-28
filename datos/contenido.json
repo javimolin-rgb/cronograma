@@ -12217,7 +12217,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T15:52:03.070Z",
+   "updatedAt": "2026-12-28T15:54:23.536Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12226,6 +12226,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "ffe47ba8-69d6-469e-96bf-407e1019737b",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "@Maca ahora quieres hacerlo reel en vez de carrusel?",
+   "fileIds": [],
+   "createdAt": "2026-12-28T15:54:23.536Z"
+  },
   {
    "id": "4fba61c8-a161-463c-9e25-39e86ae9a0b8",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -16666,6 +16674,16 @@
  ],
  "activity": [
   {
+   "id": "9937513b-0f93-4adc-a741-9cab206e39d2",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T15:54:23.538Z"
+  },
+  {
    "id": "857c29e2-cbd8-4cf9-bce1-6c836c05a585",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17633,6 +17651,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "af559c1e-3c54-468d-b3a4-823894e47954",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: @Maca ahora quieres hacerlo reel en vez de carrusel?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi comentó: @Maca ahora quieres hacerlo reel en vez de carrusel?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T15:54:23.538Z"
+  },
+  {
+   "id": "f080cb02-6725-4cdf-a1a4-55d07f4c7f30",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca ahora quieres hacerlo reel en vez de carrusel?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi te mencionó: @Maca ahora quieres hacerlo reel en vez de carrusel?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T15:54:23.538Z"
+  },
   {
    "id": "eaf0d5ed-acd7-4196-b5f7-0becb55e230d",
    "to": "flavio",
@@ -23157,8 +23205,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "javi",
-   "at": "2026-12-28T15:52:03.072Z",
-   "hasta": "2026-12-28T15:52:03.070Z",
+   "at": "2026-12-28T15:54:23.536Z",
+   "hasta": "2026-12-28T15:54:23.536Z",
    "que": "comentario"
   },
   {

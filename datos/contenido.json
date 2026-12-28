@@ -11049,7 +11049,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T16:53:01.895Z",
+   "updatedAt": "2026-12-28T17:07:48.199Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12299,6 +12299,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "b561cd3a-13b9-4de5-bd74-e4ea1425d96d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Y para el copy…. Algo así…. Puede ser mejorable aún…\nLo mejor del verano muchas veces llega sin avisar y termina alrededor de una mesa. ☀️\n\n¿Quién no puede faltar en tu mesa este verano? Etiquétalo.",
+   "fileIds": [],
+   "createdAt": "2026-12-28T17:07:48.204Z"
+  },
   {
    "id": "25625aef-ab30-4e56-a3a5-1ab5c74e7536",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -16795,6 +16803,16 @@
  ],
  "activity": [
   {
+   "id": "d7ea988e-e6b9-4011-8e41-62244156063c",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T17:07:48.209Z"
+  },
+  {
    "id": "23f18acd-e5be-421b-a735-76b2372d679d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -17855,6 +17873,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6b26dae1-40ac-4019-a304-95f9101fd93c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Y para el copy…. Algo así…. Puede ser mejorable aún…\nLo mejor del verano muchas …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Y para el copy…. Algo así…. Puede ser mejorable aún…\nLo mejor del verano muchas …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T17:07:48.210Z"
+  },
   {
    "id": "07f84105-eef2-4053-bfc7-fc8b61305732",
    "to": "javi",
@@ -23598,8 +23631,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T16:53:01.900Z",
-   "hasta": "2026-12-28T16:53:01.895Z",
+   "at": "2026-12-28T17:07:48.202Z",
+   "hasta": "2026-12-28T17:07:48.199Z",
    "que": "comentario"
   },
   {

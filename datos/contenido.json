@@ -11133,7 +11133,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T20:05:30.735Z",
+   "updatedAt": "2026-12-28T20:08:24.369Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12533,6 +12533,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0e1059c9-d3c5-4568-b302-c1410f240d94",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Vamos a tener que buscar otra música y voz. \nNinguna me gusta .",
+   "fileIds": [],
+   "createdAt": "2026-12-28T20:08:24.377Z"
+  },
   {
    "id": "4daaab73-aaf9-4e80-8055-7bb8e5e22963",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17124,6 +17132,16 @@
  ],
  "activity": [
   {
+   "id": "6806dd1b-e709-4590-9c2a-cf83bd4a3509",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:08:24.381Z"
+  },
+  {
    "id": "1c987fb3-04b8-4d67-acbf-21fedc536db6",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18346,6 +18364,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "c5d38698-0702-4a85-aea0-7e191e5ee65e",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Vamos a tener que buscar otra música y voz. \nNinguna me gusta .",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Vamos a tener que buscar otra música y voz. \nNinguna me gusta .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T20:08:24.382Z"
+  },
   {
    "id": "ccca5577-edc8-4bcd-aa99-80878c615a02",
    "to": "javi",
@@ -24418,8 +24451,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T20:05:30.759Z",
-   "hasta": "2026-12-28T20:05:30.735Z",
+   "at": "2026-12-28T20:08:24.376Z",
+   "hasta": "2026-12-28T20:08:24.369Z",
    "que": "comentario"
   },
   {

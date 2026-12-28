@@ -67,7 +67,7 @@
    "date": "2026-12-23",
    "inicio": "2026-12-16",
    "format": "carrusel",
-   "status": "programado",
+   "status": "publicado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -380,12 +380,12 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-22T13:50:11.999Z",
+   "updatedAt": "2026-12-28T19:08:01.361Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-16T19:15:30.459Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-22T13:50:11.999Z",
-   "publishedAt": null,
+   "statusChangedAt": "2026-12-28T19:08:01.361Z",
+   "publishedAt": "2026-12-28T19:08:01.361Z",
    "artefactos": [],
    "versionesTexto": [],
    "marca": []
@@ -16827,6 +16827,19 @@
  ],
  "activity": [
   {
+   "id": "64dba74c-79df-4c97-b47d-48597f7eddc5",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-28T19:08:01.362Z"
+  },
+  {
    "id": "40c69769-3669-48e3-9ba9-dafa80abead8",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -17937,6 +17950,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6afd8932-1345-4cf9-9646-86f761a7478e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "status",
+   "text": "movió “Una casa entre los árboles (fotos Roblería)” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-28T19:08:01.362Z"
+  },
   {
    "id": "44c6541a-495c-4872-8321-215611d046b6",
    "to": "maca",

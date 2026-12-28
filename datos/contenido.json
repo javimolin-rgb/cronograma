@@ -9613,8 +9613,8 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "",
-   "date": "2027-01-03",
-   "inicio": "2026-12-21",
+   "date": "2027-03-21",
+   "inicio": "2027-03-08",
    "format": "carrusel",
    "status": "revision",
    "priority": "normal",
@@ -9834,7 +9834,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:25.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-15T15:16:20.943Z",
+   "updatedAt": "2026-12-28T19:09:52.000Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-11-18T20:01:25.052Z",
    "publishedAt": null
@@ -11477,7 +11477,7 @@
    "spotify": "",
    "campaign": "4. Imágenes",
    "time": "",
-   "date": "2027-01-06",
+   "date": "2027-01-03",
    "inicio": "2026-12-17",
    "format": "carrusel",
    "status": "revision",
@@ -11729,7 +11729,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-23T15:25:10.000Z",
+   "updatedAt": "2026-12-28T19:09:52.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -16826,6 +16826,32 @@
   }
  ],
  "activity": [
+  {
+   "id": "2788dc6d-4783-4c92-8613-55c6455ce4f8",
+   "postId": "c1dbfc2f-ecc8-40b8-b2fb-24cdc773cba7",
+   "postTitle": "¿Cuánto demora construir tu casa?",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 3 ene a 21 mar",
+   "meta": {
+    "from": "2027-01-03",
+    "to": "2027-03-21"
+   },
+   "createdAt": "2026-12-28T19:09:52.000Z"
+  },
+  {
+   "id": "c08fec56-9484-44fc-bd3a-1ff75c16c96c",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 6 ene a 3 ene",
+   "meta": {
+    "from": "2027-01-06",
+    "to": "2027-01-03"
+   },
+   "createdAt": "2026-12-28T19:09:52.000Z"
+  },
   {
    "id": "64dba74c-79df-4c97-b47d-48597f7eddc5",
    "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",

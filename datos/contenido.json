@@ -17721,13 +17721,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca ahora quieres hacerlo reel en vez de carrusel?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca ahora quieres hacerlo reel en vez de carrusel?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T15:54:23.538Z"
+   "createdAt": "2026-12-28T15:54:23.538Z",
+   "readAt": "2026-12-28T15:54:55.228Z"
   },
   {
    "id": "eaf0d5ed-acd7-4196-b5f7-0becb55e230d",
@@ -17751,13 +17752,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca Me avisas si está okay o si hay algun ajuste",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca Me avisas si está okay o si hay algun ajuste",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T15:52:03.074Z"
+   "createdAt": "2026-12-28T15:52:03.074Z",
+   "readAt": "2026-12-28T15:54:55.229Z"
   },
   {
    "id": "429171de-b6cb-4b7b-9ad6-28f5aa92b544",
@@ -17781,13 +17783,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "status",
    "text": "movió “Un año en Neorigen (fin de año)” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T15:52:03.071Z"
+   "createdAt": "2026-12-28T15:52:03.071Z",
+   "readAt": "2026-12-28T15:54:55.229Z"
   },
   {
    "id": "0b42f832-53a8-42ab-9246-c11d0aa0d2fb",

@@ -12503,13 +12503,28 @@
      "size": 227644,
      "orden": 1008,
      "extra": true
+    },
+    {
+     "id": "1a5a2a54-fecc-4d9d-98c7-33d4ff174c55",
+     "by": "maca",
+     "at": "2026-12-28T19:47:29.435Z",
+     "base": "un-ano-en-neorigen-fin-de-ano-1",
+     "version": 1,
+     "shaOrigen": "075aebd7e9e5ee6d72eb815290df38fb448761ab",
+     "name": "un-ano-en-neorigen-fin-de-ano-1-v1.jpeg",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-fin-de-ano-1-v1.jpeg",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-fin-de-ano-1-v1.jpeg",
+     "sha": "075aebd7e9e5ee6d72eb815290df38fb448761ab",
+     "type": "image/jpeg",
+     "size": 457631,
+     "extra": true
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:47:01.581Z",
+   "updatedAt": "2026-12-28T19:47:29.436Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -17034,6 +17049,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "3e270c58-325e-49b9-af28-f94dbcd84eaf",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-28T19:47:29.441Z"
+  },
   {
    "id": "90bcea64-c628-4f09-aeb1-607cd5fa07d5",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",

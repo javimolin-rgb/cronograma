@@ -12524,7 +12524,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:55:36.873Z",
+   "updatedAt": "2026-12-28T19:57:51.356Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12533,6 +12533,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "ce3dbc0d-0574-4344-8e43-33359b755996",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Probar el logo abajo más a la derecha",
+   "fileIds": [
+    "fcb3e919-451c-499a-934e-1dd0b806a5e6"
+   ],
+   "createdAt": "2026-12-28T19:57:51.358Z"
+  },
   {
    "id": "1f88bcfb-cfe0-4703-96b8-d94576790b30",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17096,6 +17106,16 @@
  ],
  "activity": [
   {
+   "id": "a3b6da48-a08a-4eeb-9798-4c9857d33bc2",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:57:51.358Z"
+  },
+  {
    "id": "4706a719-bd2f-429b-8ee6-b8707e5a3974",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18288,6 +18308,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "097248bb-41dc-4b2c-8a0b-cc3acd0d1b63",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Probar el logo abajo más a la derecha",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Probar el logo abajo más a la derecha",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:57:51.359Z"
+  },
+  {
+   "id": "a190f1ba-b8c6-4194-bdea-b5450995ecd7",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Probar el logo abajo más a la derecha",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Probar el logo abajo más a la derecha",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T19:57:51.359Z"
+  },
   {
    "id": "5b090967-19ff-48b4-ad79-bbbb5fcef923",
    "to": "javi",
@@ -24307,8 +24357,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T19:55:36.874Z",
-   "hasta": "2026-12-28T19:55:36.873Z",
+   "at": "2026-12-28T19:57:51.358Z",
+   "hasta": "2026-12-28T19:57:51.356Z",
    "que": "comentario"
   },
   {

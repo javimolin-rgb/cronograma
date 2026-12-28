@@ -16827,6 +16827,16 @@
  ],
  "activity": [
   {
+   "id": "40c69769-3669-48e3-9ba9-dafa80abead8",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Flavio y Maca: está esperando tu respuesta",
+   "meta": null,
+   "createdAt": "2026-12-28T19:06:31.007Z"
+  },
+  {
    "id": "ddd9d800-7a25-4c74-aee9-875a0d008aa6",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17927,6 +17937,38 @@
   }
  ],
  "notifications": [
+  {
+   "id": "44c6541a-495c-4872-8321-215611d046b6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-28T19:06:31.007Z"
+  },
+  {
+   "id": "b1da39e1-facc-45ef-8155-07c57dbe8e01",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “CARTEL HORZINOTAL”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-28T19:06:31.007Z"
+  },
   {
    "id": "28c7dc74-9800-4514-ba2f-42f9ce77c5dd",
    "to": "javi",

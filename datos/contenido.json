@@ -10922,8 +10922,8 @@
   },
   {
    "title": "La mesa larga",
-   "caption": "Lo mejor del verano no se planea: se sienta a la mesa. ¿A quién invitarías primero? Envíaselo.\n\n#Neorigen #CasasPrediseñadas #VidaDeRefugio #CasaDeCampo #Parcela",
-   "notes": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.",
+   "caption": "Lo mejor del verano muchas veces llega sin avisar y termina alrededor de una mesa. ☀️\n\n¿Quién no puede faltar en la tuya? Etiquétalo.\n\n#Neorigen #ViveLoNatural #VidaDeRefugio #CasaDeCampo #Parcela",
+   "notes": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.\n\nVersión 2 del 28-12: ajustes de Maca, con voz (Victoria) y tres opciones de música: cimientos, origen y niebla. Siguen faltando las tomas con personas y la mesa.",
    "hashtags": "",
    "guion": "—\n\nSiempre llega alguien más de lo que esperabas.\n\nY la casa se abre para que nadie quede afuera.\n\nHay tardes que se quedan para siempre.\n\nQue tu casa tenga lugar para todos.",
    "guionTabla": {
@@ -10935,13 +10935,13 @@
     ],
     "filas": [
      [
-      "0–3 s",
+      "0–4 s",
       "Autos llegando, alguien abre la puerta sonriendo",
-      "¿Para cuántos es tu casa?",
+      "Hay casas que siempre tienen espacio para uno más",
       "—"
      ],
      [
-      "3–8 s",
+      "4–8 s",
       "Manos juntando dos mesas en la terraza",
       "Modelos de 57 a 167 m²",
       "Siempre llega alguien más de lo que esperabas."
@@ -10949,7 +10949,7 @@
      [
       "8–13 s",
       "Niños corriendo desde el ventanal al pasto",
-      "Casas prediseñadas y personalizables",
+      "Diseños que puedes personalizar",
       "Y la casa se abre para que nadie quede afuera."
      ],
      [
@@ -11010,6 +11010,75 @@
    ],
    "files": [
     {
+     "id": "40a42751-4c95-4cf8-8883-d9456743c887",
+     "by": "javi",
+     "at": "2026-12-28T19:24:20.000Z",
+     "base": "la-mesa-larga-reel",
+     "version": 2,
+     "shaOrigen": "b7f603c3884b8597554fa0e8473e1ca1d93ba5e8",
+     "dur": 22,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-mesa-larga-reel-musica-cimientos-v2.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-cimientos-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-cimientos-v2.mp4",
+     "sha": "b7f603c3884b8597554fa0e8473e1ca1d93ba5e8",
+     "type": "video/mp4",
+     "size": 18260780,
+     "orden": 0
+    },
+    {
+     "id": "7498d9f9-7b7b-4cc1-a077-d249a5f65fb2",
+     "by": "javi",
+     "at": "2026-12-28T19:24:20.000Z",
+     "base": "la-mesa-larga-portada",
+     "version": 2,
+     "shaOrigen": "f0cfc28834ec6b17e77c4703a407df089ea3402d",
+     "name": "la-mesa-larga-portada-v2.webp",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-portada-v2.webp",
+     "sha": "c10196169237385f0597d923878c02a3dda06022",
+     "type": "image/webp",
+     "size": 433458,
+     "orden": 1
+    },
+    {
+     "id": "d7adc614-1502-4161-b7c8-5e08d7c340ab",
+     "by": "javi",
+     "at": "2026-12-28T19:24:20.000Z",
+     "base": "la-mesa-larga-reel-musica-origen",
+     "version": 2,
+     "shaOrigen": "4b523ca581db36e30128477b4e1989cd3769a32a",
+     "dur": 22,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-mesa-larga-reel-musica-origen-v2.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-origen-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-origen-v2.mp4",
+     "sha": "4b523ca581db36e30128477b4e1989cd3769a32a",
+     "type": "video/mp4",
+     "size": 18242691,
+     "orden": 2
+    },
+    {
+     "id": "8b740400-fd07-45b5-bde2-34e295287bc7",
+     "by": "javi",
+     "at": "2026-12-28T19:24:20.000Z",
+     "base": "la-mesa-larga-reel-musica-niebla",
+     "version": 2,
+     "shaOrigen": "e56a345dc0c2de0a06a58cbd078a69ca99b4a123",
+     "dur": 22,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-mesa-larga-reel-musica-niebla-v2.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-niebla-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-niebla-v2.mp4",
+     "sha": "e56a345dc0c2de0a06a58cbd078a69ca99b4a123",
+     "type": "video/mp4",
+     "size": 18248933,
+     "orden": 3
+    },
+    {
      "id": "e1271b74-4984-448a-b23e-6480cb05705a",
      "by": "javi",
      "at": "2026-12-28T15:48:57.000Z",
@@ -11025,7 +11094,7 @@
      "sha": "5bbf42761ba2e869177d731d0fe5e7bb1db4da13",
      "type": "video/mp4",
      "size": 18461919,
-     "orden": 0
+     "orden": 1000
     },
     {
      "id": "d44d2fac-6d0f-48f5-b455-5b0dca3bdece",
@@ -11040,17 +11109,32 @@
      "sha": "3b6f60409baadaf893a4b3dca5084c78691bedf8",
      "type": "image/webp",
      "size": 260286,
-     "orden": 1
+     "orden": 1001
     }
    ],
    "checklist": [],
    "artefactos": [],
-   "versionesTexto": [],
+   "versionesTexto": [
+    {
+     "id": "47b9f429-2a6a-440e-ae07-adb57a12b11c",
+     "campo": "caption",
+     "text": "Lo mejor del verano no se planea: se sienta a la mesa. ¿A quién invitarías primero? Envíaselo.\n\n#Neorigen #CasasPrediseñadas #VidaDeRefugio #CasaDeCampo #Parcela",
+     "hasta": "2026-12-28T19:24:20.000Z",
+     "by": "javi"
+    },
+    {
+     "id": "1c652b34-890f-412c-bb10-02c03dfbbdca",
+     "campo": "notes",
+     "text": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.",
+     "hasta": "2026-12-28T19:24:20.000Z",
+     "by": "javi"
+    }
+   ],
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T17:07:48.199Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-28T19:24:20.000Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -12434,6 +12518,19 @@
   }
  ],
  "comments": [
+  {
+   "id": "8794ac4b-72a0-465d-8c7d-cf9390dd5b23",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "javi",
+   "text": "@Maca subida la versión 2 de \"La mesa larga\", con tus ajustes: frase inicial nueva, otras imágenes sin la lámpara con cable, el copy y ahora con voz. En vez de \"prediseñadas\" dice \"Diseños que puedes personalizar\": en la Estructura solo se guardó tu cambio de la primera frase, así que si habías escrito otro, mándamelo por aquí.\n\nHay tres opciones de música para que elijas: cimientos, origen y niebla. ¿Cuál te gusta más? Las tomas con la mesa y con gente siguen faltando.",
+   "fileIds": [
+    "40a42751-4c95-4cf8-8883-d9456743c887",
+    "7498d9f9-7b7b-4cc1-a077-d249a5f65fb2",
+    "d7adc614-1502-4161-b7c8-5e08d7c340ab",
+    "8b740400-fd07-45b5-bde2-34e295287bc7"
+   ],
+   "createdAt": "2026-12-28T19:24:20.000Z"
+  },
   {
    "id": "ffeb2962-c363-4826-8b5a-56729ee2ada2",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -16928,6 +17025,36 @@
  ],
  "activity": [
   {
+   "id": "59085dfe-953a-4ccd-8813-12c53cb43bcb",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:24:20.000Z"
+  },
+  {
+   "id": "c056086c-522c-46e8-a5da-f4860de114f8",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy y estructura",
+   "meta": null,
+   "createdAt": "2026-12-28T19:24:20.000Z"
+  },
+  {
+   "id": "f20dc157-f7ee-496b-9213-8adac87af30b",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 4 archivos",
+   "meta": null,
+   "createdAt": "2026-12-28T19:24:20.000Z"
+  },
+  {
    "id": "2787c8e8-90a1-4cf3-ad88-c8513a4a8d8d",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18020,6 +18147,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "9dff0979-357b-44bf-82ce-c083da1fdf59",
+   "to": "maca",
+   "from": "javi",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "mention",
+   "text": "te mencionó en “La mesa larga”: @Maca subida la versión 2 de \"La mesa larga\", con tus ajustes: frase inicial nue…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Javi te mencionó: @Maca subida la versión 2 de \"La mesa larga\", con tus ajustes: frase inicial nue…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T19:24:20.000Z"
+  },
   {
    "id": "ed339c7b-0110-4510-926e-a558e8fbd6a5",
    "to": "maca",

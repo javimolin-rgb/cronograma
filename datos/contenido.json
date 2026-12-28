@@ -17674,13 +17674,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: Hola Javi, jaja! Justo te mandé conversación con IA para ver si te ayudaba en la…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: Hola Javi, jaja! Justo te mandé conversación con IA para ver si te ayudaba en la…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T15:50:20.454Z"
+   "createdAt": "2026-12-28T15:50:20.454Z",
+   "readAt": "2026-12-28T15:51:06.753Z"
   },
   {
    "id": "8e19900e-b6f5-4ab5-81f3-6cd9fb84163e",
@@ -17720,13 +17721,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: POST DE FIN DE AÑO NEORIGEN\n\nObjetivo: Cerrar 2026 con una publicación que refle…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: POST DE FIN DE AÑO NEORIGEN\n\nObjetivo: Cerrar 2026 con una publicación que refle…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T15:48:46.831Z"
+   "createdAt": "2026-12-28T15:48:46.831Z",
+   "readAt": "2026-12-28T15:51:06.753Z"
   },
   {
    "id": "ffc33cd8-9463-48db-9b12-b91483cb67f7",
@@ -23125,6 +23127,14 @@
  ],
  "carpetas": [],
  "vistas": [
+  {
+   "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "person": "javi",
+   "at": "2026-12-28T15:51:08.992Z",
+   "hasta": "2026-12-28T15:50:20.451Z",
+   "que": "pieza"
+  },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",

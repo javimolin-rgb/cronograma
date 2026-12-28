@@ -19,20 +19,31 @@
    Con dos topes, porque una ventana muy larga se vuelve peligrosa: los
    movimientos del historial se guardan aparte a los 10 días, y el
    rescate de textos justamente se apoya en ellos para saber si alguien
-   borró algo a propósito. Si la última corrida buena queda fuera de los
-   topes, se vuelve al guardado anterior de siempre.
+   borró algo a propósito. Por eso 72 horas, que caben de sobra dentro de
+   esos 10 días y aguantan un fin de semana con GitHub lento.
+
+   Si la última corrida buena queda MÁS atrás que los topes, no se
+   abandona: se compara con el guardado más viejo que todavía cabe dentro
+   de ellos. Rendirse y volver al guardado anterior dejaría sin revisar
+   justo el rato en que la red estuvo caída, que es cuando más falta
+   hace. Al guardado anterior se vuelve solo cuando no hay nada mejor:
+   si la API no contesta, si no hay ninguna corrida buena previa o si lo
+   que contesta no sirve.
 
    Imprime la versión con la que comparar. Lo usa .github/workflows/rescate.yml.
    ============================================================ */
 import { execFileSync } from 'node:child_process';
 
-const MAX_HORAS = 24;      // no mirar más atrás que esto
-const MAX_GUARDADOS = 150; // ni más guardados que esto
+const MAX_HORAS = 72;      // no mirar más atrás que esto
+const MAX_GUARDADOS = 400; // ni más guardados que esto
 
 const POR_DEFECTO = 'HEAD~1';
 const salir = (ref, porque) => { console.error(porque); console.log(ref); process.exit(0); };
 
-const git = (...args) => execFileSync('git', args, { maxBuffer: 1 << 24 }).toString('utf8').trim();
+// stdio 'pipe' también para los errores: si no, un "fatal: ..." de git sale en el
+// registro del flujo y parece que algo se rompió cuando en realidad es una
+// comprobación que dio que no.
+const git = (...args) => execFileSync('git', args, { maxBuffer: 1 << 24, stdio: ['ignore', 'pipe', 'pipe'] }).toString('utf8').trim();
 const gitOk = (...args) => { try { git(...args); return true; } catch { return false; } };
 
 const { GITHUB_REPOSITORY, GITHUB_TOKEN, GITHUB_RUN_ID } = process.env;
@@ -64,10 +75,27 @@ if (!gitOk('merge-base', '--is-ancestor', sha, 'HEAD')) salir(POR_DEFECTO, `El g
 
 const cuantos = Number(git('rev-list', '--count', sha + '..HEAD'));
 if (!(cuantos > 0)) salir(POR_DEFECTO, 'No hay guardados nuevos desde la última corrida buena: se compara con el anterior.');
-if (cuantos > MAX_GUARDADOS) salir(POR_DEFECTO, `Son ${cuantos} guardados sin revisar, más del tope de ${MAX_GUARDADOS}: se compara con el anterior.`);
-
 const horas = (Date.now() / 1000 - Number(git('log', '-1', '--format=%ct', sha))) / 3600;
-if (!(horas >= 0) || horas > MAX_HORAS) salir(POR_DEFECTO, `La última corrida buena fue hace ${horas.toFixed(1)} h, más del tope de ${MAX_HORAS} h: se compara con el anterior.`);
 
-console.error(`Quedaron ${cuantos} guardado${cuantos === 1 ? '' : 's'} sin revisar (${horas.toFixed(1)} h): se compara con ${sha.slice(0, 7)}.`);
-console.log(sha);
+/* Dentro de los topes se usa tal cual. Fuera, se usa lo más atrás que los topes
+   permiten, que es mejor que rendirse: así el rato en que la red estuvo caída
+   igual se revisa, aunque sea en parte. */
+if (cuantos <= MAX_GUARDADOS && horas >= 0 && horas <= MAX_HORAS) {
+  console.error(`Quedaron ${cuantos} guardado${cuantos === 1 ? '' : 's'} sin revisar (${horas.toFixed(1)} h): se compara con ${sha.slice(0, 7)}.`);
+  console.log(sha);
+  process.exit(0);
+}
+
+const desde = new Date(Date.now() - MAX_HORAS * 3600 * 1000).toISOString();
+let tope = '';
+try {
+  // el guardado más viejo que cabe: ni más allá de las horas ni de la cuenta
+  const porFecha = git('rev-list', '--max-count=' + (MAX_GUARDADOS + 1), '--since=' + desde, 'HEAD').split('\n').filter(Boolean);
+  tope = porFecha.length ? porFecha[porFecha.length - 1] : '';
+  if (tope && git('rev-parse', 'HEAD') === tope) tope = '';          // es este mismo
+  if (tope && !gitOk('merge-base', '--is-ancestor', tope, 'HEAD')) tope = '';
+} catch (e) { tope = ''; }
+
+if (!tope) salir(POR_DEFECTO, `La última corrida buena fue hace ${horas.toFixed(1)} h y ${cuantos} guardados, fuera de los topes, y no se pudo acotar: se compara con el anterior.`);
+console.error(`La última corrida buena fue hace ${horas.toFixed(1)} h y ${cuantos} guardados, fuera de los topes de ${MAX_HORAS} h y ${MAX_GUARDADOS}: se compara con lo más atrás que cabe, ${tope.slice(0, 7)}.`);
+console.log(tope);

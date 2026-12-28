@@ -43,8 +43,10 @@ jobs:
         with:
           # Hace falta la versión anterior para comparar, y bastante más atrás:
           # cuando se cancelan corridas hay que volver al último guardado que SÍ
-          # se revisó, hasta el tope de 150 que pone base-rescate.mjs.
-          fetch-depth: 200
+          # se revisó, hasta el tope de 400 que pone base-rescate.mjs. Traer esa
+          # historia cuesta poco: el peso del repositorio son los archivos, no
+          # los guardados (de 50 a 400 suma 24 MB sobre 557).
+          fetch-depth: 450
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -81,7 +83,7 @@ jobs:
             if git push; then exit 0; fi
             # alguien guardó en el mismo momento: se vuelve a comparar con lo último
             echo "guardaron al mismo tiempo: se reintenta"
-            git fetch origin main --deepen=200
+            git fetch origin main --deepen=450
             git reset --hard origin/main
             sleep 4
             intento=$((intento + 1))

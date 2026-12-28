@@ -11041,8 +11041,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T15:49:00.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-28T16:17:00.400Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -12226,6 +12226,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "acc1adf9-6b2e-47d6-a7b1-fb1e08fedbd5",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Gracias!!! Ahhh. Claro. Falta la mesa , etc, jaja. \nCambiar : para cuantos es tu casa. ( misma idea otra frase) \nCambiar música ( donde puedo elegir opciones? ) \nCambiar La imagen de la pantalla con cable.",
+   "fileIds": [],
+   "createdAt": "2026-12-28T16:17:00.404Z"
+  },
   {
    "id": "0792b39c-09ed-4268-a936-43afc1c6c650",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -16690,6 +16698,16 @@
  ],
  "activity": [
   {
+   "id": "b75e4983-18b8-4189-a82f-bf2307b6b3a7",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T16:17:00.404Z"
+  },
+  {
    "id": "33ab64a7-3f2b-4acd-92e7-1f9e6670378b",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17687,6 +17705,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d2cbcf46-5f9a-4ba1-b944-433f119e874d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Gracias!!! Ahhh. Claro. Falta la mesa , etc, jaja. \nCambiar : para cuantos es tu…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Gracias!!! Ahhh. Claro. Falta la mesa , etc, jaja. \nCambiar : para cuantos es tu…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T16:17:00.405Z"
+  },
   {
    "id": "f7250c25-3801-4bef-8950-e1e19d43d554",
    "to": "javi",
@@ -23305,9 +23338,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T16:06:45.000Z",
-   "hasta": "2026-12-28T15:49:00.000Z",
-   "que": "pieza"
+   "at": "2026-12-28T16:17:00.402Z",
+   "hasta": "2026-12-28T16:17:00.400Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",

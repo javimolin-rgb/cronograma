@@ -17941,13 +17941,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "status",
    "text": "movió “Un año en Neorigen (fin de año)” a En revisión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi la movió a En revisión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T16:45:40.816Z"
+   "createdAt": "2026-12-28T16:45:40.816Z",
+   "readAt": "2026-12-28T17:08:08.613Z"
   },
   {
    "id": "f7af6dcc-8483-4470-9def-7c8ea4ca86e2",
@@ -17971,13 +17972,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sug…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sug…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-28T16:45:35.410Z"
+   "createdAt": "2026-12-28T16:45:35.410Z",
+   "readAt": "2026-12-28T17:08:08.614Z"
   },
   {
    "id": "77ae1b13-a73c-4124-b6e2-46f3d741f366",

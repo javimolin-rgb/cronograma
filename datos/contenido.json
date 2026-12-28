@@ -11354,8 +11354,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T19:18:07.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-28T20:19:09.737Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -12533,6 +12533,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "8bda2044-9356-4ce6-9648-21f54ad65477",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "@Javi  entretenida la propuesta!!!  Cambiar la imagen del sofá, aunque sea de verdad se ve muy incómodo 😂😉. \nAlguna otra imagen que podamos ponerle un sofá rico con ambiente ?",
+   "fileIds": [],
+   "createdAt": "2026-12-28T20:19:09.743Z"
+  },
   {
    "id": "38be78fb-3bd8-49df-a820-f793969e724d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17148,6 +17156,16 @@
  ],
  "activity": [
   {
+   "id": "fed06f60-7710-462a-ba4c-0b23595bdbdc",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:19:09.759Z"
+  },
+  {
    "id": "ceaa00c1-873c-4a31-a502-e8be0eacba7f",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18400,6 +18418,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8e32d85a-ae99-4927-a08c-641a37a96e8d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "mention",
+   "text": "te mencionó en “La siesta de enero”: @Javi  entretenida la propuesta!!!  Cambiar la imagen del sofá, aunque sea de ve…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca te mencionó: @Javi  entretenida la propuesta!!!  Cambiar la imagen del sofá, aunque sea de ve…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-28T20:19:09.760Z"
+  },
   {
    "id": "av_my7pvr4q_05btebi",
    "to": "flavio",
@@ -24532,9 +24565,9 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-28T20:13:15.386Z",
-   "hasta": "2026-12-28T19:18:07.000Z",
-   "que": "pieza"
+   "at": "2026-12-28T20:19:09.742Z",
+   "hasta": "2026-12-28T20:19:09.737Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",

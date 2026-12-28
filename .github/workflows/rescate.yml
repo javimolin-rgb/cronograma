@@ -1,6 +1,10 @@
-# Si un guardado se llevó por delante algo que ya estaba, lo vuelve a poner.
-# Corre después de cada guardado desde la app. Nunca borra: solo repone.
-# El porqué está en el README, en “Dos personas en la misma pieza”.
+# Dos cosas que se revisan después de cada guardado desde la app:
+#   1. Si un guardado se llevó por delante algo que ya estaba, lo vuelve a poner.
+#      Nunca borra: solo repone. El porqué está en el README, en “Dos personas
+#      en la misma pieza”.
+#   2. Si una fecha se cambió escribiendo el archivo directo, sin pasar por la
+#      app, crea el aviso que la app habría creado. Sin esto el cambio no le
+#      llega a nadie: pasó el 23 de diciembre con la pieza de Navidad.
 name: Rescatar lo que se cayó
 
 on:
@@ -19,6 +23,8 @@ concurrency:
 jobs:
   rescatar:
     runs-on: ubuntu-latest
+    env:
+      AVISOS_NUEVOS: ${{ runner.temp }}/avisos-nuevos.json
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,19 +32,28 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Comparar con la versión anterior y reponer
+      - name: Comparar con la versión anterior, reponer y avisar
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           intento=1
           while [ $intento -le 3 ]; do
+            rm -f "$AVISOS_NUEVOS"
             node .github/scripts/rescatar.mjs
+            node .github/scripts/avisar-reprogramacion.mjs
             if [ -z "$(git status --porcelain datos/contenido.json)" ]; then
-              echo "nada que reponer"
+              echo "nada que reponer ni que avisar"
               exit 0
             fi
             git add datos/contenido.json
-            git commit -m "Rescatado lo que se cayó al guardar [skip ci]"
+            if [ -f "$AVISOS_NUEVOS" ]; then
+              # SIN [skip ci] a propósito: el aviso recién creado tiene que salir
+              # al celular ahora, y de eso se encarga el flujo de avisos, que
+              # arranca con este mismo guardado.
+              git commit -m "Aviso de una fecha que se cambió fuera de la app"
+            else
+              git commit -m "Rescatado lo que se cayó al guardar [skip ci]"
+            fi
             if git push; then exit 0; fi
             # alguien guardó en el mismo momento: se vuelve a comparar con lo último
             echo "guardaron al mismo tiempo: se reintenta"

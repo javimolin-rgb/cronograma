@@ -138,10 +138,15 @@ Ahora las listas de una pieza **se juntan en vez de reemplazarse**: los archivos
 
 Hay una prueba que hace exactamente eso —Maca abre la pieza, Javi sube dos archivos y guarda, Maca comenta y guarda— y comprueba que los dos archivos siguen ahí, que el comentario también, y que un archivo quitado a propósito no reaparece.
 
+**Los textos, igual.** Juntar listas arregló los archivos, pero el copy y la estructura se seguían guardando enteros, así que una pestaña abierta desde antes los pisaba. El 28 de diciembre “Un año en Neorigen” perdió el copy y la estructura **dos veces en tres minutos**: se escribían, un guardado con copia vieja los borraba, se reponían, y el guardado siguiente los borraba de nuevo. La señal que lo delata es el historial diciendo *“movió de Idea a En revisión”* tres veces: una pieza no sale de Idea tres veces.
+
+Ahora, al guardar, se comparan **tres copias** de la pieza: la que abriste, la tuya y la que hay guardada en ese momento. **Solo se escriben los campos que tú tocaste**; el resto queda como está guardado. Si alguien cambió algo mientras la tenías abierta, sale un aviso que dice qué se respetó y de quién era: *“Maca cambió copy, la estructura mientras la tenías abierta: se respetó lo suyo”*. Y lo recién guardado pasa a ser la base, por si guardas otra vez sin cerrar.
+
 **Y una red de seguridad, por si acaso.** Mientras alguien siga con la versión anterior de la app abierta en su teléfono, su copia vieja todavía puede pisar algo. Así que después de **cada guardado**, en GitHub, se compara con la versión anterior y se repone solo lo que se cayó sin querer:
 
 - un **archivo** que desapareció de una pieza, que nadie anotó como quitado y **cuya copia sigue guardada en el repositorio**. Ese es el detalle que distingue un accidente de un borrado a propósito: cuando se quita un archivo a propósito, la app borra también su copia; si la copia está, no fue a propósito.
 - un **comentario**, un **movimiento** o un **aviso** que desapareció sin que se haya borrado su pieza.
+- un **texto** de la pieza —el copy, la estructura, el guión, las notas, el título— que **tenía algo y quedó vacío** sin que nadie anotara en el historial que lo editó. Borrar un texto a propósito sigue funcionando, porque eso sí queda anotado.
 
 Nunca borra nada: solo repone. Una pieza eliminada se queda eliminada, y un archivo quitado a mano no vuelve.
 
@@ -870,6 +875,18 @@ La notificación es poco espacio —sobre todo en un reloj—, así que no se ga
 Dentro de la app, en la campana, los avisos siguen diciendo de qué pieza son, porque ahí se ven todos juntos.
 
 
+## El aviso llega al tiro, no cuando al teléfono le acomode
+
+Un aviso puede salir con prioridad **normal** o **alta**. Con la normal, iOS lo guarda y lo entrega cuando le parece, para ahorrar batería: puede ser en minutos o varias horas. El 23 de diciembre eso hizo que el aviso de la pieza de Navidad le llegara a Maca **a la mañana siguiente**, 16 horas después de que se subió y a poco de la hora de publicar. Ella dijo que no lo había visto, y era verdad.
+
+Acá los avisos son de trabajo con fecha y son pocos (del orden de diez al día), así que **todos van en alta** y se entregan al tiro. Lo que cambia según el tipo es cuánto esperan si el teléfono está apagado: un zumbido se descarta después de una hora, porque no sirve un aviso urgente que llega tarde; los demás esperan los mismos tres días que el envío reintenta.
+
+## Si una fecha se cambia sin pasar por la app
+
+Los avisos los crea la app al guardar. Si alguien toca el archivo de datos directamente —una corrección a mano, un script— la fecha cambia y **no se crea ningún aviso**: nadie se entera. Eso fue lo otro que pasó el 23 de diciembre; la reprogramación al 24 se escribió directo en el archivo, así que a Maca y a Flavio no les llegó aviso de reprogramación.
+
+Ahora, después de cada guardado, se compara con la versión anterior y, si una fecha cambió **sin que quede anotada en el historial**, se escribe el movimiento y se crean los mismos avisos que habría creado la app, con las mismas reglas: le llega a quien está etiquetado y a quien sigue la pieza, no a quien la silenció, y quien supervisa recibe su resumen. Si no se puede saber quién la cambió, el aviso no se lo atribuye a nadie: dice *“Se cambió la fecha a 24 dic”*.
+
 ## Si no te llegan las notificaciones al celular
 
 El aviso se guarda siempre (la campana dentro de la app), pero para que suene el teléfono ese aparato tiene que estar **suscrito**. Lo primero: abrir la app desde el ícono de la pantalla de inicio y mirar **Ajustes**; ahí dice si este celular las tiene activas, y con *Enviarme una de prueba* se comprueba en el momento.
@@ -877,6 +894,8 @@ El aviso se guarda siempre (la campana dentro de la app), pero para que suene el
 Lo que más pasa: **se borró y se volvió a instalar la app**. iOS borra con ella el permiso y la suscripción, así que hay que volver a tocar *Activar en este celular* aunque antes funcionara. Para que no pase inadvertido, cuando la app está instalada y este aparato no está recibiendo nada, aparece un aviso arriba con el botón **Activar** (se puede ocultar y vuelve a la semana).
 
 Si el permiso sigue dado pero la suscripción se perdió, la app la rehace sola al abrirla. Y cuando el envío descubre que un celular ya no existe (el servidor responde que la suscripción venció), queda anotado y se borra solo de la lista, para que *Dispositivos* no muestre celulares que en realidad no reciben nada.
+
+**Un aparato, una suscripción.** Al reinstalar la app —o cuando Apple cambia la suscripción por su cuenta— el navegador entrega una nueva, y antes la vieja quedaba igual en la lista: **el mismo aviso salía dos veces al mismo teléfono**. El de Maca tenía dos (del 2 y del 17 de diciembre) y el de Javi también. Ahora cada aparato borra las suyas viejas la próxima vez que se abre la app; las de los demás no se tocan nunca.
 
 Si en el teléfono están bloqueadas: **Ajustes del iPhone → Cronograma → Notificaciones → Permitir**.
 

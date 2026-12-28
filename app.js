@@ -3611,8 +3611,22 @@ async function pushState() {
   const sub = await currentSub();
   return sub && Notification.permission === 'granted' ? 'on' : 'off';
 }
+/* Un aparato, una suscripción. Al reinstalar la app —o cuando Apple cambia el
+   endpoint por su cuenta— el navegador entrega uno nuevo, y antes el viejo
+   quedaba igual en la lista: el mismo aviso salía dos veces al mismo teléfono.
+   El de Maca tenía dos (del 2 y del 17 de diciembre) y el de Javi también.
+   Cada aparato limpia las suyas viejas; las de los demás no se tocan nunca,
+   porque el id de aparato es propio de cada navegador y no se comparte. */
+async function limpiarSubsDelAparato(id, disp) {
+  if (!disp) return;
+  for (const x of S.db.push_subs.filter((y) => y.device === disp && y.id !== id)) {
+    try { await removeRow('push_subs', x.id); } catch (e) { /* ya avisado */ }
+  }
+}
 async function registerSub(sub) {
-  await save('push_subs', { id: await subId(sub.endpoint), person: S.me.id, device: idDispositivo(), sub: sub.toJSON(), ua: navigator.userAgent.slice(0, 120), createdAt: nowISO() });
+  const id = await subId(sub.endpoint), disp = idDispositivo();
+  await save('push_subs', { id, person: S.me.id, device: disp, sub: sub.toJSON(), ua: navigator.userAgent.slice(0, 120), createdAt: nowISO() });
+  await limpiarSubsDelAparato(id, disp);
 }
 async function enablePush() {
   const perm = await Notification.requestPermission();
@@ -3639,6 +3653,8 @@ async function syncPushSub() { // este celular pasa a ser de la persona que est�
     const id = await subId(sub.endpoint);
     const prev = S.db.push_subs.find((x) => x.id === id);
     if (!prev || prev.person !== S.me.id) await registerSub(sub);
+    // ya estaba bien anotada, pero puede haber quedado alguna vieja de este mismo aparato
+    else await limpiarSubsDelAparato(id, idDispositivo());
   } catch (e) { /* silencioso */ }
 }
 /* Si la app está instalada y este aparato no está recibiendo nada, se avisa arriba:

@@ -75,8 +75,18 @@ for (const n of candidatos) {
     // los avisos de una misma pieza se reemplazan entre sí; los zumbidos no, cada uno suena
     tag: n.urgente ? 'zumbido-' + n.id : (n.postId ? 'post-' + n.postId : undefined)
   });
-  // un zumbido se entrega de inmediato, aunque el teléfono esté ahorrando batería
-  const opciones = n.urgente ? { urgency: 'high', TTL: 3600 } : {};
+  /* Con qué prioridad lo entrega Apple. Antes solo el zumbido iba en alta y el
+     resto salía sin opciones, o sea en prioridad normal: iOS la guarda y la
+     entrega cuando le acomoda. El 23 de diciembre eso hizo que el aviso de la
+     pieza de Navidad le llegara a Maca a la mañana siguiente, 16 horas después
+     de que se subió y a poco de publicar.
+
+     Acá todos los avisos son de trabajo con fecha y son pocos (del orden de diez
+     al día), así que van todos en alta y se entregan al tiro. Lo que sí cambia es
+     cuánto esperan si el teléfono está apagado: un zumbido no sirve una hora
+     después, mientras que lo demás sigue sirviendo los mismos días que este
+     envío reintenta. */
+  const opciones = { urgency: 'high', TTL: n.urgente ? 3600 : DIAS * 86400 };
 
   for (const s of faltan) {
     try {

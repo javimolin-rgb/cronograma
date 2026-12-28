@@ -5,6 +5,10 @@
 #   2. Si una fecha se cambió escribiendo el archivo directo, sin pasar por la
 #      app, crea el aviso que la app habría creado. Sin esto el cambio no le
 #      llega a nadie: pasó el 23 de diciembre con la pieza de Navidad.
+#
+# Las dos comparan con el último guardado que SÍ se alcanzó a revisar, que no
+# es siempre el anterior: cuando llegan guardados seguidos, GitHub deja una
+# sola corrida en espera y cancela las demás. El porqué, en base-rescate.mjs.
 name: Rescatar lo que se cayó
 
 on:
@@ -26,19 +30,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2          # hace falta la versión anterior para comparar
+          # Hace falta la versión anterior para comparar, y bastante más atrás:
+          # cuando se cancelan corridas hay que volver al último guardado que SÍ
+          # se revisó, hasta el tope de 150 que pone base-rescate.mjs.
+          fetch-depth: 200
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Comparar con la versión anterior, reponer y avisar
+      - name: Comparar con lo último revisado, reponer y avisar
         env:
           AVISOS_NUEVOS: ${{ runner.temp }}/avisos-nuevos.json
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           intento=1
           while [ $intento -le 3 ]; do
             rm -f "$AVISOS_NUEVOS"
+            # Desde dónde comparar: el último guardado que alcanzó a revisarse,
+            # que no es siempre el anterior. El porqué, en base-rescate.mjs.
+            BASE_REF=$(node .github/scripts/base-rescate.mjs)
+            export BASE_REF
+            echo "comparando con $BASE_REF"
             node .github/scripts/rescatar.mjs
             node .github/scripts/avisar-reprogramacion.mjs
             if [ -z "$(git status --porcelain datos/contenido.json)" ]; then
@@ -57,7 +70,7 @@ jobs:
             if git push; then exit 0; fi
             # alguien guardó en el mismo momento: se vuelve a comparar con lo último
             echo "guardaron al mismo tiempo: se reintenta"
-            git fetch origin main --deepen=2
+            git fetch origin main --deepen=200
             git reset --hard origin/main
             sleep 4
             intento=$((intento + 1))

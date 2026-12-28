@@ -64,9 +64,16 @@ const base = CFG.SITE_URL
   || `https://${(CFG.GITHUB || {}).OWNER}.github.io/${(CFG.GITHUB || {}).REPO}/`;
 const enlace = (id) => `${base}#post=${id}`;
 
+/* Con qué versión se compara. Normalmente es el guardado anterior, pero el flujo
+   puede pedir una más atrás: cuando llegan guardados seguidos, GitHub deja una
+   sola corrida en espera y cancela las demás, así que hay guardados que ninguna
+   corrida alcanza a revisar. El flujo averigua cuál fue el último que SÍ se
+   revisó y lo pasa acá. */
+const BASE = process.env.BASE_REF || 'HEAD~1';
+
 function versionAnterior() {
   try {
-    const txt = execFileSync('git', ['show', 'HEAD~1:' + DATOS], { maxBuffer: 1 << 28 }).toString('utf8');
+    const txt = execFileSync('git', ['show', BASE + ':' + DATOS], { maxBuffer: 1 << 28 }).toString('utf8');
     return JSON.parse(txt);
   } catch (e) { return null; }
 }

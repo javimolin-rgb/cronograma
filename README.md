@@ -150,6 +150,10 @@ Ahora, al guardar, se comparan **tres copias** de la pieza: la que abriste, la t
 
 Nunca borra nada: solo repone. Una pieza eliminada se queda eliminada, y un archivo quitado a mano no vuelve.
 
+**Y la red no se salta guardados.** Esto revisaba cada guardado contra el anterior, y tenía un hueco: cuando llegan guardados seguidos —y llegan, la app guarda a cada rato— GitHub deja **una sola** revisión en espera y cancela las demás. Una revisión cancelada no mira nada, y como la siguiente compara solo su propio guardado contra el anterior, **lo que se cayó en los guardados del medio no lo revisaba nadie nunca**. El 28 de diciembre se cancelaron nueve seguidas; de 65 revisiones, 29 canceladas.
+
+Ahora cada revisión compara con **el último guardado que sí se alcanzó a revisar**, no con el anterior, así que los del medio quedan cubiertos igual. Con dos topes, porque una ventana muy larga se vuelve peligrosa —los movimientos del historial se guardan aparte a los 10 días, y el rescate de textos se apoya en ellos para saber si alguien borró algo a propósito—: no mira más atrás de 24 horas ni de 150 guardados, y si se pasa de ahí vuelve a comparar con el anterior de siempre.
+
 ### Y para que el archivo no vuelva a crecer sin fin
 
 Todo vive en un solo archivo que se sube entero cada vez que alguien guarda, así que mientras más grande, más lento en el celular. Ahora hay una tarea que corre **sola todas las madrugadas** (5:17 de la mañana, cuando no hay nadie escribiendo) y guarda aparte lo que ya nadie mira:

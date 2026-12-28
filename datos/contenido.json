@@ -12290,7 +12290,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T17:22:41.220Z",
+   "updatedAt": "2026-12-28T17:23:57.877Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12299,6 +12299,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0f67fe51-2b09-4933-ba6b-a9e0a9e5bada",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "El copy lo modificamos una vez que tengamos ok el carrusel",
+   "fileIds": [],
+   "createdAt": "2026-12-28T17:23:57.879Z"
+  },
   {
    "id": "cc021d39-bcf6-4521-8496-4c1c2def22c2",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -16819,6 +16827,16 @@
  ],
  "activity": [
   {
+   "id": "ddd9d800-7a25-4c74-aee9-875a0d008aa6",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T17:23:57.879Z"
+  },
+  {
    "id": "471ae297-94cf-44c8-b03d-72c30b939930",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17909,6 +17927,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "28c7dc74-9800-4514-ba2f-42f9ce77c5dd",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: El copy lo modificamos una vez que tengamos ok el carrusel",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: El copy lo modificamos una vez que tengamos ok el carrusel",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T17:23:57.880Z"
+  },
+  {
+   "id": "6ad56371-fa80-4f22-8051-24490ab84c3d",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: El copy lo modificamos una vez que tengamos ok el carrusel",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: El copy lo modificamos una vez que tengamos ok el carrusel",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T17:23:57.880Z"
+  },
   {
    "id": "e6309936-8bac-48e3-ba96-078e31bdceb1",
    "to": "javi",
@@ -23745,8 +23793,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-28T17:22:41.221Z",
-   "hasta": "2026-12-28T17:22:41.220Z",
+   "at": "2026-12-28T17:23:57.879Z",
+   "hasta": "2026-12-28T17:23:57.877Z",
    "que": "comentario"
   },
   {

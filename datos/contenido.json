@@ -22608,6 +22608,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "person": "maca",
+   "at": "2026-12-28T15:23:34.960Z",
+   "hasta": "2026-12-23T15:25:10.000Z",
+   "que": "pieza"
+  },
+  {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "person": "maca",

@@ -83,8 +83,10 @@ const prefsDe = (pid) => {
 };
 
 const porId = new Map((ahora.posts || []).map((p) => [p.id, p]));
-// lo que YA estaba anotado en el historial antes de este guardado
+// lo que YA estaba antes de este guardado: sirve para distinguir lo que se
+// acaba de escribir de lo que lleva ahí desde antes
 const movimientosAntes = new Set((antes.activity || []).map((x) => x && x.id).filter(Boolean));
+const avisosAntes = new Set((antes.notifications || []).map((x) => x && x.id).filter(Boolean));
 const nuevos = [];
 const detalle = [];
 const ts = new Date().toISOString();
@@ -97,21 +99,25 @@ for (const viejo of antes.posts || []) {
   const de = viejo.date || '', a = p.date || '';
   if (de === a) continue;
 
-  /* ¿Ya quedó anotado? Si el movimiento está en el historial con esta misma
-     fecha de destino, lo hizo la app (o ya lo anotó esta pasada) y los avisos
-     salieron por el camino normal.
+  /* ¿Alguien se enteró? Lo que se pregunta es eso, no si quedó en el historial.
+     Son cosas distintas: el 28 de diciembre un agente cambió dos fechas y SÍ
+     escribió el movimiento, pero no creó ningún aviso, así que igual no se
+     enteró nadie. Mirar solo el historial habría dejado pasar ese caso.
 
-     Tiene que ser un movimiento que NO estuviera ya en la versión anterior: la
-     app anota el movimiento en el mismo guardado que cambia la fecha, así que
-     el suyo aparece recién ahora. No sirve mirar la hora contra updatedAt de la
-     pieza, porque un cambio escrito directo en el archivo no lo actualiza, y
-     entonces una fecha que va y vuelve —al 24, a sin fecha, otra vez al 24— se
-     quedaría sin aviso la segunda vez: le valdría el movimiento del primer 24.
-     De paso esto hace que repetir la pasada no duplique nada, porque el
-     movimiento que escribe este mismo script tampoco estaba antes. */
+     Tiene que ser un aviso que NO estuviera ya en la versión anterior: la app
+     lo crea en el mismo guardado que cambia la fecha, así que el suyo aparece
+     recién ahora. No sirve mirar la hora contra updatedAt de la pieza, porque
+     un cambio escrito directo en el archivo no lo actualiza, y entonces una
+     fecha que va y vuelve —al 24, a sin fecha, otra vez al 24— se quedaría sin
+     aviso la segunda vez. De paso, repetir la pasada no duplica nada: lo que
+     escribió este mismo script tampoco estaba antes. */
+  const yaAvisado = (ahora.notifications || []).some((x) => x && x.postId === p.id
+    && x.type === 'reschedule' && !avisosAntes.has(x.id));
+  if (yaAvisado) continue;
+  // el movimiento puede estar anotado aunque no haya salido ningún aviso: entonces
+  // se crean los avisos y no se vuelve a anotar
   const yaAnotado = (ahora.activity || []).some((x) => x && x.postId === p.id && x.type === 'reschedule'
     && x.meta && (x.meta.to || '') === a && !movimientosAntes.has(x.id));
-  if (yaAnotado) continue;
 
   const nd = a ? fmtShort(a) : 'sin fecha';
   const texto = `cambió la fecha ${de ? 'de ' + fmtShort(de) + ' ' : ''}a ${nd}`;
@@ -121,8 +127,9 @@ for (const viejo of antes.posts || []) {
   const actor = esPersona(p.updatedBy) ? p.updatedBy : 'sistema';
   const quien = actor === 'sistema' ? 'Se' : nombre(actor);
 
+  const deEstaPieza = [];
   // el movimiento, para que quede en el historial de la pieza
-  nuevos.push({ tabla: 'activity', fila: {
+  if (!yaAnotado) deEstaPieza.push({ tabla: 'activity', fila: {
     id: uid(), postId: p.id, postTitle: p.title, actor, type: 'reschedule', text: texto,
     meta: { from: viejo.date || null, to: p.date || null, fuera: true }, createdAt: ts
   } });
@@ -139,7 +146,7 @@ for (const viejo of antes.posts || []) {
     const ev = prefsDe(pid).events.reschedule;
     if (!ev || (!ev.app && !ev.push)) continue;
     avisados.push(pid);
-    nuevos.push({ tabla: 'notifications', fila: {
+    deEstaPieza.push({ tabla: 'notifications', fila: {
       id: uid(), to: pid, from: actor, postId: p.id, type: 'reschedule',
       text: `cambió la fecha de “${p.title}” a ${nd}`, read: false,
       inApp: !!ev.app, push: !!ev.push,
@@ -155,7 +162,7 @@ for (const viejo of antes.posts || []) {
     const ev = prefsDe(pid).events.supervision;
     if (!ev || (!ev.app && !ev.push)) continue;
     avisados.push(pid);
-    nuevos.push({ tabla: 'notifications', fila: {
+    deEstaPieza.push({ tabla: 'notifications', fila: {
       id: uid(), to: pid, from: actor, postId: p.id, type: 'supervision',
       text: `en “${p.title}”: ${texto}`, read: false,
       inApp: !!ev.app, push: !!ev.push,
@@ -165,7 +172,11 @@ for (const viejo of antes.posts || []) {
     } });
   }
 
-  detalle.push(`“${p.title}” a ${nd} → ${avisados.length ? avisados.map(nombre).join(', ') : 'nadie que quiera el aviso'}`);
+  /* Si no hay a quién avisarle —nadie etiquetado, o todos la silenciaron— no se
+     escribe nada: ni el movimiento suelto, que solo ensuciaría el historial. */
+  if (!avisados.length) { console.log(`“${p.title}” a ${nd}: no hay a quién avisarle.`); continue; }
+  nuevos.push(...deEstaPieza);
+  detalle.push(`“${p.title}” a ${nd} → ${avisados.map(nombre).join(', ')}`);
 }
 
 if (!nuevos.length) { console.log('Ninguna fecha cambió fuera de la app.'); process.exit(0); }

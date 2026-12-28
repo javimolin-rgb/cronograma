@@ -885,7 +885,9 @@ Acá los avisos son de trabajo con fecha y son pocos (del orden de diez al día)
 
 Los avisos los crea la app al guardar. Si alguien toca el archivo de datos directamente —una corrección a mano, un script— la fecha cambia y **no se crea ningún aviso**: nadie se entera. Eso fue lo otro que pasó el 23 de diciembre; la reprogramación al 24 se escribió directo en el archivo, así que a Maca y a Flavio no les llegó aviso de reprogramación.
 
-Ahora, después de cada guardado, se compara con la versión anterior y, si una fecha cambió **sin que quede anotada en el historial**, se escribe el movimiento y se crean los mismos avisos que habría creado la app, con las mismas reglas: le llega a quien está etiquetado y a quien sigue la pieza, no a quien la silenció, y quien supervisa recibe su resumen. Si no se puede saber quién la cambió, el aviso no se lo atribuye a nadie: dice *“Se cambió la fecha a 24 dic”*.
+Ahora, después de cada guardado, se compara con la versión anterior y, si una fecha cambió **sin que nadie se haya enterado**, se crean los mismos avisos que habría creado la app, con las mismas reglas: le llega a quien está etiquetado y a quien sigue la pieza, no a quien la silenció, y quien supervisa recibe su resumen. Si no se puede saber quién la cambió, el aviso no se lo atribuye a nadie: dice *“Se cambió la fecha a 24 dic”*.
+
+Lo que se mira es si **salió algún aviso**, no si quedó anotado en el historial, porque son cosas distintas: el 28 de diciembre un agente cambió dos fechas y sí escribió el movimiento, pero no creó ningún aviso, así que igual no se enteró nadie. Y si no hay a quién avisarle —nadie etiquetado, o todos la silenciaron— no se escribe nada.
 
 ## Si no te llegan las notificaciones al celular
 

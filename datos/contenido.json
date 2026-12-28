@@ -12217,8 +12217,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T16:04:35.349Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-28T16:45:35.396Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-23T15:25:10.000Z",
@@ -12226,6 +12226,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "166498d0-b132-49c9-8ec2-dcf18c919742",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "@Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sugerencias son en base a reel, para ver si empiezo armando video o no. asimismo las ideas son super distintas entre si, hay algun enfoque al que te quieras dirigir?",
+   "fileIds": [],
+   "createdAt": "2026-12-28T16:45:35.397Z"
+  },
   {
    "id": "5701bcb9-926a-4f09-9064-3bde7171db00",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -16706,6 +16714,16 @@
  ],
  "activity": [
   {
+   "id": "075cbde7-a59b-4fcd-80d9-518498625aa4",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T16:45:35.409Z"
+  },
+  {
    "id": "5925fd49-7bac-4e10-a680-8d56dbf4628c",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -17723,6 +17741,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f7af6dcc-8483-4470-9def-7c8ea4ca86e2",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: @Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sug…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi comentó: @Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sug…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T16:45:35.410Z"
+  },
+  {
+   "id": "8b453393-a3f1-4e54-8500-b9645090b204",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sug…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi te mencionó: @Maca Te pregunto porque armar un reel y un carrusel es distinto y todas las sug…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T16:45:35.410Z"
+  },
   {
    "id": "77ae1b13-a73c-4124-b6e2-46f3d741f366",
    "to": "javi",
@@ -23381,9 +23429,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "javi",
-   "at": "2026-12-28T16:43:23.197Z",
-   "hasta": "2026-12-28T16:04:35.349Z",
-   "que": "pieza"
+   "at": "2026-12-28T16:45:35.397Z",
+   "hasta": "2026-12-28T16:45:35.396Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",

@@ -11445,7 +11445,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T21:02:10.934Z",
+   "updatedAt": "2026-12-28T21:03:13.709Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
@@ -12624,6 +12624,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "1527aef2-3f2f-4e69-a79c-f2635d4afa57",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "Prueba porfa tb con una música y voz más del estilo que propusiste recién para la mesa larga.",
+   "fileIds": [],
+   "createdAt": "2026-12-28T21:03:13.713Z"
+  },
   {
    "id": "327b6e65-aa24-43d3-865a-ff04374f2ca8",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -17294,6 +17302,16 @@
  ],
  "activity": [
   {
+   "id": "bdbc058e-88b2-4244-bb44-323287ae68bf",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T21:03:13.714Z"
+  },
+  {
    "id": "322882ea-bad6-47d6-9385-8a3e9950d1ac",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -18626,6 +18644,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "01e0da20-791b-4217-8a06-d82a8f88e43a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "supervision",
+   "text": "comentó en “La siesta de enero”: Prueba porfa tb con una música y voz más del estilo que propusiste recién para l…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca comentó: Prueba porfa tb con una música y voz más del estilo que propusiste recién para l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-28T21:03:13.715Z"
+  },
   {
    "id": "45b22907-b957-4122-8f3a-cfaf20d8f6db",
    "to": "javi",
@@ -24839,8 +24872,8 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-28T21:02:10.941Z",
-   "hasta": "2026-12-28T21:02:10.934Z",
+   "at": "2026-12-28T21:03:13.713Z",
+   "hasta": "2026-12-28T21:03:13.709Z",
    "que": "comentario"
   },
   {

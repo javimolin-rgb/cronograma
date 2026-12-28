@@ -38,15 +38,29 @@ concurrency:
 jobs:
   rescatar:
     runs-on: ubuntu-latest
+    # Tope de tiempo, y es importante: esto se turna consigo mismo (concurrency),
+    # así que una corrida colgada bloquea TODAS las siguientes y la red se apaga
+    # sin que nadie se entere. Pasó el 28 de diciembre: un checkout se quedó 40
+    # minutos clavado y en ese rato se cancelaron nueve revisiones seguidas. Con
+    # el checkout disperso de abajo esto tarda segundos, así que 10 minutos es de
+    # sobra; si se pasa, se corta y deja la fila libre para la siguiente.
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           # Hace falta la versión anterior para comparar, y bastante más atrás:
           # cuando se cancelan corridas hay que volver al último guardado que SÍ
-          # se revisó, hasta el tope de 400 que pone base-rescate.mjs. Traer esa
-          # historia cuesta poco: el peso del repositorio son los archivos, no
-          # los guardados (de 50 a 400 suma 24 MB sobre 557).
+          # se revisó, hasta el tope de 400 que pone base-rescate.mjs.
           fetch-depth: 450
+          # Sin los archivos. El repositorio pesa 916 MB y 616 son archivos/,
+          # que a esto no le hacen falta: para saber si la copia de un archivo
+          # sigue guardada basta mirar el árbol de git (ver rescatar.mjs). Así el
+          # checkout baja 1,1 MB en un segundo en vez de 580 MB en un minuto, que
+          # es lo que lo tenía clavando la fila.
+          filter: blob:none
+          sparse-checkout: |
+            datos
+            .github
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

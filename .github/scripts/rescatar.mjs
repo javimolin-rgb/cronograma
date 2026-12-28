@@ -65,6 +65,21 @@ const ahora = leer(DATOS, null);
 const antes = versionAnterior();
 if (!ahora || !antes) { console.log('No hay con qué comparar: no se toca nada.'); process.exit(0); }
 
+/* ¿La copia de un archivo sigue en el repositorio? Es lo que distingue un
+   accidente de un borrado a propósito: cuando se quita a propósito, la app borra
+   también la copia. Se mira en el árbol de git y no en el disco, porque así el
+   flujo no necesita bajarse los 616 MB de archivos/ solo para esta pregunta: de
+   ahí que el checkout sea disperso y tarde un segundo en vez de un minuto.
+   Si git no contesta, se cae al disco, que es como estaba antes. */
+const enElArbol = (() => {
+  try {
+    const txt = execFileSync('git', ['ls-tree', '-r', '--name-only', 'HEAD'], { cwd: RAIZ, maxBuffer: 1 << 26 }).toString('utf8');
+    const set = new Set(txt.split('\n').filter(Boolean));
+    return set.size ? set : null;
+  } catch (e) { return null; }
+})();
+const copiaGuardada = (f) => (enElArbol ? enElArbol.has(f.path) : fs.existsSync(path.join(RAIZ, f.path)));
+
 // lo que está guardado aparte no se cuenta como perdido
 const archivadas = new Set();
 if (fs.existsSync(HIST)) {
@@ -100,7 +115,7 @@ for (const viejo of antes.posts || []) {
   const hay = new Set((p.files || []).map((f) => f.id));
   const quitados = new Set([].concat(p.quitados || [], viejo.quitados || []));
   const faltan = (viejo.files || []).filter((f) => f && f.id && !hay.has(f.id) && !quitados.has(f.id)
-    && f.path && fs.existsSync(path.join(RAIZ, f.path)));   // si la copia sigue guardada, no se quiso borrar
+    && f.path && copiaGuardada(f));   // si la copia sigue guardada, no se quiso borrar
   if (!faltan.length) continue;
   p.files = (p.files || []).concat(faltan);
   archivos += faltan.length;

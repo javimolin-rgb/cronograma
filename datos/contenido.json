@@ -11191,7 +11191,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T20:54:07.589Z",
+   "updatedAt": "2026-12-28T20:56:07.668Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12624,6 +12624,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "9ad04c91-c1a0-4294-aa60-e5f5a421481c",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Y esa imagen inicial va a ir con una mesa o amoblado? O así?",
+   "fileIds": [],
+   "createdAt": "2026-12-28T20:56:07.673Z"
+  },
   {
    "id": "644cabb6-02e1-4261-b72c-c95dd7a69d82",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17278,6 +17286,16 @@
  ],
  "activity": [
   {
+   "id": "b7bad0c2-84f3-470b-be8b-0f29754b8d1a",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:56:07.674Z"
+  },
+  {
    "id": "4bee4444-464e-4dd9-a6ce-366e26d551f0",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18590,6 +18608,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "32833e3d-9fdf-4f42-83c4-b7944cad1e41",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Y esa imagen inicial va a ir con una mesa o amoblado? O así?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Y esa imagen inicial va a ir con una mesa o amoblado? O así?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T20:56:07.675Z"
+  },
   {
    "id": "1a067957-7149-4c29-8b9a-ff839d58681c",
    "to": "javi",
@@ -24781,8 +24814,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T20:54:07.596Z",
-   "hasta": "2026-12-28T20:54:07.589Z",
+   "at": "2026-12-28T20:56:07.672Z",
+   "hasta": "2026-12-28T20:56:07.668Z",
    "que": "comentario"
   },
   {

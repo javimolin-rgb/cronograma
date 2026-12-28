@@ -11133,7 +11133,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T20:04:04.417Z",
+   "updatedAt": "2026-12-28T20:05:30.735Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12533,6 +12533,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "4daaab73-aaf9-4e80-8055-7bb8e5e22963",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Que el reel empiece menos azul y más luminoso “ veraniego “",
+   "fileIds": [],
+   "createdAt": "2026-12-28T20:05:30.764Z"
+  },
   {
    "id": "920f1d57-88c0-47eb-b543-c6f9f8e7710d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17116,6 +17124,16 @@
  ],
  "activity": [
   {
+   "id": "1c987fb3-04b8-4d67-acbf-21fedc536db6",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T20:05:30.781Z"
+  },
+  {
    "id": "d07965b7-95da-4fe5-8e99-2a7a34259ca0",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18328,6 +18346,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ccca5577-edc8-4bcd-aa99-80878c615a02",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Que el reel empiece menos azul y más luminoso “ veraniego “",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Que el reel empiece menos azul y más luminoso “ veraniego “",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-28T20:05:30.784Z"
+  },
   {
    "id": "81aa7097-8159-4546-b852-fa4f2cc2c18e",
    "to": "javi",
@@ -24376,8 +24409,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-28T20:04:04.426Z",
-   "hasta": "2026-12-28T20:04:04.417Z",
+   "at": "2026-12-28T20:05:30.759Z",
+   "hasta": "2026-12-28T20:05:30.735Z",
    "que": "comentario"
   },
   {

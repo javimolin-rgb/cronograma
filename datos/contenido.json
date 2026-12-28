@@ -11205,7 +11205,7 @@
    "date": "2027-01-20",
    "inicio": "2026-12-24",
    "format": "reel",
-   "status": "diseno",
+   "status": "revision",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11229,16 +11229,50 @@
      "url": "https://www.neorigen.cl/post/inspiraci%C3%B3n-y-estilo-de-vida-neorigen"
     }
    ],
-   "files": [],
+   "files": [
+    {
+     "id": "d992f0bb-933b-4bb8-9c25-135e850951e7",
+     "by": "javi",
+     "at": "2026-12-28T19:18:07.000Z",
+     "base": "la-siesta-de-enero-reel",
+     "version": 1,
+     "shaOrigen": "9edefd6ba73a0b355682be776fd22ef743214a08",
+     "dur": 18,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-siesta-de-enero-reel-v1.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v1.mp4",
+     "sha": "9edefd6ba73a0b355682be776fd22ef743214a08",
+     "type": "video/mp4",
+     "size": 13386391,
+     "orden": 0
+    },
+    {
+     "id": "60ed0dee-73f7-4630-afb9-65628e9674c4",
+     "by": "javi",
+     "at": "2026-12-28T19:18:07.000Z",
+     "base": "la-siesta-de-enero-portada",
+     "version": 1,
+     "shaOrigen": "be465554dbcd055f744533ec275fcc86c7e2f922",
+     "name": "la-siesta-de-enero-portada-v1.webp",
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v1.webp",
+     "sha": "be465554dbcd055f744533ec275fcc86c7e2f922",
+     "type": "image/webp",
+     "size": 223512,
+     "orden": 1
+    }
+   ],
    "checklist": [],
    "artefactos": [],
    "versionesTexto": [],
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T19:13:31.739Z",
+   "updatedAt": "2026-12-28T19:18:07.000Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-12-28T19:13:31.739Z",
+   "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
   {
@@ -12299,6 +12333,17 @@
   }
  ],
  "comments": [
+  {
+   "id": "b467228f-667b-4d5f-b78b-756ec961731a",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "javi",
+   "text": "@Maca subida la primera propuesta de \"La siesta de enero\", con voz, y su portada. Está hecha con fotos reales de las casas: faltan las tomas con persona que pide la Estructura (la siesta en el sofá y la cortina). ¿La revisas y me comentas?",
+   "fileIds": [
+    "d992f0bb-933b-4bb8-9c25-135e850951e7",
+    "60ed0dee-73f7-4630-afb9-65628e9674c4"
+   ],
+   "createdAt": "2026-12-28T19:18:07.000Z"
+  },
   {
    "id": "0f67fe51-2b09-4933-ba6b-a9e0a9e5bada",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -16774,6 +16819,36 @@
  ],
  "activity": [
   {
+   "id": "c49b7b42-22f1-42e0-87a5-309c3f9204a7",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T19:18:07.000Z"
+  },
+  {
+   "id": "d7272b10-48f1-46cd-bbe7-4f79ae909cf7",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En diseño a En revisión",
+   "meta": null,
+   "createdAt": "2026-12-28T19:18:07.000Z"
+  },
+  {
+   "id": "d71f6763-fc3a-448e-bfb5-22004fe0cba6",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-28T19:18:07.000Z"
+  },
+  {
    "id": "e86125e1-0c0b-4a05-9ac2-43fb47fe075f",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -17816,6 +17891,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fbb2d3c7-9f13-4148-802c-01ff0f27a1ea",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "mention",
+   "text": "te mencionó en “La siesta de enero”: @Maca subida la primera propuesta de \"La siesta de enero\", con voz, y su portada…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Javi te mencionó: @Maca subida la primera propuesta de \"La siesta de enero\", con voz, y su portada…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-28T19:18:07.000Z"
+  },
   {
    "id": "6ca9abe4-f1a4-4b48-a4c0-3f67ea44835d",
    "to": "maca",

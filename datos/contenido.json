@@ -12057,6 +12057,16 @@
  ],
  "comments": [
   {
+   "id": "dea894ec-c8cd-47ad-8957-925aa6fe2243",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "Nueva propuesta: Casa Peumo en bosque nativo, 270 × 150 cm, con QR a neorigen.cl",
+   "fileIds": [
+    "b41e33a3-1641-4a21-85bc-3691d45e8eba"
+   ],
+   "createdAt": "2026-12-28T15:47:25.192Z"
+  },
+  {
    "id": "a0d49806-b2ab-4717-9367-1e94eb171055",
    "postId": "622f2418-c5be-4732-9543-777542c0bf84",
    "author": "maca",
@@ -16446,6 +16456,16 @@
  ],
  "activity": [
   {
+   "id": "103108b0-340f-4bf1-85e9-116531863acd",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T15:47:25.194Z"
+  },
+  {
    "id": "fa224662-c8b1-4f37-a125-98274b8162d4",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -17280,6 +17300,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d85ebcb8-57a8-4b38-9971-4cd582be96f2",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Nueva propuesta: Casa Peumo en bosque nativo, 270 × 150 cm, con QR a neorigen.cl",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: Nueva propuesta: Casa Peumo en bosque nativo, 270 × 150 cm, con QR a neorigen.cl",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-28T15:47:25.195Z"
+  },
+  {
+   "id": "3301d63f-5836-49c1-b5b1-c3ea08058da8",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Nueva propuesta: Casa Peumo en bosque nativo, 270 × 150 cm, con QR a neorigen.cl",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: Nueva propuesta: Casa Peumo en bosque nativo, 270 × 150 cm, con QR a neorigen.cl",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-28T15:47:25.195Z"
+  },
   {
    "id": "05f489f8-f19b-4d0a-a115-eacec44b426b",
    "to": "flavio",

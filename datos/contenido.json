@@ -10922,8 +10922,8 @@
   },
   {
    "title": "La mesa larga",
-   "caption": "Lo mejor de estas fechas no se envuelve: se sienta a la mesa. ¿A quién invitarías primero? Envíaselo.\n\n#Neorigen #CasasPrediseñadas #VidaDeRefugio #CasaDeCampo #Parcela",
-   "notes": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).",
+   "caption": "Lo mejor del verano no se planea: se sienta a la mesa. ¿A quién invitarías primero? Envíaselo.\n\n#Neorigen #CasasPrediseñadas #VidaDeRefugio #CasaDeCampo #Parcela",
+   "notes": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.",
    "hashtags": "",
    "guion": "—\n\nSiempre llega alguien más de lo que esperabas.\n\nY la casa se abre para que nadie quede afuera.\n\nHay tardes que se quedan para siempre.\n\nQue tu casa tenga lugar para todos.",
    "guionTabla": {
@@ -10981,7 +10981,7 @@
    "date": "2027-01-05",
    "inicio": "2026-12-23",
    "format": "reel",
-   "status": "idea",
+   "status": "revision",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11000,16 +11000,50 @@
      "url": "https://www.neorigen.cl/preguntas-frecuentes"
     }
    ],
-   "files": [],
+   "files": [
+    {
+     "id": "e1271b74-4984-448a-b23e-6480cb05705a",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "la-mesa-larga-reel",
+     "version": 1,
+     "shaOrigen": "5bbf42761ba2e869177d731d0fe5e7bb1db4da13",
+     "dur": 22,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-mesa-larga-reel-v1.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-reel-v1.mp4",
+     "sha": "5bbf42761ba2e869177d731d0fe5e7bb1db4da13",
+     "type": "video/mp4",
+     "size": 18461919,
+     "orden": 0
+    },
+    {
+     "id": "d44d2fac-6d0f-48f5-b455-5b0dca3bdece",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "la-mesa-larga-portada",
+     "version": 1,
+     "shaOrigen": "3b6f60409baadaf893a4b3dca5084c78691bedf8",
+     "name": "la-mesa-larga-portada-v1.webp",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-portada-v1.webp",
+     "sha": "3b6f60409baadaf893a4b3dca5084c78691bedf8",
+     "type": "image/webp",
+     "size": 260286,
+     "orden": 1
+    }
+   ],
    "checklist": [],
    "artefactos": [],
    "versionesTexto": [],
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T18:19:53.000Z",
+   "updatedAt": "2026-12-28T15:49:00.000Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-11-18T20:20:20.500Z",
+   "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
   {
@@ -12016,11 +12050,76 @@
   },
   {
    "title": "Un año en Neorigen (fin de año)",
-   "caption": "",
-   "notes": "Pedido de Maca y Flavio (audio del 23-12) para la semana de Año Nuevo; ocupa el lugar de los tijerales. Un recorrido por lo que fue el año de Neorigen, con muchas fotos, dinámico y entretenido, que cierre deseando lo mejor para el año que viene. Más vivencia que un \"Feliz Año Nuevo\" de celebración. Falta definir formato y elegir las fotos.",
+   "caption": "Un año se puede contar en meses. Nosotros lo contamos en casas 🌿\n\nEn enero, los primeros muros entre los árboles. En septiembre, esa misma casa ya abría sus ventanales al bosque. Y entremedio, otras obras, otros paisajes y muchas manos trabajando.\n\nGracias a las familias que nos confiaron su terreno y a cada persona que construyó con nosotros este 2026.\n\n¿Tu casa es parte de los planes para 2027? Conversemos. Escríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #CasasPrediseñadas #CasasSustentables #ConstruirEnChile",
+   "notes": "Pedido de Maca y Flavio (audio del 23-12) para la semana de Año Nuevo; ocupa el lugar de los tijerales. Un recorrido por lo que fue el año de Neorigen, con muchas fotos, dinámico y entretenido, que cierre deseando lo mejor para el año que viene. Más vivencia que un \"Feliz Año Nuevo\" de celebración. Falta definir formato y elegir las fotos. | Propuesta del 28-12: carrusel de 9 láminas con fotos reales de obra; cada mes corresponde a la fecha de la foto. No se nombran lugares ni clientes. Falta definir la hora.",
    "hashtags": "",
    "guion": "",
-   "guionTabla": null,
+   "guionTabla": {
+    "cols": [
+     "Lámina",
+     "Imagen",
+     "Texto en pantalla"
+    ],
+    "filas": [
+     [
+      "01 · Portada",
+      "La misma casa en enero, marzo, mayo y septiembre, en cuatro franjas que suben",
+      "Así se construyó nuestro 2026 · Desliza →"
+     ],
+     [
+      "02 · Enero",
+      "Primeros muros entre los árboles",
+      "Enero"
+     ],
+     [
+      "03 · Marzo",
+      "La misma casa, estructura y techumbre",
+      "Marzo"
+     ],
+     [
+      "04 · Mayo",
+      "La misma casa, con la terraza",
+      "Mayo"
+     ],
+     [
+      "05 · Julio",
+      "Fachada y ventanal con vista al agua",
+      "Julio"
+     ],
+     [
+      "06 · Agosto",
+      "Pilotes y vigas de otra obra",
+      "Agosto"
+     ],
+     [
+      "07 · Septiembre",
+      "La casa de enero, con sus ventanales",
+      "Septiembre"
+     ],
+     [
+      "08 · Octubre y noviembre",
+      "Sierra y revestimiento interior",
+      "Octubre · Noviembre"
+     ],
+     [
+      "09 · Cierre",
+      "Una mano abre la ventana (foto del 23-12) + logo",
+      "Que en 2027 abras la ventana de tu propia casa."
+     ]
+    ],
+    "ids": [
+     "295267f3-3a55-48e3-b0f6-97818df0140a",
+     "89d24cc0-1334-4725-9e66-0bc5eb897ace",
+     "e3a2d382-f8c2-478b-9c03-a0c09bfda630",
+     "1a800335-208e-4c0d-8a87-7ba390eeeab2",
+     "88f544b1-1edc-41cd-8460-02e77f29029e",
+     "6a6bfc35-abe0-4363-bb84-046c20017f9b",
+     "b4c24d84-b4f0-47ab-bf91-4da8b5db6499",
+     "5baa4f80-b8ff-46ba-b584-69ddbe61c83b",
+     "d52de5f0-fca6-468d-a351-ed2354fd9562"
+    ],
+    "voz": -1
+   },
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
@@ -12028,7 +12127,7 @@
    "date": "2026-12-30",
    "inicio": "2026-12-23",
    "format": "carrusel",
-   "status": "idea",
+   "status": "revision",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -12042,20 +12141,172 @@
     "flavio"
    ],
    "links": [],
-   "files": [],
+   "files": [
+    {
+     "id": "e1d827a1-5f2a-4583-9c59-624092cdb2d9",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-01-portada",
+     "version": 1,
+     "shaOrigen": "13d500784e338c656e6f26616f68255d8b05756d",
+     "name": "un-ano-en-neorigen-01-portada-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v1.webp",
+     "sha": "13d500784e338c656e6f26616f68255d8b05756d",
+     "type": "image/webp",
+     "size": 245036,
+     "orden": 0
+    },
+    {
+     "id": "8fbad8d6-63ca-4fc9-8c14-d5f0bcfbd035",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-02-enero",
+     "version": 1,
+     "shaOrigen": "8b00e5100383019cccb1fa777e9872de048576bf",
+     "name": "un-ano-en-neorigen-02-enero-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-02-enero-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-02-enero-v1.webp",
+     "sha": "8b00e5100383019cccb1fa777e9872de048576bf",
+     "type": "image/webp",
+     "size": 247458,
+     "orden": 1
+    },
+    {
+     "id": "9c2fe0e1-2488-4adc-849c-8101565a0bdc",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-03-marzo",
+     "version": 1,
+     "shaOrigen": "98cfa86c470945ed2beae1ac99cab4e66e7e9e0c",
+     "name": "un-ano-en-neorigen-03-marzo-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-03-marzo-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-03-marzo-v1.webp",
+     "sha": "98cfa86c470945ed2beae1ac99cab4e66e7e9e0c",
+     "type": "image/webp",
+     "size": 422714,
+     "orden": 2
+    },
+    {
+     "id": "2d3300c5-6aa8-465b-a6a4-8bccd789ea8e",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-04-mayo",
+     "version": 1,
+     "shaOrigen": "13b50ee890b4c32e8142410024ed064c7d238328",
+     "name": "un-ano-en-neorigen-04-mayo-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-04-mayo-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-04-mayo-v1.webp",
+     "sha": "13b50ee890b4c32e8142410024ed064c7d238328",
+     "type": "image/webp",
+     "size": 386382,
+     "orden": 3
+    },
+    {
+     "id": "43b88979-6218-40bc-954b-e06b0605926e",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-05-julio",
+     "version": 1,
+     "shaOrigen": "907c235556fb3df3a03996243164f3cab2a5f7f2",
+     "name": "un-ano-en-neorigen-05-julio-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-05-julio-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-05-julio-v1.webp",
+     "sha": "907c235556fb3df3a03996243164f3cab2a5f7f2",
+     "type": "image/webp",
+     "size": 281580,
+     "orden": 4
+    },
+    {
+     "id": "324d84dd-4ecd-4c9c-aeb9-bdab134c9c1a",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-06-agosto",
+     "version": 1,
+     "shaOrigen": "326899039f83fab1e8d819d9dd0c062842c03c68",
+     "name": "un-ano-en-neorigen-06-agosto-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-06-agosto-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-06-agosto-v1.webp",
+     "sha": "326899039f83fab1e8d819d9dd0c062842c03c68",
+     "type": "image/webp",
+     "size": 241550,
+     "orden": 5
+    },
+    {
+     "id": "bc9d207a-389f-4534-8879-1384e380bedd",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-07-septiembre",
+     "version": 1,
+     "shaOrigen": "987dfc1132e4cae59fc093ec6add6cef528bc937",
+     "name": "un-ano-en-neorigen-07-septiembre-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-07-septiembre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-07-septiembre-v1.webp",
+     "sha": "987dfc1132e4cae59fc093ec6add6cef528bc937",
+     "type": "image/webp",
+     "size": 356602,
+     "orden": 6
+    },
+    {
+     "id": "1170dfcf-4cd9-452f-a072-e8dc765b97f9",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-08-octubre-noviembre",
+     "version": 1,
+     "shaOrigen": "9b171413d0df046218e04f16a40f54324ad2e7ee",
+     "name": "un-ano-en-neorigen-08-octubre-noviembre-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-08-octubre-noviembre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-08-octubre-noviembre-v1.webp",
+     "sha": "9b171413d0df046218e04f16a40f54324ad2e7ee",
+     "type": "image/webp",
+     "size": 275176,
+     "orden": 7
+    },
+    {
+     "id": "cff231c7-4f8a-47be-87ff-fc394d9eef19",
+     "by": "javi",
+     "at": "2026-12-28T15:48:57.000Z",
+     "base": "un-ano-en-neorigen-09-cierre",
+     "version": 1,
+     "shaOrigen": "ebf44af5a7e729b0d06b519d388a334e99f856aa",
+     "name": "un-ano-en-neorigen-09-cierre-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-09-cierre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-09-cierre-v1.webp",
+     "sha": "ebf44af5a7e729b0d06b519d388a334e99f856aa",
+     "type": "image/webp",
+     "size": 227644,
+     "orden": 8
+    }
+   ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T15:48:46.819Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-28T15:49:04.000Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-23T15:25:10.000Z",
+   "statusChangedAt": "2026-12-28T15:49:03.000Z",
    "publishedAt": null
   }
  ],
  "comments": [
+  {
+   "id": "4a8f7898-8fd4-43ef-ada5-c3b800952b16",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "@Maca subida la propuesta del post de fin de año, para el 30-12: un recorrido de 2026 con fotos reales de obra, mes a mes. Falta definir la hora. También subí una propuesta de \"La mesa larga\" (05-01).",
+   "fileIds": [],
+   "createdAt": "2026-12-28T15:49:04.000Z"
+  },
+  {
+   "id": "3bfddfa0-ef3c-4c27-8dbe-af5e612fc0be",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "javi",
+   "text": "Primera propuesta, solo con fotos de la casa y todavía sin voz. Faltan las tomas con personas que pide la estructura.",
+   "fileIds": [],
+   "createdAt": "2026-12-28T15:49:00.000Z"
+  },
   {
    "id": "e57379d3-676a-4a04-b308-b5fbb73bc4a5",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -16464,6 +16715,86 @@
  ],
  "activity": [
   {
+   "id": "9ac4908a-ecf2-430d-b2bb-4fad76a17a1f",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T15:49:04.000Z"
+  },
+  {
+   "id": "e838ad09-9cfa-45ed-8260-0910e13ee484",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Idea a En revisión",
+   "meta": null,
+   "createdAt": "2026-12-28T15:49:03.000Z"
+  },
+  {
+   "id": "8d925f9c-feeb-48d9-b139-eda6609cd239",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy y estructura",
+   "meta": null,
+   "createdAt": "2026-12-28T15:49:02.000Z"
+  },
+  {
+   "id": "adca2394-27b6-4131-9c32-cdb8604d923a",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 9 archivos",
+   "meta": null,
+   "createdAt": "2026-12-28T15:49:01.000Z"
+  },
+  {
+   "id": "30029329-3bd7-4d65-b396-dbbcd1c4ed08",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-28T15:49:00.000Z"
+  },
+  {
+   "id": "d5f446ac-9c69-4bd0-8e1a-33b4146f0df8",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Idea a En revisión",
+   "meta": null,
+   "createdAt": "2026-12-28T15:48:59.000Z"
+  },
+  {
+   "id": "5798b489-a5d0-4803-9401-1a3298aad99d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy",
+   "meta": null,
+   "createdAt": "2026-12-28T15:48:58.000Z"
+  },
+  {
+   "id": "a695d7ca-98da-4cfb-8206-f04d92ce7ad6",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 2 archivos",
+   "meta": null,
+   "createdAt": "2026-12-28T15:48:57.000Z"
+  },
+  {
    "id": "23ed30e6-5490-4b91-b4bc-153c1c9f605e",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -17318,6 +17649,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "435e345d-7816-4154-b12c-4a3434b88345",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca subida la propuesta del post de fin de año, para el 30-12: un recorrido d…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi te mencionó: @Maca subida la propuesta del post de fin de año, para el 30-12: un recorrido d…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-28T15:49:05.000Z"
+  },
   {
    "id": "94d72a32-6374-45e5-9400-8162e7652cab",
    "to": "javi",

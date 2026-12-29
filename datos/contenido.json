@@ -12876,6 +12876,16 @@
  ],
  "comments": [
   {
+   "id": "b9533b3b-b986-4a1b-9696-66796cfb7134",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "@Maca subida la versión con los nuevos ajustes: logo arriba a la izquierda sobre la foto, frases en una línea, sin el Neorigen dorado, azul más ancho con difuminado más largo, neorigen.cl bajo el QR, IG y FB más grandes a la derecha, sin el correo, teléfono +56 9 9435 1090 e interiores más claros.",
+   "fileIds": [
+    "3deb5496-98fe-4249-8270-cc9db72a0f54"
+   ],
+   "createdAt": "2026-12-29T19:09:52.775Z"
+  },
+  {
    "id": "3430fd61-e039-4874-ae6d-68cdbab11072",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "author": "maca",
@@ -17733,6 +17743,16 @@
  ],
  "activity": [
   {
+   "id": "9ff8aa3f-644b-48ed-a73b-754f7be5456d",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:09:52.776Z"
+  },
+  {
    "id": "4abb61f0-b648-4d87-b70b-092c96e6a85f",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -19447,6 +19467,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8c08c07d-2ff6-4ca3-8d99-ecce97cd40c9",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Maca subida la versión con los nuevos ajustes: logo arriba a la izquierda sobre…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: @Maca subida la versión con los nuevos ajustes: logo arriba a la izquierda sobre…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T19:09:52.777Z"
+  },
+  {
+   "id": "57f39219-4c07-44c3-90b2-777983fcfc31",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Maca subida la versión con los nuevos ajustes: logo arriba a la izquierda sobre…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te mencionó: @Maca subida la versión con los nuevos ajustes: logo arriba a la izquierda sobre…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T19:09:52.777Z"
+  },
   {
    "id": "52cf07b2-4e33-4f6b-9e7a-15e543f4581d",
    "to": "javi",

@@ -11384,7 +11384,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
-   "date": "2027-01-20",
+   "date": "2027-01-14",
    "inicio": "2026-12-24",
    "format": "reel",
    "status": "revision",
@@ -11518,7 +11518,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T15:27:06.537Z",
+   "updatedAt": "2026-12-29T15:28:01.810Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
@@ -17581,6 +17581,19 @@
  ],
  "activity": [
   {
+   "id": "1c21bf0d-3838-403f-ae40-f488cc57dbf9",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 20 ene a 14 ene",
+   "meta": {
+    "from": "2027-01-20",
+    "to": "2027-01-14"
+   },
+   "createdAt": "2026-12-29T15:28:01.810Z"
+  },
+  {
    "id": "79d4f5c4-55d1-4b15-b641-511e7ef88402",
    "postId": "cada705a-08d5-4320-8347-28961ed0281b",
    "postTitle": "Imágenes — por definir 1",
@@ -19112,6 +19125,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "bbf8f546-eae9-4681-b4fe-9aa228a109d2",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "reschedule",
+   "text": "cambió la fecha de “La siesta de enero” a 14 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Javi cambió la fecha a 14 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-29T15:28:01.811Z"
+  },
   {
    "id": "c90ac33d-b9e2-4057-adba-45425d3ccaa6",
    "to": "maca",

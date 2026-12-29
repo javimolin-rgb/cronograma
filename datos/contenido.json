@@ -12840,6 +12840,14 @@
  ],
  "comments": [
   {
+   "id": "b271afc5-8b1e-4fbe-b6ce-69d44f71fc93",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "Comentarios maca: cambiar foto 6 a una de doble altura de maitencillo. en la de pilotes poner la estructura completa con base. revisar fotos de escalera",
+   "fileIds": [],
+   "createdAt": "2026-12-29T15:09:18.536Z"
+  },
+  {
    "id": "a4dbe950-f37b-49d2-a33b-149ccfb52b44",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "maca",
@@ -17547,6 +17555,16 @@
  ],
  "activity": [
   {
+   "id": "49e9b02f-ca10-4ae5-9c64-851690b68819",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T15:09:18.539Z"
+  },
+  {
    "id": "876390c2-cc69-4c35-8d95-eba1eafe6e01",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -18999,6 +19017,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d84c593e-c2ce-4666-9771-6e2b83760903",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Comentarios maca: cambiar foto 6 a una de doble altura de maitencillo. en la de …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi comentó: Comentarios maca: cambiar foto 6 a una de doble altura de maitencillo. en la de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T15:09:18.543Z"
+  },
+  {
+   "id": "65dacc48-cee7-4577-bd0b-0f690b4c2a45",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Comentarios maca: cambiar foto 6 a una de doble altura de maitencillo. en la de …",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi comentó: Comentarios maca: cambiar foto 6 a una de doble altura de maitencillo. en la de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T15:09:18.542Z"
+  },
   {
    "id": "6d9fc871-5eed-43fc-b361-a39d96db7e53",
    "to": "flavio",

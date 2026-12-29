@@ -10923,7 +10923,7 @@
   {
    "title": "La mesa larga",
    "caption": "Lo mejor del verano muchas veces llega sin avisar y termina alrededor de una mesa. ☀️\n\n¿Quién no puede faltar en la tuya? Etiquétalo.\n\n#Neorigen #ViveLoNatural #VidaDeRefugio #CasaDeCampo #Parcela",
-   "notes": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.\n\nVersión 2 del 28-12: ajustes de Maca, con voz (Victoria) y tres opciones de música: cimientos, origen y niebla. Siguen faltando las tomas con personas y la mesa.\n\nVersión 3 del 28-12: comienzo más luminoso, portada nueva y dos opciones de voz y música: 1) Camila con indie folk, 2) Katty con folk latino. Siguen faltando las tomas con personas y la mesa.",
+   "notes": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.\n\nVersión 2 del 28-12: ajustes de Maca, con voz (Victoria) y tres opciones de música: cimientos, origen y niebla. Siguen faltando las tomas con personas y la mesa.\n\nVersión 3 del 28-12: comienzo más luminoso, portada nueva y dos opciones de voz y música: 1) Camila con indie folk, 2) Katty con folk latino. Siguen faltando las tomas con personas y la mesa.\n\nVersión 4 del 28-12: voz de Katty con indie folk, elegidas por Maca, y una mesa larga real (casa de Malalcahuello) en el inicio y la portada. Antes de publicar hay que generar la voz y la música con un plan pagado de ElevenLabs. Siguen faltando las tomas con personas.",
    "hashtags": "",
    "guion": "—\n\nSiempre llega alguien más de lo que esperabas.\n\nY la casa se abre para que nadie quede afuera.\n\nHay tardes que se quedan para siempre.\n\nQue tu casa tenga lugar para todos.",
    "guionTabla": {
@@ -11010,6 +11010,39 @@
    ],
    "files": [
     {
+     "id": "005200a8-cf92-45df-bab6-a037303f55d2",
+     "by": "javi",
+     "at": "2026-12-29T01:22:36.000Z",
+     "base": "la-mesa-larga-reel",
+     "version": 4,
+     "shaOrigen": "63138edf4ccd3e153ee8b74d2054afdb6997db8d",
+     "dur": 22,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-mesa-larga-reel-v4.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v4.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-reel-v4.mp4",
+     "sha": "63138edf4ccd3e153ee8b74d2054afdb6997db8d",
+     "type": "video/mp4",
+     "size": 19004615,
+     "orden": 0
+    },
+    {
+     "id": "285fa638-ae80-4e14-9a79-529ffcea440d",
+     "by": "javi",
+     "at": "2026-12-29T01:22:36.000Z",
+     "base": "la-mesa-larga-portada",
+     "version": 4,
+     "shaOrigen": "8715accc7ae4fd7cac7f08a6258b5c2b58188929",
+     "name": "la-mesa-larga-portada-v4.webp",
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-mesa-larga-portada-v4.webp",
+     "sha": "70664a7a6b541c73fc974bfd37e9c8eba0bc54e0",
+     "type": "image/webp",
+     "size": 279014,
+     "orden": 1
+    },
+    {
      "id": "b3bee4b6-ce08-4622-8843-531d9ed9cbd6",
      "by": "javi",
      "at": "2026-12-28T20:44:15.000Z",
@@ -11025,7 +11058,7 @@
      "sha": "d05c750ea1bd2bc16c4db337b58859a16b9221f5",
      "type": "video/mp4",
      "size": 18389484,
-     "orden": 0
+     "orden": 1000
     },
     {
      "id": "68595c9d-1bf0-49c5-9a26-e38233629d1b",
@@ -11040,7 +11073,7 @@
      "sha": "d9312355da83c767e33b50861d185123b824ec78",
      "type": "image/webp",
      "size": 367698,
-     "orden": 1
+     "orden": 1001
     },
     {
      "id": "0393ea7e-d2a7-4db5-9777-a0c59d90a866",
@@ -11058,7 +11091,7 @@
      "sha": "f515da8faf81ed8d59a3209bfba3f26211afbd7f",
      "type": "video/mp4",
      "size": 18404139,
-     "orden": 2
+     "orden": 1002
     },
     {
      "id": "40a42751-4c95-4cf8-8883-d9456743c887",
@@ -11076,7 +11109,7 @@
      "sha": "b7f603c3884b8597554fa0e8473e1ca1d93ba5e8",
      "type": "video/mp4",
      "size": 18260780,
-     "orden": 1000
+     "orden": 1003
     },
     {
      "id": "7498d9f9-7b7b-4cc1-a077-d249a5f65fb2",
@@ -11091,7 +11124,7 @@
      "sha": "c10196169237385f0597d923878c02a3dda06022",
      "type": "image/webp",
      "size": 433458,
-     "orden": 1001
+     "orden": 1004
     },
     {
      "id": "d7adc614-1502-4161-b7c8-5e08d7c340ab",
@@ -11109,7 +11142,7 @@
      "sha": "4b523ca581db36e30128477b4e1989cd3769a32a",
      "type": "video/mp4",
      "size": 18242691,
-     "orden": 1002
+     "orden": 1005
     },
     {
      "id": "8b740400-fd07-45b5-bde2-34e295287bc7",
@@ -11127,7 +11160,7 @@
      "sha": "e56a345dc0c2de0a06a58cbd078a69ca99b4a123",
      "type": "video/mp4",
      "size": 18248933,
-     "orden": 1003
+     "orden": 1006
     },
     {
      "id": "e1271b74-4984-448a-b23e-6480cb05705a",
@@ -11145,7 +11178,7 @@
      "sha": "5bbf42761ba2e869177d731d0fe5e7bb1db4da13",
      "type": "video/mp4",
      "size": 18461919,
-     "orden": 1004
+     "orden": 1007
     },
     {
      "id": "d44d2fac-6d0f-48f5-b455-5b0dca3bdece",
@@ -11160,7 +11193,7 @@
      "sha": "3b6f60409baadaf893a4b3dca5084c78691bedf8",
      "type": "image/webp",
      "size": 260286,
-     "orden": 1005
+     "orden": 1008
     }
    ],
    "checklist": [],
@@ -11186,13 +11219,20 @@
      "text": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.\n\nVersión 2 del 28-12: ajustes de Maca, con voz (Victoria) y tres opciones de música: cimientos, origen y niebla. Siguen faltando las tomas con personas y la mesa.",
      "hasta": "2026-12-28T20:44:15.000Z",
      "by": "javi"
+    },
+    {
+     "id": "f9f1e490-0a63-4aad-a93f-332e3521264f",
+     "campo": "notes",
+     "text": "Reel · historia de una tarde · 22 s · busca envíos\n\nIdea. Para las fiestas de fin de año: amigos y familia llegan a la parcela, se arma una mesa larga afuera y la tarde se hace noche. La casa aparece como el lugar donde todos caben, y el dato de los metros queda en pantalla sin que la voz hable de tamaños.\n\nImagen. Planos en movimiento suave, con cámara en mano. Autos que llegan por un camino de tierra; manos que juntan dos mesas en la terraza; niños que salen corriendo por el ventanal abierto; luces colgadas que se encienden al atardecer; la casa iluminada de noche vista desde el pasto. Portada: plano cenital de la mesa servida, con el título en Fraunces sobre el mantel. Música: pista \"terraza\".\n\nFuente. Preguntas frecuentes (modelos de 57 a 167 m², personalizables; espacios luminosos).\n\nPropuesta del 28-12: versión solo con fotos de la casa, con la pista \"terraza\" y sin voz. Faltan las tomas con personas que pide la Estructura. Se cambió el inicio del caption porque \"estas fechas\" ya no calza en enero.\n\nVersión 2 del 28-12: ajustes de Maca, con voz (Victoria) y tres opciones de música: cimientos, origen y niebla. Siguen faltando las tomas con personas y la mesa.\n\nVersión 3 del 28-12: comienzo más luminoso, portada nueva y dos opciones de voz y música: 1) Camila con indie folk, 2) Katty con folk latino. Siguen faltando las tomas con personas y la mesa.",
+     "hasta": "2026-12-29T01:22:36.000Z",
+     "by": "javi"
     }
    ],
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-28T20:56:07.668Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-29T01:22:36.000Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -12799,6 +12839,17 @@
   }
  ],
  "comments": [
+  {
+   "id": "88d3aa58-e34f-42bd-bc55-08e500c7b5e5",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "javi",
+   "text": "@Maca subida la versión 4 de \"La mesa larga\", con el indie folk y la voz de Katty.\n\nLa imagen inicial y la portada ahora van con una mesa larga. Es una foto real, de la casa de Malalcahuello.\n\nSi te gusta esta voz y esta música, antes de publicar hay que generarlas con un plan pagado de ElevenLabs, porque la cuenta gratuita no permite uso comercial. Al volver a generarlas pueden sonar un poco distintas.\n\n¿Cómo lo ves?",
+   "fileIds": [
+    "005200a8-cf92-45df-bab6-a037303f55d2",
+    "285fa638-ae80-4e14-9a79-529ffcea440d"
+   ],
+   "createdAt": "2026-12-29T01:22:36.000Z"
+  },
   {
    "id": "72294d91-a562-475e-96f1-6d4b563057a3",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17496,6 +17547,26 @@
  ],
  "activity": [
   {
+   "id": "ea685268-c05f-4374-8b54-2e881041e8f6",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T01:22:36.000Z"
+  },
+  {
+   "id": "3688fcae-c003-47ca-bcf4-1e7365cac9df",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 2 archivos",
+   "meta": null,
+   "createdAt": "2026-12-29T01:22:36.000Z"
+  },
+  {
    "id": "aecce7bd-524c-45aa-9c1d-a9b910b7b4d8",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18878,6 +18949,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6982f7b4-567c-473f-ab3f-0deddc85cafa",
+   "to": "maca",
+   "from": "javi",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "mention",
+   "text": "te mencionó en “La mesa larga”: @Maca subida la versión 4 de \"La mesa larga\", con el indie folk y la voz de Katt…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Javi te mencionó: @Maca subida la versión 4 de \"La mesa larga\", con el indie folk y la voz de Katt…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T01:22:36.000Z"
+  },
   {
    "id": "cd12e739-dfbd-4bd4-9154-a51d0bf5df5a",
    "to": "maca",

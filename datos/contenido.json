@@ -606,7 +606,7 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-28T19:06:32.659Z",
+   "updatedAt": "2026-12-29T13:55:18.447Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -12840,6 +12840,14 @@
  ],
  "comments": [
   {
+   "id": "18a04afa-f691-4e3b-8461-a9606bcceea6",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "@Maca Sigo esperando tu respuesta",
+   "fileIds": [],
+   "createdAt": "2026-12-29T13:55:18.448Z"
+  },
+  {
    "id": "88d3aa58-e34f-42bd-bc55-08e500c7b5e5",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "author": "javi",
@@ -17547,6 +17555,16 @@
  ],
  "activity": [
   {
+   "id": "c85b41f3-85eb-4f82-9c0a-7de4832f5b8e",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T13:55:18.449Z"
+  },
+  {
    "id": "ea685268-c05f-4374-8b54-2e881041e8f6",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18949,6 +18967,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8d31f1bf-c785-4788-a092-edecacffaea0",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Maca Sigo esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi comentó: @Maca Sigo esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T13:55:18.451Z"
+  },
+  {
+   "id": "fcf270fd-7f3c-4c1a-a4cd-6a42d18d5521",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Maca Sigo esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te mencionó: @Maca Sigo esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T13:55:18.450Z"
+  },
   {
    "id": "6982f7b4-567c-473f-ab3f-0deddc85cafa",
    "to": "maca",
@@ -25365,9 +25413,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "javi",
-   "at": "2026-12-29T13:54:57.856Z",
-   "hasta": "2026-12-28T19:06:32.659Z",
-   "que": "pieza"
+   "at": "2026-12-29T13:55:18.448Z",
+   "hasta": "2026-12-29T13:55:18.447Z",
+   "que": "comentario"
   },
   {
    "id": "a9c0cdf6-b1db-4020-bcc5-09a31a05743a|flavio",

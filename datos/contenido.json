@@ -11292,7 +11292,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T20:08:43.887Z",
+   "updatedAt": "2026-12-29T20:10:37.865Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -13238,6 +13238,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "3518fe98-665c-43b9-8878-427c3067acf4",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Por favor cambiar a camisa lisa y la abuela también una blusa sobria y lisa . Para que se vean Abc1 🤪 😂",
+   "fileIds": [
+    "2d755262-569f-4792-99db-fc401d8de9b8"
+   ],
+   "createdAt": "2026-12-29T20:10:37.871Z"
+  },
   {
    "id": "e5654b86-27a1-49d5-a84b-2f1bfa1fa7bf",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -18233,6 +18243,16 @@
  ],
  "activity": [
   {
+   "id": "32a5cf89-1c99-4696-bc17-4b6cd543a56d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T20:10:37.872Z"
+  },
+  {
    "id": "f82def5f-2c79-431a-8f12-b4659bf8f11f",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -20127,6 +20147,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "768e0097-a6e9-4b86-bf1c-952b0588ecaa",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Por favor cambiar a camisa lisa y la abuela también una blusa sobria y lisa . Pa…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Por favor cambiar a camisa lisa y la abuela también una blusa sobria y lisa . Pa…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T20:10:37.874Z"
+  },
   {
    "id": "fe533db9-59ac-4696-a0dc-869d96f1df3b",
    "to": "javi",
@@ -27374,8 +27409,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-29T20:08:43.895Z",
-   "hasta": "2026-12-29T20:08:43.887Z",
+   "at": "2026-12-29T20:10:37.870Z",
+   "hasta": "2026-12-29T20:10:37.865Z",
    "que": "comentario"
   },
   {

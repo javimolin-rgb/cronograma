@@ -2124,7 +2124,7 @@ function postHtml(p, t) {
           const fotos = archivosDeComentario(c, p);
           return `<div class="pcom">${av(c.author, 'sm')}<div><p><b>${esc(person(c.author).name)}</b> ${mentionHtml(c.text)}</p>
             ${fotos.length ? `<div class="cmfotos">${fotos.map((x, k) => comFotoHtml(x, '', ` data-act="gal-com" data-c="${esc(c.id)}" data-i="${k}"`)).join('')}</div>` : ''}
-            <small>${esc(ago(c.createdAt))}${c.editedAt ? ' · corregido' : ''}${puedeEditarComentario(c) ? ` · <button class="lnk" data-act="cm-abrir" data-id="${esc(c.id)}" data-p="${esc(p.id)}">Editar</button>` : ''}${puedeBorrarComentario(c) ? ` · <button class="lnk borrar" data-act="cm-borrar" data-id="${esc(c.id)}">Borrar</button>` : ''}</small>
+            <small>${esc(ago(c.createdAt))}${marcaCorregido(c)}${puedeEditarComentario(c) ? ` · <button class="lnk" data-act="cm-abrir" data-id="${esc(c.id)}" data-p="${esc(p.id)}">Editar</button>` : ''}${puedeBorrarComentario(c) ? ` · <button class="lnk borrar" data-act="cm-borrar" data-id="${esc(c.id)}">Borrar</button>` : ''}</small>
             <div class="cmacts">${reacHtml(c, p.id)}${vistoComentarioHtml(c, p)}</div></div></div>`;
         }).join('') || '<p class="hint">Sin comentarios todavía.</p>'}
       </div>
@@ -4429,7 +4429,7 @@ function renderEditor() {
           <div class="cmacts"><button class="btn ghost sm" data-act="cm-cancelar">Cancelar</button><button class="btn sm" data-act="cm-guardar" data-id="${esc(c.id)}">Guardar</button></div></div></div>`;
       }
       const vsVista = versionesALaVista(c), vers = vsVista.length;
-      return `<div class="cm">${av(c.author, 'md')}<div class="bubble"><small><b>${esc(person(c.author).name)}</b> · ${ago(c.createdAt)}${c.editedAt ? ' · corregido' : ''}</small>${mentionHtml(c.text)}
+      return `<div class="cm">${av(c.author, 'md')}<div class="bubble"><small><b>${esc(person(c.author).name)}</b> · ${ago(c.createdAt)}${marcaCorregido(c)}</small>${mentionHtml(c.text)}
         ${fotos.length ? `<div class="cmfotos">${fotos.map((f, k) => comFotoHtml(f, '', ` data-act="gal-com" data-c="${esc(c.id)}" data-i="${k}"`)).join('')}</div>` : ''}
         <div class="cmacts">
           ${reacHtml(c, d.id)}
@@ -4706,7 +4706,11 @@ async function guardarComentario(id, texto) {
   const versiones = (c.versiones || []).concat([{ text: c.text || '', hasta: nowISO(), by: S.me.id }]).slice(-20);
   await save('comments', Object.assign({}, c, { text: texto, versiones, editedAt: nowISO(), editedBy: S.me.id }));
   const p = S.db.posts.find((x) => x.id === c.postId);
-  if (p) {
+  /* Y tampoco se anota en la actividad de la pieza. Si se anotara, la línea
+     “Javi corrigió un comentario” dejaría el mismo rastro que se acaba de
+     esconder y todo lo anterior sería maquillaje. Lo que pasó no se pierde:
+     queda en el propio comentario (editedAt, editedBy y las versiones). */
+  if (p && correccionConRastro(S.me.id)) {
     await log(p, 'comment', 'corrigió un comentario');
     await notifySuper(p, `corrigió un comentario en “${p.title}”: ${recorte(texto, 80)}`, null, `corrigió un comentario: ${recorte(texto, 80)}`, { siempre: true });
   }
@@ -5656,6 +5660,11 @@ const esAdmin = () => (CFG.ADMIN_PEOPLE || []).includes(S.me.id);
    quiere volver atrás, están todas guardadas. */
 const correccionConRastro = (quien) => !(CFG.ADMIN_PEOPLE || []).includes(quien);
 const versionesALaVista = (c) => (c.versiones || []).filter((v) => correccionConRastro(v.by));
+/* El “· corregido” del comentario, por lo mismo. Si no se tapara también, el
+   rastro seguiría ahí: diría que algo cambió y no habría forma de ver qué, que
+   es peor que las dos opciones. Un comentario viejo sin editedBy anotado se
+   marca igual, porque ante la duda se muestra. */
+const marcaCorregido = (c) => (c.editedAt && correccionConRastro(c.editedBy) ? ' · corregido' : '');
 function pedirContrasena() {
   openSheet(`<div class="ph"><h2>Clave de acceso</h2><button class="iconbtn" data-act="sheet-close">${ic('x')}</button></div>
     <div class="pb">

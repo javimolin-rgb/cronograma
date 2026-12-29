@@ -19176,13 +19176,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "update",
    "text": "editó “CARTEL HORZINOTAL” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-29T15:35:08.115Z"
+   "createdAt": "2026-12-29T15:35:08.115Z",
+   "readAt": "2026-12-29T17:41:25.072Z"
   },
   {
    "id": "ed1ec1dc-8c88-417e-8494-b1caa1bf301e",
@@ -19206,13 +19207,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "update",
    "text": "editó “CARTEL HORZINOTAL” (archivos)",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-29T15:34:59.175Z"
+   "createdAt": "2026-12-29T15:34:59.175Z",
+   "readAt": "2026-12-29T17:41:25.073Z"
   },
   {
    "id": "281267a2-ae76-4556-bcaf-0ff95c9086bc",
@@ -19236,13 +19238,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "comment",
    "text": "comentó en “La siesta de enero”: Comentarios Maca: no poner imagenes cortadas en la portada. poner foto de IA gen…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "La siesta de enero",
    "body": "Javi comentó: Comentarios Maca: no poner imagenes cortadas en la portada. poner foto de IA gen…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-29T15:29:45.757Z"
+   "createdAt": "2026-12-29T15:29:45.757Z",
+   "readAt": "2026-12-29T17:41:25.073Z"
   },
   {
    "id": "bbf8f546-eae9-4681-b4fe-9aa228a109d2",
@@ -19251,13 +19254,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "reschedule",
    "text": "cambió la fecha de “La siesta de enero” a 14 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi cambió la fecha a 14 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-29T15:28:01.811Z"
+   "createdAt": "2026-12-29T15:28:01.811Z",
+   "readAt": "2026-12-29T17:41:25.073Z"
   },
   {
    "id": "c90ac33d-b9e2-4057-adba-45425d3ccaa6",
@@ -19266,13 +19270,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "comment",
    "text": "comentó en “La mesa larga”: Comentarios Maca: editar voz e imagenes para que se vean mas cozy",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "La mesa larga",
    "body": "Javi comentó: Comentarios Maca: editar voz e imagenes para que se vean mas cozy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-29T15:25:24.039Z"
+   "createdAt": "2026-12-29T15:25:24.039Z",
+   "readAt": "2026-12-29T17:41:25.073Z"
   },
   {
    "id": "41673df4-c9ae-4e4f-84e9-91beee5c0f10",
@@ -19281,13 +19286,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "reschedule",
    "text": "cambió la fecha de “La mesa larga” a 3 ene",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Javi cambió la fecha a 3 ene",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-29T15:12:41.718Z"
+   "createdAt": "2026-12-29T15:12:41.718Z",
+   "readAt": "2026-12-29T17:41:25.073Z"
   },
   {
    "id": "d84c593e-c2ce-4666-9771-6e2b83760903",

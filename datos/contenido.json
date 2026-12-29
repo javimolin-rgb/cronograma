@@ -12017,8 +12017,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T15:12:38.135Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T17:48:51.900Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -12845,6 +12845,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "1a897c21-bb97-4dc6-81be-43801ce17d17",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "maca",
+   "text": "@Javi se pueden usar imágenes con personas pero la 11 y 13 no. \nFlavio subió nuevas fotos de tijerales al drive y también aparece él.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T17:48:51.907Z"
+  },
   {
    "id": "e56c2473-9b21-4180-8c4a-bf26ef86416c",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
@@ -17603,6 +17611,16 @@
  ],
  "activity": [
   {
+   "id": "c08b3ed7-cd9f-45b0-83b9-bf2602fd4a4b",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:48:51.922Z"
+  },
+  {
    "id": "4b6d8b5a-decf-46a0-91cb-0ec4e587a1ee",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -19187,6 +19205,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "9a4eb24e-eacd-4b35-9c85-2b51e70e65f0",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Javi se pueden usar imágenes con personas pero la 11 y 13 no. \nFlavio subió nue…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca te mencionó: @Javi se pueden usar imágenes con personas pero la 11 y 13 no. \nFlavio subió nue…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-29T17:48:51.922Z"
+  },
   {
    "id": "c355873a-4a66-4170-b9ae-2e68fe35af23",
    "to": "javi",
@@ -25920,9 +25953,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-29T17:45:28.362Z",
-   "hasta": "2026-12-29T15:12:38.135Z",
-   "que": "pieza"
+   "at": "2026-12-29T17:48:51.906Z",
+   "hasta": "2026-12-29T17:48:51.900Z",
+   "que": "comentario"
   },
   {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",

@@ -19,8 +19,20 @@ concurrency:
 jobs:
   archivar:
     runs-on: ubuntu-latest
+    # Si el archivado se cuelga, la red de seguridad de los avisos se cuelga con
+    # él. Pasó con el rescate el 28 de diciembre: un checkout quedó 40 minutos
+    # clavado y nueve guardados seguidos se quedaron sin revisar.
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Sin los archivos: de los 916 MB del repositorio, 616 son archivos/ y
+          # acá solo se leen y escriben JSON de datos/. Baja en un segundo en
+          # vez de en cuarenta y cinco.
+          filter: blob:none
+          sparse-checkout: |
+            datos
+            .github
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

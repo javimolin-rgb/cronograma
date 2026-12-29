@@ -11231,8 +11231,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T01:22:36.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T14:10:59.228Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -12839,6 +12839,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "c57de5aa-b89e-4124-b007-95e63cf1802d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Lo vemos en la reu y definimos. Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-29T14:10:59.240Z"
+  },
   {
    "id": "8c10ef8d-aa23-4aad-b20f-c375b3007deb",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17531,6 +17539,16 @@
  ],
  "activity": [
   {
+   "id": "30569b4e-dbd8-49cf-8ca5-55c7a7e632d1",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T14:10:59.242Z"
+  },
+  {
    "id": "08650849-600d-4da4-9191-5df2deecd322",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -18963,6 +18981,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "88fdbe8d-ad78-4d93-8b56-1c92211a7d9d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Lo vemos en la reu y definimos. Gracias",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Lo vemos en la reu y definimos. Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T14:10:59.244Z"
+  },
   {
    "id": "71b77eb3-4ebe-4efa-b6f6-5704cbdb0961",
    "to": "flavio",
@@ -25327,9 +25360,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-29T14:06:17.312Z",
-   "hasta": "2026-12-29T01:22:36.000Z",
-   "que": "pieza"
+   "at": "2026-12-29T14:10:59.238Z",
+   "hasta": "2026-12-29T14:10:59.228Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",

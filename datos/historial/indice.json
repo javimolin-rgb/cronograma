@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:10:03.080Z",
+ "actualizado": "2026-12-29T14:02:20.586Z",
  "meses": [
   "2026-08",
   "2026-09",
@@ -8,7 +8,7 @@
   "2026-12"
  ],
  "total": {
-  "comments": 106,
+  "comments": 110,
   "activity": 1159,
   "notifications": 1413
  },
@@ -134,7 +134,7 @@
    "notifications": 3
   },
   "2dc5fa67-ce5c-49f6-bb01-b3dcdcd7a181": {
-   "comments": 13,
+   "comments": 16,
    "activity": 35,
    "notifications": 62
   },
@@ -149,7 +149,7 @@
    "notifications": 23
   },
   "aa409560-033d-4424-b548-ce59905530cd": {
-   "comments": 4,
+   "comments": 5,
    "activity": 27,
    "notifications": 42
   },

@@ -12851,7 +12851,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T17:56:20.361Z",
+   "updatedAt": "2026-12-29T17:57:35.216Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12860,6 +12860,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "9470fae8-aa2c-4eae-9139-f4228d851ee5",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Agregar más fotos de los inicios de los proyectos",
+   "fileIds": [
+    "31d29f59-1c97-4c95-9a3e-cf5e80ae67a2"
+   ],
+   "createdAt": "2026-12-29T17:57:35.218Z"
+  },
   {
    "id": "be2b25bb-ce40-4bd8-b17b-18c8541bce89",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17652,6 +17662,16 @@
  ],
  "activity": [
   {
+   "id": "79e22c5b-f10b-441c-bfc0-aaf5577cefeb",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:57:35.218Z"
+  },
+  {
    "id": "eebb7879-cf08-4459-9f8e-bfad6180f850",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19286,6 +19306,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5492d0fd-4db7-41b0-9d9c-cf68146c42ef",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Agregar más fotos de los inicios de los proyectos",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Agregar más fotos de los inicios de los proyectos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:57:35.218Z"
+  },
+  {
+   "id": "3dcba1ba-1b9a-4f3b-ade7-ab5f25345671",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Agregar más fotos de los inicios de los proyectos",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Agregar más fotos de los inicios de los proyectos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:57:35.218Z"
+  },
   {
    "id": "51f2ecc3-9739-42fc-a5c1-a63fc012c8a9",
    "to": "javi",
@@ -26036,8 +26086,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T17:56:20.363Z",
-   "hasta": "2026-12-29T17:56:20.361Z",
+   "at": "2026-12-29T17:57:35.217Z",
+   "hasta": "2026-12-29T17:57:35.216Z",
    "que": "comentario"
   },
   {

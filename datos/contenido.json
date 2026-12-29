@@ -19022,13 +19022,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "mention",
    "text": "te mencionó en “CARTEL HORZINOTAL”: @Maca Sigo esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Javi te mencionó: @Maca Sigo esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-29T13:55:18.450Z"
+   "createdAt": "2026-12-29T13:55:18.450Z",
+   "readAt": "2026-12-29T13:56:26.466Z"
   },
   {
    "id": "6982f7b4-567c-473f-ab3f-0deddc85cafa",

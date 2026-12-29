@@ -432,7 +432,7 @@
      "sha": "9f6435000d26781e698a5ca0ba8af13fa8706969",
      "type": "image/webp",
      "size": 49048,
-     "orden": 1008,
+     "orden": 1002,
      "extra": true
     },
     {
@@ -448,7 +448,7 @@
      "sha": "30836e8011387f364a165a62c7f3da87911e1029",
      "type": "image/webp",
      "size": 35494,
-     "orden": 1009,
+     "orden": 1003,
      "extra": true
     },
     {
@@ -464,7 +464,7 @@
      "sha": "3e634fef75f20deaf4c1dbd02bf8a52acf250aae",
      "type": "image/webp",
      "size": 47010,
-     "orden": 1010,
+     "orden": 1004,
      "extra": true
     },
     {
@@ -480,7 +480,7 @@
      "sha": "9a755a1affe7a5139c783e545c7af91e17630847",
      "type": "image/webp",
      "size": 102306,
-     "orden": 1011,
+     "orden": 1005,
      "extra": true
     },
     {
@@ -496,7 +496,8 @@
      "sha": "d009a6ce76024a8d47f7ec0ece7c8478b52b2563",
      "type": "image/webp",
      "size": 129808,
-     "orden": 0
+     "orden": 1006,
+     "extra": true
     },
     {
      "id": "2e8fc198-f583-4dc4-8dfa-9f42cbcabb9c",
@@ -511,7 +512,8 @@
      "sha": "069f1a0ee4f80f9419227c295295af421c917ad8",
      "type": "image/webp",
      "size": 129422,
-     "orden": 1
+     "orden": 1007,
+     "extra": true
     },
     {
      "id": "1027bd87-756d-49aa-91a8-0be553f83b7f",
@@ -526,7 +528,8 @@
      "sha": "355a9f94bb0fdeccbf2735b80653fb896a062b71",
      "type": "image/webp",
      "size": 139174,
-     "orden": 2
+     "orden": 1008,
+     "extra": true
     },
     {
      "id": "f4ad6a82-d214-4bd5-a996-639694e06577",
@@ -541,7 +544,8 @@
      "sha": "ced35c3bc10d750f0a98564bd36725fff5d9f16c",
      "type": "image/webp",
      "size": 151122,
-     "orden": 3
+     "orden": 1009,
+     "extra": true
     },
     {
      "id": "199c1ddc-9c29-4e03-83bb-5d34a13f4e50",
@@ -557,7 +561,7 @@
      "type": "image/jpeg",
      "size": 99267,
      "extra": true,
-     "orden": 1012
+     "orden": 1010
     },
     {
      "id": "5b6e0bdb-d93a-4888-af41-4d156b27825d",
@@ -572,7 +576,8 @@
      "sha": "d7ca11b9311c66ca1146efa9597599bed271c1f1",
      "type": "image/webp",
      "size": 167804,
-     "orden": 4
+     "orden": 1011,
+     "extra": true
     },
     {
      "id": "3fd3d3b5-b007-4b79-a7c7-9003a585a8ad",
@@ -587,7 +592,8 @@
      "sha": "dbdef441dc9665b809ab2653206b4f6f3e2ceaf9",
      "type": "image/webp",
      "size": 300422,
-     "orden": 5
+     "orden": 1012,
+     "extra": true
     },
     {
      "id": "b41e33a3-1641-4a21-85bc-3691d45e8eba",
@@ -602,11 +608,11 @@
      "sha": "32aeb1d6bf149d1c33b3264dafcee7d30ff36e8e",
      "type": "image/webp",
      "size": 290766,
-     "orden": 6
+     "orden": 0
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-29T15:34:59.172Z",
+   "updatedAt": "2026-12-29T15:35:08.114Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
@@ -17589,6 +17595,16 @@
  ],
  "activity": [
   {
+   "id": "d61fa4be-9c4a-4c62-a47a-098642bba29c",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-29T15:35:08.115Z"
+  },
+  {
    "id": "f9d11279-44bd-4845-a90a-8d7d6935eee4",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -19153,6 +19169,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d21669ab-71fb-4728-a11b-83e3a4088853",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "update",
+   "text": "editó “CARTEL HORZINOTAL” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T15:35:08.115Z"
+  },
+  {
+   "id": "ed1ec1dc-8c88-417e-8494-b1caa1bf301e",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "update",
+   "text": "editó “CARTEL HORZINOTAL” (archivos)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T15:35:08.115Z"
+  },
   {
    "id": "dcfdebd6-a224-4a30-b290-1e13d9f0e59c",
    "to": "maca",

@@ -421,16 +421,21 @@ Dos cosas, y conviene saber cuál es cuál.
 
 **La de respaldo: el flujo “Avisos de anoche, a primera hora”** (`manana.yml`), para los días en que nadie guarda nada temprano. Es el mismo flujo de avisos llamado de nuevo, así que no hay dos copias del código que se puedan desincronizar, y comparte su fila: nunca manda a la vez que un guardado, que es lo que haría llegar la notificación dos veces.
 
-Ese respaldo pide **tres horarios al día** y no uno, y la razón es incómoda: **en este repositorio el programador de GitHub no entrega a la hora.** Medido sobre dos semanas del respaldo nocturno, que pide las 08:17 UTC: sale todos los días sin fallar, pero entre **6 y 11 horas tarde** (mediana 7,5). Y los cron de una vez por hora **no salen nunca** —dejé uno corriendo cinco horas y no disparó ni una vez—. O sea que un solo cron a las 8 no serviría de nada.
+Ese respaldo pide **varios horarios al día** y no uno, y la razón es incómoda: **el programador de GitHub en este repositorio es irregular.** Lo medido dice dos cosas distintas:
 
-Así que se piden tres, y la franja horaria decide cuál hace el trabajo:
+- Los cron **diarios** salen todos los días sin fallar, pero **tarde**: entre 6 y 11 horas (medido sobre dos semanas del respaldo nocturno, que pide las 08:17 UTC).
+- Los cron **por hora** casi nunca salen, pero cuando salen son **puntuales**: de unas once ranuras seguidas del rescate solo salió una, y esa llegó tres minutos tarde.
+
+O sea que uno solo a las 8 no sirve ni de una forma ni de la otra. Se piden de las dos maneras, y la franja horaria decide cuál hace el trabajo:
 
 | Se pide a las (UTC) | Para qué |
 |---|---|
-| 11:11 | Las 8 de la mañana en Chile. Es la que corresponde, y la que funciona si GitHub alguna vez entrega a la hora. |
-| 01:11 y 06:11 | Pensadas para llegar **tarde**: con el retraso medido caen entre las 7 y el mediodía de Chile. |
+| 11:07 a 14:07, una por hora | De 8 a 11 de la mañana en Chile. Son las que corresponden, para cuando el programador anda puntual. Cuatro intentos en vez de uno, porque la mayoría se pierde. |
+| 01:07 y 04:07 | Pedidas a propósito de madrugada, para que el retraso de 6 a 11 horas las deje cayendo entre las 7 y el mediodía de Chile. |
 
-Una pasada que caiga antes de las 8 no manda nada —se queda esperando igual, que es justo lo que se quiere— y la primera que caiga dentro del horario suelta todo. Si GitHub se pone puntual algún día, las tres siguen sirviendo: las que caen fuera de horario no hacen nada.
+Una pasada que caiga antes de las 8 no manda nada —se queda esperando igual, que es lo que se quiere— y la primera que caiga dentro del horario suelta todo. Las demás no hacen nada. Correr de más no cuesta: cada pasada dura unos diez segundos y el repositorio es público, así que los minutos de Actions son gratis.
+
+**Y un flujo programado recién creado tarda en quedar registrado:** este se subió el 29 de diciembre a las 02:23 UTC y ese día no disparó ninguna de sus ranuras.
 
 En la página de cada corrida queda una línea con lo que pasó: *“Son las 08:14 en Chile. **3** notificaciones enviadas”*, o *“No había nada pendiente.”*
 

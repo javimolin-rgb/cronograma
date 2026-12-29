@@ -8,31 +8,41 @@
 #
 # POR QUÉ SON VARIOS HORARIOS Y NO UNO SOLO A LAS 8:
 #
-# En este repositorio el programador de GitHub no entrega a la hora. Medido sobre
-# las últimas dos semanas de historial.yml, que pide las 08:17 UTC: sale todos
-# los días sin fallar, pero entre 6 y 11 horas tarde (mediana 7,5). Y los cron
-# por hora directamente no salen nunca: dejé uno corriendo cinco horas y no
-# disparó ni una vez. O sea que un solo cron a las 8 no serviría de nada.
+# Porque el programador de GitHub en este repositorio es irregular, y lo medido
+# el 29 de diciembre dice dos cosas distintas:
 #
-# Así que se piden tres al día, y la franja horaria decide cuál hace el trabajo:
-# una pasada que caiga antes de las 8 de la mañana de Chile no manda nada —se
-# queda esperando igual, que es justo lo que se quiere—, y la primera que caiga
-# dentro del horario suelta todo lo de la noche de una vez.
+#  - Los cron DIARIOS salen todos los días sin fallar, pero tarde: entre 6 y 11
+#    horas (medido sobre dos semanas de historial.yml, que pide las 08:17 UTC).
+#  - Los cron por HORA casi nunca salen, pero cuando salen son puntuales: de
+#    unas once ranuras seguidas de rescate.yml solo salió una, y esa salió a las
+#    08:16 para la de las 08:13, o sea tres minutos tarde.
 #
-#   11:11 UTC → las 8 de la mañana en Chile. Es la que corresponde, y la que
-#               funciona si GitHub alguna vez entrega a la hora.
-#   01:11 y 06:11 UTC → pensadas para llegar TARDE: con el retraso medido caen
-#               entre las 7 y el mediodía de Chile, que es lo que se busca.
+# O sea: uno solo a las 8 no sirve ni de una forma ni de la otra. Así que se
+# piden de las dos maneras, y la franja horaria decide cuál hace el trabajo. Una
+# pasada que caiga antes de las 8 de la mañana de Chile no manda nada —se queda
+# esperando igual, que es lo que se quiere— y la primera que caiga dentro del
+# horario suelta todo lo de la noche de una vez. Las demás no hacen nada.
 #
-# Si alguna vez GitHub se pone puntual, las tres siguen sirviendo: las que caen
-# fuera de horario no hacen nada.
+#   11:07 a 14:07 UTC, una por hora → de 8 a 11 de la mañana en Chile. Son las
+#        que corresponden, para cuando el programador anda puntual. Cuatro
+#        intentos en vez de uno, porque la mayoría se pierde.
+#   01:07 y 04:07 UTC → pedidas a propósito de madrugada, para que el retraso
+#        de 6 a 11 horas las deje cayendo entre las 7 y el mediodía de Chile.
+#
+# Correr de más no cuesta nada: cada pasada dura unos diez segundos, el
+# repositorio es público (minutos de Actions gratis) y las que caen fuera de
+# horario no mandan ni escriben nada.
+#
+# OJO con el primer día: un flujo programado recién creado tarda en quedar
+# registrado. Este se subió el 29 a las 02:23 UTC y ese día no disparó ninguna.
+#
 name: Avisos de anoche, a primera hora
 
 on:
   schedule:
-    - cron: '11 11 * * *'
-    - cron: '11 1 * * *'
-    - cron: '11 6 * * *'
+    - cron: '7 11-14 * * *'
+    - cron: '7 1 * * *'
+    - cron: '7 4 * * *'
   workflow_dispatch:
 
 permissions:

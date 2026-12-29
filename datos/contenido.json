@@ -12836,8 +12836,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T15:10:46.378Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T17:55:03.603Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -12845,6 +12845,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "11c560e2-f31a-428f-9ced-f1e4f2d1802c",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto. Para ello utilizar “ dibujos a carbón “ o sketchups , como el que adjunto. \nLa imagen inicial ponerla como la que comparto. \nEn cada lámina , agregar más fotos para que sea más collage y muestre más de lo realizado, que tenga más continuidad .",
+   "fileIds": [],
+   "createdAt": "2026-12-29T17:55:03.611Z"
+  },
   {
    "id": "1a897c21-bb97-4dc6-81be-43801ce17d17",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -17611,6 +17619,16 @@
  ],
  "activity": [
   {
+   "id": "811c7294-1f7c-4251-9b8b-13533e7e394b",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:55:03.618Z"
+  },
+  {
    "id": "c08b3ed7-cd9f-45b0-83b9-bf2602fd4a4b",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -19205,6 +19223,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "ae37b9e6-6a2b-42db-9d1b-849d767aa019",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:55:03.620Z"
+  },
+  {
+   "id": "7aabf86c-4146-44e8-8319-107aa13cb327",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:55:03.619Z"
+  },
   {
    "id": "9a4eb24e-eacd-4b35-9c85-2b51e70e65f0",
    "to": "javi",
@@ -25865,9 +25913,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T17:50:06.937Z",
-   "hasta": "2026-12-29T15:10:46.378Z",
-   "que": "pieza"
+   "at": "2026-12-29T17:55:03.609Z",
+   "hasta": "2026-12-29T17:55:03.603Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

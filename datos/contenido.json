@@ -11759,7 +11759,7 @@
    "spotify": "",
    "campaign": "4. Imágenes",
    "time": "",
-   "date": "2027-01-03",
+   "date": "2027-01-05",
    "inicio": "2026-12-17",
    "format": "carrusel",
    "status": "revision",
@@ -12011,7 +12011,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-28T19:09:52.000Z",
+   "updatedAt": "2026-12-29T15:12:38.135Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -17554,6 +17554,19 @@
   }
  ],
  "activity": [
+  {
+   "id": "95bd5cf6-a705-4eba-8e2a-5421afdf4a70",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 3 ene a 5 ene",
+   "meta": {
+    "from": "2027-01-03",
+    "to": "2027-01-05"
+   },
+   "createdAt": "2026-12-29T15:12:38.136Z"
+  },
   {
    "id": "49e9b02f-ca10-4ae5-9c64-851690b68819",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",

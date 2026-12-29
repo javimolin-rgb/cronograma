@@ -11231,7 +11231,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T15:15:01.741Z",
+   "updatedAt": "2026-12-29T15:25:24.036Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -12839,6 +12839,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0d2fcf7b-8f01-41ed-8bd0-a7ac803af0d3",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "javi",
+   "text": "Comentarios Maca: editar voz e imagenes para que se vean mas cozy",
+   "fileIds": [],
+   "createdAt": "2026-12-29T15:25:24.037Z"
+  },
   {
    "id": "b271afc5-8b1e-4fbe-b6ce-69d44f71fc93",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17564,6 +17572,16 @@
  ],
  "activity": [
   {
+   "id": "4c143456-03a1-4775-91fe-dbaa19085865",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T15:25:24.039Z"
+  },
+  {
    "id": "f960f57c-545f-48a9-a2da-618b2773843d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -19062,6 +19080,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "c90ac33d-b9e2-4057-adba-45425d3ccaa6",
+   "to": "maca",
+   "from": "javi",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "comment",
+   "text": "comentó en “La mesa larga”: Comentarios Maca: editar voz e imagenes para que se vean mas cozy",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "La mesa larga",
+   "body": "Javi comentó: Comentarios Maca: editar voz e imagenes para que se vean mas cozy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T15:25:24.039Z"
+  },
   {
    "id": "41673df4-c9ae-4e4f-84e9-91beee5c0f10",
    "to": "maca",
@@ -25792,9 +25825,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|javi",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "javi",
-   "at": "2026-12-29T15:15:04.164Z",
-   "hasta": "2026-12-29T15:15:01.741Z",
-   "que": "pieza"
+   "at": "2026-12-29T15:25:24.037Z",
+   "hasta": "2026-12-29T15:25:24.036Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",

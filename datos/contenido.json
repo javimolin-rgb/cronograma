@@ -12927,12 +12927,21 @@
    "id": "85c00a65-0c8c-4502-ba06-027265a7dcfe",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "author": "javi",
-   "text": "@Maca subida la v3 de \"La siesta de enero\", con tus dos comentarios:\n\n1. El sofá ahora tiene manta, canasto y libro, y sumé un cojín. También se ve en la portada.\n2. La voz es la de Katty y la música es un indie folk parecido al de \"La mesa larga\", más pausado para la siesta.\n\nDos cosas para confirmar:\n- La casa es la de Malalcahuello y se ve habitada: ¿tenemos el ok para mostrarla?\n- La voz y la música son de prueba, hechas con la cuenta gratuita de ElevenLabs, que no permite uso comercial. Si te gustan, antes de publicar hay que generarlas con un plan pagado y pueden sonar un poco distintas.",
+   "text": "@Maca subida la v3 de \"La siesta de enero\", con tus dos comentarios:\n\n1. El sofá ahora tiene manta, canasto y libro, y sumé un cojín. También se ve en la portada.\n2. La voz es la de Katty y la música es un indie folk parecido al de \"La mesa larga\", más pausado para la siesta.\n\nDos cosas para confirmar:\n- La casa es la de Malalcahuello y se ve habitada: ¿tenemos el ok para mostrarla?",
    "fileIds": [
     "f8fe6be0-7cdf-4c7d-bcf2-8df7b776264e",
     "6bf39b40-0b55-4288-8022-0e758ffc3508"
    ],
-   "createdAt": "2026-12-29T01:22:12.000Z"
+   "createdAt": "2026-12-29T01:22:12.000Z",
+   "versiones": [
+    {
+     "text": "@Maca subida la v3 de \"La siesta de enero\", con tus dos comentarios:\n\n1. El sofá ahora tiene manta, canasto y libro, y sumé un cojín. También se ve en la portada.\n2. La voz es la de Katty y la música es un indie folk parecido al de \"La mesa larga\", más pausado para la siesta.\n\nDos cosas para confirmar:\n- La casa es la de Malalcahuello y se ve habitada: ¿tenemos el ok para mostrarla?\n- La voz y la música son de prueba, hechas con la cuenta gratuita de ElevenLabs, que no permite uso comercial. Si te gustan, antes de publicar hay que generarlas con un plan pagado y pueden sonar un poco distintas.",
+     "hasta": "2026-12-29T15:26:52.599Z",
+     "by": "javi"
+    }
+   ],
+   "editedAt": "2026-12-29T15:26:52.599Z",
+   "editedBy": "javi"
   },
   {
    "id": "1527aef2-3f2f-4e69-a79c-f2635d4afa57",
@@ -17571,6 +17580,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "5bef19c2-0636-48a6-983c-ecdc4d3cc5d5",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "comment",
+   "text": "corrigió un comentario",
+   "meta": null,
+   "createdAt": "2026-12-29T15:26:52.600Z"
+  },
   {
    "id": "4c143456-03a1-4775-91fe-dbaa19085865",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",

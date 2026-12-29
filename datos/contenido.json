@@ -12902,11 +12902,20 @@
    "id": "9470fae8-aa2c-4eae-9139-f4228d851ee5",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "author": "maca",
-   "text": "Agregar más fotos de los inicios de los proyectos",
+   "text": "Agregar más fotos de los inicios de los proyectos, para hacer imagen tipo collage",
    "fileIds": [
     "31d29f59-1c97-4c95-9a3e-cf5e80ae67a2"
    ],
-   "createdAt": "2026-12-29T17:57:35.218Z"
+   "createdAt": "2026-12-29T17:57:35.218Z",
+   "versiones": [
+    {
+     "text": "Agregar más fotos de los inicios de los proyectos",
+     "hasta": "2026-12-29T18:17:16.394Z",
+     "by": "maca"
+    }
+   ],
+   "editedAt": "2026-12-29T18:17:16.394Z",
+   "editedBy": "maca"
   },
   {
    "id": "be2b25bb-ce40-4bd8-b17b-18c8541bce89",
@@ -17700,6 +17709,16 @@
  ],
  "activity": [
   {
+   "id": "0dd660b7-d74e-4ded-bc92-ce4cdac63659",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "corrigió un comentario",
+   "meta": null,
+   "createdAt": "2026-12-29T18:17:16.394Z"
+  },
+  {
    "id": "ecd44779-994e-4f27-a6a2-438332507ce8",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19384,6 +19403,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b4af202d-ed02-40d2-a20e-715f6b7fdae1",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "corrigió un comentario en “Un año en Neorigen (fin de año)”: Agregar más fotos de los inicios de los proyectos, para hacer imagen tipo colla…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca corrigió un comentario: Agregar más fotos de los inicios de los proyectos, para hacer imagen tipo colla…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T18:17:16.395Z"
+  },
   {
    "id": "333ccb03-c7b8-4cad-8824-0e24069e7a1e",
    "to": "javi",

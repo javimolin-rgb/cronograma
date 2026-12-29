@@ -13229,7 +13229,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T19:45:08.588Z",
+   "updatedAt": "2026-12-29T19:46:00.780Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -13238,6 +13238,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "cbab9052-b8e6-4764-a186-cc459a35d612",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Poner textos con color",
+   "fileIds": [
+    "eb4af2ac-1293-4a88-bddd-a8234cb409ba"
+   ],
+   "createdAt": "2026-12-29T19:46:00.785Z"
+  },
   {
    "id": "7b06ca1a-6f15-40d4-8a0f-39b20b3a15a7",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18177,6 +18187,16 @@
  ],
  "activity": [
   {
+   "id": "4116f80d-2587-40d1-bcfd-591f7271d943",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:46:00.786Z"
+  },
+  {
    "id": "307d5271-9dae-49cf-9d16-ab094d953889",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20011,6 +20031,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d05e5119-05ab-419b-acf6-52f812d45794",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Poner textos con color",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Poner textos con color",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:46:00.789Z"
+  },
+  {
+   "id": "1a658e0a-efee-4a66-b159-be52144d0943",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Poner textos con color",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Poner textos con color",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:46:00.788Z"
+  },
   {
    "id": "76b3d116-8a20-4f1d-a9aa-ce2fb0eb0f73",
    "to": "javi",
@@ -27124,8 +27174,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T19:45:08.597Z",
-   "hasta": "2026-12-29T19:45:08.588Z",
+   "at": "2026-12-29T19:46:00.785Z",
+   "hasta": "2026-12-29T19:46:00.780Z",
    "que": "comentario"
   },
   {

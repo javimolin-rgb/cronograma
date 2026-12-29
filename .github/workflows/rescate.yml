@@ -15,15 +15,16 @@ on:
   push:
     branches: [main]
     paths: ['datos/contenido.json']
-  # Cada media hora, pase lo que pase. Hace falta porque las revisiones por
-  # guardado se pisan entre ellas: cuando llegan guardados seguidos, GitHub deja
-  # una sola en espera y cancela las demás, y con el equipo trabajando pueden
-  # pasar horas sin que corra ninguna (el 28 de diciembre pasaron tres). Esta no
-  # compite con nadie, y como compara con lo último revisado, cubre de una vez
-  # todo lo que haya quedado atrás. En minutos fuera de la hora en punto y de la
-  # media, que es cuando GitHub va más cargado y retrasa lo programado.
+  # Un último recurso, no la garantía. OJO: en este repositorio GitHub entrega
+  # lo programado MUY tarde — el cron diario de historial.yml pide las 08:17 UTC
+  # y lleva una semana disparando entre las 14:55 y las 19:09, o sea de 6 a 11
+  # horas tarde—, así que no sirve para prometer "cada hora". Lo que de verdad
+  # cubre es la revisión por guardado, que desde que el checkout es disperso
+  # tarda menos de un minuto y sale bien 7 de cada 8 veces; y cuando alguna se
+  # cancela, la siguiente compara con lo último revisado y la cubre igual. Esto
+  # de acá solo tapa el caso de que el disparo por guardado deje de funcionar.
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '13 * * * *'
   workflow_dispatch:
 
 permissions:

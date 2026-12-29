@@ -627,8 +627,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-29T19:09:25.266Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T19:54:53.883Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -13239,6 +13239,16 @@
  ],
  "comments": [
   {
+   "id": "a882f8a0-0e00-4ed2-85ae-418790deb654",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Gracias @Javi! Mientras lo revisa Flavio, puedes hacer que se note más el logo de Neorigen? Casi no se ve",
+   "fileIds": [
+    "3deb5496-98fe-4249-8270-cc9db72a0f54"
+   ],
+   "createdAt": "2026-12-29T19:54:53.890Z"
+  },
+  {
    "id": "4709c35e-fef8-45d7-86b3-3aee5e5fe1b1",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "author": "maca",
@@ -18207,6 +18217,16 @@
  ],
  "activity": [
   {
+   "id": "473dc095-a745-4e73-baa2-08066721d075",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:54:53.894Z"
+  },
+  {
    "id": "05311c38-2865-463e-b4e8-b9b5b1c7fafa",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20071,6 +20091,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0daddec9-ac24-4780-9232-22d7b3266b24",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias @Javi! Mientras lo revisa Flavio, puedes hacer que se note más el logo d…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias @Javi! Mientras lo revisa Flavio, puedes hacer que se note más el logo d…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T19:54:53.895Z"
+  },
+  {
+   "id": "0a653cc3-2913-41d5-8d5c-c97b7b6193c8",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: Gracias @Javi! Mientras lo revisa Flavio, puedes hacer que se note más el logo d…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca te mencionó: Gracias @Javi! Mientras lo revisa Flavio, puedes hacer que se note más el logo d…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T19:54:53.895Z"
+  },
   {
    "id": "55a83433-1f9f-4781-808b-506c37d4d2cc",
    "to": "javi",
@@ -27378,9 +27428,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-29T19:52:06.908Z",
-   "hasta": "2026-12-29T19:09:25.266Z",
-   "que": "pieza"
+   "at": "2026-12-29T19:54:53.889Z",
+   "hasta": "2026-12-29T19:54:53.883Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

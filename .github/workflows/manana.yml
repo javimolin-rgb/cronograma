@@ -2,46 +2,47 @@
 #
 # Para qué: lo que Javi sube de noche se guarda al tiro, pero el aviso al celular
 # espera a la mañana para no despertar a nadie (ver AVISOS en config.js). Algo
-# tiene que soltarlo. Normalmente lo suelta el primer guardado de la mañana,
-# porque cada guardado dispara avisos.yml; esto es para los días en que nadie
-# guarda nada temprano.
+# tiene que soltarlo, sin depender de que alguien del equipo guarde algo ni de
+# que nadie apriete un botón. Esto es ese algo.
 #
-# POR QUÉ SON VARIOS HORARIOS Y NO UNO SOLO A LAS 8:
+# EL PROBLEMA, MEDIDO: el programador de GitHub en este repositorio no entrega a
+# la hora, y de dos maneras distintas.
 #
-# Porque el programador de GitHub en este repositorio es irregular, y lo medido
-# el 29 de diciembre dice dos cosas distintas:
-#
-#  - Los cron DIARIOS salen todos los días sin fallar, pero tarde: entre 6 y 11
-#    horas (medido sobre dos semanas de historial.yml, que pide las 08:17 UTC).
+#  - Los cron DIARIOS salen todos los días sin fallar, pero entre 6 y 11 horas
+#    tarde (medido sobre dos semanas de historial.yml, que pide las 08:17 UTC).
 #  - Los cron por HORA casi nunca salen, pero cuando salen son puntuales: de
-#    unas once ranuras seguidas de rescate.yml solo salió una, y esa salió a las
-#    08:16 para la de las 08:13, o sea tres minutos tarde.
+#    unas once ranuras seguidas de rescate.yml salió una sola, y llegó a las
+#    08:16 para la de las 08:13, tres minutos tarde.
 #
-# O sea: uno solo a las 8 no sirve ni de una forma ni de la otra. Así que se
-# piden de las dos maneras, y la franja horaria decide cuál hace el trabajo. Una
-# pasada que caiga antes de las 8 de la mañana de Chile no manda nada —se queda
-# esperando igual, que es lo que se quiere— y la primera que caiga dentro del
-# horario suelta todo lo de la noche de una vez. Las demás no hacen nada.
+# Así que no se puede pedir una sola pasada a las 8 y esperar que llegue a las 8.
 #
-#   11:07 a 14:07 UTC, una por hora → de 8 a 11 de la mañana en Chile. Son las
-#        que corresponden, para cuando el programador anda puntual. Cuatro
-#        intentos en vez de uno, porque la mayoría se pierde.
-#   01:07 y 04:07 UTC → pedidas a propósito de madrugada, para que el retraso
-#        de 6 a 11 horas las deje cayendo entre las 7 y el mediodía de Chile.
+# LA SOLUCIÓN, EN DOS PARTES:
 #
-# Correr de más no cuesta nada: cada pasada dura unos diez segundos, el
-# repositorio es público (minutos de Actions gratis) y las que caen fuera de
-# horario no mandan ni escriben nada.
+# 1) Se pide de las dos maneras, para que caiga alguna. Las de 10:07 a 14:07 UTC
+#    son las que corresponden si anda puntual (7 a 11 de la mañana en Chile), y
+#    las de 02:07 y 04:07 están pedidas de madrugada a propósito para que el
+#    retraso de 6 a 11 horas las deje cayendo entre las 5 y el mediodía.
+#
+# 2) La pasada que cae ANTES de las 8 ya no se pierde: se queda esperando y manda
+#    en el minuto exacto (ver esperar-horario.mjs). Antes no hacía nada y había
+#    que rezar por la siguiente. Se espera hasta tres horas; más que eso se va,
+#    porque dejar una máquina dormida medio día no corresponde.
+#
+# Entre las dos, cualquier pasada que caiga entre las 5 de la mañana y las 7 y
+# media de la tarde de Chile hace el trabajo, y las que caen entre las 5 y las 8
+# lo hacen a las 8 en punto.
+#
+# Correr de más no cuesta: las pasadas que no tienen nada que mandar duran unos
+# diez segundos y el repositorio es público, así que los minutos son gratis.
 #
 # OJO con el primer día: un flujo programado recién creado tarda en quedar
 # registrado. Este se subió el 29 a las 02:23 UTC y ese día no disparó ninguna.
-#
 name: Avisos de anoche, a primera hora
 
 on:
   schedule:
-    - cron: '7 11-14 * * *'
-    - cron: '7 1 * * *'
+    - cron: '7 10-14 * * *'
+    - cron: '7 2 * * *'
     - cron: '7 4 * * *'
   workflow_dispatch:
 
@@ -49,10 +50,27 @@ permissions:
   contents: write
 
 jobs:
-  # Es el mismo flujo de siempre, llamado de nuevo: así hay un solo lugar donde
-  # se manda y se anota, y no dos copias que se desincronicen. Comparte también
-  # su fila (concurrency: avisos), o sea que nunca manda a la vez que un
-  # guardado, que es lo que haría llegar la notificación dos veces.
+  # Mira la hora de Chile y, si falta poco para que abra el horario, espera.
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    outputs:
+      seguir: ${{ steps.reloj.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # solo los scripts y config.js, que va en la raíz y entra siempre
+          filter: blob:none
+          sparse-checkout: .github
+      - id: reloj
+        run: node .github/scripts/esperar-horario.mjs
+
+  # Es el mismo flujo de avisos de siempre, llamado de nuevo: así hay un solo
+  # lugar donde se manda y se anota, y no dos copias que se desincronicen.
+  # Comparte también su fila (concurrency: avisos), o sea que nunca manda a la
+  # vez que un guardado, que es lo que haría llegar la notificación dos veces.
   soltar:
+    needs: esperar
+    if: needs.esperar.outputs.seguir == 'true'
     uses: ./.github/workflows/avisos.yml
     secrets: inherit

@@ -421,23 +421,29 @@ Dos cosas, y conviene saber cuál es cuál.
 
 **La de respaldo: el flujo “Avisos de anoche, a primera hora”** (`manana.yml`), para los días en que nadie guarda nada temprano. Es el mismo flujo de avisos llamado de nuevo, así que no hay dos copias del código que se puedan desincronizar, y comparte su fila: nunca manda a la vez que un guardado, que es lo que haría llegar la notificación dos veces.
 
-Ese respaldo pide **varios horarios al día** y no uno, y la razón es incómoda: **el programador de GitHub en este repositorio es irregular.** Lo medido dice dos cosas distintas:
+Ese respaldo pide **varios horarios al día** y además **sabe esperar**, y las dos cosas son por lo mismo: el programador de GitHub en este repositorio no entrega a la hora, y falla de dos maneras distintas.
 
 - Los cron **diarios** salen todos los días sin fallar, pero **tarde**: entre 6 y 11 horas (medido sobre dos semanas del respaldo nocturno, que pide las 08:17 UTC).
-- Los cron **por hora** casi nunca salen, pero cuando salen son **puntuales**: de unas once ranuras seguidas del rescate solo salió una, y esa llegó tres minutos tarde.
+- Los cron **por hora** casi nunca salen, pero cuando salen son **puntuales**: de unas once ranuras seguidas del rescate salió una sola, y llegó tres minutos tarde.
 
-O sea que uno solo a las 8 no sirve ni de una forma ni de la otra. Se piden de las dos maneras, y la franja horaria decide cuál hace el trabajo:
+O sea que pedir una sola pasada a las 8 no sirve: o no llega, o llega a mediodía.
+
+**Primera parte: se pide de las dos maneras.**
 
 | Se pide a las (UTC) | Para qué |
 |---|---|
-| 11:07 a 14:07, una por hora | De 8 a 11 de la mañana en Chile. Son las que corresponden, para cuando el programador anda puntual. Cuatro intentos en vez de uno, porque la mayoría se pierde. |
-| 01:07 y 04:07 | Pedidas a propósito de madrugada, para que el retraso de 6 a 11 horas las deje cayendo entre las 7 y el mediodía de Chile. |
+| 10:07 a 14:07, una por hora | De 7 a 11 de la mañana en Chile. Son las que corresponden si anda puntual. Cinco intentos en vez de uno, porque la mayoría se pierde. |
+| 02:07 y 04:07 | Pedidas de madrugada a propósito, para que el retraso de 6 a 11 horas las deje cayendo entre las 5 y el mediodía de Chile. |
 
-Una pasada que caiga antes de las 8 no manda nada —se queda esperando igual, que es lo que se quiere— y la primera que caiga dentro del horario suelta todo. Las demás no hacen nada. Correr de más no cuesta: cada pasada dura unos diez segundos y el repositorio es público, así que los minutos de Actions son gratis.
+**Segunda parte: la pasada que cae antes de las 8 ya no se pierde.** Antes no hacía nada y había que rezar por la siguiente, que podía no llegar nunca. Ahora se queda esperando y manda **en el minuto exacto**: si cae a las 6:07, espera una hora y 53 minutos y manda a las 8:00. Espera hasta tres horas; más que eso se va, porque dejar una máquina dormida medio día no corresponde.
+
+Entre las dos cosas, **cualquier pasada que caiga entre las 5 de la mañana y las 7 y media de la tarde hace el trabajo**, y las que caen entre las 5 y las 8 lo hacen a las 8 en punto.
+
+Correr de más no cuesta: una pasada sin nada que mandar dura unos diez segundos y el repositorio es público, así que los minutos de Actions son gratis.
 
 **Y un flujo programado recién creado tarda en quedar registrado:** este se subió el 29 de diciembre a las 02:23 UTC y ese día no disparó ninguna de sus ranuras.
 
-En la página de cada corrida queda una línea con lo que pasó: *“Son las 08:14 en Chile. **3** notificaciones enviadas”*, o *“No había nada pendiente.”*
+**Lo que esto todavía no puede prometer:** que GitHub dispare. Si algún día no dispara ninguna ranura y nadie del equipo guarda nada, los avisos siguen esperando. Para que sea exacto al minuto y sin depender de GitHub haría falta un despertador de afuera —un servicio de cron gratis llamando a la API— y eso pide crear una cuenta y guardar una llave ahí.
 
 Lo que **sí** está garantizado, pase lo que pase con los horarios, es que no suena de noche.
 

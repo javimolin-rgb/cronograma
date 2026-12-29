@@ -12882,11 +12882,20 @@
    "id": "7f7937b4-1491-4636-a463-d5fbac52931e",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "author": "maca",
-   "text": "En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+   "text": "En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.eso tb ayuda que se noten menos las “ imperfecciones “",
    "fileIds": [
     "32f52df3-f1eb-48fd-b389-a51d2c55b4f7"
    ],
-   "createdAt": "2026-12-29T17:59:44.574Z"
+   "createdAt": "2026-12-29T17:59:44.574Z",
+   "versiones": [
+    {
+     "text": "En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+     "hasta": "2026-12-29T18:35:26.081Z",
+     "by": "maca"
+    }
+   ],
+   "editedAt": "2026-12-29T18:35:26.081Z",
+   "editedBy": "maca"
   },
   {
    "id": "06550f1b-3e82-4965-8722-400fc88d09ad",
@@ -17709,6 +17718,16 @@
  ],
  "activity": [
   {
+   "id": "f6379ffb-e01c-4899-98ab-008c66508354",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "corrigió un comentario",
+   "meta": null,
+   "createdAt": "2026-12-29T18:35:26.084Z"
+  },
+  {
    "id": "0dd660b7-d74e-4ded-bc92-ce4cdac63659",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19403,6 +19422,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "52cf07b2-4e33-4f6b-9e7a-15e543f4581d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "corrigió un comentario en “Un año en Neorigen (fin de año)”: En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.eso tb ayud…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca corrigió un comentario: En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.eso tb ayud…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T18:35:26.086Z"
+  },
   {
    "id": "b4af202d-ed02-40d2-a20e-715f6b7fdae1",
    "to": "javi",

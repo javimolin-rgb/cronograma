@@ -13229,7 +13229,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T19:46:00.780Z",
+   "updatedAt": "2026-12-29T19:49:18.802Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -13238,6 +13238,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "c82a0bc2-2a60-4c35-8dc2-18a8eaf4c791",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "La imagen de pilotes hacerla a carbón, la reja no se entiende ( sacarla) poner la escalera en esta imagen y las pantallas no aportan en contexto ( ve tú cuando lo disgrames si suma dejarlas por diseño)",
+   "fileIds": [
+    "cc1d3d53-1468-446a-b595-abcc0992ffd2"
+   ],
+   "createdAt": "2026-12-29T19:49:18.811Z"
+  },
   {
    "id": "cbab9052-b8e6-4764-a186-cc459a35d612",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18187,6 +18197,16 @@
  ],
  "activity": [
   {
+   "id": "dac462dc-f460-450f-826c-65ddce75efa3",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:49:18.812Z"
+  },
+  {
    "id": "4116f80d-2587-40d1-bcfd-591f7271d943",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20031,6 +20051,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a1c8ff8e-ac45-4396-919f-8d1f0e26c880",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: La imagen de pilotes hacerla a carbón, la reja no se entiende ( sacarla) poner l…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: La imagen de pilotes hacerla a carbón, la reja no se entiende ( sacarla) poner l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:49:18.814Z"
+  },
+  {
+   "id": "f6be570b-8393-4ef8-8432-a281bf062c19",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: La imagen de pilotes hacerla a carbón, la reja no se entiende ( sacarla) poner l…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: La imagen de pilotes hacerla a carbón, la reja no se entiende ( sacarla) poner l…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:49:18.814Z"
+  },
   {
    "id": "d05e5119-05ab-419b-acf6-52f812d45794",
    "to": "javi",
@@ -27174,8 +27224,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T19:46:00.785Z",
-   "hasta": "2026-12-29T19:46:00.780Z",
+   "at": "2026-12-29T19:49:18.809Z",
+   "hasta": "2026-12-29T19:49:18.802Z",
    "que": "comentario"
   },
   {

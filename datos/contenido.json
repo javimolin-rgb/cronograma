@@ -12029,7 +12029,7 @@
    "spotify": "",
    "campaign": "4. Imágenes",
    "time": "",
-   "date": "2027-01-14",
+   "date": "2027-01-20",
    "inicio": "2027-01-07",
    "format": "carrusel",
    "status": "idea",
@@ -12049,7 +12049,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-01T18:19:53.000Z",
+   "updatedAt": "2026-12-29T15:27:58.421Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -17580,6 +17580,19 @@
   }
  ],
  "activity": [
+  {
+   "id": "79d4f5c4-55d1-4b15-b641-511e7ef88402",
+   "postId": "cada705a-08d5-4320-8347-28961ed0281b",
+   "postTitle": "Imágenes — por definir 1",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 14 ene a 20 ene",
+   "meta": {
+    "from": "2027-01-14",
+    "to": "2027-01-20"
+   },
+   "createdAt": "2026-12-29T15:27:58.421Z"
+  },
   {
    "id": "5bef19c2-0636-48a6-983c-ecdc4d3cc5d5",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",

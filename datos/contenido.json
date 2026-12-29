@@ -20530,13 +20530,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-29T22:46:20.468Z"
+   "createdAt": "2026-12-29T22:46:20.468Z",
+   "readAt": "2026-12-29T23:30:04.618Z"
   },
   {
    "id": "dc94601e-3505-4d7a-90d3-a5f8442d1029",

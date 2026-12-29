@@ -10986,7 +10986,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "",
-   "date": "2027-01-05",
+   "date": "2027-01-03",
    "inicio": "2026-12-23",
    "format": "reel",
    "status": "revision",
@@ -11231,8 +11231,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T14:10:59.228Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-29T15:12:41.712Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -17555,6 +17555,19 @@
  ],
  "activity": [
   {
+   "id": "a1a6b6df-51ca-458b-8cc5-4dbdc75b6b04",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 5 ene a 3 ene",
+   "meta": {
+    "from": "2027-01-05",
+    "to": "2027-01-03"
+   },
+   "createdAt": "2026-12-29T15:12:41.717Z"
+  },
+  {
    "id": "95bd5cf6-a705-4eba-8e2a-5421afdf4a70",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -19030,6 +19043,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "41673df4-c9ae-4e4f-84e9-91beee5c0f10",
+   "to": "maca",
+   "from": "javi",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "reschedule",
+   "text": "cambió la fecha de “La mesa larga” a 3 ene",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Javi cambió la fecha a 3 ene",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T15:12:41.718Z"
+  },
   {
    "id": "d84c593e-c2ce-4666-9771-6e2b83760903",
    "to": "flavio",

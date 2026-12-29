@@ -11292,7 +11292,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T20:10:37.865Z",
+   "updatedAt": "2026-12-29T20:13:34.992Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -13238,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "7d5d6a7d-8235-4d3c-b3d1-de300dc7cba1",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Increíble como le pusiste vida! \nGracias! Tal vez solo yo me di cuenta… y no influye en nada 🤷‍♀️… salieron 3 niños por la ventana y hay 2 comiendo 😂 si agregas otro a la mesa? Siempre q opines q se ve bien.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T20:13:34.999Z"
+  },
   {
    "id": "3518fe98-665c-43b9-8878-427c3067acf4",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -18243,6 +18251,16 @@
  ],
  "activity": [
   {
+   "id": "4adefc39-2519-4ffb-85a7-e5f3e330f79d",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T20:13:35.000Z"
+  },
+  {
    "id": "32a5cf89-1c99-4696-bc17-4b6cd543a56d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -20147,6 +20165,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f48cd4df-29b9-4637-8b3d-edbf9234f238",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Increíble como le pusiste vida! \nGracias! Tal vez solo yo me di cuenta… y no inf…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Increíble como le pusiste vida! \nGracias! Tal vez solo yo me di cuenta… y no inf…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T20:13:35.001Z"
+  },
   {
    "id": "768e0097-a6e9-4b86-bf1c-952b0588ecaa",
    "to": "javi",
@@ -27409,8 +27442,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-29T20:10:37.870Z",
-   "hasta": "2026-12-29T20:10:37.865Z",
+   "at": "2026-12-29T20:13:34.998Z",
+   "hasta": "2026-12-29T20:13:34.992Z",
    "que": "comentario"
   },
   {

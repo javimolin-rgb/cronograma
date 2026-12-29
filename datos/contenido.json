@@ -20512,13 +20512,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "mention",
    "text": "te mencionó en “La siesta de enero”: @Javi mañana durante la mañana te cuento que encontré 😘. No alcancé a verlo hoy",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Maca te mencionó: @Javi mañana durante la mañana te cuento que encontré 😘. No alcancé a verlo hoy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-29T22:38:32.880Z"
+   "createdAt": "2026-12-29T22:38:32.880Z",
+   "readAt": "2026-12-29T22:42:35.600Z"
   },
   {
    "id": "67ce60dc-3fdb-4aa8-a0b8-535fadefcef7",

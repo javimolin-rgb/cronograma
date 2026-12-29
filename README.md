@@ -413,13 +413,28 @@ Se puede poner la hora entera (`8`) o con minutos (`"19:30"`). A las 19:29 suena
 
 La hora se mira **en Chile**, no en la del servidor, y con el huso horario de verdad: Chile cambia de hora dos veces al año y restar tres horas fijas haría que en invierno el silencio terminara a las 7. Si se pone `{ DESDE: 0, HASTA: 24 }` suena todo a toda hora. Y si el bloque se borra o queda mal escrito, **suena**: callarse por no saber la hora sería el mismo modo de falla que el aviso de Navidad que llegó 16 horas tarde.
 
-### A qué hora sale, de verdad
+### Quién lo suelta en la mañana
 
-Acá hay que ser honesto. El aviso **no sale clavado a las 8:00**. Sale en la primera pasada que caiga dentro del horario, y las pasadas las dispara **cada guardado de la app**. En la práctica eso es el primer guardado de la mañana: cuando el primero del equipo abre y toca algo, salen todos los avisos de la noche.
+Dos cosas, y conviene saber cuál es cuál.
 
-Lo que no se puede usar para esto es el programador de GitHub, que sería lo obvio: en este repositorio casi no dispara. El respaldo nocturno pide las 05:17 de Chile y ha salido a las 20:29, 22:37, 00:46, 12:08… y un cron de una vez por hora pasó tres horas sin salir ni una sola vez. Está puesto igual, por si algún día se porta, pero como último recurso y no como la garantía.
+**La que funciona siempre: el primer guardado de la mañana.** Cada guardado de la app dispara el flujo de avisos, así que en cuanto el primero del equipo abre y toca algo, salen todos los avisos de la noche de una vez.
 
-Lo que **sí** está garantizado es que no suena de noche.
+**La de respaldo: el flujo “Avisos de anoche, a primera hora”** (`manana.yml`), para los días en que nadie guarda nada temprano. Es el mismo flujo de avisos llamado de nuevo, así que no hay dos copias del código que se puedan desincronizar, y comparte su fila: nunca manda a la vez que un guardado, que es lo que haría llegar la notificación dos veces.
+
+Ese respaldo pide **tres horarios al día** y no uno, y la razón es incómoda: **en este repositorio el programador de GitHub no entrega a la hora.** Medido sobre dos semanas del respaldo nocturno, que pide las 08:17 UTC: sale todos los días sin fallar, pero entre **6 y 11 horas tarde** (mediana 7,5). Y los cron de una vez por hora **no salen nunca** —dejé uno corriendo cinco horas y no disparó ni una vez—. O sea que un solo cron a las 8 no serviría de nada.
+
+Así que se piden tres, y la franja horaria decide cuál hace el trabajo:
+
+| Se pide a las (UTC) | Para qué |
+|---|---|
+| 11:11 | Las 8 de la mañana en Chile. Es la que corresponde, y la que funciona si GitHub alguna vez entrega a la hora. |
+| 01:11 y 06:11 | Pensadas para llegar **tarde**: con el retraso medido caen entre las 7 y el mediodía de Chile. |
+
+Una pasada que caiga antes de las 8 no manda nada —se queda esperando igual, que es justo lo que se quiere— y la primera que caiga dentro del horario suelta todo. Si GitHub se pone puntual algún día, las tres siguen sirviendo: las que caen fuera de horario no hacen nada.
+
+En la página de cada corrida queda una línea con lo que pasó: *“Son las 08:14 en Chile. **3** notificaciones enviadas”*, o *“No había nada pendiente.”*
+
+Lo que **sí** está garantizado, pase lo que pase con los horarios, es que no suena de noche.
 
 
 ## Zumbido: el aviso urgente de una pieza

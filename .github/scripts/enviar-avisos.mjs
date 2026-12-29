@@ -22,6 +22,11 @@ if (!VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY) {
 webpush.setVapidDetails(VAPID_SUBJECT || 'mailto:admin@example.com', VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
 
 const leer = (f, x) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return x; } };
+/* Una línea en la página de la corrida, para ver qué pasó sin abrir el registro. */
+const resumen = (txt) => {
+  if (!process.env.GITHUB_STEP_SUMMARY) return;
+  try { fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, txt + '\n'); } catch (e) { /* da igual */ }
+};
 const db = leer(DATOS, {});
 const registro = leer(REGISTRO, { enviados: [] });
 // Lo que ya se entregó. Cada entrada es un par "aviso|suscripción", porque lo
@@ -39,7 +44,7 @@ const corte = Date.now() - DIAS * 864e5;
 const candidatos = (db.notifications || []).filter((n) =>
   n && n.push && n.to && !hechos.has(n.id) && new Date(n.createdAt || 0).getTime() > corte);
 
-if (!candidatos.length) { console.log('No hay avisos pendientes.'); process.exit(0); }
+if (!candidatos.length) { console.log('No hay avisos pendientes.'); resumen('No había nada pendiente.'); process.exit(0); }
 
 /* ---------------------------------------------------------------
    Lo que se sube de noche no suena de noche.
@@ -154,3 +159,11 @@ if (esperan.length) {
 const lista = [...hechos].slice(-MAX_REGISTRO);
 fs.writeFileSync(REGISTRO, JSON.stringify({ enviados: lista, muertos: [...muertos].slice(-200) }, null, 1) + '\n');
 console.log(`Avisos procesados: ${procesados} · notificaciones enviadas: ${enviados} · fallidas: ${fallidos} · suscripciones vencidas: ${muertos.size}`);
+
+const h = horaEnChile(new Date());
+const reloj = `${String(h.hora).padStart(2, '0')}:${String(h.minuto).padStart(2, '0')}`;
+const partes = [];
+if (enviados) partes.push(`**${enviados}** notificación${enviados === 1 ? '' : 'es'} enviada${enviados === 1 ? '' : 's'}`);
+if (esperan.length) partes.push(`**${esperan.length}** esperando a la mañana`);
+if (fallidos) partes.push(fallidos === 1 ? '1 falló, se reintenta' : `${fallidos} fallaron, se reintentan`);
+resumen(`Son las ${reloj} en Chile. ${partes.length ? partes.join(' · ') : 'No había nada que mandar.'}`);

@@ -1,0 +1,48 @@
+# Suelta a primera hora los avisos que quedaron esperando de la noche.
+#
+# Para qué: lo que Javi sube de noche se guarda al tiro, pero el aviso al celular
+# espera a la mañana para no despertar a nadie (ver AVISOS en config.js). Algo
+# tiene que soltarlo. Normalmente lo suelta el primer guardado de la mañana,
+# porque cada guardado dispara avisos.yml; esto es para los días en que nadie
+# guarda nada temprano.
+#
+# POR QUÉ SON VARIOS HORARIOS Y NO UNO SOLO A LAS 8:
+#
+# En este repositorio el programador de GitHub no entrega a la hora. Medido sobre
+# las últimas dos semanas de historial.yml, que pide las 08:17 UTC: sale todos
+# los días sin fallar, pero entre 6 y 11 horas tarde (mediana 7,5). Y los cron
+# por hora directamente no salen nunca: dejé uno corriendo cinco horas y no
+# disparó ni una vez. O sea que un solo cron a las 8 no serviría de nada.
+#
+# Así que se piden tres al día, y la franja horaria decide cuál hace el trabajo:
+# una pasada que caiga antes de las 8 de la mañana de Chile no manda nada —se
+# queda esperando igual, que es justo lo que se quiere—, y la primera que caiga
+# dentro del horario suelta todo lo de la noche de una vez.
+#
+#   11:11 UTC → las 8 de la mañana en Chile. Es la que corresponde, y la que
+#               funciona si GitHub alguna vez entrega a la hora.
+#   01:11 y 06:11 UTC → pensadas para llegar TARDE: con el retraso medido caen
+#               entre las 7 y el mediodía de Chile, que es lo que se busca.
+#
+# Si alguna vez GitHub se pone puntual, las tres siguen sirviendo: las que caen
+# fuera de horario no hacen nada.
+name: Avisos de anoche, a primera hora
+
+on:
+  schedule:
+    - cron: '11 11 * * *'
+    - cron: '11 1 * * *'
+    - cron: '11 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  # Es el mismo flujo de siempre, llamado de nuevo: así hay un solo lugar donde
+  # se manda y se anota, y no dos copias que se desincronicen. Comparte también
+  # su fila (concurrency: avisos), o sea que nunca manda a la vez que un
+  # guardado, que es lo que haría llegar la notificación dos veces.
+  soltar:
+    uses: ./.github/workflows/avisos.yml
+    secrets: inherit

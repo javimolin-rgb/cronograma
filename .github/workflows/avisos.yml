@@ -6,15 +6,10 @@ on:
   push:
     branches: [main]
     paths: ['datos/contenido.json']
-  # Para soltar lo que quedó esperando a la mañana (ver AVISOS en config.js).
-  # OJO: en este repositorio el programador de GitHub prácticamente no dispara
-  # —el cron diario de historial.yml ha salido a las 23:29, 01:37, 03:46, 15:08…
-  # y uno horario pasó tres horas sin salir ni una vez—, así que esto es un
-  # último recurso y no la garantía. Lo que de verdad suelta los avisos de la
-  # noche es el primer guardado de la mañana, porque cada guardado de la app
-  # dispara este flujo y eso sí funciona.
-  schedule:
-    - cron: '9 * * * *'
+  # Lo llama manana.yml para soltar a primera hora lo que quedó esperando de la
+  # noche. Acá no va ningún cron: los horarios en este repositorio no disparan
+  # nunca (ver manana.yml, que explica por qué y usa cron diarios, que sí salen).
+  workflow_call:
   workflow_dispatch:
 
 permissions:

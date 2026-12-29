@@ -11518,7 +11518,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T15:28:01.810Z",
+   "updatedAt": "2026-12-29T15:29:45.754Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
@@ -12839,6 +12839,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "5d650410-cf43-49e6-9857-afc3f6b8671b",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "javi",
+   "text": "Comentarios Maca: no poner imagenes cortadas en la portada. poner foto de IA generativa de un living con colores neutro y cozy. que se vea como que alguien durmió una siesta ahí.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T15:29:45.755Z"
+  },
   {
    "id": "0d2fcf7b-8f01-41ed-8bd0-a7ac803af0d3",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -17581,6 +17589,16 @@
  ],
  "activity": [
   {
+   "id": "6aa25771-f003-4959-9199-f8121c574ed3",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T15:29:45.756Z"
+  },
+  {
    "id": "1c21bf0d-3838-403f-ae40-f488cc57dbf9",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -19125,6 +19143,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d5698996-04be-4d3e-a392-19dce98c9a12",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "comment",
+   "text": "comentó en “La siesta de enero”: Comentarios Maca: no poner imagenes cortadas en la portada. poner foto de IA gen…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "La siesta de enero",
+   "body": "Javi comentó: Comentarios Maca: no poner imagenes cortadas en la portada. poner foto de IA gen…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-29T15:29:45.757Z"
+  },
   {
    "id": "bbf8f546-eae9-4681-b4fe-9aa228a109d2",
    "to": "maca",
@@ -25861,9 +25894,9 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|javi",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "javi",
-   "at": "2026-12-29T15:28:10.556Z",
-   "hasta": "2026-12-29T15:28:01.810Z",
-   "que": "pieza"
+   "at": "2026-12-29T15:29:45.755Z",
+   "hasta": "2026-12-29T15:29:45.754Z",
+   "que": "comentario"
   },
   {
    "id": "5e8167b4-6659-4af9-af95-5739523291f0|javi",

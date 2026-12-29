@@ -4428,7 +4428,7 @@ function renderEditor() {
           <textarea class="area" id="c-edit" style="min-height:76px">${esc(c.text || '')}</textarea>
           <div class="cmacts"><button class="btn ghost sm" data-act="cm-cancelar">Cancelar</button><button class="btn sm" data-act="cm-guardar" data-id="${esc(c.id)}">Guardar</button></div></div></div>`;
       }
-      const vers = (c.versiones || []).length;
+      const vsVista = versionesALaVista(c), vers = vsVista.length;
       return `<div class="cm">${av(c.author, 'md')}<div class="bubble"><small><b>${esc(person(c.author).name)}</b> · ${ago(c.createdAt)}${c.editedAt ? ' · corregido' : ''}</small>${mentionHtml(c.text)}
         ${fotos.length ? `<div class="cmfotos">${fotos.map((f, k) => comFotoHtml(f, '', ` data-act="gal-com" data-c="${esc(c.id)}" data-i="${k}"`)).join('')}</div>` : ''}
         <div class="cmacts">
@@ -4438,7 +4438,7 @@ function renderEditor() {
           ${vers ? `<button class="lnk" data-act="cm-versiones" data-id="${esc(c.id)}">${ED.versionesDe === c.id ? 'Ocultar' : 'Cómo decía antes'} (${vers})</button>` : ''}
           ${vistoComentarioHtml(c, d)}
         </div>
-        ${ED.versionesDe === c.id ? `<div class="cmvers">${(c.versiones || []).slice().reverse().map((v) => `<div><small>Hasta ${esc(ago(v.hasta))}${v.by ? ' · lo cambió ' + esc(person(v.by).name) : ''}</small>${mentionHtml(v.text)}</div>`).join('')}</div>` : ''}
+        ${ED.versionesDe === c.id ? `<div class="cmvers">${vsVista.slice().reverse().map((v) => `<div><small>Hasta ${esc(ago(v.hasta))}${v.by ? ' · lo cambió ' + esc(person(v.by).name) : ''}</small>${mentionHtml(v.text)}</div>`).join('')}</div>` : ''}
       </div></div>`;
     }).join('')}
     <div class="compose"><textarea class="area" id="e-comment" style="min-height:70px" placeholder="${comFoco ? 'Comenta este archivo…' : 'Escribe un comentario…'}">${esc(ED.comment)}</textarea>
@@ -5647,6 +5647,15 @@ async function zipConPrompt(post) {
 
 /* ---------- entrada con contraseña ---------- */
 const esAdmin = () => (CFG.ADMIN_PEOPLE || []).includes(S.me.id);
+/* Las correcciones de quien supervisa no dejan rastro a la vista.
+   Javi corrige comentarios para ordenar la redacción, y el “Cómo decía antes”
+   convertía cada arreglo suyo en una discusión aparte. Las de Maca y Flavio sí
+   se ven: ahí el rastro sirve, porque es trabajo de uno que otro revisa.
+   Ojo: mira quién HIZO el cambio (v.by), no quién está mirando la pantalla.
+   Y las versiones viejas no se borran, solo se dejan de mostrar: si mañana se
+   quiere volver atrás, están todas guardadas. */
+const correccionConRastro = (quien) => !(CFG.ADMIN_PEOPLE || []).includes(quien);
+const versionesALaVista = (c) => (c.versiones || []).filter((v) => correccionConRastro(v.by));
 function pedirContrasena() {
   openSheet(`<div class="ph"><h2>Clave de acceso</h2><button class="iconbtn" data-act="sheet-close">${ic('x')}</button></div>
     <div class="pb">

@@ -11292,8 +11292,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T19:11:25.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T20:07:03.797Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
   },
@@ -13238,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "9aeb75b3-66d0-4652-8623-a5632cd67cd0",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Está quedando súper! \nAlgunos ajustes",
+   "fileIds": [],
+   "createdAt": "2026-12-29T20:07:03.804Z"
+  },
   {
    "id": "a882f8a0-0e00-4ed2-85ae-418790deb654",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
@@ -18217,6 +18225,16 @@
  ],
  "activity": [
   {
+   "id": "e27f2f41-af96-4e10-9426-7b4d01a0d5be",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T20:07:03.807Z"
+  },
+  {
    "id": "473dc095-a745-4e73-baa2-08066721d075",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -20091,6 +20109,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2b99a11e-24ff-48e9-a474-c8b5b83d4342",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Está quedando súper! \nAlgunos ajustes",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Está quedando súper! \nAlgunos ajustes",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T20:07:03.808Z"
+  },
   {
    "id": "0daddec9-ac24-4780-9232-22d7b3266b24",
    "to": "flavio",
@@ -27308,9 +27341,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-29T19:55:07.592Z",
-   "hasta": "2026-12-29T19:11:25.000Z",
-   "que": "pieza"
+   "at": "2026-12-29T20:07:03.803Z",
+   "hasta": "2026-12-29T20:07:03.797Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",

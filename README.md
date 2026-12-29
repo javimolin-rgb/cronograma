@@ -385,6 +385,19 @@ Ahora la app lo dice en claro:
 3. En el mismo Ajustes, en la entrada del equipo, volver a poner la clave simple y tocar **Cambiar**: eso vuelve a guardar la llave nueva para Flavio y Maca.
 4. Ellos, la próxima vez que abran, escriben esa clave simple una vez y siguen como siempre.
 
+## Un aparato, un aviso
+
+Si el mismo teléfono tiene dos suscripciones vivas, el mismo aviso llega dos veces. Pasa solo: al reinstalar la app, o cuando Apple cambia el endpoint por su cuenta, el navegador entrega uno nuevo y el viejo **sigue funcionando**. A Javi le llegaba todo duplicado al iPhone por eso: tenía una del 3 de noviembre y otra del 22 de diciembre.
+
+Está resuelto en dos lugares a propósito:
+
+- **En la app**, cada aparato borra sus propias suscripciones viejas cuando se registra. Rápido, pero solo corre cuando *ese mismo* aparato abre la app. Si Javi trabaja en el computador, su iPhone nunca se limpia.
+- **En el envío**, que es el único punto por el que pasan todos los avisos. Si dos suscripciones de la misma persona dicen ser el mismo aparato, se manda a la más nueva nomás. Esta no depende de que nadie abra nada.
+
+Dos cuidados que no se pueden perder al tocar esto: el descarte va **después** de sacar las vencidas, para que si la más nueva se murió quede la vieja que todavía entrega; y las suscripciones **sin aparato anotado se dejan todas**, porque sin ese dato no hay forma de saber si repiten, y perder un aviso es peor que mandarlo dos veces.
+
+**Un aparato puede estar registrado a nombre de dos personas** —pasa al probar la vista de otro en el propio teléfono— y eso no se toca solo, porque puede ser a propósito. Conviene revisarlo de vez en cuando en *Ajustes → Dispositivos*: los avisos de esa otra persona llegan a ese teléfono también.
+
 ## Trabajar de noche sin despertar a nadie
 
 Javi trabaja tarde y no quiere molestar en horario no hábil, pero tampoco se levanta temprano para avisar a primera hora. Así que **el celular no suena de noche**: lo que se sube fuera de horario queda guardado y a la vista al tiro, y el aviso al teléfono espera hasta la mañana.

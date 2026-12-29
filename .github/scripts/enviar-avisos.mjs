@@ -126,7 +126,6 @@ const apuntar = (clave) => { hechos.add(clave); mandados.push(clave); guardarAho
 for (const n of candidatos) {
   const todas = subs.filter((s) => s.person === n.to && s.sub && !muertos.has(s.id));
   const vivas = unaPorAparato(todas);
-  if (todas.length > vivas.length) repetidas += todas.length - vivas.length;
   if (!vivas.length) {
     // No hay dónde entregarlo. Se da por terminado para no repetir este mismo
     // aviso en cada pasada durante tres días.
@@ -137,6 +136,11 @@ for (const n of candidatos) {
   const faltan = vivas.filter((s) => !yaLoTiene(n.id, s.id));
   if (!faltan.length) continue;        // todos sus aparatos ya lo tienen
   if (puedeEsperar(n)) { esperan.push(n); continue; }   // de noche: sale en la mañana
+  /* Se cuenta acá y no más arriba: lo que interesa es lo que ESTA pasada habría
+     mandado de más, no cuántas suscripciones repetidas hay dando vueltas.
+     Contándolo antes, el número salía inflado con avisos viejos que ya estaban
+     entregados y que no se iban a tocar igual. */
+  repetidas += todas.filter((s) => !vivas.includes(s) && !yaLoTiene(n.id, s.id)).length;
   procesados++;
 
   const carga = JSON.stringify({

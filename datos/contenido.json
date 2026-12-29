@@ -11612,8 +11612,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T19:17:37.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T20:16:22.487Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -13238,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "a2accc3e-7e59-465e-8046-b01ddb132b97",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "Quedó buenísimo el sillón!!!!! Ahora tengo q durante la tarde ver la voz 😬😬😬\nTe cuento como me va…",
+   "fileIds": [],
+   "createdAt": "2026-12-29T20:16:22.495Z"
+  },
   {
    "id": "7d5d6a7d-8235-4d3c-b3d1-de300dc7cba1",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -18251,6 +18259,16 @@
  ],
  "activity": [
   {
+   "id": "d9b2d15e-57ef-4797-83fb-8ff3d228a757",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T20:16:22.495Z"
+  },
+  {
    "id": "4adefc39-2519-4ffb-85a7-e5f3e330f79d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -20165,6 +20183,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7d05e54a-5119-4bb4-b759-9a8c3e6a990d",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "supervision",
+   "text": "comentó en “La siesta de enero”: Quedó buenísimo el sillón!!!!! Ahora tengo q durante la tarde ver la voz 😬😬😬\n…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca comentó: Quedó buenísimo el sillón!!!!! Ahora tengo q durante la tarde ver la voz 😬😬😬\n…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-29T20:16:22.497Z"
+  },
   {
    "id": "f48cd4df-29b9-4637-8b3d-edbf9234f238",
    "to": "javi",
@@ -27435,9 +27468,9 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-29T20:14:11.757Z",
-   "hasta": "2026-12-29T19:17:37.000Z",
-   "que": "pieza"
+   "at": "2026-12-29T20:16:22.493Z",
+   "hasta": "2026-12-29T20:16:22.487Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",

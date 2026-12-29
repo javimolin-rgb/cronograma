@@ -12851,7 +12851,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T17:56:03.019Z",
+   "updatedAt": "2026-12-29T17:56:20.361Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12860,6 +12860,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "be2b25bb-ce40-4bd8-b17b-18c8541bce89",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Como ésto",
+   "fileIds": [
+    "813bef2b-4d02-4626-a749-ab1e21a46391"
+   ],
+   "createdAt": "2026-12-29T17:56:20.363Z"
+  },
   {
    "id": "9b3f735e-952a-419e-9cfe-bcdf4673ad72",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17642,6 +17652,16 @@
  ],
  "activity": [
   {
+   "id": "eebb7879-cf08-4459-9f8e-bfad6180f850",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:56:20.363Z"
+  },
+  {
    "id": "1a4b00ab-485c-4eef-be27-3c07570332cb",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19266,6 +19286,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "51f2ecc3-9739-42fc-a5c1-a63fc012c8a9",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Como ésto",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Como ésto",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:56:20.364Z"
+  },
+  {
+   "id": "26278397-5568-4be9-b748-becd903e8400",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Como ésto",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Como ésto",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:56:20.363Z"
+  },
   {
    "id": "8ad453bc-f39e-40e2-8712-1cb3d270251c",
    "to": "javi",
@@ -25986,8 +26036,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T17:55:03.609Z",
-   "hasta": "2026-12-29T17:55:03.603Z",
+   "at": "2026-12-29T17:56:20.363Z",
+   "hasta": "2026-12-29T17:56:20.361Z",
    "que": "comentario"
   },
   {

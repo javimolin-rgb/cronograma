@@ -20494,13 +20494,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "mention",
    "text": "te mencionó en “Imágenes Tejeral”: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Javi te mencionó: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-29T21:55:06.424Z"
+   "createdAt": "2026-12-29T21:55:06.424Z",
+   "readAt": "2026-12-29T22:12:31.979Z"
   },
   {
    "id": "3f315b3d-2cef-4b4f-b141-4ebe8d197af1",
@@ -20524,13 +20525,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "mention",
    "text": "te mencionó en “La mesa larga”: @Maca, listo 🙌",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Javi te mencionó: @Maca, listo 🙌",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-29T21:52:38.000Z"
+   "createdAt": "2026-12-29T21:52:38.000Z",
+   "readAt": "2026-12-29T22:12:31.980Z"
   },
   {
    "id": "57e79161-3bcc-4a3a-a59f-a553ab778099",
@@ -20539,13 +20541,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca ya está arriba la nueva versión",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca ya está arriba la nueva versión",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-29T21:48:58.000Z"
+   "createdAt": "2026-12-29T21:48:58.000Z",
+   "readAt": "2026-12-29T22:12:31.980Z"
   },
   {
    "id": "f196d3db-cccf-4401-bcbe-838beb6c26d5",
@@ -20554,13 +20557,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "mention",
    "text": "te mencionó en “La siesta de enero”: @Maca dale, quedo atenta a que me digas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi te mencionó: @Maca dale, quedo atenta a que me digas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-29T21:43:48.017Z"
+   "createdAt": "2026-12-29T21:43:48.017Z",
+   "readAt": "2026-12-29T22:12:31.980Z"
   },
   {
    "id": "411fe4f7-6a11-4941-a324-1eda17e1248a",

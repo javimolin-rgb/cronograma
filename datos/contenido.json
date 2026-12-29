@@ -11489,7 +11489,7 @@
      "sha": "9edefd6ba73a0b355682be776fd22ef743214a08",
      "type": "video/mp4",
      "size": 13386391,
-     "orden": 1000
+     "orden": 1004
     },
     {
      "id": "60ed0dee-73f7-4630-afb9-65628e9674c4",
@@ -11504,7 +11504,7 @@
      "sha": "be465554dbcd055f744533ec275fcc86c7e2f922",
      "type": "image/webp",
      "size": 223512,
-     "orden": 1001
+     "orden": 1005
     },
     {
      "id": "c6b635ea-a9b3-45c3-9c71-398412e64d84",
@@ -11555,7 +11555,7 @@
      "sha": "d438152f50f1ddb262eca362fcef5be4f93dfef4",
      "type": "video/mp4",
      "size": 13597304,
-     "orden": 0
+     "orden": 1000
     },
     {
      "id": "6bf39b40-0b55-4288-8022-0e758ffc3508",
@@ -11570,6 +11570,39 @@
      "sha": "1d184413538d6830558ffe432da5031e3394d9de",
      "type": "image/webp",
      "size": 184832,
+     "orden": 1001
+    },
+    {
+     "id": "98c24edb-499e-42a2-9e76-6855640dc362",
+     "by": "javi",
+     "at": "2026-12-29T19:17:37.000Z",
+     "base": "la-siesta-de-enero-reel",
+     "version": 4,
+     "shaOrigen": "cb6cd5a311f8cc06387fc1043b715170c4d7dc2b",
+     "dur": 18,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-siesta-de-enero-reel-v4.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v4.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v4.mp4",
+     "sha": "cb6cd5a311f8cc06387fc1043b715170c4d7dc2b",
+     "type": "video/mp4",
+     "size": 14149587,
+     "orden": 0
+    },
+    {
+     "id": "b8e5d895-cde5-4f44-85a6-ad9c43308ae5",
+     "by": "javi",
+     "at": "2026-12-29T19:17:37.000Z",
+     "base": "la-siesta-de-enero-portada",
+     "version": 4,
+     "shaOrigen": "cc370a53910c86d61e92e6e26b319e3a3f656535",
+     "name": "la-siesta-de-enero-portada-v4.webp",
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v4.webp",
+     "sha": "cc370a53910c86d61e92e6e26b319e3a3f656535",
+     "type": "image/webp",
+     "size": 278494,
      "orden": 1
     }
    ],
@@ -11579,7 +11612,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T15:29:45.754Z",
+   "updatedAt": "2026-12-29T19:17:37.000Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
@@ -13090,6 +13123,17 @@
   }
  ],
  "comments": [
+  {
+   "id": "94cf6570-340c-45e4-be47-93c3975d38cd",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "javi",
+   "text": "@Maca ya subí \"La siesta de enero\" con los nuevos ajustes.",
+   "fileIds": [
+    "98c24edb-499e-42a2-9e76-6855640dc362",
+    "b8e5d895-cde5-4f44-85a6-ad9c43308ae5"
+   ],
+   "createdAt": "2026-12-29T19:17:37.000Z"
+  },
   {
    "id": "59cc26d9-9628-44db-91f2-ce50a31ab236",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -17986,6 +18030,26 @@
  ],
  "activity": [
   {
+   "id": "c83c90f4-2f1b-42e0-b015-958356ac1dfc",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:17:37.000Z"
+  },
+  {
+   "id": "87192ceb-6475-466f-b0cf-2263348040eb",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-29T19:17:37.000Z"
+  },
+  {
    "id": "c441c26c-10ba-41ea-9fcc-1482893bab24",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -19750,6 +19814,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8b4dddbe-d2d2-45dc-9026-57c59bcd7fdd",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "mention",
+   "text": "te mencionó en “La siesta de enero”: @Maca ya subí \"La siesta de enero\" con los nuevos ajustes.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Javi te mencionó: @Maca ya subí \"La siesta de enero\" con los nuevos ajustes.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-29T19:17:37.000Z"
+  },
   {
    "id": "c7517ab9-c4c7-4182-ad34-d79637771fc8",
    "to": "maca",

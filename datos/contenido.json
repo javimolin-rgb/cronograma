@@ -12017,7 +12017,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T17:48:51.900Z",
+   "updatedAt": "2026-12-29T18:03:46.792Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -12860,6 +12860,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "2c2c32c8-d1dc-49f8-909c-93ddd3ed40bc",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "maca",
+   "text": "Última frase: \nQue la próxima que celebremos sea la tuya",
+   "fileIds": [],
+   "createdAt": "2026-12-29T18:03:46.797Z"
+  },
   {
    "id": "7f7937b4-1491-4636-a463-d5fbac52931e",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17682,6 +17690,16 @@
  ],
  "activity": [
   {
+   "id": "500a9406-225f-40b8-98ea-8aa3fa04f045",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T18:03:46.798Z"
+  },
+  {
    "id": "fa898632-919e-4702-afb2-1e62d9a56aef",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19346,6 +19364,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "489410ba-612d-450a-9d26-9f64baf6e926",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Última frase: \nQue la próxima que celebremos sea la tuya",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca comentó: Última frase: \nQue la próxima que celebremos sea la tuya",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-29T18:03:46.799Z"
+  },
   {
    "id": "b1d002cb-23dd-4946-b277-12bddb611037",
    "to": "javi",
@@ -26279,8 +26312,8 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-29T17:48:51.906Z",
-   "hasta": "2026-12-29T17:48:51.900Z",
+   "at": "2026-12-29T18:03:46.795Z",
+   "hasta": "2026-12-29T18:03:46.792Z",
    "que": "comentario"
   },
   {

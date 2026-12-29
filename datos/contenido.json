@@ -11292,7 +11292,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T20:07:03.797Z",
+   "updatedAt": "2026-12-29T20:08:43.887Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -13238,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "e5654b86-27a1-49d5-a84b-2f1bfa1fa7bf",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "Inicio… sacar auto de la derecha \nPoner camisa lisa ( gris o parecida) de un color al papá",
+   "fileIds": [],
+   "createdAt": "2026-12-29T20:08:43.897Z"
+  },
   {
    "id": "9aeb75b3-66d0-4652-8623-a5632cd67cd0",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -18225,6 +18233,16 @@
  ],
  "activity": [
   {
+   "id": "f82def5f-2c79-431a-8f12-b4659bf8f11f",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T20:08:43.904Z"
+  },
+  {
    "id": "e27f2f41-af96-4e10-9426-7b4d01a0d5be",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -20109,6 +20127,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fe533db9-59ac-4696-a0dc-869d96f1df3b",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: Inicio… sacar auto de la derecha \nPoner camisa lisa ( gris o parecida) de un col…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: Inicio… sacar auto de la derecha \nPoner camisa lisa ( gris o parecida) de un col…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-29T20:08:43.906Z"
+  },
   {
    "id": "2b99a11e-24ff-48e9-a474-c8b5b83d4342",
    "to": "javi",
@@ -27341,8 +27374,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-29T20:07:03.803Z",
-   "hasta": "2026-12-29T20:07:03.797Z",
+   "at": "2026-12-29T20:08:43.895Z",
+   "hasta": "2026-12-29T20:08:43.887Z",
    "que": "comentario"
   },
   {

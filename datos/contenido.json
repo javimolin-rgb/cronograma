@@ -12851,7 +12851,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T17:57:35.216Z",
+   "updatedAt": "2026-12-29T17:58:35.296Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12860,6 +12860,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "06550f1b-3e82-4965-8722-400fc88d09ad",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Las dos imágenes que siguen incorporarlas como collage a éstas.",
+   "fileIds": [
+    "f8f08372-676a-4b6e-9a86-d1b5a916f12c"
+   ],
+   "createdAt": "2026-12-29T17:58:35.298Z"
+  },
   {
    "id": "9470fae8-aa2c-4eae-9139-f4228d851ee5",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17662,6 +17672,16 @@
  ],
  "activity": [
   {
+   "id": "339966e3-b36f-49f3-be88-d58fd7027589",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:58:35.298Z"
+  },
+  {
    "id": "79e22c5b-f10b-441c-bfc0-aaf5577cefeb",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19306,6 +19326,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "681f4858-6d45-4083-bf49-5597867e45d8",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Las dos imágenes que siguen incorporarlas como collage a éstas.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Las dos imágenes que siguen incorporarlas como collage a éstas.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:58:35.299Z"
+  },
+  {
+   "id": "d24c7f67-9c18-4567-9706-1d889ab25b96",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Las dos imágenes que siguen incorporarlas como collage a éstas.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Las dos imágenes que siguen incorporarlas como collage a éstas.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:58:35.299Z"
+  },
   {
    "id": "5492d0fd-4db7-41b0-9d9c-cf68146c42ef",
    "to": "javi",
@@ -26091,8 +26141,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T17:57:35.217Z",
-   "hasta": "2026-12-29T17:57:35.216Z",
+   "at": "2026-12-29T17:58:35.298Z",
+   "hasta": "2026-12-29T17:58:35.296Z",
    "que": "comentario"
   },
   {

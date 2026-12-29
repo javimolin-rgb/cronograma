@@ -19343,13 +19343,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: Como ésto",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: Como ésto",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-29T17:56:20.364Z"
+   "createdAt": "2026-12-29T17:56:20.364Z",
+   "readAt": "2026-12-29T17:57:44.992Z"
   },
   {
    "id": "26278397-5568-4be9-b748-becd903e8400",
@@ -19373,13 +19374,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: Para la portada algo así",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: Para la portada algo así",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-29T17:55:51.033Z"
+   "createdAt": "2026-12-29T17:55:51.033Z",
+   "readAt": "2026-12-29T17:57:44.992Z"
   },
   {
    "id": "380603dd-d79e-4267-862a-4399c5cd1a03",
@@ -19403,13 +19405,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: Comentarios de Flavio : \nJugar un poco con las imágenes para hacer algo distinto…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-29T17:55:03.620Z"
+   "createdAt": "2026-12-29T17:55:03.620Z",
+   "readAt": "2026-12-29T17:57:44.992Z"
   },
   {
    "id": "7aabf86c-4146-44e8-8319-107aa13cb327",
@@ -19433,13 +19436,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "mention",
    "text": "te mencionó en “Imágenes Tejeral”: @Javi se pueden usar imágenes con personas pero la 11 y 13 no. \nFlavio subió nue…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Maca te mencionó: @Javi se pueden usar imágenes con personas pero la 11 y 13 no. \nFlavio subió nue…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-29T17:48:51.922Z"
+   "createdAt": "2026-12-29T17:48:51.922Z",
+   "readAt": "2026-12-29T17:57:44.992Z"
   },
   {
    "id": "c355873a-4a66-4170-b9ae-2e68fe35af23",
@@ -19448,13 +19452,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "supervision",
    "text": "comentó en “CARTEL HORZINOTAL”: Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Maca comentó: Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-29T17:45:13.934Z"
+   "createdAt": "2026-12-29T17:45:13.934Z",
+   "readAt": "2026-12-29T17:57:44.992Z"
   },
   {
    "id": "d7a69baf-c303-4231-8a39-1c20bdaad520",

@@ -12622,52 +12622,42 @@
     "filas": [
      [
       "01 · Portada",
-      "Casa de madera y revestimiento negro sobre pilotes, con el cielo azul + logo",
+      "Dibujo a carbón de la casa sobre pilotes + logo",
       "Lo que tomó forma en 2026 · Desliza →"
      ],
      [
       "02 · La idea",
-      "Trazado de la casa con cal sobre el pasto",
+      "Collage: replanteo, trazado con cal, planos y pilotes + dibujo de una casa",
       "Todo comienza con una idea."
      ],
      [
       "03 · El trabajo",
-      "Estructura con el árbol al frente, y otra obra en proceso",
+      "Collage de obra: estructura, techumbre y la casa que se va cerrando",
       "Y mucho trabajo para hacerla realidad."
      ],
      [
-      "04 · La estructura",
-      "La casa en estructura, entre los árboles (foto de marzo)",
-      "Sin texto"
-     ],
-     [
-      "05 · La casa se cierra",
-      "La misma casa, con la terraza y los primeros muros cerrados (foto de mayo)",
-      "Sin texto"
-     ],
-     [
-      "06 · La altura",
-      "Interior de doble altura con la escalera",
+      "04 · La altura",
+      "Ventanal de doble altura: arriba es foto y abajo se vuelve dibujo",
       "Las decisiones que hacen la diferencia."
      ],
      [
-      "07 · Los detalles",
-      "Reja de la terraza, lámparas tejidas y pilotes",
+      "05 · Los detalles",
+      "Collage: lámparas, reja y pilotes con su estructura + dibujo de una escalera",
       "Sin texto"
      ],
      [
-      "08 · Los resultados",
-      "Dos casas: una junto al agua y otra de fachada negra",
+      "06 · Los resultados",
+      "Collage de casas: junto al agua, fachada negra y terraza entre los árboles",
       "Proyectos que hoy son una realidad."
      ],
      [
-      "09 · Lo que nos mueve",
-      "Interior con lámpara y ventanal al bosque",
+      "07 · Lo que nos mueve",
+      "Collage de interiores + dibujo de una casa con su árbol",
       "Seguimos construyendo una manera distinta de habitar."
      ],
      [
-      "10 · Cierre",
-      "Paisaje con agua y cerros + logo abajo a la derecha",
+      "08 · Cierre",
+      "Paisaje con agua que se vuelve dibujo + logo",
       "Gracias por ser parte de este camino. / 2027, tenemos mucho por construir."
      ]
     ],
@@ -12675,8 +12665,6 @@
      "295267f3-3a55-48e3-b0f6-97818df0140a",
      "3989baca-66fc-48ec-9a7f-a633862278aa",
      "e9dc3441-dd88-4a1c-a5f9-baae7a53cc05",
-     "36b03c2c-3c6d-4a1a-9666-02f4d81a58c4",
-     "db272324-ec77-47bf-b2a6-d6fd704f40c8",
      "0b7ae804-37ae-4238-9423-f3dac7d77219",
      "96868947-24bd-4883-a02d-f09fde064545",
      "6c495ce7-8386-487a-bbec-e4e8f48e84d1",
@@ -12708,6 +12696,126 @@
    "links": [],
    "files": [
     {
+     "id": "eb4af2ac-1293-4a88-bddd-a8234cb409ba",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-01-portada",
+     "version": 4,
+     "shaOrigen": "4126f5c6df16cdf56dbde71fd249364cead24c58",
+     "name": "un-ano-en-neorigen-01-portada-v4.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v4.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v4.webp",
+     "sha": "4126f5c6df16cdf56dbde71fd249364cead24c58",
+     "type": "image/webp",
+     "size": 205130,
+     "orden": 0
+    },
+    {
+     "id": "97966d5b-5b74-4574-8cae-1c27cb2c1a94",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-02-la-idea",
+     "version": 2,
+     "shaOrigen": "83c35baed15fd676d502ed229499bb02f3ec9aca",
+     "name": "un-ano-en-neorigen-02-la-idea-v2.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-02-la-idea-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-02-la-idea-v2.webp",
+     "sha": "83c35baed15fd676d502ed229499bb02f3ec9aca",
+     "type": "image/webp",
+     "size": 486906,
+     "orden": 1
+    },
+    {
+     "id": "4f9d2be4-3667-42cb-b227-bcf30f92e36f",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-03-el-trabajo",
+     "version": 2,
+     "shaOrigen": "75e69fb06b1b6e2cdd504a1656973fac973d10bb",
+     "name": "un-ano-en-neorigen-03-el-trabajo-v2.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-03-el-trabajo-v2.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-03-el-trabajo-v2.webp",
+     "sha": "75e69fb06b1b6e2cdd504a1656973fac973d10bb",
+     "type": "image/webp",
+     "size": 423146,
+     "orden": 2
+    },
+    {
+     "id": "2b6cd6b7-6ae1-499e-a684-34592644db20",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-04-la-altura",
+     "version": 1,
+     "shaOrigen": "513e624843370a959b5e8834b859fab21cb992b8",
+     "name": "un-ano-en-neorigen-04-la-altura-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-04-la-altura-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-04-la-altura-v1.webp",
+     "sha": "513e624843370a959b5e8834b859fab21cb992b8",
+     "type": "image/webp",
+     "size": 320582,
+     "orden": 3
+    },
+    {
+     "id": "cc1d3d53-1468-446a-b595-abcc0992ffd2",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-05-los-detalles",
+     "version": 1,
+     "shaOrigen": "ac9d0a6499ee706bba07ad93c425f664ca49702c",
+     "name": "un-ano-en-neorigen-05-los-detalles-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-05-los-detalles-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-05-los-detalles-v1.webp",
+     "sha": "ac9d0a6499ee706bba07ad93c425f664ca49702c",
+     "type": "image/webp",
+     "size": 433868,
+     "orden": 4
+    },
+    {
+     "id": "ff60bf39-8a45-4bf9-a05a-f6d710435a53",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-06-los-resultados",
+     "version": 1,
+     "shaOrigen": "0f94f5449b49fa555ba8542e5caf56d3e55fcdf4",
+     "name": "un-ano-en-neorigen-06-los-resultados-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-06-los-resultados-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-06-los-resultados-v1.webp",
+     "sha": "0f94f5449b49fa555ba8542e5caf56d3e55fcdf4",
+     "type": "image/webp",
+     "size": 375418,
+     "orden": 5
+    },
+    {
+     "id": "d740fc81-d59b-4121-9051-fbdc7cd33aff",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-07-lo-que-nos-mueve",
+     "version": 1,
+     "shaOrigen": "ca6bd0cd8ca63bb29697b98a20831ae8a290f0e7",
+     "name": "un-ano-en-neorigen-07-lo-que-nos-mueve-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-07-lo-que-nos-mueve-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-07-lo-que-nos-mueve-v1.webp",
+     "sha": "ca6bd0cd8ca63bb29697b98a20831ae8a290f0e7",
+     "type": "image/webp",
+     "size": 315354,
+     "orden": 6
+    },
+    {
+     "id": "b23876cc-e551-466c-bd4b-a93c0a1a0778",
+     "by": "javi",
+     "at": "2026-12-29T19:32:36.000Z",
+     "base": "un-ano-en-neorigen-08-cierre",
+     "version": 1,
+     "shaOrigen": "64abda64393231ac926825687f7d65e2aea33439",
+     "name": "un-ano-en-neorigen-08-cierre-v1.webp",
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-08-cierre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/un-ano-en-neorigen-08-cierre-v1.webp",
+     "sha": "64abda64393231ac926825687f7d65e2aea33439",
+     "type": "image/webp",
+     "size": 354672,
+     "orden": 7
+    },
+    {
      "id": "60e678d2-d4bd-4161-910f-0ab768e28717",
      "by": "javi",
      "at": "2026-12-29T01:22:23.000Z",
@@ -12720,7 +12828,7 @@
      "sha": "80f4df65c14ac892df0faf785cb1c5ab2bacadd4",
      "type": "image/webp",
      "size": 248366,
-     "orden": 0
+     "orden": 1200
     },
     {
      "id": "31d29f59-1c97-4c95-9a3e-cf5e80ae67a2",
@@ -12735,7 +12843,7 @@
      "sha": "20c9ca5a43600890f3303946b9005619cbeaf765",
      "type": "image/webp",
      "size": 540718,
-     "orden": 1
+     "orden": 1201
     },
     {
      "id": "f8f08372-676a-4b6e-9a86-d1b5a916f12c",
@@ -12750,7 +12858,7 @@
      "sha": "1a77a5cbda8e9f545b55efc24de1112f70e633a3",
      "type": "image/webp",
      "size": 363282,
-     "orden": 2
+     "orden": 1202
     },
     {
      "id": "dfe03ca8-aa9a-449d-a678-79c948116a87",
@@ -12765,7 +12873,8 @@
      "sha": "a39ffb07c495e40351799b8364115ba5ac877632",
      "type": "image/webp",
      "size": 535176,
-     "orden": 3
+     "orden": 1203,
+     "extra": true
     },
     {
      "id": "27900674-df74-49a0-aa90-29152eadb584",
@@ -12780,7 +12889,8 @@
      "sha": "61aa824311cdaa410aad0a3a8e5954b631a25c51",
      "type": "image/webp",
      "size": 525580,
-     "orden": 4
+     "orden": 1204,
+     "extra": true
     },
     {
      "id": "32f52df3-f1eb-48fd-b389-a51d2c55b4f7",
@@ -12795,7 +12905,8 @@
      "sha": "5ea78e26ad3f6140bcc70cd39c26a354af8d43e9",
      "type": "image/webp",
      "size": 255822,
-     "orden": 5
+     "orden": 1205,
+     "extra": true
     },
     {
      "id": "2d4e4a37-283e-4794-a7af-1d85dec059e5",
@@ -12810,7 +12921,8 @@
      "sha": "bfb12ba07fc6c53ba08981f3143eac4770d22cc2",
      "type": "image/webp",
      "size": 448248,
-     "orden": 6
+     "orden": 1206,
+     "extra": true
     },
     {
      "id": "da03b0da-90cd-4d89-aed8-398c59c2b632",
@@ -12825,7 +12937,8 @@
      "sha": "0518aed74a51db73f170baeae8cc3632d4412c6f",
      "type": "image/webp",
      "size": 343764,
-     "orden": 7
+     "orden": 1207,
+     "extra": true
     },
     {
      "id": "1157c079-b8bf-4c60-995b-6456ff17ef02",
@@ -12840,7 +12953,8 @@
      "sha": "2584933c3c611b14420b0fc4f0dfcf1633746ee0",
      "type": "image/webp",
      "size": 291158,
-     "orden": 8
+     "orden": 1208,
+     "extra": true
     },
     {
      "id": "a8e00d37-0240-4ffe-9b16-aca4585c18e1",
@@ -12855,7 +12969,8 @@
      "sha": "6a8ecb673a9acd0c255de2594abb1cae47675786",
      "type": "image/webp",
      "size": 256552,
-     "orden": 9
+     "orden": 1209,
+     "extra": true
     },
     {
      "id": "c570de9e-0835-4295-b021-3bf528eafd72",
@@ -13114,8 +13229,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T18:16:23.124Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-29T19:32:36.000Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13123,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "f9768155-c0ec-4de5-bcd9-666522e542fd",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "@Maca ya subí el carrusel con los nuevos ajustes, para que lo revises.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T19:32:36.000Z"
+  },
   {
    "id": "94cf6570-340c-45e4-be47-93c3975d38cd",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18030,6 +18153,26 @@
  ],
  "activity": [
   {
+   "id": "584e1837-408e-4dd1-8887-49e837ad884e",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:32:36.000Z"
+  },
+  {
+   "id": "4d0fe52d-43b7-435a-93d4-067e15abf653",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos y estructura",
+   "meta": null,
+   "createdAt": "2026-12-29T19:32:36.000Z"
+  },
+  {
    "id": "c83c90f4-2f1b-42e0-b015-958356ac1dfc",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -19814,6 +19957,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d88e73d9-384f-471b-b381-48037f962226",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca ya subí el carrusel con los nuevos ajustes, para que lo revises.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi te mencionó: @Maca ya subí el carrusel con los nuevos ajustes, para que lo revises.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:32:36.000Z"
+  },
   {
    "id": "8b4dddbe-d2d2-45dc-9026-57c59bcd7fdd",
    "to": "maca",

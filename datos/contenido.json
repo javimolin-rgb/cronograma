@@ -612,8 +612,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-29T15:35:08.114Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T17:45:13.922Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -12846,6 +12846,14 @@
  ],
  "comments": [
   {
+   "id": "e56c2473-9b21-4180-8c4a-bf26ef86416c",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con sombra o delinarlo para que no se pierda con el fondo) \nLa frase cambiarla a : Estos terrenos ya tinenen dueño!!\nSacar Neorigen dorado y dejar esta frase: Construimos en tu terreno.\nEl difuminado de transicion entre foto y azul dejarlo mas largo aunque se coma parte de la foto, o sea ensanchar un poco lo azul.. Ojala logremos frases en una sola linea en vez de 2.\nPoner abajo del QR : /neorigen.cl \nEl IG y FB ambos logos a la derecha y más grandes. \nSacar Neorigenchile@gmsil.com\nTeléfono cambiar por este: \n+56994351090\nIntentar poner los muros de la casa por dentro más claros para q tenga más luz . ( por dentro nuestras casas son con aguada blanca)",
+   "fileIds": [],
+   "createdAt": "2026-12-29T17:45:13.928Z"
+  },
+  {
    "id": "5d650410-cf43-49e6-9857-afc3f6b8671b",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "author": "javi",
@@ -17595,6 +17603,16 @@
  ],
  "activity": [
   {
+   "id": "4b6d8b5a-decf-46a0-91cb-0ec4e587a1ee",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:45:13.932Z"
+  },
+  {
    "id": "d61fa4be-9c4a-4c62-a47a-098642bba29c",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -19169,6 +19187,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "c355873a-4a66-4170-b9ae-2e68fe35af23",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T17:45:13.934Z"
+  },
+  {
+   "id": "d7a69baf-c303-4231-8a39-1c20bdaad520",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Logo Neorigen que no compita.. dejarlo a la izquierda arriba sobre la foto ( con…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T17:45:13.933Z"
+  },
   {
    "id": "d21669ab-71fb-4728-a11b-83e3a4088853",
    "to": "maca",
@@ -25888,9 +25936,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-29T17:41:37.357Z",
-   "hasta": "2026-12-29T15:35:08.114Z",
-   "que": "pieza"
+   "at": "2026-12-29T17:45:13.926Z",
+   "hasta": "2026-12-29T17:45:13.922Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

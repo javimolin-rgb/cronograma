@@ -13407,8 +13407,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T21:48:58.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T22:46:20.451Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "666d1fa4-22eb-4b24-bd55-261744323fc0",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T22:46:20.462Z"
+  },
   {
    "id": "07894f50-2f2d-4dce-bd99-af28c3d40621",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18491,6 +18499,16 @@
  ],
  "activity": [
   {
+   "id": "59324606-a4ec-4362-8e6c-1a73367b4ae1",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T22:46:20.466Z"
+  },
+  {
    "id": "10a19c43-e7d2-4835-9392-ceb2106655e3",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -20505,6 +20523,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7265b59c-cf6a-4d40-a37f-b488e32047e7",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T22:46:20.468Z"
+  },
+  {
+   "id": "dc94601e-3505-4d7a-90d3-a5f8442d1029",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Me encanta!!! Aprobada. \nMañana vemos el copy, que no hemos modificado aún.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T22:46:20.467Z"
+  },
   {
    "id": "0e88fe5d-7079-466e-988b-9c6d1fac349d",
    "to": "javi",
@@ -27936,9 +27984,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T22:39:00.872Z",
-   "hasta": "2026-12-29T21:48:58.000Z",
-   "que": "pieza"
+   "at": "2026-12-29T22:46:20.461Z",
+   "hasta": "2026-12-29T22:46:20.451Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

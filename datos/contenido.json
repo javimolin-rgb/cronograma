@@ -11844,7 +11844,7 @@
   {
    "title": "Imágenes Tejeral",
    "caption": "Techo arriba, asado listo 🔥\n\nEn Chile, cuando una casa ya tiene su techumbre, se celebra: son los tijerales. Una pausa en la obra para sentarse a la misma mesa y agradecer a quienes la están levantando.\n\nDetrás de cada casa hay manos, oficio y mucha conversación.\n\n¿Te imaginas celebrando los tijerales de la tuya? Si ya tienes el terreno, conversemos.\n\nEscríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #Tijerales #CasasPrediseñadas #CasasSustentables",
-   "notes": "Carrusel de los tijerales de Itahue (13-11), con paneo y texto solo en portada y cierre. Fotos: Drive > FOTOS Y VIDEOS > TIJERALES > ITAHUE y Fotos Casa Itahue > 2026-11-13. Dos alternativas: B (tijerales-b-…, 5 láminas, en el carrusel) con encuadres centrados y casi sin personas; la Estructura es la de B. A (tijerales-a-…, 7 láminas, como material de apoyo) con el asado y el equipo, donde se ven caras; su cierre es la pareja de Roblería (Barroso-Roblerías 150129). Para usar A, pasar sus láminas al carrusel con el ojo. | Movido del 30-12 al 06-01 (audio de Maca, 23-12): se corre una semana para dar lugar al post de fin de año. | 29-12: versión con gente (tijerales-c-…, 8 láminas) según Maca: sin las láminas 11 (asador) y 13 (pareja), con fotos nuevas de Flavio de Roblería (06-02) y cierre 'Que la próxima que celebremos sea la tuya'. Las alternativas A y B quedan como material de apoyo.",
+   "notes": "Carrusel de los tijerales de Itahue (13-11), con paneo y texto solo en portada y cierre. Fotos: Drive > FOTOS Y VIDEOS > TIJERALES > ITAHUE y Fotos Casa Itahue > 2026-11-13. Dos alternativas: B (tijerales-b-…, 5 láminas, en el carrusel) con encuadres centrados y casi sin personas; la Estructura es la de B. A (tijerales-a-…, 7 láminas, como material de apoyo) con el asado y el equipo, donde se ven caras; su cierre es la pareja de Roblería (Barroso-Roblerías 150129). Para usar A, pasar sus láminas al carrusel con el ojo. | Movido del 30-12 al 06-01 (audio de Maca, 23-12): se corre una semana para dar lugar al post de fin de año. | 29-12: versión con gente (tijerales-c-…, 8 láminas) según Maca: sin las láminas 11 (asador) y 13 (pareja), con fotos nuevas de Flavio de Roblería (06-02) y cierre 'Que la próxima que celebremos sea la tuya'. Las alternativas A y B quedan como material de apoyo. | 29-12: cascos agregados con IA (Gemini) en las láminas 2 y 3, pedido de Maca. Al publicar, activar la etiqueta de contenido con IA.",
    "hashtags": "",
    "guion": "",
    "guionTabla": {
@@ -11861,12 +11861,12 @@
      ],
      [
       "02",
-      "Roblería IMG_20260206_115825: los tijerales con la bandera chilena y el equipo en el andamio. Acercamiento",
+      "Roblería IMG_20260206_115825: los tijerales con la bandera chilena y el equipo en el andamio, con cascos agregados con IA (Gemini). Acercamiento",
       "—"
      ],
      [
       "03",
-      "Roblería IMG_20260206_115222: subiendo una viga desde el andamio. Acercamiento",
+      "Roblería IMG_20260206_115222: subiendo una viga desde el andamio, con cascos agregados con IA (Gemini). Acercamiento",
       "—"
      ],
      [
@@ -11928,6 +11928,42 @@
    "links": [],
    "files": [
     {
+     "id": "6e3bc4e1-cfc1-41c1-be86-bff4614fc51c",
+     "by": "javi",
+     "at": "2026-12-29T21:55:05.841Z",
+     "base": "tijerales-c-02-la-bandera",
+     "version": 2,
+     "shaOrigen": "d28ac2a0a60160dca244fecd7c4401a9ee1da2ed",
+     "dur": 7,
+     "w": 1080,
+     "h": 1350,
+     "name": "tijerales-c-02-la-bandera-v2.mp4",
+     "path": "archivos/4.-imagenes/tijerales-c-02-la-bandera-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/tijerales-c-02-la-bandera-v2.mp4",
+     "sha": "d28ac2a0a60160dca244fecd7c4401a9ee1da2ed",
+     "type": "video/mp4",
+     "size": 5389729,
+     "orden": 1
+    },
+    {
+     "id": "d1fe0a99-8436-401b-8395-99ecac5077b8",
+     "by": "javi",
+     "at": "2026-12-29T21:55:06.424Z",
+     "base": "tijerales-c-03-el-tijeral",
+     "version": 2,
+     "shaOrigen": "ae0cb44cc2aabd1aa2ba2d3af18d59e386f91da0",
+     "dur": 7,
+     "w": 1080,
+     "h": 1350,
+     "name": "tijerales-c-03-el-tijeral-v2.mp4",
+     "path": "archivos/4.-imagenes/tijerales-c-03-el-tijeral-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/tijerales-c-03-el-tijeral-v2.mp4",
+     "sha": "ae0cb44cc2aabd1aa2ba2d3af18d59e386f91da0",
+     "type": "video/mp4",
+     "size": 14301176,
+     "orden": 2
+    },
+    {
      "id": "a60f0952-6adf-45d7-b9b8-6401fbdc759c",
      "by": "javi",
      "at": "2026-12-29T19:11:22.498Z",
@@ -11961,7 +11997,8 @@
      "sha": "8030031db27ebdc7f184c8820adf77d26e871463",
      "type": "video/mp4",
      "size": 5280755,
-     "orden": 1
+     "orden": 1013,
+     "extra": true
     },
     {
      "id": "3ea75e0d-9a5e-4f31-857f-597c2ff09cee",
@@ -11979,7 +12016,8 @@
      "sha": "6a8ce1ddd02b6174667e9ba460daf1e895b9b001",
      "type": "video/mp4",
      "size": 14245215,
-     "orden": 2
+     "orden": 1014,
+     "extra": true
     },
     {
      "id": "8755ff9e-9596-458e-b0ad-9fc02440a149",
@@ -12320,8 +12358,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T20:27:50.243Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-29T21:55:06.424Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13378,6 +13416,17 @@
   }
  ],
  "comments": [
+  {
+   "id": "852d559a-d7f2-4e7e-83c6-e6e9ec9c20cc",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "@Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
+   "fileIds": [
+    "6e3bc4e1-cfc1-41c1-be86-bff4614fc51c",
+    "d1fe0a99-8436-401b-8395-99ecac5077b8"
+   ],
+   "createdAt": "2026-12-29T21:55:06.424Z"
+  },
   {
    "id": "9647ca9d-9c09-4ec0-a6dc-caedc183f78b",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -18434,6 +18483,26 @@
  ],
  "activity": [
   {
+   "id": "44831cdc-46fd-4ba2-9025-3fe9910f476e",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T21:55:06.424Z"
+  },
+  {
+   "id": "7a4e9bb2-30a5-4094-a65c-43b1f7cbd869",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 2 archivos",
+   "meta": null,
+   "createdAt": "2026-12-29T21:55:06.424Z"
+  },
+  {
    "id": "428557b3-9d99-4d7a-bfaa-53742e42a6d5",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -20418,6 +20487,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "67ce60dc-3fdb-4aa8-a0b8-535fadefcef7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-29T21:55:06.424Z"
+  },
+  {
+   "id": "3f315b3d-2cef-4b4f-b141-4ebe8d197af1",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Javi comentó: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-29T21:55:06.424Z"
+  },
   {
    "id": "261f78ce-1fbe-45ee-8b17-40e0082990f7",
    "to": "maca",

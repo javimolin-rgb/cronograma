@@ -37,6 +37,14 @@
 #
 # OJO con el primer día: un flujo programado recién creado tarda en quedar
 # registrado. Este se subió el 29 a las 02:23 UTC y ese día no disparó ninguna.
+#
+# Y SI GITHUB SIGUE SIN DISPARAR: este flujo acepta que lo llamen de afuera
+# (workflow_dispatch), así que un servicio de cron cualquiera puede despertarlo a
+# las 8 en punto con un POST a
+#   /repos/javimolin-rgb/cronograma/actions/workflows/manana.yml/dispatches
+# y el cuerpo {"ref":"main"}. La receta completa —qué llave crear, con qué
+# permiso y dónde pegarla— está en el README, en "El despertador de afuera".
+# Llamarlo de más no rompe nada: fuera de horario mira el reloj y no manda.
 name: Avisos de anoche, a primera hora
 
 on:

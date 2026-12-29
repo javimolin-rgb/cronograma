@@ -447,6 +447,53 @@ Correr de más no cuesta: una pasada sin nada que mandar dura unos diez segundos
 
 Lo que **sí** está garantizado, pase lo que pase con los horarios, es que no suena de noche.
 
+### El despertador de afuera (si GitHub sigue sin disparar)
+
+Todo lo de arriba depende de que GitHub dispare, y eso no está en nuestras manos. Si sigue fallando, la salida es un **despertador externo**: un servicio de cron gratis que a las 8 de la mañana le dice a GitHub «corre esto». Es exacto al minuto y no depende del programador de ellos.
+
+**Lo que hay en el repositorio ya está listo.** El flujo `manana.yml` acepta que lo llamen de afuera (`workflow_dispatch`), así que no hay nada más que programar acá. Faltan dos cosas que solo puede hacer Javi, porque son cuentas suyas.
+
+**Paso 1 — crear la llave.** En GitHub: *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*.
+
+- **Repository access:** *Only select repositories* → `javimolin-rgb/cronograma`. Solo este.
+- **Permissions → Repository permissions → Actions:** *Read and write*. **Nada más.** Con eso la llave puede correr flujos y nada más: no puede cambiar el código ni los datos ni leer los secretos. Si algún día se filtra, lo peor que alguien podría hacer es mandar los avisos antes de tiempo.
+- **Expiration:** la que quieras, pero anótala: cuando venza hay que repetir el paso 1 y pegarla de nuevo.
+
+**Paso 2 — poner la alarma.** En [cron-job.org](https://cron-job.org) (gratis, no pide tarjeta), *Create cronjob*:
+
+| Campo | Valor |
+|---|---|
+| URL | `https://api.github.com/repos/javimolin-rgb/cronograma/actions/workflows/manana.yml/dispatches` |
+| Method | `POST` |
+| Schedule | Todos los días a las **08:00**, con la zona horaria en **Santiago** |
+| Request body | `{"ref":"main"}` |
+
+Y en *Headers*, estas cuatro:
+
+```
+Accept: application/vnd.github+json
+Authorization: Bearer AQUÍ_VA_LA_LLAVE
+X-GitHub-Api-Version: 2022-11-28
+Content-Type: application/json
+```
+
+Si el servicio deja elegir zona horaria, poner Santiago y olvidarse del cambio de hora. Si solo acepta UTC, poner **11:00** y listo igual: en invierno eso cae a las 7 de la mañana en Chile y el flujo se queda esperando hasta las 8 solo.
+
+**Para probarla antes de confiar en ella**, desde el Mac:
+
+```bash
+curl -i -X POST -H "Accept: application/vnd.github+json" -H "Authorization: Bearer AQUÍ_VA_LA_LLAVE" -H "X-GitHub-Api-Version: 2022-11-28" https://api.github.com/repos/javimolin-rgb/cronograma/actions/workflows/manana.yml/dispatches -d '{"ref":"main"}'
+```
+
+Tiene que contestar `HTTP/2 204` y nada más: el 204 es la respuesta buena, quiere decir «recibido». A los pocos segundos aparece la corrida en la pestaña *Actions* del repositorio. Si contesta `401` la llave está mala, y si contesta `403` le falta el permiso de Actions.
+
+**Cómo saber que sigue funcionando:** en *Actions → Avisos de anoche, a primera hora* tiene que haber una corrida `workflow_dispatch` cada mañana. Si un día no está, venció la llave.
+
+Llamar de más no rompe nada: si el despertador suena a deshora, el flujo mira el reloj y no manda, y dos llamadas seguidas no mandan el aviso dos veces porque comparten fila y queda anotado lo que ya salió.
+
+**Sin crear ninguna cuenta**, la otra opción es una automatización del iPhone: *Atajos → Automatización → Hora del día, 8:00, todos los días → Obtener contenido de URL*, con la misma dirección, `POST`, los mismos encabezados y el mismo cuerpo. Funciona igual de bien, pero solo si ese teléfono está encendido y con señal.
+
+
 
 ## Zumbido: el aviso urgente de una pieza
 

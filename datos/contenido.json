@@ -13229,8 +13229,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T19:32:36.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T19:37:57.557Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13238,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "5385a156-78c6-4daf-85d9-c8ac225e7c3a",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "SLIDE 1\n\nLO QUE TOMÓ FORMA EN 2026.\n\nSLIDE 2\n\nTodo comienza con una idea.\n\nNuevos lugares, nuevas posibilidades y muchas ganas de hacerlos realidad.\n\nSLIDE 3\n\nDe los primeros trazos a verlos crecer.\n\nSLIDE 4\n\nUna arquitectura que se expresa en cada espacio.\n\nSLIDE 5\n\nY así, las ideas se convierten en lugares para vivir mejor.\n\nSLIDE 6\n\nUn año de proyectos, aprendizajes y nuevos desafíos.\n\n2027, tenemos mucho por imaginar y construir.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T19:37:57.563Z"
+  },
   {
    "id": "f9768155-c0ec-4de5-bcd9-666522e542fd",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18153,6 +18161,16 @@
  ],
  "activity": [
   {
+   "id": "ceae69a4-bf4f-4d2d-a2b3-679605cfc780",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:37:57.567Z"
+  },
+  {
    "id": "584e1837-408e-4dd1-8887-49e837ad884e",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19957,6 +19975,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "230c9efd-b192-41ca-98cc-5cf4b9bf5853",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: SLIDE 1\n\nLO QUE TOMÓ FORMA EN 2026.\n\nSLIDE 2\n\nTodo comienza con una idea.\n\nNuevo…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: SLIDE 1\n\nLO QUE TOMÓ FORMA EN 2026.\n\nSLIDE 2\n\nTodo comienza con una idea.\n\nNuevo…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:37:57.569Z"
+  },
+  {
+   "id": "ca3ba75d-14d9-48b3-9c3f-1bafd3e3d25e",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: SLIDE 1\n\nLO QUE TOMÓ FORMA EN 2026.\n\nSLIDE 2\n\nTodo comienza con una idea.\n\nNuevo…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: SLIDE 1\n\nLO QUE TOMÓ FORMA EN 2026.\n\nSLIDE 2\n\nTodo comienza con una idea.\n\nNuevo…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:37:57.568Z"
+  },
   {
    "id": "d88e73d9-384f-471b-b381-48037f962226",
    "to": "maca",
@@ -26980,9 +27028,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T19:37:42.453Z",
-   "hasta": "2026-12-29T19:32:36.000Z",
-   "que": "pieza"
+   "at": "2026-12-29T19:37:57.563Z",
+   "hasta": "2026-12-29T19:37:57.557Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

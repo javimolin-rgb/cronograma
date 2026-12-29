@@ -12851,7 +12851,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T17:58:35.296Z",
+   "updatedAt": "2026-12-29T17:59:44.572Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -12860,6 +12860,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "7f7937b4-1491-4636-a463-d5fbac52931e",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+   "fileIds": [
+    "32f52df3-f1eb-48fd-b389-a51d2c55b4f7"
+   ],
+   "createdAt": "2026-12-29T17:59:44.574Z"
+  },
   {
    "id": "06550f1b-3e82-4965-8722-400fc88d09ad",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -17672,6 +17682,16 @@
  ],
  "activity": [
   {
+   "id": "fa898632-919e-4702-afb2-1e62d9a56aef",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:59:44.575Z"
+  },
+  {
    "id": "339966e3-b36f-49f3-be88-d58fd7027589",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19326,6 +19346,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b1d002cb-23dd-4946-b277-12bddb611037",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:59:44.575Z"
+  },
+  {
+   "id": "22cc8edb-3b1b-4446-9090-85373c57adb2",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: En estas láminas que vas a cambiar jugar con dibujos a lápiz carbón.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:59:44.575Z"
+  },
   {
    "id": "681f4858-6d45-4083-bf49-5597867e45d8",
    "to": "javi",
@@ -26141,8 +26191,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T17:58:35.298Z",
-   "hasta": "2026-12-29T17:58:35.296Z",
+   "at": "2026-12-29T17:59:44.574Z",
+   "hasta": "2026-12-29T17:59:44.572Z",
    "que": "comentario"
   },
   {

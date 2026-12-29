@@ -78,6 +78,27 @@ export function horaEnChile(cuando) {
   return { hora: Number(p.hour) % 24, minuto: Number(p.minute), dia: dias[p.weekday] };
 }
 
+/* Una hora de la franja, en minutos desde la medianoche. Se acepta el número
+   entero de siempre (8) y también "19:30", para poder cortar a la media hora. */
+export function enMinutos(v) {
+  if (typeof v === 'number' && Number.isFinite(v)) return Math.round(v * 60);
+  const m = /^(\d{1,2}):(\d{2})$/.exec(String(v == null ? '' : v).trim());
+  if (!m) return null;
+  const h = Number(m[1]), mi = Number(m[2]);
+  if (h > 24 || mi > 59) return null;
+  return h * 60 + mi;
+}
+export const comoHora = (min) => `${Math.floor(min / 60)}:${String(min % 60).padStart(2, '0')}`;
+
+/* La franja leída de la configuración, o null si no hay o está mal escrita. */
+export function franja(cfg) {
+  const A = (cfg && cfg.AVISOS) || null;
+  if (!A) return null;
+  const desde = enMinutos(A.DESDE), hasta = enMinutos(A.HASTA);
+  if (desde == null || hasta == null || desde === hasta) return null;
+  return { desde, hasta, finde: A.FINDE !== false, texto: `${comoHora(desde)} a ${comoHora(hasta)}` };
+}
+
 /* ¿Suena un aviso en este momento? Con HASTA menor que DESDE la franja cruza la
    medianoche (por ejemplo de 22 a 6), que es lo que querría un turno de noche. */
 export function sueneAhora(cfg, cuando) {
@@ -85,12 +106,10 @@ export function sueneAhora(cfg, cuando) {
      se pudo leer config.js, el aviso sale. Callarse por no saber la hora sería
      el mismo modo de falla que el aviso de Navidad que llegó 16 horas tarde:
      nadie se entera de que algo está esperando. Que falle sonando. */
-  const A = (cfg && cfg.AVISOS) || null;
-  if (!A) return true;
-  const desde = Number(A.DESDE), hasta = Number(A.HASTA);
-  if (!Number.isFinite(desde) || !Number.isFinite(hasta)) return true;
-  if (desde === hasta) return true;                                      // franja vacía: se entiende "a toda hora"
-  const { hora, dia } = horaEnChile(cuando);
-  if (A.FINDE === false && (dia === 0 || dia === 6)) return false;
-  return hasta > desde ? (hora >= desde && hora < hasta) : (hora >= desde || hora < hasta);
+  const f = franja(cfg);
+  if (!f) return true;
+  const { hora, minuto, dia } = horaEnChile(cuando);
+  if (!f.finde && (dia === 0 || dia === 6)) return false;
+  const t = hora * 60 + minuto;
+  return f.hasta > f.desde ? (t >= f.desde && t < f.hasta) : (t >= f.desde || t < f.hasta);
 }

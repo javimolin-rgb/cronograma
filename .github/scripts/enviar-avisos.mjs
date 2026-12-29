@@ -2,7 +2,7 @@
    Lo ejecuta GitHub Actions; no se usa desde la página. */
 import fs from 'node:fs';
 import webpush from 'web-push';
-import { equipo, sueneAhora, horaEnChile } from './equipo.mjs';
+import { equipo, sueneAhora, horaEnChile, franja } from './equipo.mjs';
 
 const DATOS = 'datos/contenido.json';
 const REGISTRO = 'datos/avisos-enviados.json';
@@ -145,9 +145,9 @@ for (const n of candidatos) {
 }
 
 if (esperan.length) {
-  const A = (E && E.cfg && E.cfg.AVISOS) || {};
+  const f = franja(E && E.cfg);
   const h = horaEnChile(new Date());
-  console.log(`Son las ${String(h.hora).padStart(2, '0')}:${String(h.minuto).padStart(2, '0')} en Chile, fuera del horario de avisos (${A.DESDE}:00 a ${A.HASTA}:00): ${esperan.length} aviso${esperan.length === 1 ? '' : 's'} espera${esperan.length === 1 ? '' : 'n'} a la mañana. No se anotan, así que la pasada siguiente los reintenta sola.`);
+  console.log(`Son las ${String(h.hora).padStart(2, '0')}:${String(h.minuto).padStart(2, '0')} en Chile, fuera del horario de avisos (${f ? f.texto : '?'}): ${esperan.length} aviso${esperan.length === 1 ? '' : 's'} espera${esperan.length === 1 ? '' : 'n'} a la mañana. No se anotan, así que la pasada siguiente los reintenta sola.`);
   for (const n of esperan) console.log(`   · para ${n.to}: ${String(n.body || n.text || '').replace(/\s+/g, ' ').slice(0, 60)}`);
 }
 

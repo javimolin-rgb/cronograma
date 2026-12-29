@@ -4544,23 +4544,30 @@ async function saveEditor() {
 function avisoEspera(cuando) {
   const A = CFG.AVISOS;
   if (!A) return '';
-  const desde = Number(A.DESDE), hasta = Number(A.HASTA);
-  if (!Number.isFinite(desde) || !Number.isFinite(hasta) || desde === hasta) return '';
-  const suena = (h, d) => (hasta > desde ? (h >= desde && h < hasta) : (h >= desde || h < hasta))
-    && !(A.FINDE === false && (d === 0 || d === 6));
+  // la hora puede venir como número entero (8) o como "19:30"
+  const min = (v) => {
+    if (typeof v === 'number' && Number.isFinite(v)) return Math.round(v * 60);
+    const m = /^(\d{1,2}):(\d{2})$/.exec(String(v == null ? '' : v).trim());
+    if (!m || Number(m[1]) > 24 || Number(m[2]) > 59) return null;
+    return Number(m[1]) * 60 + Number(m[2]);
+  };
+  const desde = min(A.DESDE), hasta = min(A.HASTA);
+  if (desde == null || hasta == null || desde === hasta) return '';
+  const diaSuena = (d) => !(A.FINDE === false && (d === 0 || d === 6));
   const d = cuando ? new Date(cuando) : new Date();
-  if (suena(d.getHours(), d.getDay())) return '';
-  // la primera hora en punto, de aquí en adelante, en que sí suena
-  const prox = new Date(d); prox.setMinutes(0, 0, 0);
-  for (let i = 0; i < 24 * 9; i++) {
-    prox.setHours(prox.getHours() + 1);
-    if (suena(prox.getHours(), prox.getDay())) break;
-  }
-  const dia = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const t = d.getHours() * 60 + d.getMinutes();
+  const dentro = hasta > desde ? (t >= desde && t < hasta) : (t >= desde || t < hasta);
+  if (dentro && diaSuena(d.getDay())) return '';
+  // la próxima vez que empieza la franja
+  const prox = new Date(d);
+  prox.setHours(Math.floor(desde / 60), desde % 60, 0, 0);
+  if (prox <= d) prox.setDate(prox.getDate() + 1);
+  for (let i = 0; i < 9 && !diaSuena(prox.getDay()); i++) prox.setDate(prox.getDate() + 1);
+  const soloDia = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
   const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-  const falta = Math.round((dia(prox) - dia(d)) / 864e5);
+  const falta = Math.round((soloDia(prox) - soloDia(d)) / 864e5);
   const cuandoTxt = falta <= 0 ? 'hoy' : falta === 1 ? 'mañana' : 'el ' + DIAS[prox.getDay()];
-  return `${cuandoTxt} a las ${prox.getHours()}:00`;
+  return `${cuandoTxt} a las ${prox.getHours()}:${String(prox.getMinutes()).padStart(2, '0')}`;
 }
 // se agrega al final de un aviso en pantalla, solo si hay algo que esperar
 const colaEspera = () => { const e = avisoEspera(); return e ? ` · el aviso al celular suena ${e}` : ''; };

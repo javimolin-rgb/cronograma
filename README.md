@@ -403,11 +403,13 @@ La franja se cambia en `config.js`, en `AVISOS`:
 
 ```js
   AVISOS: {
-    DESDE: 8,      // antes de esta hora no suena
-    HASTA: 21,     // desde esta hora ya no suena
-    FINDE: true    // en false, el sábado y el domingo tampoco suenan
+    DESDE: 8,            // antes de esta hora no suena
+    HASTA: "19:30",      // desde esta hora ya no suena
+    FINDE: true          // en false, el sábado y el domingo tampoco suenan
   },
 ```
+
+Se puede poner la hora entera (`8`) o con minutos (`"19:30"`). A las 19:29 suena; a las 19:30 ya no.
 
 La hora se mira **en Chile**, no en la del servidor, y con el huso horario de verdad: Chile cambia de hora dos veces al año y restar tres horas fijas haría que en invierno el silencio terminara a las 7. Si se pone `{ DESDE: 0, HASTA: 24 }` suena todo a toda hora. Y si el bloque se borra o queda mal escrito, **suena**: callarse por no saber la hora sería el mismo modo de falla que el aviso de Navidad que llegó 16 horas tarde.
 

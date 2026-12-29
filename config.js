@@ -27,11 +27,12 @@ window.CRONO_CONFIG = {
   //    siempre —no se esconde nada—, pero el aviso al celular espera a la mañana.
   //    Así se puede trabajar de noche sin despertar a nadie y que igual lo vean
   //    a primera hora. El zumbido (aviso urgente) suena siempre, a cualquier hora.
+  //    Se puede poner la hora entera (8) o con minutos ("19:30").
   //    Para que todo suene a toda hora: { DESDE: 0, HASTA: 24 }.
   //    FINDE en false hace que el sábado y el domingo tampoco suenen.
   AVISOS: {
     DESDE: 8,
-    HASTA: 21,
+    HASTA: "19:30",
     FINDE: true
   },
 

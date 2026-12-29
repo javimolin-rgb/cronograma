@@ -385,6 +385,41 @@ Ahora la app lo dice en claro:
 3. En el mismo Ajustes, en la entrada del equipo, volver a poner la clave simple y tocar **Cambiar**: eso vuelve a guardar la llave nueva para Flavio y Maca.
 4. Ellos, la próxima vez que abran, escriben esa clave simple una vez y siguen como siempre.
 
+## Trabajar de noche sin despertar a nadie
+
+Javi trabaja tarde y no quiere molestar en horario no hábil, pero tampoco se levanta temprano para avisar a primera hora. Así que **el celular no suena de noche**: lo que se sube fuera de horario queda guardado y a la vista al tiro, y el aviso al teléfono espera hasta la mañana.
+
+Lo que **no** cambia: el comentario y los archivos se guardan en el mismo momento, igual que siempre. No se esconde nada, no queda nada en borrador y no hay nada que se pueda perder esperando. Quien abra la app a cualquier hora lo ve. Lo único que espera es el zumbido del teléfono, que es lo que molesta a las once de la noche.
+
+Al comentar fuera de horario la app lo dice en pantalla: *“Comentario guardado y a la vista · el aviso al celular suena mañana a las 8:00”*.
+
+**Tres cosas suenan igual, a cualquier hora:**
+
+- el **zumbido** (el rayo ⚡), que para eso existe: es el “esto no puede esperar”;
+- lo que uno se manda **a sí mismo**, como la prueba de notificaciones;
+- cualquier aviso que lleve **más de 36 horas** esperando. Es la válvula de seguridad: más vale que llegue tarde a que no llegue nunca.
+
+La franja se cambia en `config.js`, en `AVISOS`:
+
+```js
+  AVISOS: {
+    DESDE: 8,      // antes de esta hora no suena
+    HASTA: 21,     // desde esta hora ya no suena
+    FINDE: true    // en false, el sábado y el domingo tampoco suenan
+  },
+```
+
+La hora se mira **en Chile**, no en la del servidor, y con el huso horario de verdad: Chile cambia de hora dos veces al año y restar tres horas fijas haría que en invierno el silencio terminara a las 7. Si se pone `{ DESDE: 0, HASTA: 24 }` suena todo a toda hora. Y si el bloque se borra o queda mal escrito, **suena**: callarse por no saber la hora sería el mismo modo de falla que el aviso de Navidad que llegó 16 horas tarde.
+
+### A qué hora sale, de verdad
+
+Acá hay que ser honesto. El aviso **no sale clavado a las 8:00**. Sale en la primera pasada que caiga dentro del horario, y las pasadas las dispara **cada guardado de la app**. En la práctica eso es el primer guardado de la mañana: cuando el primero del equipo abre y toca algo, salen todos los avisos de la noche.
+
+Lo que no se puede usar para esto es el programador de GitHub, que sería lo obvio: en este repositorio casi no dispara. El respaldo nocturno pide las 05:17 de Chile y ha salido a las 20:29, 22:37, 00:46, 12:08… y un cron de una vez por hora pasó tres horas sin salir ni una sola vez. Está puesto igual, por si algún día se porta, pero como último recurso y no como la garantía.
+
+Lo que **sí** está garantizado es que no suena de noche.
+
+
 ## Zumbido: el aviso urgente de una pieza
 
 Para cuando hace falta de verdad y no se puede esperar. Dentro de una pieza, arriba a la derecha, está el **rayo ⚡**.

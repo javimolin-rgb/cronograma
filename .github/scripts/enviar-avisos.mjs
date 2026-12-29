@@ -2,6 +2,7 @@
    Lo ejecuta GitHub Actions; no se usa desde la página. */
 import fs from 'node:fs';
 import webpush from 'web-push';
+import { equipo, sueneAhora, horaEnChile } from './equipo.mjs';
 
 const DATOS = 'datos/contenido.json';
 const REGISTRO = 'datos/avisos-enviados.json';
@@ -40,6 +41,37 @@ const candidatos = (db.notifications || []).filter((n) =>
 
 if (!candidatos.length) { console.log('No hay avisos pendientes.'); process.exit(0); }
 
+/* ---------------------------------------------------------------
+   Lo que se sube de noche no suena de noche.
+
+   El contenido se guarda al tiro: el comentario y los archivos quedan en el
+   repositorio y visibles en la app apenas se suben. Lo único que espera es el
+   zumbido del celular, que es lo que molesta a las once de la noche.
+
+   No se marca nada ni se toca el aviso: simplemente no se manda en esta pasada.
+   Como no queda anotado en el registro, la pasada siguiente lo reintenta sola, y
+   sale en cuanto una pasada caiga dentro del horario. Por eso no hace falta
+   guardar "a qué hora sale" en ninguna parte.
+
+   Tres cosas pasan igual, suene o no:
+   - el zumbido, que es el "esto no puede esperar" y para eso existe;
+   - lo que uno se manda a sí mismo, como la prueba de notificaciones: si lo
+     pediste tú, te llega;
+   - cualquier aviso que lleve más de TOPE_ESPERA horas esperando, que es la
+     válvula de seguridad: más vale que llegue tarde a que no llegue nunca.
+   --------------------------------------------------------------- */
+const TOPE_ESPERA = 36;   // horas
+const E = equipo();
+const suena = sueneAhora(E && E.cfg, new Date());
+const limiteEspera = Date.now() - TOPE_ESPERA * 3600 * 1000;
+const esperan = [];
+/* La decisión se toma más abajo, dentro del bucle y DESPUÉS de mirar a qué
+   aparatos les falta. Si se tomara acá arriba, el registro contaría como "en
+   espera" avisos que en realidad ya se entregaron a todos los celulares: con los
+   datos de hoy decía 39 cuando lo que faltaba mandar era cero. */
+const puedeEsperar = (n) => !suena && !n.urgente && n.to !== n.from
+  && new Date(n.createdAt || 0).getTime() >= limiteEspera;
+
 const subs = db.push_subs || [];
 let enviados = 0, fallidos = 0, procesados = 0;
 
@@ -64,6 +96,7 @@ for (const n of candidatos) {
   }
   const faltan = vivas.filter((s) => !yaLoTiene(n.id, s.id));
   if (!faltan.length) continue;        // todos sus aparatos ya lo tienen
+  if (puedeEsperar(n)) { esperan.push(n); continue; }   // de noche: sale en la mañana
   procesados++;
 
   const carga = JSON.stringify({
@@ -109,6 +142,13 @@ for (const n of candidatos) {
       }
     }
   }
+}
+
+if (esperan.length) {
+  const A = (E && E.cfg && E.cfg.AVISOS) || {};
+  const h = horaEnChile(new Date());
+  console.log(`Son las ${String(h.hora).padStart(2, '0')}:${String(h.minuto).padStart(2, '0')} en Chile, fuera del horario de avisos (${A.DESDE}:00 a ${A.HASTA}:00): ${esperan.length} aviso${esperan.length === 1 ? '' : 's'} espera${esperan.length === 1 ? '' : 'n'} a la mañana. No se anotan, así que la pasada siguiente los reintenta sola.`);
+  for (const n of esperan) console.log(`   · para ${n.to}: ${String(n.body || n.text || '').replace(/\s+/g, ' ').slice(0, 60)}`);
 }
 
 const lista = [...hechos].slice(-MAX_REGISTRO);

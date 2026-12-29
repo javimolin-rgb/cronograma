@@ -22,6 +22,19 @@ window.CRONO_CONFIG = {
     VAPID_PUBLIC_KEY: "BFv9No2myL8rqHE1ch3ZuvVsZHPnlSjPG3UW5IBWV-AKPNZpJe06l5IAuYaGFnXUyoyiXe2nwHnQEI9_aHmbqlk"
   },
 
+  // 3) A qué hora SUENAN los avisos en el celular (hora de Chile).
+  //    Fuera de esta franja el contenido se guarda y se ve en la app igual que
+  //    siempre —no se esconde nada—, pero el aviso al celular espera a la mañana.
+  //    Así se puede trabajar de noche sin despertar a nadie y que igual lo vean
+  //    a primera hora. El zumbido (aviso urgente) suena siempre, a cualquier hora.
+  //    Para que todo suene a toda hora: { DESDE: 0, HASTA: 24 }.
+  //    FINDE en false hace que el sábado y el domingo tampoco suenen.
+  AVISOS: {
+    DESDE: 8,
+    HASTA: 21,
+    FINDE: true
+  },
+
   // URL pública del sitio (para abrir la pieza al tocar una notificación).
   // Si lo dejas vacío usa la URL desde donde se abre la página.
   SITE_URL: "",

@@ -2169,7 +2169,7 @@ async function feedEnviar(id) {
     delete S.feedPick[id];
     if (S.feedCambios === id) S.feedCambios = null;
     renderMain();
-    toast('Comentario enviado');
+    toast('Comentario enviado' + colaEspera(), 5200);
   } catch (e) { if (inp) inp.disabled = false; }
 }
 // Elegir un archivo desde el feed: se sube a la pieza y queda listo para mandarlo
@@ -4527,9 +4527,43 @@ async function saveEditor() {
     } catch (e) { /* ya avisado */ }
   }
   closeSheet(); renderAll();
-  toast(hayComentario ? (wasNew ? 'Pieza creada y comentario enviado' : 'Cambios guardados y comentario enviado')
-    : (wasNew ? 'Pieza creada' : 'Cambios guardados'), hayComentario ? 4000 : 2600);
+  toast(hayComentario ? (wasNew ? 'Pieza creada y comentario enviado' : 'Cambios guardados y comentario enviado') + colaEspera()
+    : (wasNew ? 'Pieza creada' : 'Cambios guardados'), hayComentario ? 5200 : 2600);
 }
+
+/* ---------------------------------------------------------------
+   ¿A qué hora va a sonar esto en el celular de los demás?
+
+   Sirve para decirlo en pantalla cuando Javi sube algo de noche: el comentario y
+   los archivos quedan guardados y visibles al tiro, pero el aviso al celular
+   espera a la mañana para no despertar a nadie. Quien decide de verdad es
+   .github/scripts/equipo.mjs (sueneAhora); acá se repite el criterio solo para
+   poder contarlo. Los números viven en config.js, en un solo lugar.
+
+   Devuelve '' si suena ahora mismo, o un texto como “mañana a las 8:00”. */
+function avisoEspera(cuando) {
+  const A = CFG.AVISOS;
+  if (!A) return '';
+  const desde = Number(A.DESDE), hasta = Number(A.HASTA);
+  if (!Number.isFinite(desde) || !Number.isFinite(hasta) || desde === hasta) return '';
+  const suena = (h, d) => (hasta > desde ? (h >= desde && h < hasta) : (h >= desde || h < hasta))
+    && !(A.FINDE === false && (d === 0 || d === 6));
+  const d = cuando ? new Date(cuando) : new Date();
+  if (suena(d.getHours(), d.getDay())) return '';
+  // la primera hora en punto, de aquí en adelante, en que sí suena
+  const prox = new Date(d); prox.setMinutes(0, 0, 0);
+  for (let i = 0; i < 24 * 9; i++) {
+    prox.setHours(prox.getHours() + 1);
+    if (suena(prox.getHours(), prox.getDay())) break;
+  }
+  const dia = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  const falta = Math.round((dia(prox) - dia(d)) / 864e5);
+  const cuandoTxt = falta <= 0 ? 'hoy' : falta === 1 ? 'mañana' : 'el ' + DIAS[prox.getDay()];
+  return `${cuandoTxt} a las ${prox.getHours()}:00`;
+}
+// se agrega al final de un aviso en pantalla, solo si hay algo que esperar
+const colaEspera = () => { const e = avisoEspera(); return e ? ` · el aviso al celular suena ${e}` : ''; };
 
 // Comentario en una pieza (desde el editor o desde el feed), con sus avisos
 /* Subir un archivo cualquiera (foto, video, audio, PDF…) desde el casillero de comentarios.
@@ -4682,6 +4716,10 @@ async function addComment() {
   if (!text && !fids.length) return;
   const p = ED.old; if (!p) return;
   await comentar(p, text, fids);
+  /* De día no dice nada, como siempre: el comentario aparece en la lista y se
+     ve solo. De noche sí avisa, porque si no parecería que el aviso se perdió. */
+  const espera = avisoEspera();
+  if (espera) toast(`Comentario guardado y a la vista · el aviso al celular suena ${espera}`, 5200);
   ED.comment = ''; ED.comFiles = [];
   // si se está comentando una foto, la siguiente línea sigue siendo sobre ella
   if (ED.comFoto && archivoDeComentario(ED.comFoto, ED.d)) ED.comFiles = [ED.comFoto];

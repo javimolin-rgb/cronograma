@@ -53,3 +53,44 @@ export function prefsDe(db, pid) {
 // ids que no chocan con los de la app y que se reconocen de un vistazo
 let n = 0;
 export const uid = (pre) => `${pre}_${Date.now().toString(36)}_${(n++).toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+
+/* ---------------------------------------------------------------
+   El horario en que los avisos SUENAN en el celular.
+
+   Para qué: Javi trabaja de noche y no quiere despertar a nadie, pero tampoco se
+   levanta temprano para avisar a primera hora. Así que lo que sube de noche se
+   guarda al tiro —queda visible en la app y a salvo en el repositorio— y el
+   aviso al celular espera hasta la mañana.
+
+   La hora se mira en Chile, no en la del servidor, que corre en UTC. Y se mira
+   con Intl, no restando tres horas, porque Chile cambia de hora dos veces al año
+   y restar fijo haría que en verano el silencio terminara a las 7 o a las 9.
+   --------------------------------------------------------------- */
+export const ZONA = 'America/Santiago';
+
+export function horaEnChile(cuando) {
+  const f = new Intl.DateTimeFormat('en-US', {
+    timeZone: ZONA, hour12: false, weekday: 'short', hour: '2-digit', minute: '2-digit'
+  });
+  const p = Object.fromEntries(f.formatToParts(cuando).map((x) => [x.type, x.value]));
+  const dias = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  // medianoche sale como "24" en algunas versiones de ICU
+  return { hora: Number(p.hour) % 24, minuto: Number(p.minute), dia: dias[p.weekday] };
+}
+
+/* ¿Suena un aviso en este momento? Con HASTA menor que DESDE la franja cruza la
+   medianoche (por ejemplo de 22 a 6), que es lo que querría un turno de noche. */
+export function sueneAhora(cfg, cuando) {
+  /* Ante la duda, SUENA. Si no hay franja configurada, o está mal escrita, o no
+     se pudo leer config.js, el aviso sale. Callarse por no saber la hora sería
+     el mismo modo de falla que el aviso de Navidad que llegó 16 horas tarde:
+     nadie se entera de que algo está esperando. Que falle sonando. */
+  const A = (cfg && cfg.AVISOS) || null;
+  if (!A) return true;
+  const desde = Number(A.DESDE), hasta = Number(A.HASTA);
+  if (!Number.isFinite(desde) || !Number.isFinite(hasta)) return true;
+  if (desde === hasta) return true;                                      // franja vacía: se entiende "a toda hora"
+  const { hora, dia } = horaEnChile(cuando);
+  if (A.FINDE === false && (dia === 0 || dia === 6)) return false;
+  return hasta > desde ? (hora >= desde && hora < hasta) : (hora >= desde || hora < hasta);
+}

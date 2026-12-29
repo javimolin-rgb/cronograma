@@ -12280,8 +12280,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T19:11:23.587Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T20:26:09.568Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13238,6 +13238,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "3ca0ba33-b791-4a63-8b29-b4e4613162fa",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "maca",
+   "text": "@Javi, pudiste revisar si servían las fotos que subió Flavio? \nLas imágenes de techo están increíbles pero los maestros sin protección 😬😭 se les puede poner cascos ? Y no sé si arné",
+   "fileIds": [],
+   "createdAt": "2026-12-29T20:26:09.577Z"
+  },
   {
    "id": "a2accc3e-7e59-465e-8046-b01ddb132b97",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18259,6 +18267,16 @@
  ],
  "activity": [
   {
+   "id": "a8a830fb-085f-42ec-bf34-df4bb44b0dc5",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T20:26:09.587Z"
+  },
+  {
    "id": "d9b2d15e-57ef-4797-83fb-8ff3d228a757",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -20183,6 +20201,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "411fe4f7-6a11-4941-a324-1eda17e1248a",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Javi, pudiste revisar si servían las fotos que subió Flavio? \nLas imágenes de t…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca te mencionó: @Javi, pudiste revisar si servían las fotos que subió Flavio? \nLas imágenes de t…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-29T20:26:09.588Z"
+  },
   {
    "id": "7d05e54a-5119-4bb4-b759-9a8c3e6a990d",
    "to": "javi",
@@ -27580,9 +27613,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-29T20:16:36.776Z",
-   "hasta": "2026-12-29T19:11:23.587Z",
-   "que": "pieza"
+   "at": "2026-12-29T20:26:09.576Z",
+   "hasta": "2026-12-29T20:26:09.568Z",
+   "que": "comentario"
   },
   {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",

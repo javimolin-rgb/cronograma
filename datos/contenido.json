@@ -606,8 +606,8 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-29T13:55:18.447Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T14:12:38.741Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-11T19:04:19.243Z",
@@ -12840,6 +12840,14 @@
  ],
  "comments": [
   {
+   "id": "a4dbe950-f37b-49d2-a33b-149ccfb52b44",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "maca",
+   "text": "@Javi Ésto tengo que revisarlo con Flavio, cuando pueda verlo te comento.",
+   "fileIds": [],
+   "createdAt": "2026-12-29T14:12:38.742Z"
+  },
+  {
    "id": "c57de5aa-b89e-4124-b007-95e63cf1802d",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "author": "maca",
@@ -17539,6 +17547,16 @@
  ],
  "activity": [
   {
+   "id": "876390c2-cc69-4c35-8d95-eba1eafe6e01",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T14:12:38.743Z"
+  },
+  {
    "id": "30569b4e-dbd8-49cf-8ca5-55c7a7e632d1",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -18981,6 +18999,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6d9fc871-5eed-43fc-b361-a39d96db7e53",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Javi Ésto tengo que revisarlo con Flavio, cuando pueda verlo te comento.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: @Javi Ésto tengo que revisarlo con Flavio, cuando pueda verlo te comento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T14:12:38.743Z"
+  },
+  {
+   "id": "9890a2eb-8b03-4d0c-8acd-f390612217f3",
+   "to": "javi",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Javi Ésto tengo que revisarlo con Flavio, cuando pueda verlo te comento.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca te mencionó: @Javi Ésto tengo que revisarlo con Flavio, cuando pueda verlo te comento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-29T14:12:38.743Z"
+  },
   {
    "id": "88fdbe8d-ad78-4d93-8b56-1c92211a7d9d",
    "to": "javi",
@@ -25480,9 +25528,9 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|maca",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "maca",
-   "at": "2026-12-29T14:11:12.818Z",
-   "hasta": "2026-12-29T13:55:18.447Z",
-   "que": "pieza"
+   "at": "2026-12-29T14:12:38.742Z",
+   "hasta": "2026-12-29T14:12:38.741Z",
+   "que": "comentario"
   },
   {
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|javi",

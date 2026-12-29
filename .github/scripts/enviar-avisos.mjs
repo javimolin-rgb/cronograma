@@ -78,7 +78,40 @@ const puedeEsperar = (n) => !suena && !n.urgente && n.to !== n.from
   && new Date(n.createdAt || 0).getTime() >= limiteEspera;
 
 const subs = db.push_subs || [];
-let enviados = 0, fallidos = 0, procesados = 0;
+
+/* UN APARATO, UN AVISO.
+
+   A Javi le llegaba cada comentario dos veces al iPhone: tenía dos
+   suscripciones vivas del mismo teléfono, una del 3 de noviembre y otra del 22
+   de diciembre. Pasa cuando se reinstala la app, o cuando Apple cambia el
+   endpoint por su cuenta: el navegador entrega uno nuevo y el viejo sigue
+   funcionando, así que las dos reciben.
+
+   La app ya limpia las viejas desde el 28 de diciembre, pero solo cuando ESE
+   MISMO aparato vuelve a abrirla. Si Javi anda en el computador, el iPhone se
+   queda con la suya vieja para siempre y nadie se entera. Por eso la limpieza
+   va también acá, que es el único punto por el que pasan todos los avisos
+   vengan de donde vengan.
+
+   Se queda la más nueva, que es la que el navegador está usando de verdad.
+   Las que no traen aparato anotado —registradas antes de que ese dato
+   existiera— se dejan todas, porque sin aparato no hay forma de saber si
+   repiten, y perder un aviso es peor que mandarlo dos veces.
+
+   Ojo con el orden: esto va DESPUÉS de descartar las vencidas. Si la más nueva
+   se murió, tiene que quedar la vieja, que todavía entrega. */
+function unaPorAparato(lista) {
+  const porAparato = new Map();
+  const sinAparato = [];
+  for (const s of lista) {
+    if (!s.device) { sinAparato.push(s); continue; }
+    const hay = porAparato.get(s.device);
+    if (!hay || String(s.createdAt || '') > String(hay.createdAt || '')) porAparato.set(s.device, s);
+  }
+  return [...sinAparato, ...porAparato.values()];
+}
+
+let enviados = 0, fallidos = 0, procesados = 0, repetidas = 0;
 
 // Lo que se va entregando en esta pasada. Se escribe en disco después de CADA
 // entrega, no al final: si esto se corta por la mitad, lo que ya salió queda
@@ -91,7 +124,9 @@ const guardarAhora = () => {
 const apuntar = (clave) => { hechos.add(clave); mandados.push(clave); guardarAhora(); };
 
 for (const n of candidatos) {
-  const vivas = subs.filter((s) => s.person === n.to && s.sub && !muertos.has(s.id));
+  const todas = subs.filter((s) => s.person === n.to && s.sub && !muertos.has(s.id));
+  const vivas = unaPorAparato(todas);
+  if (todas.length > vivas.length) repetidas += todas.length - vivas.length;
   if (!vivas.length) {
     // No hay dónde entregarlo. Se da por terminado para no repetir este mismo
     // aviso en cada pasada durante tres días.
@@ -159,6 +194,7 @@ if (esperan.length) {
 const lista = [...hechos].slice(-MAX_REGISTRO);
 fs.writeFileSync(REGISTRO, JSON.stringify({ enviados: lista, muertos: [...muertos].slice(-200) }, null, 1) + '\n');
 console.log(`Avisos procesados: ${procesados} · notificaciones enviadas: ${enviados} · fallidas: ${fallidos} · suscripciones vencidas: ${muertos.size}`);
+if (repetidas) console.log(`Se saltaron ${repetidas} entrega${repetidas === 1 ? '' : 's'} a un aparato que ya tenía otra suscripción más nueva: así no llega el mismo aviso dos veces al mismo teléfono.`);
 
 const h = horaEnChile(new Date());
 const reloj = `${String(h.hora).padStart(2, '0')}:${String(h.minuto).padStart(2, '0')}`;

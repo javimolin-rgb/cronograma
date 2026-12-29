@@ -47,3 +47,29 @@ jobs:
             intento=$((intento + 1))
           done
           echo "no se pudo esta vez; mañana se vuelve a intentar"
+
+  # RED DE SEGURIDAD DIARIA de los avisos que quedaron esperando de la noche.
+  #
+  # Va colgado de acá, y no de un flujo propio, por un motivo concreto: este es
+  # el único cron de todo el repositorio que dispara TODOS los días sin fallar.
+  # Lleva más de dos semanas sin saltarse uno. Los demás son irregulares: los de
+  # una vez por hora casi nunca salen, y manana.yml —que es el que apunta a las
+  # 8 en punto— el día que se creó no disparó ninguna de sus ranuras.
+  #
+  # Lo que esto garantiza no es la hora, porque este cron pide las 08:17 UTC y
+  # llega entre 6 y 11 horas tarde, o sea a media mañana o al mediodía en Chile.
+  # Lo que garantiza es que NINGÚN aviso se quede esperando más de un día.
+  # Llegar a mediodía es peor que llegar a las 8, pero es infinitamente mejor que
+  # no llegar nunca, que es lo que pasó el 29 de diciembre.
+  #
+  # Se llama derecho al flujo de avisos. No sirve confiar en que el guardado de
+  # acá arriba lo despierte: GitHub no deja que un flujo dispare a otro con un
+  # commit suyo (comprobado, el commit cd5dc7b del bot no disparó nada).
+  #
+  # if: always() porque si el archivado falla, los avisos tienen que salir igual:
+  # son cosas independientes y una no debería arrastrar a la otra.
+  soltar-avisos:
+    needs: archivar
+    if: always()
+    uses: ./.github/workflows/avisos.yml
+    secrets: inherit

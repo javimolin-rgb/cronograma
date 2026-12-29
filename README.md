@@ -447,6 +447,21 @@ Correr de más no cuesta: una pasada sin nada que mandar dura unos diez segundos
 
 Lo que **sí** está garantizado, pase lo que pase con los horarios, es que no suena de noche.
 
+### Las cuatro capas, de la más rápida a la más segura
+
+Ningún disparador de GitHub es confiable por sí solo en este repositorio, así que hay cuatro, y basta con que funcione uno:
+
+| | Quién lo suelta | Cuándo | Qué tan seguro |
+|---|---|---|---|
+| 1 | El primer guardado de la mañana | Apenas alguien del equipo toca algo | Siempre que alguien trabaje |
+| 2 | `manana.yml`, apuntando a las 8 | A las 8:00 en punto, esperando si hace falta | Depende de que GitHub dispare |
+| 3 | `historial.yml`, el respaldo nocturno | A media mañana o al mediodía | **Dispara todos los días sin fallar** |
+| 4 | El despertador de afuera | A las 8:00 clavadas | Seguro, pero hay que montarlo (abajo) |
+
+La tercera es la que convierte esto en «nunca se pierde». Es el único cron del repositorio que lleva más de dos semanas sin saltarse un día. Llega tarde —entre 6 y 11 horas, o sea a media mañana— pero llega. Que un aviso salga al mediodía es peor que a las 8; que no salga nunca, como el 29 de diciembre, es inaceptable. Esa capa cierra ese agujero.
+
+**Un detalle que costó caro descubrir:** GitHub **no deja que un flujo dispare a otro** con un commit suyo. El rescate guardaba su aviso a propósito sin `[skip ci]`, creyendo que eso despertaría al envío; no lo despertaba, y el aviso se quedaba esperando a que alguien del equipo guardara algo. Se comprobó el 29 de diciembre: el commit `cd5dc7b` del bot no disparó ningún flujo, y el guardado humano siguiente sí. Por eso ahora todos los flujos **llaman al de avisos derechamente**, como un trabajo más, en vez de confiar en el guardado.
+
 ### El despertador de afuera (si GitHub sigue sin disparar)
 
 Todo lo de arriba depende de que GitHub dispare, y eso no está en nuestras manos. Si sigue fallando, la salida es un **despertador externo**: un servicio de cron gratis que a las 8 de la mañana le dice a GitHub «corre esto». Es exacto al minuto y no depende del programador de ellos.

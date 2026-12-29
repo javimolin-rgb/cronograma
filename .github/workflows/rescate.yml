@@ -46,6 +46,8 @@ jobs:
     # el checkout disperso de abajo esto tarda segundos, así que 10 minutos es de
     # sobra; si se pasa, se corta y deja la fila libre para la siguiente.
     timeout-minutes: 10
+    outputs:
+      avisos: ${{ steps.repasar.outputs.avisos }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -66,6 +68,7 @@ jobs:
         with:
           node-version: '22'
       - name: Comparar con lo último revisado, reponer y avisar
+        id: repasar
         env:
           AVISOS_NUEVOS: ${{ runner.temp }}/avisos-nuevos.json
           GITHUB_TOKEN: ${{ github.token }}
@@ -88,12 +91,18 @@ jobs:
             fi
             git add datos/contenido.json
             if [ -f "$AVISOS_NUEVOS" ]; then
-              # SIN [skip ci] a propósito: el aviso recién creado tiene que salir
-              # al celular ahora, y de eso se encarga el flujo de avisos, que
-              # arranca con este mismo guardado.
-              git commit -m "Aviso de una fecha que se cambió fuera de la app"
+              # Antes esto iba SIN [skip ci] a propósito, creyendo que el
+              # guardado despertaría solo al flujo de avisos. No funciona:
+              # GitHub no deja que un flujo dispare a otro con un commit suyo.
+              # Comprobado el 29 de diciembre — el commit cd5dc7b del bot no
+              # disparó nada, y el guardado humano siguiente sí. El aviso se
+              # quedaba esperando a que alguien del equipo guardara algo. Ahora
+              # lo manda el trabajo "avisar" de más abajo, que lo llama derecho.
+              git commit -m "Aviso de una fecha que se cambió fuera de la app [skip ci]"
+              echo "avisos=true" >> "$GITHUB_OUTPUT"
             else
               git commit -m "Rescatado lo que se cayó al guardar [skip ci]"
+              echo "avisos=true" >> "$GITHUB_OUTPUT"
             fi
             if git push; then exit 0; fi
             # alguien guardó en el mismo momento: se vuelve a comparar con lo último
@@ -110,3 +119,14 @@ jobs:
           # y además GitHub avisa por correo de que el flujo falló.
           echo "::error::No se pudo guardar lo que había que reponer, después de 3 intentos. Queda pendiente para la revisión siguiente."
           exit 1
+
+  # Lo que el rescate acaba de anotar (que se repuso algo, o que una fecha cambió
+  # fuera de la app) crea avisos nuevos, y hay que mandarlos. Se llama derecho al
+  # flujo de avisos en vez de confiar en que el guardado lo despierte, porque eso
+  # no funciona: GitHub no deja que un flujo dispare a otro con un commit suyo.
+  # Si es de noche, el envío los deja esperando a la mañana igual que siempre.
+  avisar:
+    needs: rescatar
+    if: needs.rescatar.outputs.avisos == 'true'
+    uses: ./.github/workflows/avisos.yml
+    secrets: inherit

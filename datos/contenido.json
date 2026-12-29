@@ -12846,6 +12846,14 @@
  ],
  "comments": [
   {
+   "id": "9b3f735e-952a-419e-9cfe-bcdf4673ad72",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Para la portada algo así",
+   "fileIds": [],
+   "createdAt": "2026-12-29T17:55:51.025Z"
+  },
+  {
    "id": "11c560e2-f31a-428f-9ced-f1e4f2d1802c",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "author": "maca",
@@ -17619,6 +17627,16 @@
  ],
  "activity": [
   {
+   "id": "841cae7c-b6c6-492a-939e-e0e47b4c9497",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T17:55:51.031Z"
+  },
+  {
    "id": "811c7294-1f7c-4251-9b8b-13533e7e394b",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -19223,6 +19241,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8ad453bc-f39e-40e2-8712-1cb3d270251c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Para la portada algo así",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Para la portada algo así",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:55:51.033Z"
+  },
+  {
+   "id": "380603dd-d79e-4267-862a-4399c5cd1a03",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Para la portada algo así",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Para la portada algo así",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T17:55:51.032Z"
+  },
   {
    "id": "ae37b9e6-6a2b-42db-9d1b-849d767aa019",
    "to": "javi",

@@ -13229,7 +13229,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T19:49:18.802Z",
+   "updatedAt": "2026-12-29T19:51:19.875Z",
    "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
@@ -13238,6 +13238,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "4709c35e-fef8-45d7-86b3-3aee5e5fe1b1",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Como está slide no va , la imagen puede servirte en vez de las otras pantallas.",
+   "fileIds": [
+    "d740fc81-d59b-4121-9051-fbdc7cd33aff"
+   ],
+   "createdAt": "2026-12-29T19:51:19.884Z"
+  },
   {
    "id": "c82a0bc2-2a60-4c35-8dc2-18a8eaf4c791",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18197,6 +18207,16 @@
  ],
  "activity": [
   {
+   "id": "05311c38-2865-463e-b4e8-b9b5b1c7fafa",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T19:51:19.887Z"
+  },
+  {
    "id": "dac462dc-f460-450f-826c-65ddce75efa3",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20051,6 +20071,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "55a83433-1f9f-4781-808b-506c37d4d2cc",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Como está slide no va , la imagen puede servirte en vez de las otras pantallas.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Como está slide no va , la imagen puede servirte en vez de las otras pantallas.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:51:19.889Z"
+  },
+  {
+   "id": "769dd4e1-0e21-4cfb-b315-a0b601da0727",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Como está slide no va , la imagen puede servirte en vez de las otras pantallas.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Como está slide no va , la imagen puede servirte en vez de las otras pantallas.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T19:51:19.889Z"
+  },
   {
    "id": "a1c8ff8e-ac45-4396-919f-8d1f0e26c880",
    "to": "javi",
@@ -27224,8 +27274,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T19:49:18.809Z",
-   "hasta": "2026-12-29T19:49:18.802Z",
+   "at": "2026-12-29T19:51:19.883Z",
+   "hasta": "2026-12-29T19:51:19.875Z",
    "que": "comentario"
   },
   {

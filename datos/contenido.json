@@ -12830,8 +12830,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T01:22:23.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-29T14:05:46.023Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -12839,6 +12839,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "8c10ef8d-aa23-4aad-b20f-c375b3007deb",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Gracias  @Javi , láminas 6 y 7 tenemos que modificar. Lo vemos en la reu .",
+   "fileIds": [],
+   "createdAt": "2026-12-29T14:05:46.031Z"
+  },
   {
    "id": "907d20c2-e32c-4455-ad6f-1fd010e1b31e",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -17523,6 +17531,16 @@
  ],
  "activity": [
   {
+   "id": "08650849-600d-4da4-9191-5df2deecd322",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T14:05:46.041Z"
+  },
+  {
    "id": "daa396b4-9519-49c8-98d6-979c2a2b9e11",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -18945,6 +18963,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "71b77eb3-4ebe-4efa-b6f6-5704cbdb0961",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Gracias  @Javi , láminas 6 y 7 tenemos que modificar. Lo vemos en la reu .",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Gracias  @Javi , láminas 6 y 7 tenemos que modificar. Lo vemos en la reu .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T14:05:46.042Z"
+  },
+  {
+   "id": "9f2d752f-21aa-4f84-aa44-d266197cb397",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: Gracias  @Javi , láminas 6 y 7 tenemos que modificar. Lo vemos en la reu .",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca te mencionó: Gracias  @Javi , láminas 6 y 7 tenemos que modificar. Lo vemos en la reu .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T14:05:46.042Z"
+  },
   {
    "id": "f53b77e8-0849-443b-b4b3-e49dbe8fd423",
    "to": "javi",
@@ -25295,9 +25343,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-29T13:57:23.173Z",
-   "hasta": "2026-12-29T01:22:23.000Z",
-   "que": "pieza"
+   "at": "2026-12-29T14:05:46.030Z",
+   "hasta": "2026-12-29T14:05:46.023Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

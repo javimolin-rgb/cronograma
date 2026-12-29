@@ -13407,8 +13407,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T22:46:20.451Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-29T23:30:39.042Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "a672551b-8385-401a-aae2-cdfab73a799f",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "@Maca Yo si modifiqué el copy",
+   "fileIds": [],
+   "createdAt": "2026-12-29T23:30:39.042Z"
+  },
   {
    "id": "666d1fa4-22eb-4b24-bd55-261744323fc0",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18499,6 +18507,16 @@
  ],
  "activity": [
   {
+   "id": "e70d12e2-0f35-4359-b833-1a0239635c2f",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-29T23:30:39.045Z"
+  },
+  {
    "id": "59324606-a4ec-4362-8e6c-1a73367b4ae1",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20523,6 +20541,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "23cf67ed-7280-46c0-a97c-ca387200c473",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: @Maca Yo si modifiqué el copy",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi comentó: @Maca Yo si modifiqué el copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T23:30:39.045Z"
+  },
+  {
+   "id": "61d3e86e-8a71-403f-ae8d-7c027469ada3",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca Yo si modifiqué el copy",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi te mencionó: @Maca Yo si modifiqué el copy",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-29T23:30:39.045Z"
+  },
   {
    "id": "7265b59c-cf6a-4d40-a37f-b488e32047e7",
    "to": "javi",
@@ -27977,9 +28025,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "javi",
-   "at": "2026-12-29T23:30:10.785Z",
-   "hasta": "2026-12-29T22:46:20.451Z",
-   "que": "pieza"
+   "at": "2026-12-29T23:30:39.042Z",
+   "hasta": "2026-12-29T23:30:39.042Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",

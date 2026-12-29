@@ -99,11 +99,14 @@ jobs:
               # quedaba esperando a que alguien del equipo guardara algo. Ahora
               # lo manda el trabajo "avisar" de más abajo, que lo llama derecho.
               git commit -m "Aviso de una fecha que se cambió fuera de la app [skip ci]"
-              echo "avisos=true" >> "$GITHUB_OUTPUT"
             else
               git commit -m "Rescatado lo que se cayó al guardar [skip ci]"
-              echo "avisos=true" >> "$GITHUB_OUTPUT"
             fi
+            # Una sola vez y no una por rama: en los dos casos quedaron avisos
+            # que mandar, y tenerlo duplicado invita a cambiar uno y olvidar el
+            # otro. Si el guardado de más abajo falla, el trabajo falla con él y
+            # "avisar" no corre igual, porque cuelga de este.
+            echo "avisos=true" >> "$GITHUB_OUTPUT"
             if git push; then exit 0; fi
             # alguien guardó en el mismo momento: se vuelve a comparar con lo último
             echo "guardaron al mismo tiempo: se reintenta"

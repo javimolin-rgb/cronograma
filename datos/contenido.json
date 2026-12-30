@@ -13407,8 +13407,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T14:24:36.657Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T14:52:08.162Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "a937b78d-7512-47cd-9596-37ed661b3cd5",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Ahhh! Entonces Le hago ajustes y te lo mando .",
+   "fileIds": [],
+   "createdAt": "2026-12-30T14:52:08.167Z"
+  },
   {
    "id": "6f007c54-1d90-47b7-992f-94b0e6cc96aa",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18564,6 +18572,16 @@
  ],
  "activity": [
   {
+   "id": "d18173a3-874d-4004-bcd2-9623e9b420c1",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T14:52:08.171Z"
+  },
+  {
    "id": "30152ba1-2fde-404b-a7ad-c1e368c4d81d",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20668,6 +20686,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "2d6f3866-4c99-4efa-b2fa-84d51666def4",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Ahhh! Entonces Le hago ajustes y te lo mando .",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Ahhh! Entonces Le hago ajustes y te lo mando .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T14:52:08.173Z"
+  },
+  {
+   "id": "02162008-a729-445a-956a-9830a1cf9ff3",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Ahhh! Entonces Le hago ajustes y te lo mando .",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Ahhh! Entonces Le hago ajustes y te lo mando .",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T14:52:08.172Z"
+  },
   {
    "id": "f9cbd769-61b8-4c2f-948b-832413845950",
    "to": "flavio",
@@ -28365,9 +28413,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-30T14:51:05.875Z",
-   "hasta": "2026-12-30T14:24:36.657Z",
-   "que": "pieza"
+   "at": "2026-12-30T14:52:08.166Z",
+   "hasta": "2026-12-30T14:52:08.162Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

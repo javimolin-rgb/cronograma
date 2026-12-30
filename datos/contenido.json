@@ -21879,13 +21879,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Dejémoslo así no más. No nos compliquemos. Aprobada",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Maca comentó: Dejémoslo así no más. No nos compliquemos. Aprobada",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T23:39:54.432Z"
+   "createdAt": "2026-12-30T23:39:54.432Z",
+   "readAt": "2026-12-30T23:46:11.529Z"
   },
   {
    "id": "d602e837-023c-4d02-bf82-63971c5763d7",
@@ -30587,9 +30588,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-30T23:36:55.735Z",
-   "hasta": "2026-12-30T23:36:55.734Z",
-   "que": "comentario"
+   "at": "2026-12-30T23:46:11.530Z",
+   "hasta": "2026-12-30T23:39:54.425Z",
+   "que": "pieza"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",

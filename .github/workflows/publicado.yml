@@ -44,8 +44,13 @@ permissions:
 # está durmiendo tiene datos viejos, y la nueva vuelve a calcular la próxima
 # pieza y duerme lo que le quede. Si la cancelada estaba justo revisando, la
 # nueva ve que la hora ya pasó y revisa al tiro.
+# Dos grupos, no uno. Con uno solo pasaba esto, y pasó de verdad el 30 de
+# diciembre: lanzar la prueba de conexión cancelaba la corrida que estaba
+# durmiendo a la espera de la pieza de esa noche, y como la prueba no vuelve a
+# montar guardia, la noche quedaba sin vigilante y sin que nadie se enterara.
+# La prueba tiene su propio grupo y no toca al que espera.
 concurrency:
-  group: revisar-publicacion
+  group: revisar-publicacion-${{ inputs.probar && 'probar' || 'guardia' }}
   cancel-in-progress: true
 
 jobs:

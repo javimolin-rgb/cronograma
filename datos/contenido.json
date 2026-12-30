@@ -13407,8 +13407,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T13:19:33.693Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T13:28:15.725Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "dcb52b5f-1d59-4454-a975-9b2ab8f9863a",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "@Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… creo esa es el anterior. Porfa, lo subes denuevo?",
+   "fileIds": [],
+   "createdAt": "2026-12-30T13:28:15.729Z"
+  },
   {
    "id": "01705f5e-3300-4847-b3aa-5cd804fc773a",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18523,6 +18531,16 @@
  ],
  "activity": [
   {
+   "id": "4a742190-150b-4d82-8b9f-41487f599daf",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T13:28:15.735Z"
+  },
+  {
    "id": "e8bd9adb-e630-42df-8ee1-82cd88ae0f5e",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -20577,6 +20595,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "5ee689df-3b7f-4c33-9a95-1cdab9086b6f",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: @Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… cr…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: @Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… cr…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T13:28:15.737Z"
+  },
+  {
+   "id": "899ba956-d867-402c-ab79-7b7a8a490906",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… cr…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca te mencionó: @Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… cr…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T13:28:15.736Z"
+  },
   {
    "id": "7931b1b3-5fc0-4595-9bcc-454ca1dd75ab",
    "to": "maca",
@@ -28117,9 +28165,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-30T13:24:35.691Z",
-   "hasta": "2026-12-30T13:19:33.693Z",
-   "que": "pieza"
+   "at": "2026-12-30T13:28:15.728Z",
+   "hasta": "2026-12-30T13:28:15.725Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

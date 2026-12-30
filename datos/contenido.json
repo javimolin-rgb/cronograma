@@ -11515,8 +11515,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T17:11:47.471Z",
-   "updatedBy": "flavio",
+   "updatedAt": "2026-12-30T17:13:51.120Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-30T17:11:47.471Z",
    "publishedAt": null
   },
@@ -13654,6 +13654,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "4f782353-99e6-4039-9f68-f8462ca9dab2",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "maca",
+   "text": "aprobado con esa voz . Gracias!",
+   "fileIds": [],
+   "createdAt": "2026-12-30T17:13:51.124Z"
+  },
   {
    "id": "2d8188dd-0c9d-490a-9684-dd4a575cf473",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
@@ -19009,6 +19017,16 @@
  ],
  "activity": [
   {
+   "id": "267c7174-63a0-4e0f-91d7-1b1b40b9053e",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T17:13:51.126Z"
+  },
+  {
    "id": "105832f6-6cee-4a51-b30b-3c64d3c1ee88",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -21419,6 +21437,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0c9234e4-6b56-40b7-b4b8-f1685d4852b8",
+   "to": "javi",
+   "from": "maca",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "comentó en “La mesa larga”: aprobado con esa voz . Gracias!",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Maca comentó: aprobado con esa voz . Gracias!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-30T17:13:51.128Z"
+  },
   {
    "id": "16b404cb-8de2-4548-b300-c4a41a05b3dc",
    "to": "javi",
@@ -29718,9 +29751,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-30T17:13:19.483Z",
-   "hasta": "2026-12-30T17:11:47.471Z",
-   "que": "pieza"
+   "at": "2026-12-30T17:13:51.123Z",
+   "hasta": "2026-12-30T17:13:51.120Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",

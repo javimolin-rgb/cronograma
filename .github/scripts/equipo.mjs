@@ -78,6 +78,28 @@ export function horaEnChile(cuando) {
   return { hora: Number(p.hour) % 24, minuto: Number(p.minute), dia: dias[p.weekday] };
 }
 
+/* ¿Este aviso acepta esperar a la mañana, o tiene que salir al tiro?
+
+   Esperan solo los de quien programa los suyos (AVISOS.DE en config.js: Javi), y
+   solo si tenía prendido “Programar avisos” al mandarlo. Lo que hacen Flavio y
+   Maca suena siempre de inmediato.
+
+   La app deja anotado en cada aviso cómo estaba el interruptor (`espera`), y eso
+   manda sobre cómo esté ahora: si Javi lo apaga a las once de la noche para un
+   comentario, no se tienen que soltar de golpe los avisos que ya había dejado
+   para la mañana. Los que no traen la marca —una app sin actualizar, o un cambio
+   de fecha escrito directo en el archivo— se rigen por cómo esté ahora.
+
+   Los de 'sistema' no son de nadie y siguen respetando el horario. */
+export function aceptaEsperar(cfg, db, n) {
+  if (n.from === 'sistema') return true;
+  const de = ((cfg && cfg.AVISOS) || {}).DE || (cfg && cfg.ADMIN_PEOPLE) || [];
+  if (!de.includes(n.from)) return false;
+  if (typeof n.espera === 'boolean') return n.espera;
+  const p = ((db && db.prefs) || []).find((x) => x.id === n.from);
+  return !(p && p.programar === false);
+}
+
 /* Una hora de la franja, en minutos desde la medianoche. Se acepta el número
    entero de siempre (8) y también "19:30", para poder cortar a la media hora. */
 export function enMinutos(v) {

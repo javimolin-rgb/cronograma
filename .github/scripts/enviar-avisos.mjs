@@ -2,7 +2,7 @@
    Lo ejecuta GitHub Actions; no se usa desde la página. */
 import fs from 'node:fs';
 import webpush from 'web-push';
-import { equipo, sueneAhora, horaEnChile, franja } from './equipo.mjs';
+import { equipo, sueneAhora, horaEnChile, franja, aceptaEsperar } from './equipo.mjs';
 
 const DATOS = 'datos/contenido.json';
 const REGISTRO = 'datos/avisos-enviados.json';
@@ -47,7 +47,10 @@ const candidatos = (db.notifications || []).filter((n) =>
 if (!candidatos.length) { console.log('No hay avisos pendientes.'); resumen('No había nada pendiente.'); process.exit(0); }
 
 /* ---------------------------------------------------------------
-   Lo que se sube de noche no suena de noche.
+   Lo que Javi sube de noche no suena de noche, si así lo quiere.
+
+   Es solo para sus avisos y solo con “Programar avisos” prendido; los de Flavio
+   y Maca salen siempre al tiro (ver aceptaEsperar en equipo.mjs).
 
    El contenido se guarda al tiro: el comentario y los archivos quedan en el
    repositorio y visibles en la app apenas se suben. Lo único que espera es el
@@ -75,6 +78,7 @@ const esperan = [];
    espera" avisos que en realidad ya se entregaron a todos los celulares: con los
    datos de hoy decía 39 cuando lo que faltaba mandar era cero. */
 const puedeEsperar = (n) => !suena && !n.urgente && n.to !== n.from
+  && aceptaEsperar(E && E.cfg, db, n)
   && new Date(n.createdAt || 0).getTime() >= limiteEspera;
 
 const subs = db.push_subs || [];

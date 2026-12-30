@@ -400,13 +400,26 @@ Dos cuidados que no se pueden perder al tocar esto: el descarte va **después** 
 
 ## Trabajar de noche sin despertar a nadie
 
-Javi trabaja tarde y no quiere molestar en horario no hábil, pero tampoco se levanta temprano para avisar a primera hora. Así que **el celular no suena de noche**: lo que se sube fuera de horario queda guardado y a la vista al tiro, y el aviso al teléfono espera hasta la mañana.
+Javi trabaja tarde y no quiere molestar en horario no hábil, pero tampoco se levanta temprano para avisar a primera hora. Así que **lo que manda Javi no suena de noche**: lo que sube fuera de horario queda guardado y a la vista al tiro, y el aviso al teléfono espera hasta la mañana.
 
 Lo que **no** cambia: el comentario y los archivos se guardan en el mismo momento, igual que siempre. No se esconde nada, no queda nada en borrador y no hay nada que se pueda perder esperando. Quien abra la app a cualquier hora lo ve. Lo único que espera es el zumbido del teléfono, que es lo que molesta a las once de la noche.
 
 Al comentar fuera de horario la app lo dice en pantalla: *“Comentario guardado y a la vista · el aviso al celular suena mañana a las 8:00”*.
 
-**Tres cosas suenan igual, a cualquier hora:**
+### El interruptor “Programar avisos”
+
+A veces es solo un comentario y no importa que suene fuera de horario. Para eso Javi tiene el interruptor **Programar avisos**, al pie de donde se comenta (en la pieza y en el Feed), en *Avisar para revisar*, en *Avisar al equipo* y en *Ajustes*:
+
+- **prendido** (como viene): lo que mande fuera de horario suena a la mañana siguiente;
+- **apagado**: suena al tiro, a la hora que sea.
+
+Queda como se deje hasta que se vuelva a tocar, y vale para el teléfono y el computador a la vez. Debajo dice siempre qué va a pasar con lo que se mande en ese momento.
+
+Cada aviso se lleva anotado cómo estaba el interruptor **al mandarlo** (`espera`). Por eso apagarlo a las once de la noche para un comentario no suelta de golpe lo que ya estaba programado para la mañana.
+
+**Es solo para Javi.** Lo que suben, escriben o editan **Flavio y Maca se avisa de inmediato, a cualquier hora**, y ellos no ven el interruptor. De quiénes son los avisos que esperan lo dice `DE`, en `config.js`. Los avisos automáticos (una pieza que no salió, el espacio del repositorio) no son de nadie y siguen respetando el horario.
+
+**De lo de Javi, tres cosas suenan igual a cualquier hora aunque esté prendido:**
 
 - el **zumbido** (el rayo ⚡), que para eso existe: es el “esto no puede esperar”;
 - lo que uno se manda **a sí mismo**, como la prueba de notificaciones;
@@ -416,6 +429,7 @@ La franja se cambia en `config.js`, en `AVISOS`:
 
 ```js
   AVISOS: {
+    DE: ["javi"],        // de quiénes son los avisos que esperan; los demás, al tiro
     DESDE: 8,            // antes de esta hora no suena
     HASTA: "19:30",      // desde esta hora ya no suena
     FINDE: true          // en false, el sábado y el domingo tampoco suenan
@@ -458,7 +472,7 @@ Correr de más no cuesta: una pasada sin nada que mandar dura unos diez segundos
 
 **Lo que esto todavía no puede prometer:** que GitHub dispare. Si algún día no dispara ninguna ranura y nadie del equipo guarda nada, los avisos siguen esperando. Para que sea exacto al minuto y sin depender de GitHub haría falta un despertador de afuera —un servicio de cron gratis llamando a la API— y eso pide crear una cuenta y guardar una llave ahí.
 
-Lo que **sí** está garantizado, pase lo que pase con los horarios, es que no suena de noche.
+Lo que **sí** está garantizado, pase lo que pase con los horarios, es que lo programado no suena de noche.
 
 ### Las cuatro capas, de la más rápida a la más segura
 

@@ -30,7 +30,11 @@ window.CRONO_CONFIG = {
   //    Se puede poner la hora entera (8) o con minutos ("19:30").
   //    Para que todo suene a toda hora: { DESDE: 0, HASTA: 24 }.
   //    FINDE en false hace que el sábado y el domingo tampoco suenen.
+  //    DE dice de quiénes son los avisos que esperan. Los de cualquier otra
+  //    persona suenan al tiro, a la hora que sea. Y quien está en DE lo prende y
+  //    lo apaga desde la app, con el interruptor “Programar avisos”.
   AVISOS: {
+    DE: ["javi"],
     DESDE: 8,
     HASTA: "19:30",
     FINDE: true

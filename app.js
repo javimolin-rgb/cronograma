@@ -293,6 +293,7 @@ const IC = {
   table: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 15h18M9 9.5V20"/>',
   camera: '<path d="M3 8a2 2 0 012-2h2.2l1.3-2h7l1.3 2H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><circle cx="12" cy="12.5" r="3.4"/>',
   archive: '<rect x="2.5" y="3.5" width="19" height="5" rx="1.5"/><path d="M4.5 8.5V19a1.5 1.5 0 001.5 1.5h12a1.5 1.5 0 001.5-1.5V8.5M10 12h4"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
   zap: '<path d="M13 2L4.5 13.5H11l-1 8.5 8.5-11.5H12z"/>',
   copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>'
 };
@@ -389,6 +390,8 @@ async function save(table, obj) {
   if (obj && obj._arch) return;      // viene del historial: es de solo mirar
   const arr = S.db[table];
   const i = arr.findIndex((x) => x.id === obj.id);
+  // cada aviso nuevo se lleva anotado si puede esperar a la mañana (ver programaAvisos)
+  if (table === 'notifications' && i < 0 && obj.from === S.me.id && puedeProgramar()) obj.espera = programaAvisos();
   if (i >= 0) arr[i] = obj; else arr.unshift(obj);
   try {
     // lo guardado puede traer de vuelta lo que subió otra persona entremedio
@@ -2150,6 +2153,7 @@ function postHtml(p, t) {
         <input class="field" data-feed-com="${esc(p.id)}" placeholder="${S.feedCambios === p.id ? '¿Qué cambiarías?' : 'Escribe un comentario…'}" value="${esc(S.feedBorrador[p.id] || '')}" autocomplete="off" enterkeyhint="send">
         <button class="iconbtn" data-act="feed-enviar" data-id="${esc(p.id)}" aria-label="Enviar">${ic('send', 18)}</button>
       </div>
+      ${programarHtml()}
       </div>
     </div>
   </article>`;
@@ -3801,6 +3805,9 @@ function openMe() {
           <label class="sw"><input type="checkbox" data-ev="${e.id}" data-ch="push"${pr.events[e.id].push && !e.appOnly ? ' checked' : ''}${e.appOnly ? ' disabled' : ''}><span></span></label>`).join('')}
       </div>
       <p class="hint">“App” = campana dentro de la aplicación. “Celular” = notificación del teléfono, incluso con la app cerrada.</p>
+      ${programarHtml() ? `<label class="lbl">Los avisos que mando yo</label>
+      ${programarHtml()}
+      <p class="hint">Vale solo para lo tuyo: lo de Flavio y Maca suena siempre al tiro. Si lo apagas, lo que ya habías dejado programado sigue esperando a la mañana.</p>` : ''}
       ${esAdmin() ? `<label class="lbl">Equipo</label>
       <button class="btn ghost block" data-act="ajustes-equipo">${ic('sliders', 18)} Ajustes del equipo <small style="margin-left:auto;color:var(--muted)">${(() => {
         const n = AJUSTES.filter((a) => nivelAjuste(a.id) !== defAjuste(a.id)).length;
@@ -4458,6 +4465,7 @@ function renderEditor() {
       })()}
       <div class="chips">${P.filter((x) => x.id !== S.me.id).map((x) => `<button class="chip" data-act="ed-mention" data-v="${esc(x.name)}">@${esc(x.name)}</button>`).join('')}<button class="btn sm" data-act="ed-comment" style="margin-left:auto">Comentar</button></div></div>
     ` : '<p class="hint" style="margin-top:20px">Guarda la pieza para poder comentar y ver el historial.</p>'}
+    ${programarHtml()}
   </div>
   <div class="pf">${old && puedeCompartir() ? `<button class="btn ghost" data-act="compartir-pieza" data-id="${esc(d.id)}" aria-label="Compartir" title="Compartir con enlace">${ic('share', 18)}</button>` : ''}
     ${old && esAdmin() ? `<button class="btn ghost" data-act="pr-open" data-id="${esc(d.id)}" aria-label="Prompt para la IA">${ic('copy', 18)}</button>` : ''}
@@ -4543,7 +4551,7 @@ async function saveEditor() {
    Devuelve '' si suena ahora mismo, o un texto como “mañana a las 8:00”. */
 function avisoEspera(cuando) {
   const A = CFG.AVISOS;
-  if (!A) return '';
+  if (!A || !programaAvisos()) return '';
   // la hora puede venir como número entero (8) o como "19:30"
   const min = (v) => {
     if (typeof v === 'number' && Number.isFinite(v)) return Math.round(v * 60);
@@ -4571,6 +4579,31 @@ function avisoEspera(cuando) {
 }
 // se agrega al final de un aviso en pantalla, solo si hay algo que esperar
 const colaEspera = () => { const e = avisoEspera(); return e ? ` · el aviso al celular suena ${e}` : ''; };
+
+/* ---------- Programar avisos: el interruptor de Javi ----------
+   Prendido, lo que Javi manda fuera de horario suena a la mañana siguiente.
+   Apagado, suena al tiro. Es solo para quien esté en AVISOS.DE (config.js): lo que
+   hacen Flavio y Maca suena siempre de inmediato y ellos no ven nada de esto.
+   Va en su fila de “prefs”, así que vale igual en el teléfono y en el computador. */
+const puedeProgramar = () => !!CFG.AVISOS && (CFG.AVISOS.DE || CFG.ADMIN_PEOPLE || []).includes(S.me.id);
+const programaAvisos = () => puedeProgramar() && (S.db.prefs.find((x) => x.id === S.me.id) || {}).programar !== false;
+function programarHtml() {
+  if (!puedeProgramar() || !store.canWrite) return '';
+  const on = programaAvisos(), espera = avisoEspera();
+  const det = !on ? 'Tus avisos suenan al tiro, a cualquier hora'
+    : espera ? `Lo que mandes ahora suena ${espera}` : 'Ahora suenan al tiro; fuera de horario, a la mañana siguiente';
+  return `<button type="button" class="progfila${on ? ' on' : ''}" data-act="prog-cambiar" role="switch" aria-checked="${on}">${ic('clock', 17)}<span><b>Programar avisos</b><small>${esc(det)}</small></span><i></i></button>`;
+}
+async function cambiarProgramar() {
+  if (!puedeProgramar() || !requireWrite()) return;
+  const me = S.me.id, on = !programaAvisos();
+  const old = S.db.prefs.find((x) => x.id === me) || { id: me, events: prefsOf(me).events, createdAt: nowISO() };
+  const guardando = save('prefs', Object.assign({}, old, { programar: on }));
+  // se cambia solo la fila, sin redibujar la pantalla: puede haber un comentario a medio escribir
+  $$('.progfila').forEach((x) => { x.outerHTML = programarHtml(); });
+  toast(on ? 'Avisos programados: fuera de horario suenan a la mañana siguiente' : 'Avisos inmediatos: suenan al tiro, a cualquier hora', 3600);
+  try { await guardando; } catch (e) { /* ya avisado */ }
+}
 
 // Comentario en una pieza (desde el editor o desde el feed), con sus avisos
 /* Subir un archivo cualquiera (foto, video, audio, PDF…) desde el casillero de comentarios.
@@ -5277,6 +5310,7 @@ function openAviso() {
       <textarea class="area" id="aviso-msg" style="min-height:80px" placeholder="Ej. Subí la versión con los cambios de la foto 2">${esc(A.msg)}</textarea>
       ${d.status !== A.destino ? `<label class="imppend" style="color:var(--ink)"><input type="checkbox" id="aviso-rev"${A.revision ? ' checked' : ''}> Pasar la pieza a “${esc(statusOf(A.destino).name)}”</label>` : ''}
       <p class="hint">${ED.old ? 'Al enviar se guardan también los cambios de la pieza.' : 'Al enviar se crea la pieza.'} Este aviso llega aunque hayan apagado los avisos de “editan contenido”.</p>
+      ${programarHtml()}
     </div>
     <div class="pf"><button class="btn ghost" data-act="aviso-cerrar">Cancelar</button><button class="btn" data-act="aviso-enviar">${ic('send', 17)} Enviar aviso</button></div>
   </div>`;
@@ -5322,7 +5356,7 @@ async function enviarAviso() {
     if (msg) await save('comments', { id: uid(), postId: d.id, author: S.me.id, text: msg, createdAt: nowISO() });
     const nombres = A.para.map((x) => person(x).name).join(' y ');
     closeSheet(); renderAll();
-    toast(`Aviso enviado a ${nombres} ✅`, 3500);
+    toast(`Aviso enviado a ${nombres} ✅${colaEspera()}`, 4500);
   } catch (e) { if (btn) btn.disabled = false; /* ya avisado */ }
 }
 
@@ -5434,6 +5468,7 @@ function renderMensaje() {
         ${piezas.map((p) => `<option value="${esc(p.id)}"${MSG.postId === p.id ? ' selected' : ''}>${esc((p.date ? fmtShort(p.date) + ' · ' : '') + p.title)}</option>`).join('')}
       </select>
       <p class="hint">Si eliges una pieza, al tocar el aviso se abre esa pieza. Este aviso llega igual aunque tengan apagados los avisos de las piezas.</p>
+      ${programarHtml()}
     </div>
     <div class="pf"><button class="btn ghost" data-act="sheet-close">Cancelar</button>
       <button class="btn" data-act="msg-enviar">${ic('send', 17)} Enviar</button></div>`, true);
@@ -5463,7 +5498,7 @@ async function enviarMensaje() {
     const nombres = MSG.para.map((x) => person(x).name).join(' y ');
     MSG = null;
     closeSheet(); renderAll();
-    toast(`Aviso enviado a ${nombres} ✅`, 4000);
+    toast(`Aviso enviado a ${nombres} ✅${colaEspera()}`, 4500);
   } catch (e) { if (btn) btn.disabled = false; /* ya avisado */ }
 }
 
@@ -7396,6 +7431,7 @@ const ACTS = {
   },
   'compartir-pieza': (el, e) => { if (e) e.stopPropagation(); compartirPieza(el.dataset.id); },
   'ajustes-equipo': () => openAjustes(),
+  'prog-cambiar': () => cambiarProgramar(),
   'aj-nivel': async (el) => {
     const k = el.dataset.aj, v = el.dataset.v, a = AJUSTES.find((x) => x.id === k);
     if (!a || nivelAjuste(k) === v) return;

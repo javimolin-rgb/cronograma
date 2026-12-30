@@ -12142,11 +12142,11 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
-   "time": "",
+   "time": "19:00",
    "date": "2027-01-05",
    "inicio": "2026-12-17",
    "format": "carrusel",
-   "status": "revision",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -12696,11 +12696,11 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T23:39:54.425Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T23:57:26.045Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-21T19:23:47.615Z",
+   "statusChangedAt": "2026-12-30T23:57:26.045Z",
    "publishedAt": null
   },
   {
@@ -19243,6 +19243,19 @@
  ],
  "activity": [
   {
+   "id": "629a4502-1cc1-4efb-8546-04637e53971d",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Programado",
+   "meta": {
+    "from": "revision",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-30T23:57:26.045Z"
+  },
+  {
    "id": "558b9a5b-7335-4d44-8e51-1d3cee683ea4",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "postTitle": "Caso real: de la cotización a la entrega",
@@ -21908,6 +21921,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8fa25eae-98c7-4136-82c0-e94477aaa81a",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "status",
+   "text": "movió “Imágenes Tejeral” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:57:26.045Z"
+  },
+  {
+   "id": "dccaaf7d-b8f3-4efd-bcbe-41baf804f0ee",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "status",
+   "text": "movió “Imágenes Tejeral” a Programado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Javi la movió a Programado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:57:26.045Z"
+  },
   {
    "id": "f6a3312b-315f-4332-8104-1279efa4349b",
    "to": "javi",

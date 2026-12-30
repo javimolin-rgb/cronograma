@@ -21959,13 +21959,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "comment",
    "text": "comentó en “Imágenes Tejeral”: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Imágenes Tejeral",
    "body": "Javi comentó: @Maca listo 🙌 sí sirvieron las fotos de Flavio, van en la 2 y la 3",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-29T21:55:06.424Z"
+   "createdAt": "2026-12-29T21:55:06.424Z",
+   "readAt": "2026-12-30T16:36:20.205Z"
   },
   {
    "id": "261f78ce-1fbe-45ee-8b17-40e0082990f7",
@@ -22384,13 +22385,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "comment",
    "text": "comentó en “Imágenes Tejeral”: @Maca subidos los cambios: versión con gente, sin la 11 ni la 13, con las fotos …",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Imágenes Tejeral",
    "body": "Javi comentó: @Maca subidos los cambios: versión con gente, sin la 11 ni la 13, con las fotos …",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-29T19:11:23.587Z"
+   "createdAt": "2026-12-29T19:11:23.587Z",
+   "readAt": "2026-12-30T16:36:20.205Z"
   },
   {
    "id": "c7d5b412-f8f2-42cf-b580-c612018fa66c",

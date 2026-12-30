@@ -12696,8 +12696,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T21:34:05.663Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T23:16:31.556Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13765,6 +13765,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "c750bc96-fef0-4ed9-81ed-08ff6d7a76e8",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "@Maca aprobado entonces?",
+   "fileIds": [],
+   "createdAt": "2026-12-30T23:16:31.557Z"
+  },
   {
    "id": "14bf9b6a-1094-4435-934c-897b3044bf13",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -19195,6 +19203,16 @@
  ],
  "activity": [
   {
+   "id": "5f1c7540-927e-4cce-9309-1fd5497610d5",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T23:16:31.560Z"
+  },
+  {
    "id": "ac_myaqtmzo_0dl2jiz",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -21790,6 +21808,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d8977674-4473-4fce-a13c-9f10fec993e4",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: @Maca aprobado entonces?",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Javi comentó: @Maca aprobado entonces?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:16:31.563Z"
+  },
+  {
+   "id": "657ff415-fe93-4451-887d-6ed1e9db8508",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca aprobado entonces?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca aprobado entonces?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:16:31.563Z"
+  },
   {
    "id": "c582e60f-1bce-446a-85ec-a24d3ab3e063",
    "to": "javi",
@@ -30389,9 +30437,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-30T23:16:16.932Z",
-   "hasta": "2026-12-30T21:34:05.663Z",
-   "que": "pieza"
+   "at": "2026-12-30T23:16:31.557Z",
+   "hasta": "2026-12-30T23:16:31.556Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",

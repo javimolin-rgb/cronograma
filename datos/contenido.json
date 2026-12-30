@@ -13591,6 +13591,16 @@
  ],
  "comments": [
   {
+   "id": "112ddb6c-872f-4461-9779-d4e2fc0ee7a8",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "javi",
+   "text": "@Flavio @Maca listo, ahí va con los ajustes",
+   "fileIds": [
+    "7841864a-32f5-417c-ba1a-87762748b09e"
+   ],
+   "createdAt": "2026-12-30T16:28:28.618Z"
+  },
+  {
    "id": "0bf6a33f-990d-4f7d-932e-7d57958557a4",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "author": "maca",
@@ -18842,6 +18852,16 @@
  ],
  "activity": [
   {
+   "id": "b3786107-661f-41f1-8e19-263658378262",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T16:28:28.619Z"
+  },
+  {
    "id": "0ed3716a-fdd4-4bf5-9452-f4e9ccfec807",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -21086,6 +21106,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "297580cd-958c-46dc-bba6-fa085ccbefdb",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Flavio @Maca listo, ahí va con los ajustes",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te mencionó: @Flavio @Maca listo, ahí va con los ajustes",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T16:28:28.620Z"
+  },
+  {
+   "id": "05b02317-97e3-4f81-a1e6-7fd666d9f537",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "mention",
+   "text": "te mencionó en “CARTEL HORZINOTAL”: @Flavio @Maca listo, ahí va con los ajustes",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te mencionó: @Flavio @Maca listo, ahí va con los ajustes",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T16:28:28.620Z"
+  },
   {
    "id": "8efc6591-bf1d-4bc2-b1ac-eccbcacd3af1",
    "to": "javi",

@@ -404,7 +404,7 @@
    "date": "2027-02-06",
    "inicio": "2026-12-10",
    "format": "grafica",
-   "status": "revision",
+   "status": "aprobado",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -642,11 +642,11 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-30T16:28:00.178Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T17:12:00.943Z",
+   "updatedBy": "flavio",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-11T19:04:19.243Z",
+   "statusChangedAt": "2026-12-30T17:12:00.943Z",
    "publishedAt": null,
    "artefactos": [],
    "versionesTexto": [
@@ -19009,6 +19009,19 @@
  ],
  "activity": [
   {
+   "id": "105832f6-6cee-4a51-b30b-3c64d3c1ee88",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "flavio",
+   "type": "status",
+   "text": "movió de En revisión a Aprobado",
+   "meta": {
+    "from": "revision",
+    "to": "aprobado"
+   },
+   "createdAt": "2026-12-30T17:12:00.943Z"
+  },
+  {
    "id": "fbd4ef20-432a-41ca-a369-6ca6810079f0",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -21406,6 +21419,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "16b404cb-8de2-4548-b300-c4a41a05b3dc",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "en “CARTEL HORZINOTAL”: la movió a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Flavio la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T17:12:00.944Z"
+  },
+  {
+   "id": "0feebb4e-5493-45ea-81ea-65e1204617ac",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "status",
+   "text": "movió “CARTEL HORZINOTAL” a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Flavio la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T17:12:00.943Z"
+  },
   {
    "id": "0851d070-3c02-485f-8530-87a618580512",
    "to": "javi",

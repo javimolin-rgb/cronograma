@@ -11788,7 +11788,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:24:56.375Z",
+   "updatedAt": "2026-12-30T15:25:58.081Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
@@ -13552,6 +13552,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "965cb9c3-998f-476f-8e6d-0699eed35cac",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "Probemos con esa voz . La idea es q sea menos “ storyteller” más “ normal”",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:25:58.083Z"
+  },
   {
    "id": "60d6191f-c03e-4418-bf09-c7c00bde30aa",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18767,6 +18775,16 @@
  ],
  "activity": [
   {
+   "id": "66b32960-628e-44ee-adcb-efeb0712f3b6",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:25:58.088Z"
+  },
+  {
    "id": "4649aa80-e7f9-4b6f-8d95-78ea59e5b2ed",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -20951,6 +20969,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a6f47f39-c35a-428f-8fb0-869dbe2a6577",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "supervision",
+   "text": "comentó en “La siesta de enero”: Probemos con esa voz . La idea es q sea menos “ storyteller” más “ normal”",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca comentó: Probemos con esa voz . La idea es q sea menos “ storyteller” más “ normal”",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T15:25:58.088Z"
+  },
   {
    "id": "b6abd162-71fb-41e9-adcc-4d4239fc53b2",
    "to": "javi",
@@ -28824,8 +28857,8 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-30T15:24:56.383Z",
-   "hasta": "2026-12-30T15:24:56.375Z",
+   "at": "2026-12-30T15:25:58.083Z",
+   "hasta": "2026-12-30T15:25:58.081Z",
    "que": "comentario"
   },
   {

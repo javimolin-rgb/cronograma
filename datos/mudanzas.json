@@ -1498,11 +1498,32 @@
      "pieza": "323a4823-a2d6-4dcf-ba09-8d0f60536507"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-30T16:30:01.587Z",
+   "commit": "838e080767096f0764301c5bdc4bfccf36d787d0",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/4.-imagenes/neorigen-navidad-2026-v2.png",
+     "sha": "750b8309ad6ffa1d770eac0f460d111f86a3dc56",
+     "size": 783279,
+     "de": "versiones",
+     "pieza": "622f2418-c5be-4732-9543-777542c0bf84"
+    },
+    {
+     "path": "archivos/4.-imagenes/neorigen-navidad-2026-v1.png",
+     "sha": "161fef328618b7685ec71e42ba6717323d96555e",
+     "size": 703169,
+     "de": "versiones",
+     "pieza": "622f2418-c5be-4732-9543-777542c0bf84"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-25T15:57:44.193Z",
+ "actualizado": "2026-12-30T16:30:01.587Z",
  "total": {
-  "archivos": 201,
-  "bytes": 400473500
+  "archivos": 203,
+  "bytes": 401959948
  }
 }

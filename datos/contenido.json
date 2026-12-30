@@ -12755,11 +12755,12 @@
      "h": 1350,
      "name": "neorigen-navidad-2026-v1.png",
      "path": "archivos/4.-imagenes/neorigen-navidad-2026-v1.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-v1.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/4.-imagenes/neorigen-navidad-2026-v1.png",
      "sha": "161fef328618b7685ec71e42ba6717323d96555e",
      "type": "image/png",
      "size": 703169,
-     "orden": 0
+     "orden": 0,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "1f98d8be-dd77-49cc-9eba-aa8d6bf1fe52",
@@ -12772,11 +12773,12 @@
      "h": 1350,
      "name": "neorigen-navidad-2026-v2.png",
      "path": "archivos/4.-imagenes/neorigen-navidad-2026-v2.png",
-     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/neorigen-navidad-2026-v2.png",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma-archivo-2026/main/archivos/4.-imagenes/neorigen-navidad-2026-v2.png",
      "sha": "750b8309ad6ffa1d770eac0f460d111f86a3dc56",
      "type": "image/png",
      "size": 783279,
-     "orden": 0
+     "orden": 0,
+     "externo": "javimolin-rgb/cronograma-archivo-2026"
     },
     {
      "id": "87096f7c-6975-41c1-bd34-e0ab98b77ed3",

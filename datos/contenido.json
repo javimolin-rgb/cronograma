@@ -13640,6 +13640,16 @@
  ],
  "comments": [
   {
+   "id": "03aa78dd-9068-4252-816f-cb2cc6ff0c93",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "flavio",
+   "text": "Adjunto foto tijerales Barroso",
+   "fileIds": [
+    "6cc08342-31c1-49a0-8518-84080963304c"
+   ],
+   "createdAt": "2026-12-30T16:33:53.221Z"
+  },
+  {
    "id": "587dbd95-3d9c-4e08-ac24-fb6739bc30c7",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "author": "javi",
@@ -18911,6 +18921,16 @@
  ],
  "activity": [
   {
+   "id": "1a4979ba-54ce-4515-b8bb-2d2050ae3108",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T16:33:53.225Z"
+  },
+  {
    "id": "9761a04d-6e72-4814-a38a-7b12b5c8e44a",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21195,6 +21215,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "554293ae-1c8e-4c46-8b38-08756db9d2e1",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Adjunto foto tijerales Barroso",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Adjunto foto tijerales Barroso",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:33:53.226Z"
+  },
+  {
+   "id": "003c8113-3112-403b-a993-1b4368c969ff",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: Adjunto foto tijerales Barroso",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Adjunto foto tijerales Barroso",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:33:53.226Z"
+  },
   {
    "id": "0bffd68e-2a65-4529-805c-9f83b46e549a",
    "to": "maca",
@@ -29195,9 +29245,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|flavio",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "flavio",
-   "at": "2026-12-22T14:15:55.576Z",
-   "hasta": "2026-12-22T14:15:30.269Z",
-   "que": "pieza"
+   "at": "2026-12-30T16:33:53.221Z",
+   "hasta": "2026-12-30T16:33:23.795Z",
+   "que": "comentario"
   },
   {
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",

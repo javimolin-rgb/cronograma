@@ -11712,7 +11712,7 @@
      "sha": "9edefd6ba73a0b355682be776fd22ef743214a08",
      "type": "video/mp4",
      "size": 13386391,
-     "orden": 1004
+     "orden": 1006
     },
     {
      "id": "60ed0dee-73f7-4630-afb9-65628e9674c4",
@@ -11727,7 +11727,7 @@
      "sha": "be465554dbcd055f744533ec275fcc86c7e2f922",
      "type": "image/webp",
      "size": 223512,
-     "orden": 1005
+     "orden": 1007
     },
     {
      "id": "c6b635ea-a9b3-45c3-9c71-398412e64d84",
@@ -11745,7 +11745,7 @@
      "sha": "54484c0399f7db465a4388577e65e2ee172807fb",
      "type": "video/mp4",
      "size": 14104315,
-     "orden": 1002
+     "orden": 1004
     },
     {
      "id": "98beb192-6e57-4da1-82d5-de9b60939195",
@@ -11760,7 +11760,7 @@
      "sha": "d85afd3d933b7662fe5bcd37bfdd514bc81a2bd5",
      "type": "image/webp",
      "size": 180854,
-     "orden": 1003
+     "orden": 1005
     },
     {
      "id": "f8fe6be0-7cdf-4c7d-bcf2-8df7b776264e",
@@ -11778,7 +11778,7 @@
      "sha": "d438152f50f1ddb262eca362fcef5be4f93dfef4",
      "type": "video/mp4",
      "size": 13597304,
-     "orden": 1000
+     "orden": 1002
     },
     {
      "id": "6bf39b40-0b55-4288-8022-0e758ffc3508",
@@ -11793,7 +11793,7 @@
      "sha": "1d184413538d6830558ffe432da5031e3394d9de",
      "type": "image/webp",
      "size": 184832,
-     "orden": 1001
+     "orden": 1003
     },
     {
      "id": "98c24edb-499e-42a2-9e76-6855640dc362",
@@ -11811,7 +11811,7 @@
      "sha": "cb6cd5a311f8cc06387fc1043b715170c4d7dc2b",
      "type": "video/mp4",
      "size": 14149587,
-     "orden": 0
+     "orden": 1000
     },
     {
      "id": "b8e5d895-cde5-4f44-85a6-ad9c43308ae5",
@@ -11826,7 +11826,7 @@
      "sha": "cc370a53910c86d61e92e6e26b319e3a3f656535",
      "type": "image/webp",
      "size": 278494,
-     "orden": 1
+     "orden": 1001
     },
     {
      "id": "1e32f96a-59ba-4841-9bed-da1b485a329a",
@@ -11841,7 +11841,41 @@
      "sha": "939f79453a6cfb29e129b9f5f8ec3d1c273a8140",
      "type": "audio/mpeg",
      "size": 132711,
-     "extra": true
+     "extra": true,
+     "orden": 1008
+    },
+    {
+     "id": "e430ab75-f75a-4740-b7b0-880994103e6e",
+     "by": "javi",
+     "at": "2026-12-30T17:43:42.000Z",
+     "base": "la-siesta-de-enero-reel",
+     "version": 5,
+     "shaOrigen": "0b51dd7ea271da831da43b4b2fe70e73342e3ebf",
+     "dur": 18,
+     "w": 1080,
+     "h": 1920,
+     "name": "la-siesta-de-enero-reel-v5.mp4",
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v5.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v5.mp4",
+     "sha": "0b51dd7ea271da831da43b4b2fe70e73342e3ebf",
+     "type": "video/mp4",
+     "size": 14094082,
+     "orden": 0
+    },
+    {
+     "id": "f0b8afe9-077b-4edf-9b97-1c6f3bc6cd70",
+     "by": "javi",
+     "at": "2026-12-30T17:43:42.000Z",
+     "base": "la-siesta-de-enero-portada",
+     "version": 5,
+     "shaOrigen": "e60dc76e096031859b3337e37e343befad8bc4fc",
+     "name": "la-siesta-de-enero-portada-v5.webp",
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v5.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v5.webp",
+     "sha": "e60dc76e096031859b3337e37e343befad8bc4fc",
+     "type": "image/webp",
+     "size": 286938,
+     "orden": 1
     }
    ],
    "checklist": [],
@@ -11850,8 +11884,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T17:14:38.781Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T17:43:42.000Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -13654,6 +13688,17 @@
   }
  ],
  "comments": [
+  {
+   "id": "5ddbb313-6afa-44c6-9da1-df8024adf8ce",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "javi",
+   "text": "@Maca ya está arriba la nueva versión 🙌",
+   "fileIds": [
+    "e430ab75-f75a-4740-b7b0-880994103e6e",
+    "f0b8afe9-077b-4edf-9b97-1c6f3bc6cd70"
+   ],
+   "createdAt": "2026-12-30T17:43:42.000Z"
+  },
   {
    "id": "aa71fcd9-00b4-4093-892d-cbddcc83d6d5",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -19025,6 +19070,26 @@
  ],
  "activity": [
   {
+   "id": "d58409ba-c7a0-4721-9c7b-34690b7be0e8",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T17:43:42.000Z"
+  },
+  {
+   "id": "42e25737-8551-45e5-8aa0-2e6e975746b2",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-30T17:43:42.000Z"
+  },
+  {
    "id": "d8e53a8b-db9a-440c-a0a1-00187fd0e9e2",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -21455,6 +21520,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "711805bc-58ba-4fd6-8ef7-c46b2136b351",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "mention",
+   "text": "te mencionó en “La siesta de enero”: @Maca ya está arriba la nueva versión 🙌",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Javi te mencionó: @Maca ya está arriba la nueva versión 🙌",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T17:43:42.000Z"
+  },
   {
    "id": "a9d1008d-fa89-4bdf-89e8-d41c5621c0c1",
    "to": "javi",

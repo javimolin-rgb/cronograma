@@ -28522,6 +28522,19 @@
    "body": "Javi editó archivos",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=c14e3171-4bf1-4be7-a2db-acec3a3fce60",
    "createdAt": "2026-11-19T23:17:36.046Z"
+  },
+  {
+   "id": "2c0cc3b6-f71b-4a1b-bb6b-52ad8bd6126e",
+   "to": "javi",
+   "from": "sistema",
+   "type": "espacio",
+   "text": "el sitio publicado va en 82% de su tope (840.8 MB de 1024.0 MB, quedan 183 MB). En Actions → “Mudar lo viejo al archivo”, modo “todo”, se muda lo que sobra. Todavía hay margen, pero conviene hacerlo ahora.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Cronograma: se está llenando el espacio",
+   "body": "el sitio publicado: 82% (840.8 MB)",
+   "createdAt": "2026-12-30T16:30:03.591Z"
   }
  ],
  "prefs": [

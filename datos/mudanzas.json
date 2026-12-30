@@ -1525,5 +1525,20 @@
  "total": {
   "archivos": 203,
   "bytes": 401959948
+ },
+ "vigilancia": {
+  "sitio": {
+   "nivel": "ojo",
+   "mb": 840.8,
+   "pct": 82,
+   "aviso": "2026-12-30T16:30:03.591Z"
+  },
+  "archivo": {
+   "nivel": "bien",
+   "mb": 383.3,
+   "pct": 37,
+   "aviso": null
+  },
+  "revisado": "2026-12-30T16:30:03.591Z"
  }
 }

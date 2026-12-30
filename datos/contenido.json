@@ -12696,8 +12696,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T23:16:31.556Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T23:30:31.556Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13765,6 +13765,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "d840c1c9-1505-44ca-9d60-bbf25b393981",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "maca",
+   "text": "Si aprobado ! Va sin música, cierto?",
+   "fileIds": [],
+   "createdAt": "2026-12-30T23:30:31.561Z"
+  },
   {
    "id": "c750bc96-fef0-4ed9-81ed-08ff6d7a76e8",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -19203,6 +19211,16 @@
  ],
  "activity": [
   {
+   "id": "0150e40f-1fcf-4794-88ee-ebd34574d805",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T23:30:31.564Z"
+  },
+  {
    "id": "5f1c7540-927e-4cce-9309-1fd5497610d5",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21808,6 +21826,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "37d6b3e6-05b1-4c91-a965-b63b6a9fa9bd",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Si aprobado ! Va sin música, cierto?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca comentó: Si aprobado ! Va sin música, cierto?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:30:31.565Z"
+  },
   {
    "id": "d8977674-4473-4fce-a13c-9f10fec993e4",
    "to": "maca",
@@ -30496,9 +30529,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-30T23:29:48.261Z",
-   "hasta": "2026-12-30T23:16:31.556Z",
-   "que": "pieza"
+   "at": "2026-12-30T23:30:31.560Z",
+   "hasta": "2026-12-30T23:30:31.556Z",
+   "que": "comentario"
   },
   {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",

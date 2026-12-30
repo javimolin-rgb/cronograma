@@ -13543,8 +13543,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T14:58:45.559Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T15:11:50.752Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13552,6 +13552,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "ef01170d-78fa-4c43-984f-527277a48c26",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "maca",
+   "text": "Cada proyecto que vivimos este año tuvo algo especial: ideas que comenzaron a tomar forma, personas que confiaron en nosotros y un equipo que puso lo mejor de sí para hacerlas realidad.\n\nNos quedamos con todo lo aprendido, los desafíos que nos hicieron crecer y la alegría de ver cómo tantas ideas se transformaron en proyectos concretos.\n\nGracias por acompañarnos y confiar en Neorigen durante este 2026.\n\n¡Vamos por un gran 2027!",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:11:50.757Z"
+  },
   {
    "id": "5a17aedc-8f75-4f3b-b252-a539461aa5b9",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
@@ -18735,6 +18743,16 @@
  ],
  "activity": [
   {
+   "id": "729d5426-a9c1-4c74-aaea-55fcddd9dbfe",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:11:50.760Z"
+  },
+  {
    "id": "30c75a7b-ec9e-4f49-a3f5-4d11b81c9a97",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "postTitle": "Caso real: de la cotización a la entrega",
@@ -20879,6 +20897,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7bbbda3d-e8fa-41ad-a8c7-07e686c7f516",
+   "to": "javi",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "supervision",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Cada proyecto que vivimos este año tuvo algo especial: ideas que comenzaron a to…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Cada proyecto que vivimos este año tuvo algo especial: ideas que comenzaron a to…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T15:11:50.762Z"
+  },
+  {
+   "id": "00b586e8-fa45-4a66-b553-b6d3591cfae9",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: Cada proyecto que vivimos este año tuvo algo especial: ideas que comenzaron a to…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Maca comentó: Cada proyecto que vivimos este año tuvo algo especial: ideas que comenzaron a to…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T15:11:50.761Z"
+  },
   {
    "id": "7613e0b1-cc2a-4afe-b640-52538fa9e563",
    "to": "maca",
@@ -28662,9 +28710,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-30T14:59:50.043Z",
-   "hasta": "2026-12-30T14:58:45.559Z",
-   "que": "pieza"
+   "at": "2026-12-30T15:11:50.757Z",
+   "hasta": "2026-12-30T15:11:50.752Z",
+   "que": "comentario"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

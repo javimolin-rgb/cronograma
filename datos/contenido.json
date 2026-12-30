@@ -11788,8 +11788,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T14:52:24.391Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T15:24:56.375Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -13552,6 +13552,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "60d6191f-c03e-4418-bf09-c7c00bde30aa",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "@Javi en la carpeta MKT Javi / RRSS/ Audios/siesta",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:24:56.385Z"
+  },
   {
    "id": "d8c23776-6043-43df-94e6-a28e221f89a1",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
@@ -18759,6 +18767,16 @@
  ],
  "activity": [
   {
+   "id": "4649aa80-e7f9-4b6f-8d95-78ea59e5b2ed",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:24:56.387Z"
+  },
+  {
    "id": "b356d309-f08b-43d6-a542-efe7b1037b27",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "postTitle": "Caso real: de la cotización a la entrega",
@@ -20933,6 +20951,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "b6abd162-71fb-41e9-adcc-4d4239fc53b2",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "mention",
+   "text": "te mencionó en “La siesta de enero”: @Javi en la carpeta MKT Javi / RRSS/ Audios/siesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca te mencionó: @Javi en la carpeta MKT Javi / RRSS/ Audios/siesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T15:24:56.388Z"
+  },
   {
    "id": "3344bfcf-754c-49b1-96c6-4a15c1c79a1c",
    "to": "javi",
@@ -28791,9 +28824,9 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-30T15:15:22.007Z",
-   "hasta": "2026-12-30T14:52:24.391Z",
-   "que": "pieza"
+   "at": "2026-12-30T15:24:56.383Z",
+   "hasta": "2026-12-30T15:24:56.375Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",

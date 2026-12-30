@@ -12696,8 +12696,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T20:50:56.087Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T20:53:18.996Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13764,6 +13764,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "6e4b1870-b972-4e93-96a5-6fc1ab968421",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "como es carrusel se le pueden poner unicamente las que permite instagram sin derecho",
+   "fileIds": [],
+   "createdAt": "2026-12-30T20:53:18.998Z"
+  },
   {
    "id": "9078d65f-ce78-4df1-88af-22b9be074e6d",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -19178,6 +19186,16 @@
  ],
  "activity": [
   {
+   "id": "6621b0dd-dbfe-4ba7-a7f2-751382348c2d",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T20:53:19.001Z"
+  },
+  {
    "id": "5a9d5eb4-c3ce-48f4-9352-6e0c678f429a",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21743,6 +21761,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "e523af69-7f41-4494-b96d-90405ec9c3c7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: como es carrusel se le pueden poner unicamente las que permite instagram sin der…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Javi comentó: como es carrusel se le pueden poner unicamente las que permite instagram sin der…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T20:53:19.002Z"
+  },
   {
    "id": "0e3bd456-3b9c-416c-a8dd-732aabbb2108",
    "to": "javi",
@@ -30310,9 +30343,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-30T20:52:34.338Z",
-   "hasta": "2026-12-30T20:50:56.087Z",
-   "que": "pieza"
+   "at": "2026-12-30T20:53:18.998Z",
+   "hasta": "2026-12-30T20:53:18.996Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",

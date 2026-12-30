@@ -12571,7 +12571,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T16:37:25.880Z",
+   "updatedAt": "2026-12-30T16:38:40.419Z",
    "updatedBy": "flavio",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -13639,6 +13639,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "bcf665f4-575b-40c1-b67d-a5d53226fdea",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "flavio",
+   "text": "Que ambos trabajadores tengan puesto un arné amarrado al andamio",
+   "fileIds": [
+    "d1fe0a99-8436-401b-8395-99ecac5077b8"
+   ],
+   "createdAt": "2026-12-30T16:38:40.419Z"
+  },
   {
    "id": "3ed63025-46ab-415f-805d-d3ce2c165abb",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -18939,6 +18949,16 @@
  ],
  "activity": [
   {
+   "id": "c33f555b-7990-4591-8a86-f810ac7fbeb5",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T16:38:40.420Z"
+  },
+  {
    "id": "c782fe19-0061-4d5c-87dc-efdb2c32c47c",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21253,6 +21273,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "675bef90-31cf-4078-8786-7505b61bc8f1",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Que ambos trabajadores tengan puesto un arné amarrado al andamio",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Que ambos trabajadores tengan puesto un arné amarrado al andamio",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:38:40.421Z"
+  },
+  {
+   "id": "60ef99f1-0889-45c9-9332-e5d948155ce9",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: Que ambos trabajadores tengan puesto un arné amarrado al andamio",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Que ambos trabajadores tengan puesto un arné amarrado al andamio",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:38:40.421Z"
+  },
   {
    "id": "8483da0e-f3c5-4725-8e88-fb910f185ca4",
    "to": "javi",
@@ -29345,8 +29395,8 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|flavio",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "flavio",
-   "at": "2026-12-30T16:37:25.881Z",
-   "hasta": "2026-12-30T16:37:25.880Z",
+   "at": "2026-12-30T16:38:40.419Z",
+   "hasta": "2026-12-30T16:38:40.419Z",
    "que": "comentario"
   },
   {

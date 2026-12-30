@@ -13420,9 +13420,18 @@
    "id": "b90daca0-48c5-430d-a058-65342ac66cf9",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "author": "flavio",
-   "text": "Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la izquierda  rrss de abajo separando de QR - un poco mas espaciado entre lineas en general",
+   "text": "Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la izquierda  rrss de abajo separando de QR - un poco mas espaciado entre lineas en general - la baranda de la escalera si la puedes dejar negra sería ideal. Gracias",
    "fileIds": [],
-   "createdAt": "2026-12-30T13:30:24.181Z"
+   "createdAt": "2026-12-30T13:30:24.181Z",
+   "versiones": [
+    {
+     "text": "Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la izquierda  rrss de abajo separando de QR - un poco mas espaciado entre lineas en general",
+     "hasta": "2026-12-30T13:31:51.615Z",
+     "by": "flavio"
+    }
+   ],
+   "editedAt": "2026-12-30T13:31:51.615Z",
+   "editedBy": "flavio"
   },
   {
    "id": "7e1766e5-9b17-4f32-8d79-edd325b5c2be",
@@ -18547,6 +18556,16 @@
  ],
  "activity": [
   {
+   "id": "7602955b-6f9a-4533-8aeb-4dd3702c51b2",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "corrigió un comentario",
+   "meta": null,
+   "createdAt": "2026-12-30T13:31:51.616Z"
+  },
+  {
    "id": "59ff81f8-8520-4ce4-b7ee-ca675bb9f7b0",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -20631,6 +20650,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "03a237a3-e154-44aa-a01e-efa7d47087c8",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "corrigió un comentario en “CARTEL HORZINOTAL”: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la i…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Flavio corrigió un comentario: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la i…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T13:31:51.616Z"
+  },
   {
    "id": "bebe3d36-29b3-433c-a551-18060b1b2713",
    "to": "javi",

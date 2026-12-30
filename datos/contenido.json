@@ -13640,6 +13640,14 @@
  ],
  "comments": [
   {
+   "id": "24e0fbc3-3a26-446b-9666-bce2ebb67169",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "flavio",
+   "text": "Habría que sacar las cervezas de las manos y a los niños.. Gracias",
+   "fileIds": [],
+   "createdAt": "2026-12-30T16:34:27.086Z"
+  },
+  {
    "id": "03aa78dd-9068-4252-816f-cb2cc6ff0c93",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "author": "flavio",
@@ -18921,6 +18929,16 @@
  ],
  "activity": [
   {
+   "id": "46c1275f-3568-4fb3-85a1-b9d00b98cfe3",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T16:34:27.089Z"
+  },
+  {
    "id": "1a4979ba-54ce-4515-b8bb-2d2050ae3108",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21215,6 +21233,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "39033436-a97f-496e-bff2-debe408c3498",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Habría que sacar las cervezas de las manos y a los niños.. Gracias",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Habría que sacar las cervezas de las manos y a los niños.. Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:34:27.090Z"
+  },
+  {
+   "id": "a1990165-48ab-4917-8b47-21e52d41dc76",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: Habría que sacar las cervezas de las manos y a los niños.. Gracias",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Habría que sacar las cervezas de las manos y a los niños.. Gracias",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:34:27.089Z"
+  },
   {
    "id": "554293ae-1c8e-4c46-8b38-08756db9d2e1",
    "to": "javi",

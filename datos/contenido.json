@@ -404,7 +404,7 @@
    "date": "2027-02-06",
    "inicio": "2026-12-10",
    "format": "grafica",
-   "status": "aprobado",
+   "status": "publicado",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -642,12 +642,12 @@
     }
    ],
    "checklist": [],
-   "updatedAt": "2026-12-30T17:12:00.943Z",
-   "updatedBy": "flavio",
+   "updatedAt": "2026-12-30T18:54:55.516Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-10T15:22:30.999Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-30T17:12:00.943Z",
-   "publishedAt": null,
+   "statusChangedAt": "2026-12-30T18:54:55.516Z",
+   "publishedAt": "2026-12-30T18:54:55.516Z",
    "artefactos": [],
    "versionesTexto": [
     {
@@ -19081,6 +19081,19 @@
  ],
  "activity": [
   {
+   "id": "75dd00a5-2d43-4dc7-89cf-23ded3163cb3",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Publicado",
+   "meta": {
+    "from": "aprobado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-30T18:54:55.521Z"
+  },
+  {
    "id": "bc551634-7ee9-4121-a564-585b7ca166be",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -21564,6 +21577,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "fb2ce917-dad3-487d-89fc-82433eb2edd8",
+   "to": "maca",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "status",
+   "text": "movió “CARTEL HORZINOTAL” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T18:54:55.525Z"
+  },
+  {
+   "id": "b80f6972-50f4-4abf-96ee-c80d50745b07",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "status",
+   "text": "movió “CARTEL HORZINOTAL” a Publicado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi la movió a Publicado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T18:54:55.524Z"
+  },
   {
    "id": "09642a0f-0cbb-4485-a26b-b192a6048505",
    "to": "javi",

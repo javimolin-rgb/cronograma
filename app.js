@@ -4253,7 +4253,7 @@ function renderEditor() {
   const camps = [...new Set(S.db.posts.map((p) => p.campaign).filter(Boolean))];
   const st = statusOf(d.status);
   const html = `
-  <div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button><h2>${old ? 'Editar pieza' : 'Nueva pieza'}</h2>
+  <div class="ph"><button class="iconbtn" data-act="sheet-close" aria-label="Cerrar">${ic('x')}</button><h2${old && d.title ? ` title="${esc(d.title)}"` : ''}>${old ? esc(d.title || 'Editar pieza') : 'Nueva pieza'}</h2>
     ${old ? `<div class="phacts">${old && store.canWrite && P.length > 1 && ajuste('zumbido') ? `<button class="iconbtn zumb" data-act="zum-abrir" aria-label="Mandar un zumbido" title="Zumbido: aviso urgente">${ic('zap')}</button>` : ''}${(() => { const on = recibeAvisos(S.me.id, old); return `<button class="iconbtn avisos${on ? ' on' : ''}" data-act="ed-avisos" aria-label="${on ? 'Silenciar avisos de esta pieza' : 'Activar avisos de esta pieza'}" title="${on ? 'Recibes avisos de esta pieza' : 'Avisos de esta pieza apagados'}">${ic(on ? 'bell' : 'bellOff')}</button>`; })()}<button class="iconbtn danger" data-act="ed-delete" aria-label="Eliminar">${ic('trash')}</button></div>` : '<span style="width:40px"></span>'}</div>
   <div class="pb" id="pb">
     <input id="e-title" class="title-in" placeholder="Título de la pieza" value="${esc(d.title)}" autocomplete="off">

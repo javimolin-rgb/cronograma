@@ -12903,7 +12903,7 @@
    "date": "2026-12-30",
    "inicio": "2026-12-23",
    "format": "carrusel",
-   "status": "revision",
+   "status": "programado",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -13566,11 +13566,11 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-30T15:52:50.198Z",
+   "updatedAt": "2026-12-30T16:26:34.000Z",
    "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-28T16:45:40.815Z",
+   "statusChangedAt": "2026-12-30T16:26:34.000Z",
    "publishedAt": null
   }
  ],
@@ -18826,6 +18826,19 @@
   }
  ],
  "activity": [
+  {
+   "id": "0b8b5148-967c-4333-9a92-5eb5cbe814e0",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Programado",
+   "meta": {
+    "from": "revision",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-30T16:26:34.000Z"
+  },
   {
    "id": "b5851f18-4cb2-4ce0-a74f-93d173986796",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",

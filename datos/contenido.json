@@ -10638,7 +10638,7 @@
    "spotify": "",
    "campaign": "2. Carruseles informativos",
    "time": "19:00",
-   "date": "2027-01-10",
+   "date": "2027-01-14",
    "inicio": "2026-12-30",
    "format": "carrusel",
    "status": "revision",
@@ -10809,7 +10809,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T17:51:30.740Z",
+   "updatedAt": "2026-12-30T19:27:42.000Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-30T15:09:03.165Z",
    "publishedAt": null
@@ -11668,7 +11668,7 @@
    "spotify": "",
    "campaign": "3. Videos lifestyle",
    "time": "19:00",
-   "date": "2027-01-14",
+   "date": "2027-01-10",
    "inicio": "2026-12-24",
    "format": "reel",
    "status": "programado",
@@ -11884,7 +11884,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T19:11:27.000Z",
+   "updatedAt": "2026-12-30T19:27:42.000Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-30T19:11:27.000Z",
    "publishedAt": null
@@ -19169,6 +19169,32 @@
   }
  ],
  "activity": [
+  {
+   "id": "d360d814-3ee7-43a9-9e45-ede8daa921af",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 10 ene a 14 ene",
+   "meta": {
+    "from": "2027-01-10",
+    "to": "2027-01-14"
+   },
+   "createdAt": "2026-12-30T19:27:42.000Z"
+  },
+  {
+   "id": "2555d978-b2f9-4720-954d-c9b4eb3d797a",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "reschedule",
+   "text": "cambió la fecha de 14 ene a 10 ene",
+   "meta": {
+    "from": "2027-01-14",
+    "to": "2027-01-10"
+   },
+   "createdAt": "2026-12-30T19:27:42.000Z"
+  },
   {
    "id": "5872c02e-8fb9-4f41-92c6-619d36387136",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",

@@ -1,0 +1,126 @@
+# ¿Salió lo que estaba programado?
+# ================================
+# Cinco minutos después de la hora de cada pieza programada para Instagram,
+# revisa si se publicó. Si sí, la marca como publicada sola. Si no, le avisa
+# al celular de quien supervisa, y a nadie más.
+#
+# Por qué hay un trabajo que no hace nada más que esperar: el reloj de GitHub
+# en este repositorio llega tarde —entre 6 y 11 horas en las corridas diarias,
+# medido durante diciembre—, así que pedirle que despierte a las 20:05 no
+# sirve. Lo que sí funciona, probado en producción el 30 de diciembre con los
+# avisos de la mañana, es que la corrida arranque cuando sea y se quede
+# esperando la hora exacta. Durmió 106 minutos y soltó a las 08:00:06.
+#
+# La red de seguridad real no son los horarios de acá abajo sino el disparo
+# por guardado: cada vez que alguien del equipo guarda algo, se vuelve a mirar
+# cuál es la próxima pieza y se deja una corrida esperándola. Y como se cancela
+# la anterior, nunca hay dos esperando lo mismo.
+
+name: Revisar si se publicó
+
+on:
+  # Cada guardado del equipo deja una corrida montando guardia.
+  push:
+    branches: [main]
+    paths: ['datos/contenido.json']
+  # Y por si pasa un día entero sin que nadie guarde nada.
+  schedule:
+    - cron: '13 11 * * *'
+    - cron: '13 16 * * *'
+    - cron: '13 19 * * *'
+    - cron: '13 21 * * *'
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+# Cancelar la anterior es lo correcto acá, al revés que en los avisos: la que
+# está durmiendo tiene datos viejos, y la nueva vuelve a calcular la próxima
+# pieza y duerme lo que le quede. Si la cancelada estaba justo revisando, la
+# nueva ve que la hora ya pasó y revisa al tiro.
+concurrency:
+  group: revisar-publicacion
+  cancel-in-progress: true
+
+jobs:
+  # 1. Esperar hasta cinco minutos después de la próxima pieza.
+  esperar:
+    runs-on: ubuntu-latest
+    # El tope de GitHub son seis horas. El script no espera más de cinco, y acá
+    # queda holgura para el arranque y el apagado.
+    timeout-minutes: 330
+    outputs:
+      seguir: ${{ steps.reloj.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # config.js va en la raíz y entra siempre con el modo cono
+          filter: blob:none
+          sparse-checkout: |
+            datos
+            .github
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - id: reloj
+        run: node .github/scripts/esperar-publicacion.mjs
+
+  # 2. Mirar Instagram, marcar lo que salió y anotar lo que no.
+  revisar:
+    needs: esperar
+    if: needs.esperar.outputs.seguir == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      avisos: ${{ steps.mirar.outputs.avisos }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            datos
+            .github
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Revisar si salió y anotar el resultado
+        id: mirar
+        env:
+          # Si no están, el script lo dice y revisa igual: sin confirmar contra
+          # Instagram, pero avisando de lo que quedó sin marcar.
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          intento=1
+          while [ $intento -le 3 ]; do
+            node .github/scripts/revisar-publicacion.mjs
+            if [ -z "$(git status --porcelain datos/contenido.json)" ]; then
+              echo "no hubo nada que anotar"
+              exit 0
+            fi
+            git add datos/contenido.json
+            # Con [skip ci] porque un commit hecho con el token de GitHub no
+            # dispara otros flujos de todos modos: los avisos los manda el
+            # trabajo de más abajo, llamándolos derecho.
+            git commit -m "Revisión de lo publicado en Instagram [skip ci]"
+            if git push; then exit 0; fi
+            echo "guardaron al mismo tiempo: se reintenta"
+            git fetch origin main
+            git reset --hard origin/main
+            sleep 4
+            intento=$((intento + 1))
+          done
+          echo "::error::No se pudo guardar la revisión después de 3 intentos."
+          exit 1
+
+  # 3. Mandar al celular lo que se haya anotado. Se llama derecho al flujo de
+  #    avisos porque GitHub no deja que un commit del bot dispare otro flujo.
+  #    Si es de noche, el envío lo deja esperando a la mañana, como siempre.
+  avisar:
+    needs: revisar
+    if: needs.revisar.outputs.avisos == 'true'
+    uses: ./.github/workflows/avisos.yml
+    secrets: inherit

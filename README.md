@@ -1135,6 +1135,84 @@ Si en una pieza guardas el **enlace de la publicación de Instagram** (en *Enlac
 
 No hace falta conectar ninguna cuenta ni crear claves: Instagram deja mostrar así cualquier publicación pública. Si el navegador bloquea el contenido de Instagram (pasa con algunos bloqueadores), el bloque queda en blanco y al lado está el enlace para abrirla en Instagram.
 
+## ¿Salió lo que estaba programado?
+
+Cinco minutos después de la hora a la que una pieza quedó programada, el
+cronograma revisa si de verdad se publicó. Si salió, la marca como publicada
+sola. Si no, le llega un aviso al celular **solo a Javi**.
+
+Funciona en dos mitades, y la de abajo anda sola desde ya:
+
+**Sin Instagram (no necesita nada).** Si llegó la hora y la pieza sigue en
+“programado”, avisa. Es la mitad que protege de lo importante: que algo no
+salga y nadie se dé cuenta hasta días después. Como no puede saber si salió,
+también suena cuando la pieza sí se publicó pero nadie la marcó acá. Eso es a
+propósito: más vale una revisada de más que una publicación perdida.
+
+**Con Instagram (hay que conectarlo una vez).** Le pregunta a la cuenta si
+apareció una publicación en la ventana de esa hora. Si apareció, la pieza se
+marca sola, se guarda su enlace y no se molesta a nadie. Si no apareció, el
+aviso sale igual, pero ya no diciendo “quedó sin confirmar” sino “no aparece
+en Instagram”, que es otra cosa.
+
+Para emparejar una publicación con su pieza se usan dos señales: que la hora
+calce (desde 45 minutos antes de lo programado hasta ahora) y que el texto se
+parezca, comparándolo sin tildes, emojis ni mayúsculas. Si en esa ventana hay
+varias publicaciones y ninguna calza por texto, **no adivina**: prefiere avisar
+antes que marcar la pieza equivocada.
+
+Solo mira piezas en estado “programado”. Una en “idea” o “en revisión” con
+fecha puesta es un plan, no un compromiso, y avisar por esas sería ruido.
+
+### Conectar Instagram
+
+Hace falta una sola vez, y lo tiene que hacer Javi porque pide entrar con la
+cuenta. El requisito duro: **la cuenta de Instagram tiene que ser Business o
+Creator y estar vinculada a una página de Facebook**. Con una cuenta personal
+no hay forma; la API oficial sencillamente no la deja consultar.
+
+1. En la app de Instagram, Configuración → Tipo de cuenta: que sea
+   profesional, y vincularla a la página de Facebook de Neorigen.
+2. En <https://developers.facebook.com>, crear una app de tipo Business.
+3. En el explorador de la API, pedir los permisos `instagram_basic`,
+   `pages_show_list` y `pages_read_engagement`, y generar un token.
+4. Con ese token, buscar el identificador de la cuenta:
+   `/me/accounts` da la página, y `/{id-de-la-página}?fields=instagram_business_account`
+   da el número que hay que guardar.
+5. Cambiar el token por uno de larga duración (dura 60 días).
+6. En GitHub → Settings → Secrets and variables → Actions, guardar dos
+   secretos: `IG_TOKEN` con el token y `IG_USER_ID` con ese número.
+
+La documentación de Meta está en
+<https://developers.facebook.com/documentation/instagram-platform/>.
+
+**El token vence a los 60 días.** Cuando eso pase no se rompe nada: la
+revisión sigue corriendo sin Instagram y el aviso llega igual, solo que
+diciendo “no se pudo consultar Instagram para confirmarlo”. O sea que el
+cronograma mismo avisa de que hay que renovarlo. Para renovarlo se repiten los
+pasos 3, 5 y 6.
+
+Mientras no estén los secretos, todo funciona en la mitad de abajo. No hay que
+hacer nada para que eso ocurra.
+
+### Cuándo revisa
+
+El reloj de GitHub en este repositorio llega tarde —entre 6 y 11 horas en las
+corridas diarias, medido durante diciembre—, así que pedirle que despierte a
+las 20:05 no sirve de nada. Lo que se hace es al revés, igual que con los
+avisos de la mañana: la corrida arranca cuando sea, mira cuál es la próxima
+pieza y **se queda dormida hasta su hora exacta**. Probado: duerme los minutos
+que tenga que dormir y despierta en punto.
+
+La red de seguridad de verdad no son los horarios sino el disparo por
+guardado: cada vez que alguien del equipo guarda algo, se deja una corrida
+montando guardia hasta la próxima pieza. Como cada nueva cancela a la
+anterior, nunca hay dos esperando lo mismo.
+
+El límite: un trabajo de GitHub no puede durar más de seis horas, así que la
+espera se corta en cinco. Una pieza programada para dentro de ocho horas no se
+queda esperando desde ya; la toma una pasada posterior.
+
 ## Dónde queda cada cosa
 
 | Qué | Dónde |

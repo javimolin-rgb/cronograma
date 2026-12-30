@@ -11788,7 +11788,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:25:58.081Z",
+   "updatedAt": "2026-12-30T15:26:27.660Z",
    "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
@@ -13552,6 +13552,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "df54e02c-4117-4ab6-b323-2feb97a11194",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "Y porfa sacar el grillo",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:26:27.665Z"
+  },
   {
    "id": "965cb9c3-998f-476f-8e6d-0699eed35cac",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18775,6 +18783,16 @@
  ],
  "activity": [
   {
+   "id": "2ab12403-b3e0-4f40-8cd6-c2b94e7a1300",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:26:27.665Z"
+  },
+  {
    "id": "66b32960-628e-44ee-adcb-efeb0712f3b6",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -20969,6 +20987,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "9baea2da-2aa0-49fd-9319-0909c8e04ec2",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "supervision",
+   "text": "comentó en “La siesta de enero”: Y porfa sacar el grillo",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca comentó: Y porfa sacar el grillo",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T15:26:27.666Z"
+  },
   {
    "id": "a6f47f39-c35a-428f-8fb0-869dbe2a6577",
    "to": "javi",
@@ -28857,8 +28890,8 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-30T15:25:58.083Z",
-   "hasta": "2026-12-30T15:25:58.081Z",
+   "at": "2026-12-30T15:26:27.665Z",
+   "hasta": "2026-12-30T15:26:27.660Z",
    "que": "comentario"
   },
   {

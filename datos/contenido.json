@@ -11332,7 +11332,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-29T21:52:38.000Z",
+   "updatedAt": "2026-12-30T14:52:56.395Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T15:48:59.000Z",
    "publishedAt": null
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "0e97a68e-d9c2-4491-b0ae-67a32e121247",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "author": "javi",
+   "text": "@Maca me avisas si está okay para programar",
+   "fileIds": [],
+   "createdAt": "2026-12-30T14:52:56.402Z"
+  },
   {
    "id": "ff1e7d5b-2b16-4fa1-94b3-8569cdc0822d",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18580,6 +18588,16 @@
  ],
  "activity": [
   {
+   "id": "b97dc50a-37bd-4c7b-b7fe-4c509d8cfae4",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T14:52:56.404Z"
+  },
+  {
    "id": "68fcda45-17de-4a6a-b909-1b61862363eb",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -20704,6 +20722,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d5677cc0-f194-4f30-bb4d-71371c605d34",
+   "to": "maca",
+   "from": "javi",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "mention",
+   "text": "te mencionó en “La mesa larga”: @Maca me avisas si está okay para programar",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Javi te mencionó: @Maca me avisas si está okay para programar",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-30T14:52:56.404Z"
+  },
   {
    "id": "485b24f4-6d0f-4023-9c0d-0679aa746a3b",
    "to": "maca",
@@ -28703,9 +28736,9 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|javi",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "javi",
-   "at": "2026-12-30T14:40:54.900Z",
-   "hasta": "2026-12-29T21:52:38.000Z",
-   "que": "pieza"
+   "at": "2026-12-30T14:52:56.401Z",
+   "hasta": "2026-12-30T14:52:56.395Z",
+   "que": "comentario"
   },
   {
    "id": "549a3272-d695-4f76-9011-a252831ac96c|maca",

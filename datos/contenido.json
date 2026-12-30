@@ -10626,7 +10626,7 @@
    "date": "2027-01-10",
    "inicio": "2026-12-30",
    "format": "carrusel",
-   "status": "idea",
+   "status": "revision",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -10651,16 +10651,152 @@
      "url": "https://drive.google.com/file/d/1ZdH-M7OJOynqq5QUvcI6eiz2GrSa8VOJ/view"
     }
    ],
-   "files": [],
+   "files": [
+    {
+     "id": "e54d1012-6170-47bf-b86c-23067f95e9c6",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-01-portada",
+     "version": 1,
+     "shaOrigen": "c085ebb33447546d72640d9eab509c6ae78508bc",
+     "name": "caso-real-01-portada-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-01-portada-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-01-portada-v1.webp",
+     "sha": "c085ebb33447546d72640d9eab509c6ae78508bc",
+     "type": "image/webp",
+     "size": 401488,
+     "orden": 0
+    },
+    {
+     "id": "60a5376b-136b-48dd-849d-a04d87c42d6f",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-02-el-sueno",
+     "version": 1,
+     "shaOrigen": "b332bd1d0fe932768ff2af4a57dfe1d6baac7a95",
+     "name": "caso-real-02-el-sueno-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-02-el-sueno-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-02-el-sueno-v1.webp",
+     "sha": "b332bd1d0fe932768ff2af4a57dfe1d6baac7a95",
+     "type": "image/webp",
+     "size": 384994,
+     "orden": 1
+    },
+    {
+     "id": "8ff92ab4-5725-4f19-89f9-25ead6df1421",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-03-el-terreno",
+     "version": 1,
+     "shaOrigen": "f948c82b179a2e812af1756bfa1317b270bc52f1",
+     "name": "caso-real-03-el-terreno-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-03-el-terreno-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-03-el-terreno-v1.webp",
+     "sha": "f948c82b179a2e812af1756bfa1317b270bc52f1",
+     "type": "image/webp",
+     "size": 412782,
+     "orden": 2
+    },
+    {
+     "id": "7100ef73-0234-4c20-a1a1-79589163b99a",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-04-por-que-neorigen",
+     "version": 1,
+     "shaOrigen": "8757ba2e38e08dafc2c0939617fe2b981eca6fca",
+     "name": "caso-real-04-por-que-neorigen-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-04-por-que-neorigen-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-04-por-que-neorigen-v1.webp",
+     "sha": "8757ba2e38e08dafc2c0939617fe2b981eca6fca",
+     "type": "image/webp",
+     "size": 48642,
+     "orden": 3
+    },
+    {
+     "id": "e9cc9629-9a99-4e65-b52e-b3e867ac4d16",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-05-el-modelo",
+     "version": 1,
+     "shaOrigen": "d21f298b03847040bc2eda6ba5b47a7945fa4f5f",
+     "name": "caso-real-05-el-modelo-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-05-el-modelo-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-05-el-modelo-v1.webp",
+     "sha": "d21f298b03847040bc2eda6ba5b47a7945fa4f5f",
+     "type": "image/webp",
+     "size": 163104,
+     "orden": 4
+    },
+    {
+     "id": "0b9cafbb-6d72-4320-90c0-a61f5fbfd124",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-06-la-obra",
+     "version": 1,
+     "shaOrigen": "1b9bf5f41122ff4a4e2d2c2f79641e4c6486a6c9",
+     "name": "caso-real-06-la-obra-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-06-la-obra-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-06-la-obra-v1.webp",
+     "sha": "1b9bf5f41122ff4a4e2d2c2f79641e4c6486a6c9",
+     "type": "image/webp",
+     "size": 302090,
+     "orden": 5
+    },
+    {
+     "id": "7b8595d1-67c2-4645-88ad-902eb1db178b",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-07-hoy",
+     "version": 1,
+     "shaOrigen": "492d8be0a186fbe808217ea761aa75062bf553a5",
+     "name": "caso-real-07-hoy-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-07-hoy-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-07-hoy-v1.webp",
+     "sha": "492d8be0a186fbe808217ea761aa75062bf553a5",
+     "type": "image/webp",
+     "size": 201584,
+     "orden": 6
+    },
+    {
+     "id": "c719cc8c-2b93-498f-a9d4-98026bfa3098",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-08-su-rincon",
+     "version": 1,
+     "shaOrigen": "ba0fb0bd5990abfbcd7b42fe089b63b9c7cd4af1",
+     "name": "caso-real-08-su-rincon-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-08-su-rincon-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-08-su-rincon-v1.webp",
+     "sha": "ba0fb0bd5990abfbcd7b42fe089b63b9c7cd4af1",
+     "type": "image/webp",
+     "size": 260048,
+     "orden": 7
+    },
+    {
+     "id": "3ce56fcc-09b0-42ef-90da-30bf0fae51d4",
+     "by": "javi",
+     "at": "2026-12-30T15:09:03.165Z",
+     "base": "caso-real-09-cierre",
+     "version": 1,
+     "shaOrigen": "87a12bbee4a475bcc3001b426af48c17abe7ae5b",
+     "name": "caso-real-09-cierre-v1.webp",
+     "path": "archivos/2.-carruseles-informativos/caso-real-09-cierre-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/2.-carruseles-informativos/caso-real-09-cierre-v1.webp",
+     "sha": "87a12bbee4a475bcc3001b426af48c17abe7ae5b",
+     "type": "image/webp",
+     "size": 269160,
+     "orden": 8
+    }
+   ],
    "checklist": [],
    "artefactos": [],
    "versionesTexto": [],
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-01T18:19:53.000Z",
+   "updatedAt": "2026-12-30T15:09:03.165Z",
    "updatedBy": "javi",
-   "statusChangedAt": "2026-11-18T20:01:28.052Z",
+   "statusChangedAt": "2026-12-30T15:09:03.165Z",
    "publishedAt": null
   },
   {
@@ -13416,6 +13552,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "5a17aedc-8f75-4f3b-b252-a539461aa5b9",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "author": "javi",
+   "text": "@Maca te dejo la propuesta de diseño para que la revises. Los datos entre corchetes faltan porque aún no tenemos cliente. ¿Podría ser la casa de Malalcahuello?",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:09:03.165Z"
+  },
   {
    "id": "0e97a68e-d9c2-4491-b0ae-67a32e121247",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
@@ -18591,6 +18735,16 @@
  ],
  "activity": [
   {
+   "id": "30c75a7b-ec9e-4f49-a3f5-4d11b81c9a97",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:09:03.165Z"
+  },
+  {
    "id": "b97dc50a-37bd-4c7b-b7fe-4c509d8cfae4",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "postTitle": "La mesa larga",
@@ -20725,6 +20879,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "7613e0b1-cc2a-4afe-b640-52538fa9e563",
+   "to": "maca",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "mention",
+   "text": "te mencionó en “Caso real: de la cotización a la entrega”: @Maca te dejo la propuesta de diseño para que la revises. Los datos entre corchetes faltan porque aún no tenemos cliente. ¿Podría ser la casa de Malalcahuello?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi te mencionó: @Maca te dejo la propuesta de diseño para que la revises. Los datos entre corchetes faltan porque aún no tenemos cliente. ¿Podría ser la casa de Malalcahuello?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T15:09:03.165Z"
+  },
   {
    "id": "d0ed4b61-b3f8-4e49-82bb-f48284ea15fd",
    "to": "maca",

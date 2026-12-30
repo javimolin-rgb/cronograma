@@ -11652,8 +11652,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T13:19:48.948Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T13:30:02.895Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "7e1766e5-9b17-4f32-8d79-edd325b5c2be",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "No aún, te aviso. Veremos si hay q empezar a pagar eleven labs  para mejores alternativas.",
+   "fileIds": [],
+   "createdAt": "2026-12-30T13:30:02.897Z"
+  },
   {
    "id": "dcb52b5f-1d59-4454-a975-9b2ab8f9863a",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18531,6 +18539,16 @@
  ],
  "activity": [
   {
+   "id": "2fafb3bb-bea2-4a7e-a6bf-5039f84c7a80",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T13:30:02.899Z"
+  },
+  {
    "id": "4a742190-150b-4d82-8b9f-41487f599daf",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20595,6 +20613,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "9a7d4b05-2600-4861-8b28-5ca621e51bdd",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "supervision",
+   "text": "comentó en “La siesta de enero”: No aún, te aviso. Veremos si hay q empezar a pagar eleven labs  para mejores alt…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca comentó: No aún, te aviso. Veremos si hay q empezar a pagar eleven labs  para mejores alt…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T13:30:02.899Z"
+  },
   {
    "id": "5ee689df-3b7f-4c33-9a95-1cdab9086b6f",
    "to": "flavio",
@@ -28141,9 +28174,9 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-30T13:28:41.078Z",
-   "hasta": "2026-12-30T13:19:48.948Z",
-   "que": "pieza"
+   "at": "2026-12-30T13:30:02.897Z",
+   "hasta": "2026-12-30T13:30:02.895Z",
+   "que": "comentario"
   },
   {
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",

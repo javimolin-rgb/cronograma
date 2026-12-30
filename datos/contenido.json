@@ -20711,13 +20711,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "mention",
    "text": "te mencionó en “La siesta de enero”: @Maca primero revisalas o no? para ver si es necesario",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi te mencionó: @Maca primero revisalas o no? para ver si es necesario",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-30T14:52:24.409Z"
+   "createdAt": "2026-12-30T14:52:24.409Z",
+   "readAt": "2026-12-30T14:52:52.029Z"
   },
   {
    "id": "2d6f3866-4c99-4efa-b2fa-84d51666def4",

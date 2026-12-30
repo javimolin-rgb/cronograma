@@ -20760,13 +20760,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "supervision",
    "text": "comentó en “Un año en Neorigen (fin de año)”: Ahhh! Entonces Le hago ajustes y te lo mando .",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca comentó: Ahhh! Entonces Le hago ajustes y te lo mando .",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-30T14:52:08.173Z"
+   "createdAt": "2026-12-30T14:52:08.173Z",
+   "readAt": "2026-12-30T14:58:34.520Z"
   },
   {
    "id": "02162008-a729-445a-956a-9830a1cf9ff3",

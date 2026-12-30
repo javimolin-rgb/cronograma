@@ -20690,13 +20690,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-30T14:24:36.667Z"
+   "createdAt": "2026-12-30T14:24:36.667Z",
+   "readAt": "2026-12-30T14:50:32.322Z"
   },
   {
    "id": "03a237a3-e154-44aa-a01e-efa7d47087c8",
@@ -20737,13 +20738,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "comment",
    "text": "comentó en “CARTEL HORZINOTAL”: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la iz…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Flavio comentó: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la iz…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-30T13:30:24.183Z"
+   "createdAt": "2026-12-30T13:30:24.183Z",
+   "readAt": "2026-12-30T14:50:32.324Z"
   },
   {
    "id": "9a7d4b05-2600-4861-8b28-5ca621e51bdd",

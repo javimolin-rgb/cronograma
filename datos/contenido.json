@@ -13615,7 +13615,10 @@
    "author": "maca",
    "text": "Este copy @Javi",
    "fileIds": [],
-   "createdAt": "2026-12-30T15:12:42.205Z"
+   "createdAt": "2026-12-30T15:12:42.205Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "ef01170d-78fa-4c43-984f-527277a48c26",
@@ -21032,6 +21035,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "eeb847af-43fc-43ac-b0b8-8e4bed0d569d",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Un año en Neorigen (fin de año)”: Este copy @Javi",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi le puso 👍 a tu comentario: Este copy @Javi",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T15:52:27.835Z"
+  },
   {
    "id": "6830eff9-6dd5-4fdb-89fc-11628495df3b",
    "to": "javi",

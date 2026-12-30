@@ -21345,13 +21345,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Reemplazar la foto eliminada por esta foto",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Flavio comentó: Reemplazar la foto eliminada por esta foto",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T16:45:40.858Z"
+   "createdAt": "2026-12-30T16:45:40.858Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   },
   {
    "id": "57cec4ae-c838-4947-adef-3fee603915f2",
@@ -21375,13 +21376,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Eliminar este slide.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Flavio comentó: Eliminar este slide.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T16:39:58.435Z"
+   "createdAt": "2026-12-30T16:39:58.435Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   },
   {
    "id": "b2d1f30f-f0f8-4e0d-af53-4b0729006c2f",
@@ -21405,13 +21407,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Que ambos trabajadores tengan puesto un arné amarrado al andamio",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Flavio comentó: Que ambos trabajadores tengan puesto un arné amarrado al andamio",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T16:38:40.421Z"
+   "createdAt": "2026-12-30T16:38:40.421Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   },
   {
    "id": "60ef99f1-0889-45c9-9332-e5d948155ce9",
@@ -21435,13 +21438,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta para…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Flavio comentó: Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta para…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T16:37:25.881Z"
+   "createdAt": "2026-12-30T16:37:25.881Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   },
   {
    "id": "38cc2426-96b8-42e1-9855-24c503e4d207",
@@ -21465,13 +21469,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Habría que sacar las cervezas de las manos y a los niños.. Gracias",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Flavio comentó: Habría que sacar las cervezas de las manos y a los niños.. Gracias",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T16:34:27.090Z"
+   "createdAt": "2026-12-30T16:34:27.090Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   },
   {
    "id": "a1990165-48ab-4917-8b47-21e52d41dc76",
@@ -21495,13 +21500,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Adjunto foto tijerales Barroso",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Flavio comentó: Adjunto foto tijerales Barroso",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T16:33:53.226Z"
+   "createdAt": "2026-12-30T16:33:53.226Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   },
   {
    "id": "003c8113-3112-403b-a993-1b4368c969ff",
@@ -28879,12 +28885,13 @@
    "from": "sistema",
    "type": "espacio",
    "text": "el sitio publicado va en 82% de su tope (840.8 MB de 1024.0 MB, quedan 183 MB). En Actions → “Mudar lo viejo al archivo”, modo “todo”, se muda lo que sobra. Todavía hay margen, pero conviene hacerlo ahora.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Cronograma: se está llenando el espacio",
    "body": "el sitio publicado: 82% (840.8 MB)",
-   "createdAt": "2026-12-30T16:30:03.591Z"
+   "createdAt": "2026-12-30T16:30:03.591Z",
+   "readAt": "2026-12-30T16:46:15.830Z"
   }
  ],
  "prefs": [

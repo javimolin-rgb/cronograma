@@ -12696,8 +12696,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T20:53:18.996Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T21:34:05.663Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13764,6 +13764,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "14bf9b6a-1094-4435-934c-897b3044bf13",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "maca",
+   "text": "Ok, la dejamos así entonces. A no ser que tú creas que aporta ponerle música de las q se permiten.",
+   "fileIds": [],
+   "createdAt": "2026-12-30T21:34:05.672Z"
+  },
   {
    "id": "6e4b1870-b972-4e93-96a5-6fc1ab968421",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -19186,6 +19194,16 @@
  ],
  "activity": [
   {
+   "id": "62363fea-f44f-4f5b-8c6a-450d028941fe",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T21:34:05.676Z"
+  },
+  {
    "id": "6621b0dd-dbfe-4ba7-a7f2-751382348c2d",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21761,6 +21779,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "c582e60f-1bce-446a-85ec-a24d3ab3e063",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Ok, la dejamos así entonces. A no ser que tú creas que aporta ponerle música de …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca comentó: Ok, la dejamos así entonces. A no ser que tú creas que aporta ponerle música de …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T21:34:05.678Z"
+  },
   {
    "id": "e523af69-7f41-4494-b96d-90405ec9c3c7",
    "to": "maca",
@@ -30400,9 +30433,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-30T21:29:25.440Z",
-   "hasta": "2026-12-30T20:53:18.996Z",
-   "que": "pieza"
+   "at": "2026-12-30T21:34:05.671Z",
+   "hasta": "2026-12-30T21:34:05.663Z",
+   "que": "comentario"
   },
   {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",

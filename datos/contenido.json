@@ -10809,8 +10809,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T23:46:46.865Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T23:50:30.884Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-30T15:09:03.165Z",
    "publishedAt": null
   },
@@ -13765,6 +13765,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "6622cc8a-2310-48fe-9f5a-db1ff49aeba3",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "author": "maca",
+   "text": "Esa Javi la vemos la otra semana. La reviso durante el finde.",
+   "fileIds": [],
+   "createdAt": "2026-12-30T23:50:30.890Z"
+  },
   {
    "id": "1379cccb-efa2-4f1e-bdb6-7b9cbab83198",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
@@ -19235,6 +19243,16 @@
  ],
  "activity": [
   {
+   "id": "558b9a5b-7335-4d44-8e51-1d3cee683ea4",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T23:50:30.893Z"
+  },
+  {
    "id": "8dad5ca4-aac9-4dcc-a16e-8ceb20f85446",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "postTitle": "Caso real: de la cotización a la entrega",
@@ -21890,6 +21908,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f6a3312b-315f-4332-8104-1279efa4349b",
+   "to": "javi",
+   "from": "maca",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "supervision",
+   "text": "comentó en “Caso real: de la cotización a la entrega”: Esa Javi la vemos la otra semana. La reviso durante el finde.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Maca comentó: Esa Javi la vemos la otra semana. La reviso durante el finde.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T23:50:30.896Z"
+  },
+  {
+   "id": "d3ee9b51-667b-4521-975c-444cd379bb54",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "comment",
+   "text": "comentó en “Caso real: de la cotización a la entrega”: Esa Javi la vemos la otra semana. La reviso durante el finde.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Maca comentó: Esa Javi la vemos la otra semana. La reviso durante el finde.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T23:50:30.895Z"
+  },
   {
    "id": "98b8ae1c-9b26-4b54-a658-cf6298a878b8",
    "to": "flavio",
@@ -30559,9 +30607,9 @@
    "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|maca",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "person": "maca",
-   "at": "2026-12-30T23:47:38.848Z",
-   "hasta": "2026-12-30T23:46:46.865Z",
-   "que": "pieza"
+   "at": "2026-12-30T23:50:30.888Z",
+   "hasta": "2026-12-30T23:50:30.884Z",
+   "que": "comentario"
   },
   {
    "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|javi",

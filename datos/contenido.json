@@ -21471,13 +21471,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "status",
    "text": "movió “La mesa larga” a Aprobado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "La mesa larga",
    "body": "Flavio la movió a Aprobado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-30T17:11:47.472Z"
+   "createdAt": "2026-12-30T17:11:47.472Z",
+   "readAt": "2026-12-30T17:13:19.479Z"
   },
   {
    "id": "8adef042-e2c1-41b3-ace4-c62bf7e82981",
@@ -29717,8 +29718,8 @@
    "id": "22ba5b64-b19b-4472-95f1-79b70966fa28|maca",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "person": "maca",
-   "at": "2026-12-30T17:07:20.437Z",
-   "hasta": "2026-12-30T16:29:48.000Z",
+   "at": "2026-12-30T17:13:19.483Z",
+   "hasta": "2026-12-30T17:11:47.471Z",
    "que": "pieza"
   },
   {

@@ -1186,6 +1186,14 @@ no hay forma; la API oficial sencillamente no la deja consultar.
 La documentación de Meta está en
 <https://developers.facebook.com/documentation/instagram-platform/>.
 
+Para comprobar que quedó bien sin esperar a que haya una pieza vencida: en
+GitHub → Actions → “Revisar si se publicó” → **Run workflow**, marcando la
+casilla *Solo probar la conexión con Instagram*. No toca nada; solo intenta
+leer la cuenta y dice si funcionó, listando las últimas publicaciones. Si
+falla, la corrida sale en rojo y el error dice qué revisar: el token vencido
+o mal copiado, o el identificador equivocado (es el número de la cuenta de
+Instagram, no el de la página de Facebook, que es el error más común).
+
 **El token vence a los 60 días.** Cuando eso pase no se rompe nada: la
 revisión sigue corriendo sin Instagram y el aviso llega igual, solo que
 diciendo “no se pudo consultar Instagram para confirmarlo”. O sea que el

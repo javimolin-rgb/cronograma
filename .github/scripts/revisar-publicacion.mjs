@@ -116,6 +116,34 @@ export function calzar(media, pieza, momento, ahora) {
   return null;   // varias y ninguna calza por texto: mejor no adivinar
 }
 
+/* ---------- probar la conexión, sin tocar nada ----------
+   Para comprobar de una que el token y el identificador quedaron bien, sin
+   esperar a que haya una pieza vencida y sin escribir en los datos. */
+export async function probarConexion() {
+  const token = (process.env.IG_TOKEN || '').trim();
+  const usuario = (process.env.IG_USER_ID || '').trim();
+  if (!token || !usuario) {
+    console.log('::error::Faltan los secretos. IG_TOKEN ' + (token ? 'está' : 'NO está')
+      + ' e IG_USER_ID ' + (usuario ? 'está' : 'NO está') + '. Se guardan en Settings → Secrets and variables → Actions.');
+    process.exit(1);
+  }
+  let media;
+  try {
+    media = await mediaDeInstagram(token, usuario);
+  } catch (e) {
+    console.log(`::error::La conexión con Instagram NO funciona: ${e.message}`);
+    if (/190|expired|validating/i.test(e.message)) console.log('Eso suele ser el token vencido o mal copiado: hay que generarlo de nuevo.');
+    if (/does not exist|Unsupported|nonexisting/i.test(e.message)) console.log('Eso suele ser el IG_USER_ID equivocado: tiene que ser el número de la cuenta de Instagram, no el de la página de Facebook.');
+    process.exit(1);
+  }
+  console.log(`La conexión con Instagram FUNCIONA. La cuenta devolvió ${media.length} publicaciones.`);
+  for (const m of media.slice(0, 5)) {
+    const t = (m.timestamp || '').slice(0, 16).replace('T', ' ');
+    console.log(`  ${t} · ${String(m.caption || '(sin texto)').replace(/\s+/g, ' ').slice(0, 60)}`);
+  }
+  console.log('Con esto, las piezas programadas se van a marcar solas cuando aparezcan acá.');
+}
+
 /* ---------- el trabajo ----------
    Va dentro de una función y se llama solo cuando este archivo es el que se
    ejecuta, para poder importar los cálculos de arriba desde las pruebas sin
@@ -223,4 +251,7 @@ if (process.env.GITHUB_OUTPUT) {
 return { marcadas, avisos, yaAvisadas, revisadas: vencidas.length };
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] || '').href) await revisar();
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
+  if (process.argv.includes('--probar')) await probarConexion();
+  else await revisar();
+}

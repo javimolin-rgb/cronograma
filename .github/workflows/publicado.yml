@@ -30,6 +30,11 @@ on:
     - cron: '13 19 * * *'
     - cron: '13 21 * * *'
   workflow_dispatch:
+    inputs:
+      probar:
+        description: 'Solo probar la conexión con Instagram (no toca nada)'
+        type: boolean
+        default: false
   workflow_call:
 
 permissions:
@@ -44,8 +49,28 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # 0. Probar que el token y el identificador quedaron bien. Solo corre cuando
+  #    se pide a mano con la casilla marcada; no escribe nada.
+  probar:
+    if: inputs.probar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: .github
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node .github/scripts/revisar-publicacion.mjs --probar
+
   # 1. Esperar hasta cinco minutos después de la próxima pieza.
   esperar:
+    if: ${{ !inputs.probar }}
     runs-on: ubuntu-latest
     # El tope de GitHub son seis horas. El script no espera más de cinco, y acá
     # queda holgura para el arranque y el apagado.

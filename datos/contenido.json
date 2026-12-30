@@ -13658,9 +13658,18 @@
    "id": "c7738e52-e396-403f-b94a-d2a1fe98b746",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "author": "maca",
-   "text": "En Chile, cuando se completa la estructura principal de una casa",
+   "text": "Modificar por estas palabras en la frase: \nEn Chile, cuando se completa la estructura principal de una casa, se celebra: son los tijerales.",
    "fileIds": [],
-   "createdAt": "2026-12-30T17:04:35.250Z"
+   "createdAt": "2026-12-30T17:04:35.250Z",
+   "versiones": [
+    {
+     "text": "En Chile, cuando se completa la estructura principal de una casa",
+     "hasta": "2026-12-30T17:06:10.439Z",
+     "by": "maca"
+    }
+   ],
+   "editedAt": "2026-12-30T17:06:10.440Z",
+   "editedBy": "maca"
   },
   {
    "id": "f5b45dc0-acb1-48fe-9382-e862e30ca841",
@@ -18992,6 +19001,16 @@
  ],
  "activity": [
   {
+   "id": "45a650ce-d4b9-4a47-88a5-ac2641844400",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "corrigió un comentario",
+   "meta": null,
+   "createdAt": "2026-12-30T17:06:10.442Z"
+  },
+  {
    "id": "5e93e35e-115d-491d-b75e-24220a88a6ca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21356,6 +21375,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8e0bdc62-9702-40ba-83d2-1b20d048e923",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "corrigió un comentario en “Imágenes Tejeral”: Modificar por estas palabras en la frase: En Chile, cuando se completa la estru…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca corrigió un comentario: Modificar por estas palabras en la frase: En Chile, cuando se completa la estru…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T17:06:10.444Z"
+  },
   {
    "id": "a1c8a1d1-70ce-4230-973d-aabc844bd1c9",
    "to": "javi",

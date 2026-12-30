@@ -21833,13 +21833,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Si aprobado ! Va sin música, cierto?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Maca comentó: Si aprobado ! Va sin música, cierto?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T23:30:31.565Z"
+   "createdAt": "2026-12-30T23:30:31.565Z",
+   "readAt": "2026-12-30T23:35:35.306Z"
   },
   {
    "id": "d8977674-4473-4fce-a13c-9f10fec993e4",

@@ -11161,7 +11161,7 @@
    "date": "2027-01-03",
    "inicio": "2026-12-23",
    "format": "reel",
-   "status": "revision",
+   "status": "aprobado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11515,9 +11515,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T16:29:48.000Z",
-   "updatedBy": "javi",
-   "statusChangedAt": "2026-12-28T15:48:59.000Z",
+   "updatedAt": "2026-12-30T17:11:47.471Z",
+   "updatedBy": "flavio",
+   "statusChangedAt": "2026-12-30T17:11:47.471Z",
    "publishedAt": null
   },
   {
@@ -19009,6 +19009,19 @@
  ],
  "activity": [
   {
+   "id": "fbd4ef20-432a-41ca-a369-6ca6810079f0",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "flavio",
+   "type": "status",
+   "text": "movió de En revisión a Aprobado",
+   "meta": {
+    "from": "revision",
+    "to": "aprobado"
+   },
+   "createdAt": "2026-12-30T17:11:47.472Z"
+  },
+  {
    "id": "1dac94f3-6876-411e-8209-cded3012732f",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -21393,6 +21406,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "0851d070-3c02-485f-8530-87a618580512",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "supervision",
+   "text": "en “La mesa larga”: la movió a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La mesa larga",
+   "body": "Flavio la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-30T17:11:47.472Z"
+  },
+  {
+   "id": "9a6425fa-0c06-483d-a57a-e4534859c93e",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "type": "status",
+   "text": "movió “La mesa larga” a Aprobado",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "La mesa larga",
+   "body": "Flavio la movió a Aprobado",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "createdAt": "2026-12-30T17:11:47.472Z"
+  },
   {
    "id": "8adef042-e2c1-41b3-ace4-c62bf7e82981",
    "to": "javi",

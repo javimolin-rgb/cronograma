@@ -21055,13 +21055,14 @@
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
    "type": "supervision",
    "text": "comentó en “La mesa larga”: Te subimos otra alternativa de voz",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La mesa larga",
    "body": "Maca comentó: Te subimos otra alternativa de voz",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=22ba5b64-b19b-4472-95f1-79b70966fa28",
-   "createdAt": "2026-12-30T16:23:57.503Z"
+   "createdAt": "2026-12-30T16:23:57.503Z",
+   "readAt": "2026-12-30T16:26:22.677Z"
   },
   {
    "id": "48dc662a-5a77-4bd8-9800-aad7a912c1cd",
@@ -21070,13 +21071,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "supervision",
    "text": "comentó en “La siesta de enero”: Modificar a : Una pausa en pleno verano",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Maca comentó: Modificar a : Una pausa en pleno verano",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-30T16:22:08.698Z"
+   "createdAt": "2026-12-30T16:22:08.698Z",
+   "readAt": "2026-12-30T16:26:22.677Z"
   },
   {
    "id": "8b6246aa-b278-4a98-8e81-0b3a9f8bf5e9",

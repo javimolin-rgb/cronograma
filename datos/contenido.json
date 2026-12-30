@@ -10809,8 +10809,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:13:38.601Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T17:51:30.740Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-30T15:09:03.165Z",
    "publishedAt": null
   },
@@ -13882,7 +13882,10 @@
    "author": "maca",
    "text": "No alcanzo a verla durante la mañana. Trataré en la tarde.",
    "fileIds": [],
-   "createdAt": "2026-12-30T15:13:38.603Z"
+   "createdAt": "2026-12-30T15:13:38.603Z",
+   "reacciones": {
+    "javi": "up"
+   }
   },
   {
    "id": "d44464ea-64ab-4975-b895-e7ca24f8b5e2",
@@ -21520,6 +21523,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a4172578-7e4f-4cb7-89b6-a6fcc4fd6d7e",
+   "to": "maca",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "reaccion",
+   "text": "le puso 👍 a tu comentario en “Caso real: de la cotización a la entrega”: No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi le puso 👍 a tu comentario: No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T17:51:28.725Z"
+  },
   {
    "id": "711805bc-58ba-4fd6-8ef7-c46b2136b351",
    "to": "maca",

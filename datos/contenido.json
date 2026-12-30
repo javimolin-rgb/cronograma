@@ -12550,14 +12550,29 @@
      "size": 45428,
      "orden": 1005,
      "extra": true
+    },
+    {
+     "id": "6cc08342-31c1-49a0-8518-84080963304c",
+     "by": "flavio",
+     "at": "2026-12-30T16:33:23.795Z",
+     "base": "img_20260206_145024",
+     "version": 1,
+     "shaOrigen": "d560ee32c99f693eabf329f279baa8b5ab738217",
+     "name": "img_20260206_145024-v1.webp",
+     "path": "archivos/4.-imagenes/img_20260206_145024-v1.webp",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/img_20260206_145024-v1.webp",
+     "sha": "10427ad867fb0201c930237fbee3e5f94d4e9482",
+     "type": "image/webp",
+     "size": 270818,
+     "extra": true
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-29T21:55:06.424Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T16:33:23.795Z",
+   "updatedBy": "flavio",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -18895,6 +18910,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "9761a04d-6e72-4814-a38a-7b12b5c8e44a",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "flavio",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-30T16:33:23.795Z"
+  },
   {
    "id": "c61edff9-118e-4de0-913a-6109b5e44d22",
    "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",

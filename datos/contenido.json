@@ -11671,7 +11671,7 @@
    "date": "2027-01-14",
    "inicio": "2026-12-24",
    "format": "reel",
-   "status": "revision",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11884,9 +11884,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T18:13:33.853Z",
-   "updatedBy": "maca",
-   "statusChangedAt": "2026-12-28T19:18:07.000Z",
+   "updatedAt": "2026-12-30T19:11:27.000Z",
+   "updatedBy": "javi",
+   "statusChangedAt": "2026-12-30T19:11:27.000Z",
    "publishedAt": null
   },
   {
@@ -19169,6 +19169,19 @@
   }
  ],
  "activity": [
+  {
+   "id": "5872c02e-8fb9-4f41-92c6-619d36387136",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de En revisión a Programado",
+   "meta": {
+    "from": "revision",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-30T19:11:27.000Z"
+  },
   {
    "id": "14af57d4-9dba-49d9-a7dd-995421929daa",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",

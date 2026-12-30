@@ -3851,6 +3851,49 @@
    "text": "comentó",
    "meta": null,
    "createdAt": "2026-12-18T00:47:06.508Z"
+  },
+  {
+   "id": "71b83001-eabc-4722-b9f5-fdf7787c0a4d",
+   "postId": "bb42e33d-36ab-4a0d-a913-b8b5185b775f",
+   "postTitle": "Casa Coihue",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Programado a Publicado",
+   "meta": {
+    "from": "programado",
+    "to": "publicado"
+   },
+   "createdAt": "2026-12-20T15:07:59.152Z"
+  },
+  {
+   "id": "fc23c9a0-b389-467d-88ce-db57aa0f6310",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "postTitle": "Una casa entre los árboles (fotos Roblería)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-20T15:17:50.409Z"
+  },
+  {
+   "id": "eb1f96af-3e41-4eee-8224-f21830546fa0",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó archivos",
+   "meta": null,
+   "createdAt": "2026-12-20T15:34:20.574Z"
+  },
+  {
+   "id": "55992b0a-b10c-4a0c-98ce-83f5d05241b6",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "postTitle": "Casa Ciprés",
+   "actor": "javi",
+   "type": "review",
+   "text": "pidió revisión a Flavio y Maca",
+   "meta": null,
+   "createdAt": "2026-12-20T15:34:20.577Z"
   }
  ],
  "notifications": [
@@ -8390,6 +8433,22 @@
    "readAt": "2026-12-14T21:19:21.370Z"
   },
   {
+   "id": "3bc731c0-6d32-41d5-8c65-d18c6f592b43",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Voy a darle una vuelta para proponerte ideas. Pero estos textos no van. Necesita…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-14T20:44:29.872Z",
+   "readAt": "2026-12-30T13:31:31.742Z"
+  },
+  {
    "id": "28753761-1509-4c37-b226-b96801a8c845",
    "to": "maca",
    "from": "javi",
@@ -8726,6 +8785,38 @@
    "readAt": "2026-12-15T14:57:18.201Z"
   },
   {
+   "id": "b4f1b9e9-582a-462b-98ba-216edbeaa196",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: @Javi te comparto un prototipo de cartel, Como referencia. Hay que  Modificar co…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-15T13:33:40.129Z",
+   "readAt": "2026-12-30T13:31:31.742Z"
+  },
+  {
+   "id": "c9c84e83-5cdb-4984-865e-cdedd5dff490",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Sobre esto trabajemos",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Sobre esto trabajemos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-15T13:36:55.258Z",
+   "readAt": "2026-12-30T13:31:31.742Z"
+  },
+  {
    "id": "edc01356-a26a-485f-b5c1-a3d2958edb76",
    "to": "javi",
    "from": "maca",
@@ -8998,6 +9089,22 @@
    "readAt": "2026-12-15T15:17:39.062Z"
   },
   {
+   "id": "c01afaaa-0563-4873-95b2-acd7f97d5f24",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "update",
+   "text": "editó “CARTEL HORZINOTAL” (archivos)",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi editó archivos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T00:58:32.729Z",
+   "readAt": "2026-12-30T13:31:31.742Z"
+  },
+  {
    "id": "cfce112f-ec96-4236-9601-a5e17e2b1236",
    "to": "maca",
    "from": "javi",
@@ -9028,6 +9135,38 @@
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "createdAt": "2026-12-16T00:58:32.730Z",
    "readAt": "2026-12-16T14:45:30.000Z"
+  },
+  {
+   "id": "76276343-2810-4d09-8885-a4db98528f97",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "review",
+   "text": "subió 2 archivos en “CARTEL HORZINOTAL” para revisar: subidas dos alternativas con los ultimos cambios",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Javi te pide revisar: subidas dos alternativas con los ultimos cambios",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T00:58:32.730Z",
+   "readAt": "2026-12-30T13:31:31.742Z"
+  },
+  {
+   "id": "5048c54d-f19b-41bd-af00-7d4581ad8d3c",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "read": true,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Maca comentó: Gracias Javi. Los revisamos con Flavio y te cuento.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-16T14:52:13.018Z",
+   "readAt": "2026-12-30T13:31:31.742Z"
   },
   {
    "id": "66eab319-278f-4c3a-bf40-b12b4d2b6621",
@@ -9525,6 +9664,38 @@
    "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
    "createdAt": "2026-12-18T00:47:06.509Z",
    "readAt": "2026-12-20T15:08:02.565Z"
+  },
+  {
+   "id": "3cd447bf-643b-4596-a425-74b271ab6a88",
+   "to": "maca",
+   "from": "javi",
+   "postId": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "type": "mention",
+   "text": "te mencionó en “Una casa entre los árboles (fotos Roblería)”: @Maca Ajustes subidos",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Una casa entre los árboles (fotos Roblería)",
+   "body": "Javi te mencionó: @Maca Ajustes subidos",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b",
+   "createdAt": "2026-12-20T15:17:50.410Z",
+   "readAt": "2026-12-21T14:24:47.770Z"
+  },
+  {
+   "id": "7b643ae8-075c-4704-ab21-233babb95aef",
+   "to": "maca",
+   "from": "javi",
+   "postId": "323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "type": "review",
+   "text": "subió 1 archivo en “Casa Ciprés” para revisar: video con actualización subida",
+   "read": true,
+   "inApp": true,
+   "push": true,
+   "title": "Casa Ciprés",
+   "body": "Javi te pide revisar: video con actualización subida",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=323a4823-a2d6-4dcf-ba09-8d0f60536507",
+   "createdAt": "2026-12-20T15:34:20.575Z",
+   "readAt": "2026-12-21T14:24:47.770Z"
   }
  ]
 }

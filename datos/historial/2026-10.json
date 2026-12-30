@@ -862,6 +862,22 @@
    "text": "@Javi  lo vimos con la Maca y nos gusta sin audio y sin subtítulos, dejar solamente una buena música, la gráfica se explica sola! Muchas gracias!",
    "fileIds": [],
    "createdAt": "2026-10-29T22:47:23.970Z"
+  },
+  {
+   "id": "bea30cfc-26f4-4863-933f-e2ea26ec540b",
+   "postId": "aa409560-033d-4424-b548-ce59905530cd",
+   "author": "javi",
+   "text": "Texto descriptivo y video actualizados",
+   "createdAt": "2026-10-30T18:17:46.369Z",
+   "versiones": [
+    {
+     "text": "Texto descriptivo",
+     "hasta": "2026-10-30T18:18:15.712Z",
+     "by": "javi"
+    }
+   ],
+   "editedAt": "2026-10-30T18:18:15.712Z",
+   "editedBy": "javi"
   }
  ],
  "activity": [

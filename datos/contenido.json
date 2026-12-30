@@ -21614,13 +21614,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "supervision",
    "text": "comentó en “La siesta de enero”: Gracias! Aprobado😘",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Maca comentó: Gracias! Aprobado😘",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-30T18:13:33.868Z"
+   "createdAt": "2026-12-30T18:13:33.868Z",
+   "readAt": "2026-12-30T18:54:58.095Z"
   },
   {
    "id": "a4172578-7e4f-4cb7-89b6-a6fcc4fd6d7e",
@@ -30248,8 +30249,8 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|javi",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "javi",
-   "at": "2026-12-30T17:41:59.540Z",
-   "hasta": "2026-12-30T17:14:38.781Z",
+   "at": "2026-12-30T18:54:59.710Z",
+   "hasta": "2026-12-30T18:13:33.853Z",
    "que": "pieza"
   },
   {

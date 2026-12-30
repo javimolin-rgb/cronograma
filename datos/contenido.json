@@ -21913,14 +21913,15 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "mention",
    "text": "te mencionó en “Caso real: de la cotización a la entrega”: @Maca me avisas",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Javi te mencionó: @Maca me avisas",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "createdAt": "2026-12-30T23:46:46.874Z",
-   "espera": false
+   "espera": false,
+   "readAt": "2026-12-30T23:47:37.455Z"
   },
   {
    "id": "04b8d551-c595-4525-9764-9473145b5ef7",

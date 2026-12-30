@@ -21861,7 +21861,7 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "zumbido",
    "text": "te mandó un zumbido en “Caso real: de la cotización a la entrega”: está esperando tu respuesta",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "urgente": true,
@@ -21869,7 +21869,8 @@
    "body": "Javi está esperando tu respuesta",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "createdAt": "2026-12-30T23:37:19.649Z",
-   "espera": false
+   "espera": false,
+   "readAt": "2026-12-30T23:38:58.431Z"
   },
   {
    "id": "3c067676-f9da-4686-be1a-569a16c93bfa",
@@ -21878,14 +21879,15 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "comment",
    "text": "comentó en “Imágenes Tejeral”: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Imágenes Tejeral",
    "body": "Javi comentó: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
    "createdAt": "2026-12-30T23:36:55.739Z",
-   "espera": false
+   "espera": false,
+   "readAt": "2026-12-30T23:38:58.432Z"
   },
   {
    "id": "5dacfbfe-2490-4bd1-9dd0-4e4f34957adf",
@@ -21894,14 +21896,15 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "mention",
    "text": "te mencionó en “Imágenes Tejeral”: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Javi te mencionó: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
    "createdAt": "2026-12-30T23:36:55.739Z",
-   "espera": false
+   "espera": false,
+   "readAt": "2026-12-30T23:38:58.432Z"
   },
   {
    "id": "37d6b3e6-05b1-4c91-a965-b63b6a9fa9bd",

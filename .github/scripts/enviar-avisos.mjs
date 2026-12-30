@@ -111,7 +111,13 @@ function unaPorAparato(lista) {
   return [...sinAparato, ...porAparato.values()];
 }
 
-let enviados = 0, fallidos = 0, procesados = 0, repetidas = 0;
+/* Qué avisos ya le llegaron a ALGÚN aparato. Se calcula una sola vez, antes de
+   empezar: si se recalculara sobre la marcha, marcar uno arrastraría al
+   siguiente. */
+const yaLlegoAAlguno = new Set();
+for (const k of hechos) { const i = k.indexOf('|'); if (i > 0) yaLlegoAAlguno.add(k.slice(0, i)); }
+
+let enviados = 0, fallidos = 0, procesados = 0, repetidas = 0, ahorrados = 0;
 
 // Lo que se va entregando en esta pasada. Se escribe en disco después de CADA
 // entrega, no al final: si esto se corta por la mitad, lo que ya salió queda
@@ -125,14 +131,38 @@ const apuntar = (clave) => { hechos.add(clave); mandados.push(clave); guardarAho
 
 for (const n of candidatos) {
   const todas = subs.filter((s) => s.person === n.to && s.sub && !muertos.has(s.id));
-  const vivas = unaPorAparato(todas);
-  if (!vivas.length) {
+  const porAparato = unaPorAparato(todas);
+  if (!porAparato.length) {
     // No hay dónde entregarlo. Se da por terminado para no repetir este mismo
     // aviso en cada pasada durante tres días.
     console.log(`Aviso para ${n.to}: no tiene ningún celular con notificaciones activas.`);
     apuntar(n.id);
     continue;
   }
+  /* UN APARATO RECIÉN INSCRITO NO RECIBE LA COLA DE LOS DÍAS ANTERIORES.
+     El 30 de diciembre Javi reinstaló la app en su iPhone a las 11:23 y
+     veintidós segundos después le cayeron de golpe los 64 avisos de los tres
+     días previos, incluido uno de Maca del 28. Pasaba porque lo entregado se
+     anota por par aviso|suscripción, y para una suscripción nueva no hay
+     ninguna anotación: todo parecía sin entregar.
+     La excepción importa: si el aviso no le llegó a NINGÚN aparato suyo,
+     entonces sí está pendiente de verdad y el aparato nuevo tiene que
+     recibirlo. Es el caso de lo que queda esperando de la noche.
+     Lo de antes no se saltea y ya: se anota como entregado. Si solo se
+     salteara, cada pasada de los tres días siguientes volvería a mirarlo y a
+     informar lo mismo. Anotándolo, se resuelve una vez y se acabó. */
+  const alDia = [], deAntes = [];
+  for (const s of porAparato) {
+    const masNuevaQueElAviso = s.createdAt && n.createdAt && String(s.createdAt) > String(n.createdAt);
+    (masNuevaQueElAviso && yaLlegoAAlguno.has(n.id) ? deAntes : alDia).push(s);
+  }
+  for (const s of deAntes) {
+    if (yaLoTiene(n.id, s.id)) continue;
+    apuntar(n.id + '|' + s.id);     // se da por entregado sin mandarlo
+    ahorrados++;
+  }
+
+  const vivas = alDia;
   const faltan = vivas.filter((s) => !yaLoTiene(n.id, s.id));
   if (!faltan.length) continue;        // todos sus aparatos ya lo tienen
   if (puedeEsperar(n)) { esperan.push(n); continue; }   // de noche: sale en la mañana
@@ -198,6 +228,7 @@ if (esperan.length) {
 const lista = [...hechos].slice(-MAX_REGISTRO);
 fs.writeFileSync(REGISTRO, JSON.stringify({ enviados: lista, muertos: [...muertos].slice(-200) }, null, 1) + '\n');
 console.log(`Avisos procesados: ${procesados} · notificaciones enviadas: ${enviados} · fallidas: ${fallidos} · suscripciones vencidas: ${muertos.size}`);
+if (ahorrados) console.log(`Se dieron por entregados ${ahorrados} aviso${ahorrados === 1 ? '' : 's'} viejo${ahorrados === 1 ? '' : 's'} a un aparato que se inscribió después: no se le manda la cola de los días anteriores, solo lo que pase de ahora en adelante.`);
 if (repetidas) console.log(`Se saltaron ${repetidas} entrega${repetidas === 1 ? '' : 's'} a un aparato que ya tenía otra suscripción más nueva: así no llega el mismo aviso dos veces al mismo teléfono.`);
 
 const h = horaEnChile(new Date());

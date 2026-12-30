@@ -13655,6 +13655,16 @@
  ],
  "comments": [
   {
+   "id": "f5b45dc0-acb1-48fe-9382-e862e30ca841",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "flavio",
+   "text": "Reemplazar la foto eliminada por esta foto",
+   "fileIds": [
+    "4339782b-2043-4812-9eca-a82c58b39a4e"
+   ],
+   "createdAt": "2026-12-30T16:45:40.855Z"
+  },
+  {
    "id": "2c2f3b39-4394-4093-9f71-69e3aae60253",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "author": "flavio",
@@ -18974,6 +18984,16 @@
  ],
  "activity": [
   {
+   "id": "f823c819-e6f7-4bf7-9aca-d6e512c0850f",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T16:45:40.858Z"
+  },
+  {
    "id": "4ee38cf5-fe74-4d92-ab1e-ba5adb1c3cea",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21318,6 +21338,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "39ab799e-5a84-49be-be29-c5a74fb3c59b",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Reemplazar la foto eliminada por esta foto",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Reemplazar la foto eliminada por esta foto",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:45:40.858Z"
+  },
+  {
+   "id": "57cec4ae-c838-4947-adef-3fee603915f2",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: Reemplazar la foto eliminada por esta foto",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Reemplazar la foto eliminada por esta foto",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:45:40.858Z"
+  },
   {
    "id": "efc74486-a6d5-4913-991b-e32783250df6",
    "to": "javi",
@@ -29470,8 +29520,8 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|flavio",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "flavio",
-   "at": "2026-12-30T16:39:58.433Z",
-   "hasta": "2026-12-30T16:39:58.432Z",
+   "at": "2026-12-30T16:45:40.855Z",
+   "hasta": "2026-12-30T16:45:09.592Z",
    "que": "comentario"
   },
   {

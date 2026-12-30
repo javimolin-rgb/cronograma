@@ -10809,7 +10809,7 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T23:37:21.269Z",
+   "updatedAt": "2026-12-30T23:46:46.865Z",
    "updatedBy": "javi",
    "statusChangedAt": "2026-12-30T15:09:03.165Z",
    "publishedAt": null
@@ -13765,6 +13765,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "1379cccb-efa2-4f1e-bdb6-7b9cbab83198",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "author": "javi",
+   "text": "@Maca me avisas",
+   "fileIds": [],
+   "createdAt": "2026-12-30T23:46:46.869Z"
+  },
   {
    "id": "6543d098-69ae-4bb9-80ab-819722d2ede8",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -19227,6 +19235,16 @@
  ],
  "activity": [
   {
+   "id": "8dad5ca4-aac9-4dcc-a16e-8ceb20f85446",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T23:46:46.872Z"
+  },
+  {
    "id": "c77d1791-258f-4d3a-bb8a-ddee5845f08f",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21872,6 +21890,38 @@
   }
  ],
  "notifications": [
+  {
+   "id": "98b8ae1c-9b26-4b54-a658-cf6298a878b8",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "comment",
+   "text": "comentó en “Caso real: de la cotización a la entrega”: @Maca me avisas",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi comentó: @Maca me avisas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T23:46:46.874Z",
+   "espera": false
+  },
+  {
+   "id": "91495b4d-a741-4367-855f-3759cf581799",
+   "to": "maca",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "mention",
+   "text": "te mencionó en “Caso real: de la cotización a la entrega”: @Maca me avisas",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi te mencionó: @Maca me avisas",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T23:46:46.874Z",
+   "espera": false
+  },
   {
    "id": "04b8d551-c595-4525-9764-9473145b5ef7",
    "to": "javi",
@@ -30516,9 +30566,9 @@
    "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|javi",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "person": "javi",
-   "at": "2026-12-30T23:46:36.234Z",
-   "hasta": "2026-12-30T23:37:21.269Z",
-   "que": "pieza"
+   "at": "2026-12-30T23:46:46.868Z",
+   "hasta": "2026-12-30T23:46:46.865Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|flavio",

@@ -20732,13 +20732,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Un año en Neorigen (fin de año)”: Ahhh! Entonces Le hago ajustes y te lo mando .",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi le puso 👍 a tu comentario: Ahhh! Entonces Le hago ajustes y te lo mando .",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-30T14:58:43.227Z"
+   "createdAt": "2026-12-30T14:58:43.227Z",
+   "readAt": "2026-12-30T14:59:50.037Z"
   },
   {
    "id": "d5677cc0-f194-4f30-bb4d-71371c605d34",
@@ -28492,9 +28493,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-30T14:52:08.166Z",
-   "hasta": "2026-12-30T14:52:08.162Z",
-   "que": "comentario"
+   "at": "2026-12-30T14:59:50.043Z",
+   "hasta": "2026-12-30T14:58:45.559Z",
+   "que": "pieza"
   },
   {
    "id": "622f2418-c5be-4732-9543-777542c0bf84|maca",

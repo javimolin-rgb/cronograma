@@ -13655,6 +13655,14 @@
  ],
  "comments": [
   {
+   "id": "2d8188dd-0c9d-490a-9684-dd4a575cf473",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "author": "flavio",
+   "text": "ok, Aprobado, muchas gracias!",
+   "fileIds": [],
+   "createdAt": "2026-12-30T17:11:31.624Z"
+  },
+  {
    "id": "c7738e52-e396-403f-b94a-d2a1fe98b746",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "author": "maca",
@@ -19001,6 +19009,16 @@
  ],
  "activity": [
   {
+   "id": "1dac94f3-6876-411e-8209-cded3012732f",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "postTitle": "CARTEL HORZINOTAL",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T17:11:31.624Z"
+  },
+  {
    "id": "45a650ce-d4b9-4a47-88a5-ac2641844400",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21375,6 +21393,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8adef042-e2c1-41b3-ace4-c62bf7e82981",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "supervision",
+   "text": "comentó en “CARTEL HORZINOTAL”: ok, Aprobado, muchas gracias!",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Flavio comentó: ok, Aprobado, muchas gracias!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T17:11:31.625Z"
+  },
+  {
+   "id": "3ce63ea3-8a09-4df3-ba0b-40cc1e986239",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "type": "comment",
+   "text": "comentó en “CARTEL HORZINOTAL”: ok, Aprobado, muchas gracias!",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "CARTEL HORZINOTAL",
+   "body": "Flavio comentó: ok, Aprobado, muchas gracias!",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
+   "createdAt": "2026-12-30T17:11:31.625Z"
+  },
   {
    "id": "8e0bdc62-9702-40ba-83d2-1b20d048e923",
    "to": "javi",
@@ -29649,8 +29697,8 @@
    "id": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5|flavio",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "person": "flavio",
-   "at": "2026-12-30T13:30:24.181Z",
-   "hasta": "2026-12-29T19:54:53.883Z",
+   "at": "2026-12-30T17:11:31.624Z",
+   "hasta": "2026-12-30T16:28:00.178Z",
    "que": "comentario"
   },
   {

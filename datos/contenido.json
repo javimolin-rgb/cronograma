@@ -11803,8 +11803,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:27:51.486Z",
-   "updatedBy": "flavio",
+   "updatedAt": "2026-12-30T15:28:06.748Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -13567,6 +13567,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "a26256e3-abe0-4308-9da6-7593ae8c86d2",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "maca",
+   "text": "Si este es la portada, tiene q ser sin vigas a la vista ( en el techo) \nY vamos a modificar el título",
+   "fileIds": [
+    "b8e5d895-cde5-4f44-85a6-ad9c43308ae5"
+   ],
+   "createdAt": "2026-12-30T15:28:06.749Z"
+  },
   {
    "id": "df54e02c-4117-4ab6-b323-2feb97a11194",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18798,6 +18808,16 @@
  ],
  "activity": [
   {
+   "id": "f55e90cb-5188-4430-89c4-a5afd55ffbe3",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:28:06.752Z"
+  },
+  {
    "id": "242ac77e-e002-4276-bda1-2d6a682006b1",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -21012,6 +21032,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "6830eff9-6dd5-4fdb-89fc-11628495df3b",
+   "to": "javi",
+   "from": "maca",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "supervision",
+   "text": "comentó en “La siesta de enero”: Si este es la portada, tiene q ser sin vigas a la vista ( en el techo) \nY vamos …",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Maca comentó: Si este es la portada, tiene q ser sin vigas a la vista ( en el techo) \nY vamos …",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T15:28:06.752Z"
+  },
   {
    "id": "9baea2da-2aa0-49fd-9319-0909c8e04ec2",
    "to": "javi",
@@ -28915,8 +28950,8 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|maca",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "maca",
-   "at": "2026-12-30T15:26:27.665Z",
-   "hasta": "2026-12-30T15:26:27.660Z",
+   "at": "2026-12-30T15:28:06.749Z",
+   "hasta": "2026-12-30T15:28:06.748Z",
    "que": "comentario"
   },
   {

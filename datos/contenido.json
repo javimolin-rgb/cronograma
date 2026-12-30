@@ -13092,7 +13092,7 @@
    "date": "2026-12-30",
    "inicio": "2026-12-23",
    "format": "carrusel",
-   "status": "programado",
+   "status": "publicado",
    "priority": "alta",
    "revisions": 0,
    "desarchivada": false,
@@ -13755,12 +13755,13 @@
      "by": "javi"
     }
    ],
-   "updatedAt": "2026-12-30T16:26:34.000Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T23:05:23.621Z",
+   "updatedBy": "sistema",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
-   "statusChangedAt": "2026-12-30T16:26:34.000Z",
-   "publishedAt": null
+   "statusChangedAt": "2026-12-30T23:00:14+0000",
+   "publishedAt": "2026-12-30T23:00:14+0000",
+   "igPermalink": "https://www.instagram.com/p/DhlyFRaof_0/"
   }
  ],
  "comments": [
@@ -19193,6 +19194,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "ac_myaqtmzo_0dl2jiz",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "sistema",
+   "type": "status",
+   "text": "confirmó en Instagram que se publicó y la marcó como Publicado (calzan la hora y el texto)",
+   "meta": "https://www.instagram.com/p/DhlyFRaof_0/",
+   "createdAt": "2026-12-30T23:05:23.621Z"
+  },
   {
    "id": "62363fea-f44f-4f5b-8c6a-450d028941fe",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",

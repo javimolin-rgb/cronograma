@@ -13407,8 +13407,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T13:28:15.725Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T14:24:36.657Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -13416,6 +13416,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "6f007c54-1d90-47b7-992f-94b0e6cc96aa",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "author": "javi",
+   "text": "@Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
+   "fileIds": [],
+   "createdAt": "2026-12-30T14:24:36.662Z"
+  },
   {
    "id": "b90daca0-48c5-430d-a058-65342ac66cf9",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
@@ -18556,6 +18564,16 @@
  ],
  "activity": [
   {
+   "id": "30152ba1-2fde-404b-a7ad-c1e368c4d81d",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T14:24:36.666Z"
+  },
+  {
    "id": "7602955b-6f9a-4533-8aeb-4dd3702c51b2",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -20650,6 +20668,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "f9cbd769-61b8-4c2f-948b-832413845950",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "comment",
+   "text": "comentó en “Un año en Neorigen (fin de año)”: @Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi comentó: @Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T14:24:36.668Z"
+  },
+  {
+   "id": "4f8d95c5-497e-4836-a8e1-d431cddb56f0",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "mention",
+   "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi te mencionó: @Maca ese es el nuevo, el anterior iba hablando de los meses en específico.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T14:24:36.667Z"
+  },
   {
    "id": "03a237a3-e154-44aa-a01e-efa7d47087c8",
    "to": "javi",
@@ -28307,9 +28355,9 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|javi",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "javi",
-   "at": "2026-12-30T14:24:10.333Z",
-   "hasta": "2026-12-30T13:28:15.725Z",
-   "que": "pieza"
+   "at": "2026-12-30T14:24:36.659Z",
+   "hasta": "2026-12-30T14:24:36.657Z",
+   "que": "comentario"
   },
   {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",

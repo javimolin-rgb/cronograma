@@ -11803,8 +11803,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:28:06.748Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T15:53:59.568Z",
+   "updatedBy": "javi",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -13575,6 +13575,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "406b17bd-d9e9-4761-b6ff-ac40b60f4c4c",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "author": "javi",
+   "text": "@Maca modificar el titulo a que?",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:53:59.568Z"
+  },
   {
    "id": "a26256e3-abe0-4308-9da6-7593ae8c86d2",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -18819,6 +18827,16 @@
  ],
  "activity": [
   {
+   "id": "7ede82dc-3146-40a7-86be-d3a95d2dd52e",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:53:59.576Z"
+  },
+  {
    "id": "08119f39-c4dd-46e6-a52b-b4c841003b0b",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -21053,6 +21071,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8b6246aa-b278-4a98-8e81-0b3a9f8bf5e9",
+   "to": "maca",
+   "from": "javi",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "type": "mention",
+   "text": "te mencionó en “La siesta de enero”: @Maca modificar el titulo a que?",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "La siesta de enero",
+   "body": "Javi te mencionó: @Maca modificar el titulo a que?",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "createdAt": "2026-12-30T15:53:59.576Z"
+  },
   {
    "id": "37a7e4c8-2efa-49dd-b4e0-e68e4802fc2e",
    "to": "flavio",
@@ -29279,9 +29312,9 @@
    "id": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca|javi",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "person": "javi",
-   "at": "2026-12-30T15:53:28.144Z",
-   "hasta": "2026-12-30T15:28:06.748Z",
-   "que": "pieza"
+   "at": "2026-12-30T15:53:59.568Z",
+   "hasta": "2026-12-30T15:53:59.568Z",
+   "que": "comentario"
   },
   {
    "id": "5e8167b4-6659-4af9-af95-5739523291f0|javi",

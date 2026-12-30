@@ -28717,6 +28717,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|maca",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "person": "maca",
+   "at": "2026-12-30T15:12:55.235Z",
+   "hasta": "2026-12-30T15:09:03.165Z",
+   "que": "pieza"
+  },
+  {
    "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|javi",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "person": "javi",

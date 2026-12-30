@@ -11780,6 +11780,21 @@
      "type": "image/webp",
      "size": 278494,
      "orden": 1
+    },
+    {
+     "id": "1e32f96a-59ba-4841-9bed-da1b485a329a",
+     "by": "flavio",
+     "at": "2026-12-30T15:27:51.485Z",
+     "base": "elevenlabs_2026-12-30t15_15_03_esteban-deep-corporate-narrat",
+     "version": 4,
+     "shaOrigen": "939f79453a6cfb29e129b9f5f8ec3d1c273a8140",
+     "name": "elevenlabs_2026-12-30t15_15_03_esteban-deep-corporate-narrat.mp3",
+     "path": "archivos/3.-videos-lifestyle/elevenlabs_2026-12-30t15_15_03_esteban-deep-corporate-narrat.mp3",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/3.-videos-lifestyle/elevenlabs_2026-12-30t15_15_03_esteban-deep-corporate-narrat.mp3",
+     "sha": "939f79453a6cfb29e129b9f5f8ec3d1c273a8140",
+     "type": "audio/mpeg",
+     "size": 132711,
+     "extra": true
     }
    ],
    "checklist": [],
@@ -11788,8 +11803,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:22.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:26:27.660Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T15:27:51.486Z",
+   "updatedBy": "flavio",
    "statusChangedAt": "2026-12-28T19:18:07.000Z",
    "publishedAt": null
   },
@@ -18782,6 +18797,16 @@
   }
  ],
  "activity": [
+  {
+   "id": "242ac77e-e002-4276-bda1-2d6a682006b1",
+   "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
+   "postTitle": "La siesta de enero",
+   "actor": "flavio",
+   "type": "file",
+   "text": "subió 1 archivo desde un comentario",
+   "meta": null,
+   "createdAt": "2026-12-30T15:27:51.488Z"
+  },
   {
    "id": "2ab12403-b3e0-4f40-8cd6-c2b94e7a1300",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",

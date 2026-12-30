@@ -12571,7 +12571,7 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T16:33:23.795Z",
+   "updatedAt": "2026-12-30T16:37:25.880Z",
    "updatedBy": "flavio",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
@@ -13639,6 +13639,16 @@
   }
  ],
  "comments": [
+  {
+   "id": "3ed63025-46ab-415f-805d-d3ce2c165abb",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "flavio",
+   "text": "Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta parado y el que viene subiendo",
+   "fileIds": [
+    "6e3bc4e1-cfc1-41c1-be86-bff4614fc51c"
+   ],
+   "createdAt": "2026-12-30T16:37:25.881Z"
+  },
   {
    "id": "24e0fbc3-3a26-446b-9666-bce2ebb67169",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -18929,6 +18939,16 @@
  ],
  "activity": [
   {
+   "id": "c782fe19-0061-4d5c-87dc-efdb2c32c47c",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "flavio",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T16:37:25.881Z"
+  },
+  {
    "id": "46c1275f-3568-4fb3-85a1-b9d00b98cfe3",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21233,6 +21253,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "8483da0e-f3c5-4725-8e88-fb910f185ca4",
+   "to": "javi",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta para…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta para…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:37:25.881Z"
+  },
+  {
+   "id": "38cc2426-96b8-42e1-9855-24c503e4d207",
+   "to": "maca",
+   "from": "flavio",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta para…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Flavio comentó: Sacar del andamio a los dos trabajadoresa de la derecha y dejar al que esta para…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T16:37:25.881Z"
+  },
   {
    "id": "39033436-a97f-496e-bff2-debe408c3498",
    "to": "javi",
@@ -29295,8 +29345,8 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|flavio",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "flavio",
-   "at": "2026-12-30T16:33:53.221Z",
-   "hasta": "2026-12-30T16:33:23.795Z",
+   "at": "2026-12-30T16:37:25.881Z",
+   "hasta": "2026-12-30T16:37:25.880Z",
    "que": "comentario"
   },
   {

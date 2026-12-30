@@ -28445,6 +28445,14 @@
  "carpetas": [],
  "vistas": [
   {
+   "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "person": "javi",
+   "at": "2026-12-30T14:53:01.931Z",
+   "hasta": "2026-12-01T18:19:53.000Z",
+   "que": "pieza"
+  },
+  {
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|flavio",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "flavio",

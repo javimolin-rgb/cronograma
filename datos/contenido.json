@@ -12696,8 +12696,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T23:30:31.556Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T23:36:55.734Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13765,6 +13765,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "7edfd31b-4639-4fdc-90a4-5356d5ceda76",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "@Maca quieres que tenga música o no? para ver si busco entre las opciones disponibles, porque por ahora no tiene (ya que me dijiste que la dejara así)",
+   "fileIds": [],
+   "createdAt": "2026-12-30T23:36:55.735Z"
+  },
   {
    "id": "d840c1c9-1505-44ca-9d60-bbf25b393981",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -19211,6 +19219,16 @@
  ],
  "activity": [
   {
+   "id": "f5ded195-3968-421e-b87e-63fe86f3f196",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T23:36:55.738Z"
+  },
+  {
    "id": "0150e40f-1fcf-4794-88ee-ebd34574d805",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21826,6 +21844,38 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3c067676-f9da-4686-be1a-569a16c93bfa",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "comment",
+   "text": "comentó en “Imágenes Tejeral”: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Imágenes Tejeral",
+   "body": "Javi comentó: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:36:55.739Z",
+   "espera": false
+  },
+  {
+   "id": "5dacfbfe-2490-4bd1-9dd0-4e4f34957adf",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca quieres que tenga música o no? para ver si busco entre las opciones dispon…",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T23:36:55.739Z",
+   "espera": false
+  },
   {
    "id": "37d6b3e6-05b1-4c91-a965-b63b6a9fa9bd",
    "to": "javi",
@@ -30474,9 +30524,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|javi",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "javi",
-   "at": "2026-12-30T23:35:41.561Z",
-   "hasta": "2026-12-30T23:30:31.556Z",
-   "que": "pieza"
+   "at": "2026-12-30T23:36:55.735Z",
+   "hasta": "2026-12-30T23:36:55.734Z",
+   "que": "comentario"
   },
   {
    "id": "d02b4ba7-8e7c-4e3b-9001-06b9c5236e6b|maca",

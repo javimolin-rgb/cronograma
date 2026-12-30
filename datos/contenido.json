@@ -20657,13 +20657,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "supervision",
    "text": "corrigió un comentario en “CARTEL HORZINOTAL”: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la i…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Flavio corrigió un comentario: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la i…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-30T13:31:51.616Z"
+   "createdAt": "2026-12-30T13:31:51.616Z",
+   "readAt": "2026-12-30T14:24:01.414Z"
   },
   {
    "id": "bebe3d36-29b3-433c-a551-18060b1b2713",
@@ -20672,13 +20673,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "supervision",
    "text": "comentó en “CARTEL HORZINOTAL”: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la iz…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "CARTEL HORZINOTAL",
    "body": "Flavio comentó: Destacar mas logo Neorigen de la izquierda, (bold o sombra) - Justificar a la iz…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-30T13:30:24.183Z"
+   "createdAt": "2026-12-30T13:30:24.183Z",
+   "readAt": "2026-12-30T14:24:01.414Z"
   },
   {
    "id": "3ffd91a8-25cc-4ac0-962f-82fa60d69761",
@@ -20702,13 +20704,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "supervision",
    "text": "comentó en “La siesta de enero”: No aún, te aviso. Veremos si hay q empezar a pagar eleven labs  para mejores alt…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Maca comentó: No aún, te aviso. Veremos si hay q empezar a pagar eleven labs  para mejores alt…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-30T13:30:02.899Z"
+   "createdAt": "2026-12-30T13:30:02.899Z",
+   "readAt": "2026-12-30T14:24:01.415Z"
   },
   {
    "id": "5ee689df-3b7f-4c33-9a95-1cdab9086b6f",
@@ -20732,13 +20735,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… cr…",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Maca te mencionó: @Javi, hola!!! Me aparece uno que empieza , un año se puede contar en meses…… cr…",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-30T13:28:15.736Z"
+   "createdAt": "2026-12-30T13:28:15.736Z",
+   "readAt": "2026-12-30T14:24:01.415Z"
   },
   {
    "id": "7931b1b3-5fc0-4595-9bcc-454ca1dd75ab",

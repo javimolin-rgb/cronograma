@@ -20584,13 +20584,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "mention",
    "text": "te mencionó en “La siesta de enero”: @Maca pudiste verlo?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi te mencionó: @Maca pudiste verlo?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-30T13:19:48.950Z"
+   "createdAt": "2026-12-30T13:19:48.950Z",
+   "readAt": "2026-12-30T13:24:19.583Z"
   },
   {
    "id": "c5809f30-5582-424f-a50e-df65d743db47",
@@ -20614,13 +20615,14 @@
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "type": "mention",
    "text": "te mencionó en “Un año en Neorigen (fin de año)”: @Maca me avisas si está okay el copy que esto se sube hoy",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Un año en Neorigen (fin de año)",
    "body": "Javi te mencionó: @Maca me avisas si está okay el copy que esto se sube hoy",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
-   "createdAt": "2026-12-30T13:19:33.702Z"
+   "createdAt": "2026-12-30T13:19:33.702Z",
+   "readAt": "2026-12-30T13:24:19.585Z"
   },
   {
    "id": "23cf67ed-7280-46c0-a97c-ca387200c473",
@@ -28115,8 +28117,8 @@
    "id": "62988db4-819f-4bc3-aa07-614d8ac0ff52|maca",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "person": "maca",
-   "at": "2026-12-30T12:14:01.670Z",
-   "hasta": "2026-12-30T02:13:44.810Z",
+   "at": "2026-12-30T13:24:35.691Z",
+   "hasta": "2026-12-30T13:19:33.693Z",
    "que": "pieza"
   },
   {

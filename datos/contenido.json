@@ -21553,13 +21553,14 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "reaccion",
    "text": "le puso 👍 a tu comentario en “Caso real: de la cotización a la entrega”: No alcanzo a verla durante la mañana. Trataré en la tarde.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Javi le puso 👍 a tu comentario: No alcanzo a verla durante la mañana. Trataré en la tarde.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
-   "createdAt": "2026-12-30T17:51:28.725Z"
+   "createdAt": "2026-12-30T17:51:28.725Z",
+   "readAt": "2026-12-30T18:11:40.747Z"
   },
   {
    "id": "711805bc-58ba-4fd6-8ef7-c46b2136b351",
@@ -21568,13 +21569,14 @@
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "type": "mention",
    "text": "te mencionó en “La siesta de enero”: @Maca ya está arriba la nueva versión 🙌",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "La siesta de enero",
    "body": "Javi te mencionó: @Maca ya está arriba la nueva versión 🙌",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
-   "createdAt": "2026-12-30T17:43:42.000Z"
+   "createdAt": "2026-12-30T17:43:42.000Z",
+   "readAt": "2026-12-30T18:11:40.749Z"
   },
   {
    "id": "a9d1008d-fa89-4bdf-89e8-d41c5621c0c1",
@@ -21631,13 +21633,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "status",
    "text": "movió “CARTEL HORZINOTAL” a Aprobado",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Flavio la movió a Aprobado",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-30T17:12:00.943Z"
+   "createdAt": "2026-12-30T17:12:00.943Z",
+   "readAt": "2026-12-30T18:11:40.749Z"
   },
   {
    "id": "0851d070-3c02-485f-8530-87a618580512",
@@ -21694,13 +21697,14 @@
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "type": "comment",
    "text": "comentó en “CARTEL HORZINOTAL”: ok, Aprobado, muchas gracias!",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "CARTEL HORZINOTAL",
    "body": "Flavio comentó: ok, Aprobado, muchas gracias!",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
-   "createdAt": "2026-12-30T17:11:31.625Z"
+   "createdAt": "2026-12-30T17:11:31.625Z",
+   "readAt": "2026-12-30T18:11:40.749Z"
   },
   {
    "id": "8e0bdc62-9702-40ba-83d2-1b20d048e923",

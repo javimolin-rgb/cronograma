@@ -21750,13 +21750,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "supervision",
    "text": "comentó en “Imágenes Tejeral”: Gracias!!!!! Quedó super. Una duda con Flavio, tiene musica?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Maca comentó: Gracias!!!!! Quedó super. Una duda con Flavio, tiene musica?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T20:50:56.101Z"
+   "createdAt": "2026-12-30T20:50:56.101Z",
+   "readAt": "2026-12-30T20:52:33.184Z"
   },
   {
    "id": "av_myaj22ob_2zle0gl",

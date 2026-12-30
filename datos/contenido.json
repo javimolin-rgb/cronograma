@@ -12075,7 +12075,7 @@
   },
   {
    "title": "Imágenes Tejeral",
-   "caption": "Techo arriba, asado listo 🔥\n\nEn Chile, cuando una casa ya tiene su techumbre, se celebra: son los tijerales. Una pausa en la obra para sentarse a la misma mesa y agradecer a quienes la están levantando.\n\nDetrás de cada casa hay manos, oficio y mucha conversación.\n\n¿Te imaginas celebrando los tijerales de la tuya? Si ya tienes el terreno, conversemos.\n\nEscríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #Tijerales #CasasPrediseñadas #CasasSustentables",
+   "caption": "Techo arriba, asado listo 🔥\n\nEn Chile, cuando se completa la estructura principal de una casa, se celebra: son los tijerales. Una pausa en la obra para sentarse a la misma mesa y agradecer a quienes la están levantando.\n\nDetrás de cada casa hay manos, oficio y mucha conversación.\n\n¿Te imaginas celebrando los tijerales de la tuya? Si ya tienes el terreno, conversemos.\n\nEscríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #Tijerales #CasasPrediseñadas #CasasSustentables",
    "notes": "Carrusel de los tijerales de Itahue (13-11), con paneo y texto solo en portada y cierre. Fotos: Drive > FOTOS Y VIDEOS > TIJERALES > ITAHUE y Fotos Casa Itahue > 2026-11-13. Dos alternativas: B (tijerales-b-…, 5 láminas, en el carrusel) con encuadres centrados y casi sin personas; la Estructura es la de B. A (tijerales-a-…, 7 láminas, como material de apoyo) con el asado y el equipo, donde se ven caras; su cierre es la pareja de Roblería (Barroso-Roblerías 150129). Para usar A, pasar sus láminas al carrusel con el ojo. | Movido del 30-12 al 06-01 (audio de Maca, 23-12): se corre una semana para dar lugar al post de fin de año. | 29-12: versión con gente (tijerales-c-…, 8 láminas) según Maca: sin las láminas 11 (asador) y 13 (pareja), con fotos nuevas de Flavio de Roblería (06-02) y cierre 'Que la próxima que celebremos sea la tuya'. Las alternativas A y B quedan como material de apoyo. | 29-12: cascos agregados con IA (Gemini) en las láminas 2 y 3, pedido de Maca. Al publicar, activar la etiqueta de contenido con IA.",
    "hashtags": "",
    "guion": "",
@@ -12175,7 +12175,8 @@
      "sha": "d28ac2a0a60160dca244fecd7c4401a9ee1da2ed",
      "type": "video/mp4",
      "size": 5389729,
-     "orden": 1
+     "orden": 1015,
+     "extra": true
     },
     {
      "id": "d1fe0a99-8436-401b-8395-99ecac5077b8",
@@ -12193,7 +12194,8 @@
      "sha": "ae0cb44cc2aabd1aa2ba2d3af18d59e386f91da0",
      "type": "video/mp4",
      "size": 14301176,
-     "orden": 2
+     "orden": 1016,
+     "extra": true
     },
     {
      "id": "a60f0952-6adf-45d7-b9b8-6401fbdc759c",
@@ -12267,7 +12269,8 @@
      "sha": "119e12ea2ca459b812fcd0f081ee31b0a11517cc",
      "type": "video/mp4",
      "size": 7472919,
-     "orden": 3
+     "orden": 1017,
+     "extra": true
     },
     {
      "id": "f27250b8-d6b2-4f8e-977d-596a3f216540",
@@ -12339,7 +12342,8 @@
      "sha": "2f00dbc8c37810cd851f2522b60d3851ba6674ae",
      "type": "video/mp4",
      "size": 4382756,
-     "orden": 7
+     "orden": 1018,
+     "extra": true
     },
     {
      "id": "7eceae09-1628-4c63-9657-587570584894",
@@ -12614,14 +12618,86 @@
      "type": "image/webp",
      "size": 237676,
      "extra": true
+    },
+    {
+     "id": "caaba97a-cbf9-45ca-a524-1d359089fe22",
+     "by": "javi",
+     "at": "2026-12-30T19:05:00.178Z",
+     "base": "tijerales-c-02-la-bandera",
+     "version": 3,
+     "shaOrigen": "eaa3ce223e925c37bff1d3e8898e19d6f607e470",
+     "dur": 7,
+     "w": 1080,
+     "h": 1350,
+     "name": "tijerales-c-02-la-bandera-v3.mp4",
+     "path": "archivos/4.-imagenes/tijerales-c-02-la-bandera-v3.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/tijerales-c-02-la-bandera-v3.mp4",
+     "sha": "eaa3ce223e925c37bff1d3e8898e19d6f607e470",
+     "type": "video/mp4",
+     "size": 5343722,
+     "orden": 1
+    },
+    {
+     "id": "72ea4cdc-1b05-4314-8a6f-48e49b700134",
+     "by": "javi",
+     "at": "2026-12-30T19:05:00.178Z",
+     "base": "tijerales-c-03-el-tijeral",
+     "version": 3,
+     "shaOrigen": "3a6399f0abd6e491497dd7ab001edc6cbcc1c0b0",
+     "dur": 7,
+     "w": 1080,
+     "h": 1350,
+     "name": "tijerales-c-03-el-tijeral-v3.mp4",
+     "path": "archivos/4.-imagenes/tijerales-c-03-el-tijeral-v3.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/tijerales-c-03-el-tijeral-v3.mp4",
+     "sha": "3a6399f0abd6e491497dd7ab001edc6cbcc1c0b0",
+     "type": "video/mp4",
+     "size": 14067398,
+     "orden": 2
+    },
+    {
+     "id": "153de6fc-ff53-49a5-b3d7-2b312c8b23b2",
+     "by": "javi",
+     "at": "2026-12-30T19:05:00.178Z",
+     "base": "tijerales-c-04-la-parrilla",
+     "version": 1,
+     "shaOrigen": "ba95b3d1c9cd54830f57db849325ccc02cdcdf05",
+     "dur": 7,
+     "w": 1080,
+     "h": 1350,
+     "name": "tijerales-c-04-la-parrilla-v1.mp4",
+     "path": "archivos/4.-imagenes/tijerales-c-04-la-parrilla-v1.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/tijerales-c-04-la-parrilla-v1.mp4",
+     "sha": "ba95b3d1c9cd54830f57db849325ccc02cdcdf05",
+     "type": "video/mp4",
+     "size": 4239276,
+     "orden": 3
+    },
+    {
+     "id": "db3acee8-75da-47a7-82d7-7fb2061d15cc",
+     "by": "javi",
+     "at": "2026-12-30T19:05:00.178Z",
+     "base": "tijerales-c-08-cierre",
+     "version": 2,
+     "shaOrigen": "a5036f232721c08c2bc039e725ffb58da773974a",
+     "dur": 7,
+     "w": 1080,
+     "h": 1350,
+     "name": "tijerales-c-08-cierre-v2.mp4",
+     "path": "archivos/4.-imagenes/tijerales-c-08-cierre-v2.mp4",
+     "url": "https://raw.githubusercontent.com/javimolin-rgb/cronograma/main/archivos/4.-imagenes/tijerales-c-08-cierre-v2.mp4",
+     "sha": "a5036f232721c08c2bc039e725ffb58da773974a",
+     "type": "video/mp4",
+     "size": 3325724,
+     "orden": 7
     }
    ],
    "checklist": [],
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T17:06:11.639Z",
-   "updatedBy": "maca",
+   "updatedAt": "2026-12-30T19:05:00.178Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13688,6 +13764,19 @@
   }
  ],
  "comments": [
+  {
+   "id": "6fc0bffc-859a-4ddf-a9ed-b8d5e6efda5a",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "javi",
+   "text": "@Maca @Flavio listo, ya están arriba los cambios 🙌",
+   "fileIds": [
+    "caaba97a-cbf9-45ca-a524-1d359089fe22",
+    "72ea4cdc-1b05-4314-8a6f-48e49b700134",
+    "153de6fc-ff53-49a5-b3d7-2b312c8b23b2",
+    "db3acee8-75da-47a7-82d7-7fb2061d15cc"
+   ],
+   "createdAt": "2026-12-30T19:05:00.178Z"
+  },
   {
    "id": "1911edb1-b1ee-4ecc-a3e1-c9b4b0e5544c",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
@@ -19081,6 +19170,26 @@
  ],
  "activity": [
   {
+   "id": "14af57d4-9dba-49d9-a7dd-995421929daa",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T19:05:00.178Z"
+  },
+  {
+   "id": "91358144-22b6-40a9-a2f1-07b157bef720",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "javi",
+   "type": "file",
+   "text": "subió 4 archivos",
+   "meta": null,
+   "createdAt": "2026-12-30T19:05:00.178Z"
+  },
+  {
    "id": "75dd00a5-2d43-4dc7-89cf-23ded3163cb3",
    "postId": "1b8ca941-b7ca-42af-a6b7-00e2da1feee5",
    "postTitle": "CARTEL HORZINOTAL",
@@ -21577,6 +21686,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "56c66391-ddb1-43d8-a012-78ede53f8bdc",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca @Flavio listo, ya están arriba los cambios 🙌",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca @Flavio listo, ya están arriba los cambios 🙌",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T19:05:00.178Z"
+  },
+  {
+   "id": "a53232ca-6a58-4cb4-9984-bc47154196b0",
+   "to": "maca",
+   "from": "javi",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "mention",
+   "text": "te mencionó en “Imágenes Tejeral”: @Maca @Flavio listo, ya están arriba los cambios 🙌",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Javi te mencionó: @Maca @Flavio listo, ya están arriba los cambios 🙌",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T19:05:00.178Z"
+  },
   {
    "id": "fb2ce917-dad3-487d-89fc-82433eb2edd8",
    "to": "maca",

@@ -21815,13 +21815,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "comment",
    "text": "comentó en “Imágenes Tejeral”: @Maca aprobado entonces?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": false,
    "title": "Imágenes Tejeral",
    "body": "Javi comentó: @Maca aprobado entonces?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T23:16:31.563Z"
+   "createdAt": "2026-12-30T23:16:31.563Z",
+   "readAt": "2026-12-30T23:29:42.883Z"
   },
   {
    "id": "657ff415-fe93-4451-887d-6ed1e9db8508",
@@ -21830,13 +21831,14 @@
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "type": "mention",
    "text": "te mencionó en “Imágenes Tejeral”: @Maca aprobado entonces?",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Imágenes Tejeral",
    "body": "Javi te mencionó: @Maca aprobado entonces?",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
-   "createdAt": "2026-12-30T23:16:31.563Z"
+   "createdAt": "2026-12-30T23:16:31.563Z",
+   "readAt": "2026-12-30T23:29:42.882Z"
   },
   {
    "id": "c582e60f-1bce-446a-85ec-a24d3ab3e063",

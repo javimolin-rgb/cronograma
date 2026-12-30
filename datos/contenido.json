@@ -10794,8 +10794,8 @@
    "marca": [],
    "createdAt": "2026-11-18T20:01:28.052Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T15:09:03.165Z",
-   "updatedBy": "javi",
+   "updatedAt": "2026-12-30T15:13:38.601Z",
+   "updatedBy": "maca",
    "statusChangedAt": "2026-12-30T15:09:03.165Z",
    "publishedAt": null
   },
@@ -13552,6 +13552,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "d8c23776-6043-43df-94e6-a28e221f89a1",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "author": "maca",
+   "text": "No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "fileIds": [],
+   "createdAt": "2026-12-30T15:13:38.603Z"
+  },
   {
    "id": "d44464ea-64ab-4975-b895-e7ca24f8b5e2",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
@@ -18751,6 +18759,16 @@
  ],
  "activity": [
   {
+   "id": "b356d309-f08b-43d6-a542-efe7b1037b27",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T15:13:38.603Z"
+  },
+  {
    "id": "cebdd402-2057-444a-8992-bfcd51137f0a",
    "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
    "postTitle": "Un año en Neorigen (fin de año)",
@@ -20915,6 +20933,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "3344bfcf-754c-49b1-96c6-4a15c1c79a1c",
+   "to": "javi",
+   "from": "maca",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "supervision",
+   "text": "comentó en “Caso real: de la cotización a la entrega”: No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Maca comentó: No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T15:13:38.604Z"
+  },
+  {
+   "id": "cd861158-8a92-43c6-a8e1-d918a0ff8cce",
+   "to": "flavio",
+   "from": "maca",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "comment",
+   "text": "comentó en “Caso real: de la cotización a la entrega”: No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Maca comentó: No alcanzo a verla durante la mañana. Trataré en la tarde.",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T15:13:38.603Z"
+  },
   {
    "id": "d12c79ba-5786-4c29-93bb-555b0bb27467",
    "to": "flavio",
@@ -28720,9 +28768,9 @@
    "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|maca",
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "person": "maca",
-   "at": "2026-12-30T15:12:55.235Z",
-   "hasta": "2026-12-30T15:09:03.165Z",
-   "que": "pieza"
+   "at": "2026-12-30T15:13:38.602Z",
+   "hasta": "2026-12-30T15:13:38.601Z",
+   "que": "comentario"
   },
   {
    "id": "176039f8-8a42-41b9-8b21-f01a7cce8d03|javi",

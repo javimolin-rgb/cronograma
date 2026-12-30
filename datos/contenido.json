@@ -19219,6 +19219,16 @@
  ],
  "activity": [
   {
+   "id": "5fb1af44-ddfe-44a3-b1fc-526cf0820171",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "postTitle": "Caso real: de la cotización a la entrega",
+   "actor": "javi",
+   "type": "review",
+   "text": "mandó un zumbido a Maca: está esperando tu respuesta",
+   "meta": null,
+   "createdAt": "2026-12-30T23:37:19.649Z"
+  },
+  {
    "id": "f5ded195-3968-421e-b87e-63fe86f3f196",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21844,6 +21854,23 @@
   }
  ],
  "notifications": [
+  {
+   "id": "d602e837-023c-4d02-bf82-63971c5763d7",
+   "to": "maca",
+   "from": "javi",
+   "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "type": "zumbido",
+   "text": "te mandó un zumbido en “Caso real: de la cotización a la entrega”: está esperando tu respuesta",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "urgente": true,
+   "title": "Caso real: de la cotización a la entrega",
+   "body": "Javi está esperando tu respuesta",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
+   "createdAt": "2026-12-30T23:37:19.649Z",
+   "espera": false
+  },
   {
    "id": "3c067676-f9da-4686-be1a-569a16c93bfa",
    "to": "maca",

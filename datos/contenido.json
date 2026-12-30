@@ -11157,11 +11157,11 @@
    ],
    "spotify": "",
    "campaign": "3. Videos lifestyle",
-   "time": "",
+   "time": "19:00",
    "date": "2027-01-03",
    "inicio": "2026-12-23",
    "format": "reel",
-   "status": "aprobado",
+   "status": "programado",
    "priority": "normal",
    "revisions": 0,
    "desarchivada": false,
@@ -11515,9 +11515,9 @@
    "marca": [],
    "createdAt": "2026-11-18T20:20:20.500Z",
    "createdBy": "javi",
-   "updatedAt": "2026-12-30T17:13:51.120Z",
-   "updatedBy": "maca",
-   "statusChangedAt": "2026-12-30T17:11:47.471Z",
+   "updatedAt": "2026-12-30T17:57:55.000Z",
+   "updatedBy": "javi",
+   "statusChangedAt": "2026-12-30T17:57:55.000Z",
    "publishedAt": null
   },
   {
@@ -19072,6 +19072,29 @@
   }
  ],
  "activity": [
+  {
+   "id": "81ae9873-ad25-4be1-8953-cbda6e67de5e",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "status",
+   "text": "movió de Aprobado a Programado",
+   "meta": {
+    "from": "aprobado",
+    "to": "programado"
+   },
+   "createdAt": "2026-12-30T17:57:55.000Z"
+  },
+  {
+   "id": "6a7bd167-fc30-4e96-aea7-a9bd7e4d97b0",
+   "postId": "22ba5b64-b19b-4472-95f1-79b70966fa28",
+   "postTitle": "La mesa larga",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó hora",
+   "meta": null,
+   "createdAt": "2026-12-30T17:57:55.000Z"
+  },
   {
    "id": "d58409ba-c7a0-4721-9c7b-34690b7be0e8",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",

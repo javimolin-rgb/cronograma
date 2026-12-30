@@ -27861,6 +27861,21 @@
  ],
  "push_subs": [
   {
+   "id": "ps_d04f72aa1e789066d829daa9174feaca",
+   "person": "javi",
+   "device": "d_6e73edbc2a474456",
+   "sub": {
+    "endpoint": "https://web.push.apple.com/QAxzRCGGW8tPKWNXOw42rROd3SEhG4Yy2BGqV59HmmwbYU-l_xr-ymaY0opoyusHRjYm3BBMFvHYCRrErasJ3VA_sLRxpuA5B4aJ81H1XLpMtWMxFswkG_p6cuLMa72r1_UWQFUIojlbJIuKlXPub9hCPFCZ8YnSDEDv6wKPLPA",
+    "expirationTime": null,
+    "keys": {
+     "p256dh": "BCzT7hJvcD9GCIvZ4eF3QYQeOG4dWB4dSLmI89-Yx4SqAbJZxvt4bZaOsXRQPzvTZvW0Ovfz0a05ZMu3lLNZoEI",
+     "auth": "f5Ya_E5J6EPnD9ODJJHh3A"
+    }
+   },
+   "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E1",
+   "createdAt": "2026-12-30T14:23:53.825Z"
+  },
+  {
    "id": "ps_990b17f15d8d32cfaebd7f104f4d9ca7",
    "person": "javi",
    "device": "d_2b2f195d9860411a",
@@ -27944,11 +27959,11 @@
    "navegador": "Safari",
    "tipo": "cel",
    "instalada": true,
-   "push": false,
+   "push": true,
    "version": "2026.12.04-1",
    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
    "firstSeen": "2026-12-29T20:30:49.880Z",
-   "lastSeen": "2026-12-30T13:17:31.088Z"
+   "lastSeen": "2026-12-30T14:23:53.839Z"
   },
   {
    "id": "d_7bec95a7cd5645bd",

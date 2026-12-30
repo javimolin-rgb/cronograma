@@ -12586,8 +12586,8 @@
    "artefactos": [],
    "marca": [],
    "versionesTexto": [],
-   "updatedAt": "2026-12-30T16:45:09.592Z",
-   "updatedBy": "flavio",
+   "updatedAt": "2026-12-30T17:04:35.245Z",
+   "updatedBy": "maca",
    "createdAt": "2026-12-01T18:19:53.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-21T19:23:47.615Z",
@@ -13654,6 +13654,14 @@
   }
  ],
  "comments": [
+  {
+   "id": "c7738e52-e396-403f-b94a-d2a1fe98b746",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "author": "maca",
+   "text": "En Chile, cuando se completa la estructura principal de una casa",
+   "fileIds": [],
+   "createdAt": "2026-12-30T17:04:35.250Z"
+  },
   {
    "id": "f5b45dc0-acb1-48fe-9382-e862e30ca841",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
@@ -18984,6 +18992,16 @@
  ],
  "activity": [
   {
+   "id": "5e93e35e-115d-491d-b75e-24220a88a6ca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "postTitle": "Imágenes Tejeral",
+   "actor": "maca",
+   "type": "comment",
+   "text": "comentó",
+   "meta": null,
+   "createdAt": "2026-12-30T17:04:35.254Z"
+  },
+  {
    "id": "f823c819-e6f7-4bf7-9aca-d6e512c0850f",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "postTitle": "Imágenes Tejeral",
@@ -21338,6 +21356,21 @@
   }
  ],
  "notifications": [
+  {
+   "id": "a1c8a1d1-70ce-4230-973d-aabc844bd1c9",
+   "to": "javi",
+   "from": "maca",
+   "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "type": "supervision",
+   "text": "comentó en “Imágenes Tejeral”: En Chile, cuando se completa la estructura principal de una casa",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Imágenes Tejeral",
+   "body": "Maca comentó: En Chile, cuando se completa la estructura principal de una casa",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=17cf9096-3d09-40ff-8cff-4d9363c12496",
+   "createdAt": "2026-12-30T17:04:35.255Z"
+  },
   {
    "id": "39ab799e-5a84-49be-be29-c5a74fb3c59b",
    "to": "javi",
@@ -29599,9 +29632,9 @@
    "id": "17cf9096-3d09-40ff-8cff-4d9363c12496|maca",
    "postId": "17cf9096-3d09-40ff-8cff-4d9363c12496",
    "person": "maca",
-   "at": "2026-12-30T16:51:19.759Z",
-   "hasta": "2026-12-30T16:45:09.592Z",
-   "que": "pieza"
+   "at": "2026-12-30T17:04:35.249Z",
+   "hasta": "2026-12-30T17:04:35.245Z",
+   "que": "comentario"
   },
   {
    "id": "09ab3948-b5bb-47ba-971a-812561698e9b|maca",

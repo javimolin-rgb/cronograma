@@ -12838,7 +12838,7 @@
   },
   {
    "title": "Un año en Neorigen (fin de año)",
-   "caption": "Un año se puede contar en meses. Nosotros lo contamos en casas 🌿\n\nTodas empezaron igual: con una idea y un terreno. Después vinieron las decisiones, los detalles y muchas manos trabajando.\n\nGracias a las familias que nos confiaron su terreno y a cada persona que construyó con nosotros este 2026.\n\n¿Tu casa es parte de los planes para 2027? Conversemos. Escríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #CasasPrediseñadas #CasasSustentables #ConstruirEnChile",
+   "caption": "Cada proyecto que vivimos este año tuvo algo especial: ideas que comenzaron a tomar forma, personas que confiaron en nosotros y un equipo que puso lo mejor de sí para hacerlas realidad.\n\nNos quedamos con todo lo aprendido, los desafíos que nos hicieron crecer y la alegría de ver cómo tantas ideas se transformaron en proyectos concretos.\n\nGracias por acompañarnos y confiar en Neorigen durante este 2026.\n\n¡Vamos por un gran 2027!\n",
    "notes": "Pedido de Maca y Flavio (audio del 23-12) para la semana de Año Nuevo; ocupa el lugar de los tijerales. Un recorrido por lo que fue el año de Neorigen, con muchas fotos, dinámico y entretenido, que cierre deseando lo mejor para el año que viene. Más vivencia que un \"Feliz Año Nuevo\" de celebración. Falta definir formato y elegir las fotos.",
    "hashtags": "",
    "guion": "",
@@ -12899,7 +12899,7 @@
    "guionNotas": [],
    "spotify": "",
    "campaign": "4. Imágenes",
-   "time": "",
+   "time": "20:00",
    "date": "2026-12-30",
    "inicio": "2026-12-23",
    "format": "carrusel",
@@ -13557,9 +13557,17 @@
    "checklist": [],
    "artefactos": [],
    "marca": [],
-   "versionesTexto": [],
-   "updatedAt": "2026-12-30T15:12:42.201Z",
-   "updatedBy": "maca",
+   "versionesTexto": [
+    {
+     "id": "4719bdb8-8b6d-4224-b0bb-c53317f368ce",
+     "campo": "caption",
+     "text": "Un año se puede contar en meses. Nosotros lo contamos en casas 🌿\n\nTodas empezaron igual: con una idea y un terreno. Después vinieron las decisiones, los detalles y muchas manos trabajando.\n\nGracias a las familias que nos confiaron su terreno y a cada persona que construyó con nosotros este 2026.\n\n¿Tu casa es parte de los planes para 2027? Conversemos. Escríbenos o visítanos en neorigen.cl\n\n#Neorigen #ViveLoNatural #CasasPrediseñadas #CasasSustentables #ConstruirEnChile",
+     "hasta": "2026-12-30T15:52:50.198Z",
+     "by": "javi"
+    }
+   ],
+   "updatedAt": "2026-12-30T15:52:50.198Z",
+   "updatedBy": "javi",
    "createdAt": "2026-12-23T15:25:10.000Z",
    "createdBy": "javi",
    "statusChangedAt": "2026-12-28T16:45:40.815Z",
@@ -18811,6 +18819,16 @@
  ],
  "activity": [
   {
+   "id": "08119f39-c4dd-46e6-a52b-b4c841003b0b",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "postTitle": "Un año en Neorigen (fin de año)",
+   "actor": "javi",
+   "type": "edit",
+   "text": "editó copy, hora",
+   "meta": null,
+   "createdAt": "2026-12-30T15:52:50.203Z"
+  },
+  {
    "id": "f55e90cb-5188-4430-89c4-a5afd55ffbe3",
    "postId": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca",
    "postTitle": "La siesta de enero",
@@ -21035,6 +21053,36 @@
   }
  ],
  "notifications": [
+  {
+   "id": "37a7e4c8-2efa-49dd-b4e0-e68e4802fc2e",
+   "to": "flavio",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "update",
+   "text": "editó “Un año en Neorigen (fin de año)” (copy, hora)",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi editó copy, hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T15:52:50.203Z"
+  },
+  {
+   "id": "89a5b8d2-7ae4-4488-99b2-42c7e6c7518c",
+   "to": "maca",
+   "from": "javi",
+   "postId": "62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "type": "update",
+   "text": "editó “Un año en Neorigen (fin de año)” (copy, hora)",
+   "read": false,
+   "inApp": true,
+   "push": false,
+   "title": "Un año en Neorigen (fin de año)",
+   "body": "Javi editó copy, hora",
+   "url": "https://javimolin-rgb.github.io/cronograma/#post=62988db4-819f-4bc3-aa07-614d8ac0ff52",
+   "createdAt": "2026-12-30T15:52:50.203Z"
+  },
   {
    "id": "eeb847af-43fc-43ac-b0b8-8e4bed0d569d",
    "to": "maca",

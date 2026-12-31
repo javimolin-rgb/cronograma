@@ -1528,10 +1528,10 @@
  },
  "vigilancia": {
   "sitio": {
-   "nivel": "ojo",
-   "mb": 840.8,
-   "pct": 82,
-   "aviso": "2026-12-30T16:30:03.591Z"
+   "nivel": "urgente",
+   "mb": 880.8,
+   "pct": 86,
+   "aviso": "2026-12-31T16:44:10.843Z"
   },
   "archivo": {
    "nivel": "bien",
@@ -1539,6 +1539,6 @@
    "pct": 37,
    "aviso": null
   },
-  "revisado": "2026-12-30T16:30:03.591Z"
+  "revisado": "2026-12-31T16:44:10.843Z"
  }
 }

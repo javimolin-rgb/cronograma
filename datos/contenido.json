@@ -29816,6 +29816,19 @@
    "body": "el sitio publicado: 82% (840.8 MB)",
    "createdAt": "2026-12-30T16:30:03.591Z",
    "readAt": "2026-12-30T16:46:15.830Z"
+  },
+  {
+   "id": "d6f202ad-b65e-4816-810c-44486ff79236",
+   "to": "javi",
+   "from": "sistema",
+   "type": "espacio",
+   "text": "el sitio publicado va en 86% de su tope (880.8 MB de 1024.0 MB, quedan 143 MB). En Actions → “Mudar lo viejo al archivo”, modo “todo”, se muda lo que sobra. Cuando se llene, el sitio deja de publicarse.",
+   "read": false,
+   "inApp": true,
+   "push": true,
+   "title": "Cronograma: el espacio está por llenarse",
+   "body": "el sitio publicado: 86% (880.8 MB)",
+   "createdAt": "2026-12-31T16:44:10.843Z"
   }
  ],
  "prefs": [

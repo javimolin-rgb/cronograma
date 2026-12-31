@@ -21958,13 +21958,14 @@
    "postId": "176039f8-8a42-41b9-8b21-f01a7cce8d03",
    "type": "supervision",
    "text": "comentó en “Caso real: de la cotización a la entrega”: Esa Javi la vemos la otra semana. La reviso durante el finde.",
-   "read": false,
+   "read": true,
    "inApp": true,
    "push": true,
    "title": "Caso real: de la cotización a la entrega",
    "body": "Maca comentó: Esa Javi la vemos la otra semana. La reviso durante el finde.",
    "url": "https://javimolin-rgb.github.io/cronograma/#post=176039f8-8a42-41b9-8b21-f01a7cce8d03",
-   "createdAt": "2026-12-30T23:50:30.896Z"
+   "createdAt": "2026-12-30T23:50:30.896Z",
+   "readAt": "2026-12-31T00:03:11.120Z"
   },
   {
    "id": "d3ee9b51-667b-4521-975c-444cd379bb54",

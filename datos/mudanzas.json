@@ -1519,12 +1519,271 @@
      "pieza": "622f2418-c5be-4732-9543-777542c0bf84"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-31T18:45:56.123Z",
+   "commit": "12c2435fbfdbccd4218f89657e3b0a313372dbe4",
+   "modo": "versiones",
+   "archivos": [
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v4.mp4",
+     "sha": "63138edf4ccd3e153ee8b74d2054afdb6997db8d",
+     "size": 19004615,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v1.mp4",
+     "sha": "5bbf42761ba2e869177d731d0fe5e7bb1db4da13",
+     "size": 18461919,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v3-opcion-1-camila.mp4",
+     "sha": "d05c750ea1bd2bc16c4db337b58859a16b9221f5",
+     "size": 18389484,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-musica-cimientos-v2.mp4",
+     "sha": "b7f603c3884b8597554fa0e8473e1ca1d93ba5e8",
+     "size": 18260780,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v5.mp4",
+     "sha": "a92a3bd801d2f79e80ceecc83e10961894e9e15c",
+     "size": 18233088,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-reel-v6.mp4",
+     "sha": "518373c6b923f9c19fb838b3e2bbf0b109a3ed1d",
+     "size": 18219153,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/4.-imagenes/tijerales-c-03-el-tijeral-v2.mp4",
+     "sha": "ae0cb44cc2aabd1aa2ba2d3af18d59e386f91da0",
+     "size": 14301176,
+     "de": "versiones",
+     "pieza": "17cf9096-3d09-40ff-8cff-4d9363c12496"
+    },
+    {
+     "path": "archivos/4.-imagenes/tijerales-c-03-el-tijeral-v1.mp4",
+     "sha": "6a8ce1ddd02b6174667e9ba460daf1e895b9b001",
+     "size": 14245215,
+     "de": "versiones",
+     "pieza": "17cf9096-3d09-40ff-8cff-4d9363c12496"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v4.mp4",
+     "sha": "cb6cd5a311f8cc06387fc1043b715170c4d7dc2b",
+     "size": 14149587,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v2.mp4",
+     "sha": "54484c0399f7db465a4388577e65e2ee172807fb",
+     "size": 14104315,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v3.mp4",
+     "sha": "d438152f50f1ddb262eca362fcef5be4f93dfef4",
+     "size": 13597304,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-reel-v1.mp4",
+     "sha": "9edefd6ba73a0b355682be776fd22ef743214a08",
+     "size": 13386391,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/4.-imagenes/tijerales-c-02-la-bandera-v2.mp4",
+     "sha": "d28ac2a0a60160dca244fecd7c4401a9ee1da2ed",
+     "size": 5389729,
+     "de": "versiones",
+     "pieza": "17cf9096-3d09-40ff-8cff-4d9363c12496"
+    },
+    {
+     "path": "archivos/4.-imagenes/tijerales-c-02-la-bandera-v1.mp4",
+     "sha": "8030031db27ebdc7f184c8820adf77d26e871463",
+     "size": 5280755,
+     "de": "versiones",
+     "pieza": "17cf9096-3d09-40ff-8cff-4d9363c12496"
+    },
+    {
+     "path": "archivos/4.-imagenes/tijerales-c-08-cierre-v1.mp4",
+     "sha": "2f00dbc8c37810cd851f2522b60d3851ba6674ae",
+     "size": 4382756,
+     "de": "versiones",
+     "pieza": "17cf9096-3d09-40ff-8cff-4d9363c12496"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-02-la-idea-v1.webp",
+     "sha": "20c9ca5a43600890f3303946b9005619cbeaf765",
+     "size": 540718,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-02-la-idea-v2.webp",
+     "sha": "83c35baed15fd676d502ed229499bb02f3ec9aca",
+     "size": 486906,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-05-los-detalles-v1.webp",
+     "sha": "ac9d0a6499ee706bba07ad93c425f664ca49702c",
+     "size": 433868,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v2.webp",
+     "sha": "c10196169237385f0597d923878c02a3dda06022",
+     "size": 433458,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-03-el-trabajo-v2.webp",
+     "sha": "75e69fb06b1b6e2cdd504a1656973fac973d10bb",
+     "size": 423146,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v5.webp",
+     "sha": "782874991b7cfbb15a848cb4583a9fcffcb8391a",
+     "size": 380658,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-06-los-resultados-v1.webp",
+     "sha": "0f94f5449b49fa555ba8542e5caf56d3e55fcdf4",
+     "size": 375418,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v3.webp",
+     "sha": "d9312355da83c767e33b50861d185123b824ec78",
+     "size": 367698,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-03-el-trabajo-v1.webp",
+     "sha": "1a77a5cbda8e9f545b55efc24de1112f70e633a3",
+     "size": 363282,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-04-la-altura-v1.webp",
+     "sha": "513e624843370a959b5e8834b859fab21cb992b8",
+     "size": 320582,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v2.webp",
+     "sha": "3a0d45fec839ccc1864e5c82b2b4452712da0e9c",
+     "size": 318618,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v4.webp",
+     "sha": "70664a7a6b541c73fc974bfd37e9c8eba0bc54e0",
+     "size": 279014,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v4.webp",
+     "sha": "cc370a53910c86d61e92e6e26b319e3a3f656535",
+     "size": 278494,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-mesa-larga-portada-v1.webp",
+     "sha": "3b6f60409baadaf893a4b3dca5084c78691bedf8",
+     "size": 260286,
+     "de": "versiones",
+     "pieza": "22ba5b64-b19b-4472-95f1-79b70966fa28"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-07-cierre-v1.webp",
+     "sha": "18f415d5b31eceb2184465ef6a81c46e8cd03826",
+     "size": 255062,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v3.webp",
+     "sha": "80f4df65c14ac892df0faf785cb1c5ab2bacadd4",
+     "size": 248366,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v1.webp",
+     "sha": "13d500784e338c656e6f26616f68255d8b05756d",
+     "size": 245036,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v1.webp",
+     "sha": "be465554dbcd055f744533ec275fcc86c7e2f922",
+     "size": 223512,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/4.-imagenes/un-ano-en-neorigen-01-portada-v4.webp",
+     "sha": "4126f5c6df16cdf56dbde71fd249364cead24c58",
+     "size": 205130,
+     "de": "versiones",
+     "pieza": "62988db4-819f-4bc3-aa07-614d8ac0ff52"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v3.webp",
+     "sha": "1d184413538d6830558ffe432da5031e3394d9de",
+     "size": 184832,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    },
+    {
+     "path": "archivos/3.-videos-lifestyle/la-siesta-de-enero-portada-v2.webp",
+     "sha": "d85afd3d933b7662fe5bcd37bfdd514bc81a2bd5",
+     "size": 180854,
+     "de": "versiones",
+     "pieza": "31cdff01-e89f-4a7e-a5c7-3edd3bb8abca"
+    }
+   ]
   }
  ],
- "actualizado": "2026-12-30T16:30:01.587Z",
+ "actualizado": "2026-12-31T18:45:56.123Z",
  "total": {
-  "archivos": 203,
-  "bytes": 401959948
+  "archivos": 239,
+  "bytes": 618171153
  },
  "vigilancia": {
   "sitio": {

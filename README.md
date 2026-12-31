@@ -895,7 +895,7 @@ En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, por
 
 **Qué se muda, cada madrugada a las 05:43 de Chile:**
 
-- Las **versiones anteriores** de un archivo, cuando ya hay una más nueva y pasaron 7 días. Son las que la pieza muestra en *“Ver más · N archivos anteriores”*, y se siguen viendo ahí.
+- Las **versiones anteriores** de un archivo, cuando ya hay una más nueva y pasaron 2 días. Antes eran 7, pero un reel se corrige cinco o seis veces en una tarde: a fines de diciembre se juntaron 206 MB de versiones viejas en tres días y el sitio llegó al 86%. Son las que la pieza muestra en *“Ver más · N archivos anteriores”*, y se siguen viendo ahí.
 
 **Qué se muda solo si alguien lo pide** (Actions → *Mudar lo viejo al archivo* → modo `todo`):
 
@@ -903,6 +903,8 @@ En la app no cambia nada: las fotos y videos mudados se siguen viendo igual, por
 - Los **formatos pesados de Marca**: cuando el mismo material está guardado en varios formatos (`neorigen_pino.mp3` y `neorigen_pino.wav`), el que la app reproduce se queda aquí y el pesado se muda. Marca sigue sonando igual, porque lo que suena es el `.mp3`; el `.wav` se descarga desde el archivo, como cualquier otro archivo mudado. Los seis masters de música eran 72 MB de los que el teléfono no usaba ni uno.
 
 **Qué no se muda nunca:** la última versión de cada archivo, las páginas interactivas, el formato de Marca que la app reproduce o muestra (de cada material se queda el mejor, y si está en uno solo, ese), y cualquier archivo cuyo nombre aparezca escrito dentro de un html, js o css del repositorio (puede que una página lo cargue sola).
+
+**Si alguien tenía la pieza abierta justo cuando se mudó**, al guardar puede volver a escribir la dirección de antes, y ese archivo dejaría de cargar aunque su copia esté a salvo. La red que corre después de cada guardado (`rescatar.mjs`) lo nota y lo vuelve a apuntar al archivo.
 
 El registro de todo lo mudado queda en `datos/mudanzas.json`: qué archivo, su sha, su peso y de qué pieza venía. De ahí sale el recuadro de Espacio.
 

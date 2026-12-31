@@ -32,7 +32,7 @@ on:
         default: true
       dias:
         description: 'Días que tiene que llevar una versión para mudarse'
-        default: '7'
+        default: '2'
       tope_mb:
         description: 'Cuántos MB como máximo en esta pasada'
         default: '300'
@@ -85,7 +85,7 @@ jobs:
         env:
           ARCHIVO_TOKEN: ${{ secrets.ARCHIVO_TOKEN }}
           MODO: ${{ inputs.modo || 'versiones' }}
-          DIAS: ${{ inputs.dias || '7' }}
+          DIAS: ${{ inputs.dias || '2' }}
           TOPE_MB: ${{ inputs.tope_mb || '300' }}
           SIMULACRO: ${{ inputs.simulacro || 'false' }}
         run: |

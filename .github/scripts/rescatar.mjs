@@ -80,6 +80,27 @@ const enElArbol = (() => {
 })();
 const copiaGuardada = (f) => (enElArbol ? enElArbol.has(f.path) : fs.existsSync(path.join(RAIZ, f.path)));
 
+/* --- archivos mudados cuya dirección volvió atrás ---
+   La mudanza saca un archivo de aquí y cambia su fila para que apunte al
+   repositorio de archivo. Si en ese momento alguien tenía la pieza abierta, al
+   guardar vuelve a escribir la fila de antes: apunta a un archivo que ya no está
+   aquí y la foto o el video no cargan, aunque la copia esté a salvo allá. El
+   registro de mudanzas dice dónde quedó, así que se vuelve a apuntar. Va sin
+   aviso: no se perdió nada y nadie tiene que hacer nada. */
+const libro = leer(path.join(RAIZ, 'datos/mudanzas.json'), null) || {};
+const mudados = new Map();
+for (const m of libro.mudanzas || []) for (const x of m.archivos || []) mudados.set(x.path, m.repo || libro.repo);
+let direcciones = 0;
+if (enElArbol) {
+  for (const f of [...(ahora.posts || []).flatMap((p) => p.files || []), ...(ahora.recursos || [])]) {
+    if (!f || !f.path || f.externo || enElArbol.has(f.path) || !mudados.get(f.path)) continue;
+    f.externo = mudados.get(f.path);
+    f.url = `https://raw.githubusercontent.com/${f.externo}/main/` + f.path.split('/').map(encodeURIComponent).join('/');
+    direcciones++;
+  }
+}
+if (direcciones) console.log(`${direcciones} archivo${direcciones === 1 ? '' : 's'} mudado${direcciones === 1 ? '' : 's'} vuelve${direcciones === 1 ? '' : 'n'} a apuntar al archivo.`);
+
 // lo que está guardado aparte no se cuenta como perdido
 const archivadas = new Set();
 if (fs.existsSync(HIST)) {
@@ -157,7 +178,11 @@ for (const t of TABLAS) {
   detalle.push(`${faltan.length} ${t}`);
 }
 
-if (!archivos && !filas && !textos) { console.log('Nada que rescatar.'); process.exit(0); }
+if (!archivos && !filas && !textos) {
+  if (direcciones) escribir(DATOS, ahora);
+  else console.log('Nada que rescatar.');
+  process.exit(0);
+}
 
 /* --- que no quede en silencio --- */
 const ts = new Date().toISOString();

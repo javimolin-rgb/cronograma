@@ -67,7 +67,7 @@ const DIR = 'archivos';
 const REPO = process.env.ARCHIVO_REPO || '';            // "dueño/nombre" del repositorio de archivo
 const RAMA = process.env.ARCHIVO_RAMA || 'main';
 const LLAVE = process.env.ARCHIVO_TOKEN || '';
-const DIAS = Number(process.env.DIAS || 7);
+const DIAS = Number(process.env.DIAS || 2);
 const TOPE_MB = Number(process.env.TOPE_MB || 300);
 const MAX = Number(process.env.MAX_ARCHIVOS || 80);
 const MODO = process.env.MODO || 'versiones';
@@ -231,7 +231,11 @@ function planear() {
   candidatos.sort((a, b) => b.size - a.size);
   const elegidos = [];
   let bytes = 0;
+  // dos piezas pueden nombrar el mismo archivo: se muda (y se cuenta) una vez
+  const vistos = new Set();
   for (const c of candidatos) {
+    if (vistos.has(c.path)) continue;
+    vistos.add(c.path);
     if (elegidos.length >= MAX || bytes + c.size > TOPE_MB * MB) continue;
     elegidos.push(c); bytes += c.size;
   }
@@ -374,10 +378,11 @@ function aplicar() {
   libro.repo = plan.repo;
   libro.actualizado = new Date().toISOString();
   libro.mudanzas.push({
-    fecha: libro.actualizado, commit: plan.commit, modo: plan.modo,
+    fecha: libro.actualizado, repo: plan.repo, commit: plan.commit, modo: plan.modo,
     archivos: plan.archivos.map((c) => ({ path: c.path, sha: c.sha, size: c.size, de: c.de, pieza: c.pieza || null }))
   });
-  const todas = libro.mudanzas.flatMap((m) => m.archivos);
+  // por dirección, para no contar dos veces un archivo anotado en más de una mudanza
+  const todas = [...new Map(libro.mudanzas.flatMap((m) => m.archivos).map((x) => [(x.sha || '') + x.path, x])).values()];
   libro.total = { archivos: todas.length, bytes: todas.reduce((a, x) => a + (x.size || 0), 0) };
 
   // 3) y ahora sí, fuera de este repositorio

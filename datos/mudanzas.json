@@ -1787,17 +1787,17 @@
  },
  "vigilancia": {
   "sitio": {
-   "nivel": "urgente",
-   "mb": 880.8,
-   "pct": 86,
-   "aviso": "2026-12-31T16:44:10.843Z"
+   "nivel": "bien",
+   "mb": 674.6,
+   "pct": 66,
+   "aviso": null
   },
   "archivo": {
    "nivel": "bien",
-   "mb": 383.3,
-   "pct": 37,
+   "mb": 589.5,
+   "pct": 58,
    "aviso": null
   },
-  "revisado": "2026-12-31T16:44:10.843Z"
+  "revisado": "2026-12-31T18:45:58.867Z"
  }
 }
